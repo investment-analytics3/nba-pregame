@@ -3,8 +3,8 @@
  "date_label": "Saturday, November 28",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-11-28T13:45:40-08:00",
- "built_label": "Sat Nov 28, 1:45 PM PT",
+ "built_at": "2026-11-28T14:15:38-08:00",
+ "built_label": "Sat Nov 28, 2:15 PM PT",
  "metrics_through": "2026-11-27",
  "metrics_through_label": "Nov 27",
  "max": 40,
@@ -1351,7 +1351,7 @@
      "name": "Alex Nedeljkovic",
      "last": "Nedeljkovic",
      "espn_id": "3114994",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "backup",
     "regular_goalie_name": "Y. Askarov",
@@ -4347,7 +4347,7 @@
    "tip_pt": "1:00 PM PT",
    "day_et": "2026-11-28",
    "state": "in",
-   "detail": "3:02 - 1st",
+   "detail": "17:19 - 2nd",
    "neutral": false,
    "venue": "T-Mobile Arena",
    "favorite": "home",
@@ -7704,6 +7704,13 @@
     ],
     "injuries": [
      {
+      "name": "Rickard Rakell",
+      "last": "Rakell",
+      "status": "Out",
+      "date": "2026-11-28T21:41Z",
+      "comment": "out"
+     },
+     {
       "name": "Egor Chinakhov",
       "last": "Chinakhov",
       "status": "Injured Reserve",
@@ -7740,7 +7747,9 @@
      }
     ],
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Rickard Rakell"
+    ],
     "key_questionable": [],
     "key_long_term": [],
     "spread_text": "-135"
@@ -8011,7 +8020,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 16 of 40"
+      "detail": "Score 15 of 40"
      },
      {
       "rule": "Goalie",
@@ -8030,10 +8039,11 @@
      "Not a top-7 vs bottom-7 matchup (PIT #23, TOR #30)"
     ],
     "warnings": [
+     "PIT key skater out: Rickard Rakell",
      "PIT played yesterday (back-to-back)"
     ],
     "flags": [],
-    "score": 16,
+    "score": 15,
     "max": 40,
     "band": "red",
     "parts": [
@@ -8052,7 +8062,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 2,
       "max": 4
      },
      {
@@ -8350,20 +8360,20 @@
    "detail": "11/28 - 6:00 PM EST",
    "neutral": false,
    "venue": "Amerant Bank Arena",
-   "favorite": "away",
+   "favorite": "home",
    "line": {
-    "details": "TB -110",
+    "details": "FLA -112",
     "provider": "DraftKings",
-    "ml_home": null,
-    "ml_away": -110,
-    "puck_line": 1.5,
+    "ml_home": -112,
+    "ml_away": null,
+    "puck_line": -1.5,
     "total": 6.5,
-    "fav_price": 0.5238
+    "fav_price": 0.5283
    },
    "spread": {
-    "details": "TB -110",
+    "details": "FLA -112",
     "provider": "DraftKings",
-    "puck_line": 1.5
+    "puck_line": -1.5
    },
    "home": {
     "id": "26",
@@ -8498,7 +8508,7 @@
       }
      }
     ],
-    "is_fav": false,
+    "is_fav": true,
     "b2b": true,
     "power": {
      "rank": 12,
@@ -8560,7 +8570,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": ""
+    "spread_text": "-112"
    },
    "away": {
     "id": "20",
@@ -8695,7 +8705,7 @@
       }
      }
     ],
-    "is_fav": true,
+    "is_fav": false,
     "b2b": true,
     "power": {
      "rank": 4,
@@ -8708,7 +8718,7 @@
      "name": "Andrei Vasilevskiy",
      "last": "Vasilevskiy",
      "espn_id": "2976847",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "A. Vasilevskiy",
@@ -8734,18 +8744,25 @@
     ],
     "injuries": [
      {
-      "name": "Erik Cernak",
-      "last": "Cernak",
-      "status": "Day-To-Day",
-      "date": "2026-11-28T14:08Z",
-      "comment": "day-to-day"
-     },
-     {
       "name": "Victor Hedman",
       "last": "Hedman",
-      "status": "Day-To-Day",
-      "date": "2026-11-27T23:15Z",
-      "comment": "Hedman (undisclosed) didn't finish Friday's game versus the Senators, Benjamin Pierce of the Lightning's official site reports."
+      "status": "Out",
+      "date": "2026-11-28T21:50Z",
+      "comment": "Hedman (undisclosed) will miss Saturday's game against Florida, per Gabby Shirley of the Lightning's official site."
+     },
+     {
+      "name": "Erik Cernak",
+      "last": "Cernak",
+      "status": "Out",
+      "date": "2026-11-28T21:50Z",
+      "comment": "Cernak (illness) won't play against Florida on Saturday, Gabby Shirley of the Lightning's official site reports."
+     },
+     {
+      "name": "Brandon Hagel",
+      "last": "Hagel",
+      "status": "Out",
+      "date": "2026-11-28T21:48Z",
+      "comment": "Hagel (undisclosed) won't play Saturday versus Florida, per Gabby Shirley of the Lightning's official site."
      },
      {
       "name": "Pontus Holmberg",
@@ -8763,15 +8780,17 @@
      }
     ],
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Brandon Hagel"
+    ],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-110"
+    "spread_text": ""
    },
    "scoring": {
     "scored": true,
-    "fav": "TBL",
-    "dog": "FLA",
+    "fav": "FLA",
+    "dog": "TBL",
     "in_range": false,
     "qualified": false,
     "tier": "out",
@@ -8787,7 +8806,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "TBL #4 vs FLA #12"
+      "detail": "FLA #12 vs TBL #4"
      },
      {
       "rule": "A",
@@ -8797,25 +8816,26 @@
      },
      {
       "rule": "Goalie",
-      "name": "TBL's regular goalie starts",
-      "pass": true,
-      "detail": "Andrei Vasilevskiy (probable)"
+      "name": "FLA's regular goalie starts",
+      "pass": false,
+      "detail": "Akira Schmid listed instead of J. Markstrom: capped at the Watch list"
      },
      {
       "rule": "Matchup",
-      "name": "TBL top 7 vs FLA bottom 7 in a matchup (last 5)",
-      "pass": true,
-      "detail": "Offense vs offense: TBL #5 vs FLA #27"
+      "name": "FLA top 7 vs TBL bottom 7 in a matchup (last 5)",
+      "pass": false,
+      "detail": "None: offense vs offense, defense vs defense or defense vs offense (xGF/60, xGA/60): capped at the Watch list"
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (TBL #4, FLA #12)"
+     "Not a top-7 vs bottom-7 matchup (FLA #12, TBL #4)"
     ],
     "warnings": [
-     "Info: FLA starting its backup goalie (Akira Schmid)",
-     "TBL played yesterday (back-to-back)"
+     "FLA played yesterday (back-to-back)"
     ],
-    "flags": [],
+    "flags": [
+     "FLA backup goalie starting (Akira Schmid)"
+    ],
     "score": 14,
     "max": 40,
     "band": "red",
@@ -8835,13 +8855,13 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 4,
+      "points": 1,
       "max": 4
      },
      {
       "key": "home",
       "label": "Home ice",
-      "points": 0,
+      "points": 1,
       "max": 1
      },
      {
@@ -8853,7 +8873,7 @@
      {
       "key": "form",
       "label": "Last-3 form",
-      "points": 0,
+      "points": 2,
       "max": 2
      }
     ],
@@ -8866,36 +8886,36 @@
       "scored": false,
       "cells": [
        {
-        "team": "TBL",
+        "team": "FLA",
         "role": "fav",
         "window": "season",
         "metric": "xgf60",
-        "rank": 4,
-        "color": "green"
-       },
-       {
-        "team": "TBL",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xgf60",
-        "rank": 5,
-        "color": "green"
-       },
-       {
-        "team": "FLA",
-        "role": "dog",
-        "window": "season",
-        "metric": "xga60",
-        "rank": 5,
-        "color": "deep-red"
-       },
-       {
-        "team": "FLA",
-        "role": "dog",
-        "window": "last5",
-        "metric": "xga60",
-        "rank": 8,
+        "rank": 23,
         "color": "red"
+       },
+       {
+        "team": "FLA",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 27,
+        "color": "red"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 7,
+        "color": "red"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 11,
+        "color": "yellow"
        }
       ]
      },
@@ -8907,36 +8927,36 @@
       "scored": false,
       "cells": [
        {
-        "team": "TBL",
-        "role": "fav",
-        "window": "season",
-        "metric": "xga60",
-        "rank": 7,
-        "color": "green"
-       },
-       {
-        "team": "TBL",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xga60",
-        "rank": 11,
-        "color": "yellow"
-       },
-       {
         "team": "FLA",
-        "role": "dog",
+        "role": "fav",
         "window": "season",
-        "metric": "xgf60",
-        "rank": 23,
+        "metric": "xga60",
+        "rank": 5,
         "color": "green"
        },
        {
         "team": "FLA",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 8,
+        "color": "green"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 4,
+        "color": "deep-red"
+       },
+       {
+        "team": "TBL",
         "role": "dog",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 27,
-        "color": "green"
+        "rank": 5,
+        "color": "deep-red"
        }
       ]
      },
@@ -8948,24 +8968,8 @@
       "scored": true,
       "cells": [
        {
-        "team": "TBL",
-        "role": "fav",
-        "window": "season",
-        "metric": "xgf",
-        "rank": 4,
-        "color": "green"
-       },
-       {
-        "team": "TBL",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xgf",
-        "rank": 6,
-        "color": "green"
-       },
-       {
         "team": "FLA",
-        "role": "dog",
+        "role": "fav",
         "window": "season",
         "metric": "xgf",
         "rank": 13,
@@ -8973,11 +8977,27 @@
        },
        {
         "team": "FLA",
-        "role": "dog",
+        "role": "fav",
         "window": "last5",
         "metric": "xgf",
         "rank": 21,
         "color": "yellow"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 4,
+        "color": "deep-red"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 6,
+        "color": "red"
        }
       ]
      },
@@ -8989,24 +9009,8 @@
       "scored": true,
       "cells": [
        {
-        "team": "TBL",
-        "role": "fav",
-        "window": "season",
-        "metric": "gsax",
-        "rank": 19,
-        "color": "yellow"
-       },
-       {
-        "team": "TBL",
-        "role": "fav",
-        "window": "last5",
-        "metric": "gsax",
-        "rank": 25,
-        "color": "red"
-       },
-       {
         "team": "FLA",
-        "role": "dog",
+        "role": "fav",
         "window": "season",
         "metric": "gsax",
         "rank": 15,
@@ -9014,11 +9018,27 @@
        },
        {
         "team": "FLA",
-        "role": "dog",
+        "role": "fav",
         "window": "last5",
         "metric": "gsax",
         "rank": 16,
         "color": "yellow"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 19,
+        "color": "yellow"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 25,
+        "color": "green"
        }
       ]
      },
@@ -9030,8 +9050,24 @@
       "scored": true,
       "cells": [
        {
-        "team": "TBL",
+        "team": "FLA",
         "role": "fav",
+        "window": "season",
+        "metric": "st",
+        "rank": 5,
+        "color": "green"
+       },
+       {
+        "team": "FLA",
+        "role": "fav",
+        "window": "last5",
+        "metric": "st",
+        "rank": 19,
+        "color": "yellow"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
         "window": "season",
         "metric": "st",
         "rank": 22,
@@ -9039,27 +9075,11 @@
        },
        {
         "team": "TBL",
-        "role": "fav",
+        "role": "dog",
         "window": "last5",
         "metric": "st",
         "rank": 8,
-        "color": "green"
-       },
-       {
-        "team": "FLA",
-        "role": "dog",
-        "window": "season",
-        "metric": "st",
-        "rank": 5,
-        "color": "deep-red"
-       },
-       {
-        "team": "FLA",
-        "role": "dog",
-        "window": "last5",
-        "metric": "st",
-        "rank": 19,
-        "color": "yellow"
+        "color": "red"
        }
       ]
      }
@@ -9070,18 +9090,18 @@
       "label": "Offense vs offense",
       "fav_metric": "xgf60",
       "dog_metric": "xgf60",
-      "fav_rank": 5,
-      "dog_rank": 27,
+      "fav_rank": 27,
+      "dog_rank": 5,
       "counts": true,
-      "met": true
+      "met": false
      },
      {
       "key": "def_def",
       "label": "Defense vs defense",
       "fav_metric": "xga60",
       "dog_metric": "xga60",
-      "fav_rank": 11,
-      "dog_rank": 8,
+      "fav_rank": 8,
+      "dog_rank": 11,
       "counts": true,
       "met": false
      },
@@ -9090,8 +9110,8 @@
       "label": "Defense vs offense",
       "fav_metric": "xga60",
       "dog_metric": "xgf60",
-      "fav_rank": 11,
-      "dog_rank": 27,
+      "fav_rank": 8,
+      "dog_rank": 5,
       "counts": true,
       "met": false
      },
@@ -9100,8 +9120,8 @@
       "label": "Offense vs defense",
       "fav_metric": "xgf60",
       "dog_metric": "xga60",
-      "fav_rank": 5,
-      "dog_rank": 8,
+      "fav_rank": 27,
+      "dog_rank": 11,
       "counts": false,
       "met": false
      }
@@ -9115,14 +9135,15 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (TBL #4, FLA #12). Andrei Vasilevskiy in goal for TBL (probable). Biggest edge over the last 5: xGF% 5v5 (TBL #6, FLA #21). TBL 0-3-0 in its last 3, FLA 3-0-0; TBL and FLA played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (FLA #12, TBL #4). FLA start their backup goalie, Akira Schmid (regular: J. Markstrom). FLA 3-0-0 in its last 3, TBL 0-3-0; FLA and TBL played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26NOV28TBFLA",
-    "fav_prob": 0.485,
-    "bid": 0.48,
-    "ask": 0.49
-   }
+    "fav_prob": 0.515,
+    "bid": 0.51,
+    "ask": 0.52
+   },
+   "locked_at": "2026-11-28T14:15:38-08:00"
   },
   {
    "id": "401892822",
@@ -9939,16 +9960,16 @@
    "venue": "Enterprise Center",
    "favorite": "away",
    "line": {
-    "details": "WSH -122",
+    "details": "WSH -115",
     "provider": "DraftKings",
     "ml_home": null,
-    "ml_away": -122,
+    "ml_away": -115,
     "puck_line": 1.5,
     "total": 6.5,
-    "fav_price": 0.5495
+    "fav_price": 0.5349
    },
    "spread": {
-    "details": "WSH -122",
+    "details": "WSH -115",
     "provider": "DraftKings",
     "puck_line": 1.5
    },
@@ -10358,7 +10379,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-122"
+    "spread_text": "-115"
    },
    "scoring": {
     "scored": true,
@@ -10728,7 +10749,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Sat Nov 28, 1:45 PM PT"
+  "built_label": "Sat Nov 28, 2:15 PM PT"
  },
  "power_table": [
   {

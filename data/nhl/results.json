@@ -751,8 +751,8 @@
    "opponent": "STL",
    "fav_site": "away",
    "fav_side": "away",
-   "line": "-122",
-   "line_num": 0.5495,
+   "line": "-115",
+   "line_num": 0.5349,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -1052,7 +1052,7 @@
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 16,
+   "score": 15,
    "band": "red",
    "flag": "No",
    "fav_team": {
@@ -1635,27 +1635,19 @@
    "period_label": "2026-11-28",
    "date": "2026-11-28",
    "start_utc": "2026-11-28T23:00:00+00:00",
-   "favorite": "TBL",
-   "opponent": "FLA",
-   "fav_site": "away",
-   "fav_side": "away",
-   "line": "-110",
-   "line_num": 0.5238,
+   "favorite": "FLA",
+   "opponent": "TBL",
+   "fav_site": "home",
+   "fav_side": "home",
+   "line": "-112",
+   "line_num": 0.5283,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
    "score": 14,
    "band": "red",
-   "flag": "Yes",
+   "flag": "No",
    "fav_team": {
-    "record": "15-8-2",
-    "form": "0-3-0",
-    "pr": 4,
-    "rest": "Yes",
-    "goalie": "Andrei Vasilevskiy",
-    "goalie_role": "Starter"
-   },
-   "opp_team": {
     "record": "15-8-3",
     "form": "3-0-0",
     "pr": 12,
@@ -1663,22 +1655,86 @@
     "goalie": "Akira Schmid",
     "goalie_role": "Backup"
    },
+   "opp_team": {
+    "record": "15-8-2",
+    "form": "0-3-0",
+    "pr": 4,
+    "rest": "Yes",
+    "goalie": "Andrei Vasilevskiy",
+    "goalie_role": "Starter"
+   },
    "fav_metrics": {
+    "season": {
+     "xgf60": {
+      "v": "2.33",
+      "r": 23,
+      "c": "red"
+     },
+     "xga60": {
+      "v": "2.23",
+      "r": 5,
+      "c": "green"
+     },
+     "xgf": {
+      "v": "51.1%",
+      "r": 13,
+      "c": "yellow"
+     },
+     "gsax": {
+      "v": "-0.08",
+      "r": 15,
+      "c": "yellow"
+     },
+     "st": {
+      "v": "107.6",
+      "r": 5,
+      "c": "green"
+     }
+    },
+    "last5": {
+     "xgf60": {
+      "v": "1.98",
+      "r": 27,
+      "c": "red"
+     },
+     "xga60": {
+      "v": "2.10",
+      "r": 8,
+      "c": "green"
+     },
+     "xgf": {
+      "v": "48.5%",
+      "r": 21,
+      "c": "yellow"
+     },
+     "gsax": {
+      "v": "-0.16",
+      "r": 16,
+      "c": "yellow"
+     },
+     "st": {
+      "v": "98.6",
+      "r": 19,
+      "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
     "season": {
      "xgf60": {
       "v": "2.83",
       "r": 4,
-      "c": "green"
+      "c": "deep-red"
      },
      "xga60": {
       "v": "2.25",
       "r": 7,
-      "c": "green"
+      "c": "red"
      },
      "xgf": {
       "v": "55.7%",
       "r": 4,
-      "c": "green"
+      "c": "deep-red"
      },
      "gsax": {
       "v": "-0.20",
@@ -1695,7 +1751,7 @@
      "xgf60": {
       "v": "2.74",
       "r": 5,
-      "c": "green"
+      "c": "deep-red"
      },
      "xga60": {
       "v": "2.15",
@@ -1705,73 +1761,17 @@
      "xgf": {
       "v": "56.0%",
       "r": 6,
-      "c": "green"
+      "c": "red"
      },
      "gsax": {
       "v": "-0.75",
       "r": 25,
-      "c": "red"
+      "c": "green"
      },
      "st": {
       "v": "113.9",
       "r": 8,
-      "c": "green"
-     }
-    }
-   },
-   "opp_metrics": {
-    "season": {
-     "xgf60": {
-      "v": "2.33",
-      "r": 23,
-      "c": "green"
-     },
-     "xga60": {
-      "v": "2.23",
-      "r": 5,
-      "c": "deep-red"
-     },
-     "xgf": {
-      "v": "51.1%",
-      "r": 13,
-      "c": "yellow"
-     },
-     "gsax": {
-      "v": "-0.08",
-      "r": 15,
-      "c": "yellow"
-     },
-     "st": {
-      "v": "107.6",
-      "r": 5,
-      "c": "deep-red"
-     }
-    },
-    "last5": {
-     "xgf60": {
-      "v": "1.98",
-      "r": 27,
-      "c": "green"
-     },
-     "xga60": {
-      "v": "2.10",
-      "r": 8,
       "c": "red"
-     },
-     "xgf": {
-      "v": "48.5%",
-      "r": 21,
-      "c": "yellow"
-     },
-     "gsax": {
-      "v": "-0.16",
-      "r": 16,
-      "c": "yellow"
-     },
-     "st": {
-      "v": "98.6",
-      "r": 19,
-      "c": "yellow"
      }
     }
    },
