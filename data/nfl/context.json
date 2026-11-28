@@ -1,45 +1,8 @@
 {
  "season": 2026,
  "week": 12,
- "built_at": "2026-11-27T11:45:36-08:00",
+ "built_at": "2026-11-28T05:50:23-08:00",
  "games": [
-  {
-   "id": "401873083",
-   "nflverse_id": "2026_12_DEN_PIT",
-   "kick_utc": "2026-11-27T20:00:00+00:00",
-   "day_et": "2026-11-27",
-   "home": "PIT",
-   "away": "DEN",
-   "fav": "DEN",
-   "dog": "PIT",
-   "spread": -4.5,
-   "fav_defense_top10": false,
-   "tracked": true,
-   "readout": true,
-   "alerts": false,
-   "tier": "watch",
-   "tier_label": "Watch list",
-   "kalshi_away": "DEN",
-   "kalshi_home": "PIT",
-   "away_abbr": "DEN",
-   "home_abbr": "PIT",
-   "fav_abbr": "DEN",
-   "dog_abbr": "PIT",
-   "qbs": {
-    "DEN": {
-     "regular": "B.Nix",
-     "rank": 18
-    },
-    "PIT": {
-     "regular": "A.Rodgers",
-     "rank": 26
-    }
-   },
-   "hero": 18,
-   "band": "yellow",
-   "call": "Watch list",
-   "kick_pt": "Fri 12:00 PM PT"
-  },
   {
    "id": "401873087",
    "nflverse_id": "2026_12_NO_CIN",
@@ -49,7 +12,7 @@
    "away": "NO",
    "fav": "CIN",
    "dog": "NO",
-   "spread": -10.0,
+   "spread": -9.5,
    "fav_defense_top10": false,
    "tracked": false,
    "readout": true,
@@ -88,11 +51,11 @@
    "dog": "BAL",
    "spread": -6.5,
    "fav_defense_top10": false,
-   "tracked": true,
+   "tracked": false,
    "readout": true,
    "alerts": false,
-   "tier": "watch",
-   "tier_label": "Watch list",
+   "tier": "out",
+   "tier_label": "No track",
    "kalshi_away": "BAL",
    "kalshi_home": "HOU",
    "away_abbr": "BAL",
@@ -109,9 +72,9 @@
      "rank": 8
     }
    },
-   "hero": 23,
+   "hero": 21,
    "band": "yellow",
-   "call": "Watch list",
+   "call": "No track",
    "kick_pt": "Sun 10:00 AM PT"
   },
   {
@@ -123,13 +86,13 @@
    "away": "NYG",
    "fav": "NYG",
    "dog": "IND",
-   "spread": -6.0,
+   "spread": -5.5,
    "fav_defense_top10": false,
-   "tracked": true,
-   "readout": true,
+   "tracked": false,
+   "readout": false,
    "alerts": false,
-   "tier": "watch",
-   "tier_label": "Watch list",
+   "tier": "out",
+   "tier_label": "No track",
    "kalshi_away": "NYG",
    "kalshi_home": "IND",
    "away_abbr": "NYG",
@@ -146,9 +109,9 @@
      "rank": 36
     }
    },
-   "hero": 18,
-   "band": "yellow",
-   "call": "Watch list",
+   "hero": 17,
+   "band": "red",
+   "call": "No track",
    "kick_pt": "Sun 10:00 AM PT"
   },
   {
@@ -271,7 +234,7 @@
    "away": "NE",
    "fav": "NE",
    "dog": "LAC",
-   "spread": -2.5,
+   "spread": -3.0,
    "fav_defense_top10": false,
    "tracked": false,
    "readout": false,
@@ -343,12 +306,12 @@
    "day_et": "2026-11-29",
    "home": "SF",
    "away": "SEA",
-   "fav": "SF",
-   "dog": "SEA",
-   "spread": -3.0,
+   "fav": "SEA",
+   "dog": "SF",
+   "spread": -1.5,
    "fav_defense_top10": false,
    "tracked": false,
-   "readout": true,
+   "readout": false,
    "alerts": false,
    "tier": "out",
    "tier_label": "No track",
@@ -356,8 +319,8 @@
    "kalshi_home": "SF",
    "away_abbr": "SEA",
    "home_abbr": "SF",
-   "fav_abbr": "SF",
-   "dog_abbr": "SEA",
+   "fav_abbr": "SEA",
+   "dog_abbr": "SF",
    "qbs": {
     "SEA": {
      "regular": "D.Lock",
@@ -368,8 +331,8 @@
      "rank": 1
     }
    },
-   "hero": 22,
-   "band": "yellow",
+   "hero": 12,
+   "band": "red",
    "call": "No track",
    "kick_pt": "Sun 1:25 PM PT"
   },
@@ -594,6 +557,43 @@
    "band": "red",
    "call": "No track",
    "kick_pt": "Thu 5:20 PM PT"
+  },
+  {
+   "id": "401873083",
+   "nflverse_id": "2026_12_DEN_PIT",
+   "kick_utc": "2026-11-27T20:00:00+00:00",
+   "day_et": "2026-11-27",
+   "home": "PIT",
+   "away": "DEN",
+   "fav": "DEN",
+   "dog": "PIT",
+   "spread": -4.5,
+   "fav_defense_top10": false,
+   "tracked": true,
+   "readout": true,
+   "alerts": false,
+   "tier": "watch",
+   "tier_label": "Watch list",
+   "kalshi_away": "DEN",
+   "kalshi_home": "PIT",
+   "away_abbr": "DEN",
+   "home_abbr": "PIT",
+   "fav_abbr": "DEN",
+   "dog_abbr": "PIT",
+   "qbs": {
+    "DEN": {
+     "regular": "B.Nix",
+     "rank": 18
+    },
+    "PIT": {
+     "regular": "A.Rodgers",
+     "rank": 26
+    }
+   },
+   "hero": 18,
+   "band": "yellow",
+   "call": "Watch list",
+   "kick_pt": "Fri 12:00 PM PT"
   }
  ]
 }
