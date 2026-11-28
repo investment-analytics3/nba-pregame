@@ -6030,5 +6030,923 @@
     "away": 16
    }
   }
+ },
+ "401858540": {
+  "at": "2026-11-28T08:00:39-08:00",
+  "week": 13,
+  "game": {
+   "id": "401858540",
+   "kick_utc": "2026-11-28T17:00:00+00:00",
+   "kick_pt": "Sat 9:00 AM PT",
+   "day_et": "2026-11-28",
+   "state": "pre",
+   "detail": "11/28 - 12:00 PM EST",
+   "neutral": false,
+   "venue": "Ohio Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -10.0,
+   "open_spread": -14.0,
+   "line_source": "Draft Kings",
+   "total": 36.5,
+   "fav_ml": -425.0,
+   "movement": -4.0,
+   "home": {
+    "code": 194,
+    "abbr": "OSU",
+    "name": "Ohio State",
+    "display": "Ohio State Buckeyes",
+    "season": {
+     "off_epa": 0.1765,
+     "off_sr": 0.4993,
+     "def_epa": -0.0327,
+     "def_sr": 0.3849,
+     "games": 11,
+     "ranks": {
+      "off_epa": 18,
+      "off_sr": 12,
+      "def_epa": 37,
+      "def_sr": 18
+     }
+    },
+    "last3": {
+     "off_epa": 0.1425,
+     "off_sr": 0.5161,
+     "def_epa": 0.1516,
+     "def_sr": 0.4098,
+     "games": 3,
+     "ranks": {
+      "off_epa": 27,
+      "off_sr": 9,
+      "def_epa": 113,
+      "def_sr": 46
+     }
+    },
+    "net": 0.2092,
+    "net_rank": 14,
+    "record": "7-4",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "L"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Julian Sayin",
+     "dropbacks": 206,
+     "epa_db": 0.364,
+     "rank": 5
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 7,
+     "fpi": 6,
+     "own_net": 14,
+     "ap": 25,
+     "cfp": 21
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.89
+   },
+   "away": {
+    "code": 130,
+    "abbr": "MICH",
+    "name": "Michigan",
+    "display": "Michigan Wolverines",
+    "season": {
+     "off_epa": -0.0407,
+     "off_sr": 0.418,
+     "def_epa": -0.1202,
+     "def_sr": 0.3741,
+     "games": 11,
+     "ranks": {
+      "off_epa": 120,
+      "off_sr": 109,
+      "def_epa": 9,
+      "def_sr": 7
+     }
+    },
+    "last3": {
+     "off_epa": -0.2424,
+     "off_sr": 0.3277,
+     "def_epa": -0.0594,
+     "def_sr": 0.3876,
+     "games": 3,
+     "ranks": {
+      "off_epa": 134,
+      "off_sr": 136,
+      "def_epa": 35,
+      "def_sr": 27
+     }
+    },
+    "net": 0.0795,
+    "net_rank": 48,
+    "record": "6-5",
+    "last2_results": [
+     "L",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "W"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Bryce Underwood",
+     "dropbacks": 171,
+     "epa_db": 0.054,
+     "rank": 73
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 37,
+     "fpi": 38,
+     "own_net": 48
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.109
+   },
+   "fav": 194,
+   "dog": 130,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 20 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 OSU last-3 top 25 in 1 of 4 \u00b7 \u2717 MICH last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2713 OSU season top half (1-69) in all four \u00b7 \u2717 MICH season top 25: Def EPA allowed #9, Def success allowed #7"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "MICH: consensus #37, ESPN FPI #38"
+     }
+    ],
+    "fails": [
+     "Watch list: score 20 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 20,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 5,
+      "dog_weakness": 9,
+      "health": 4,
+      "home": 1,
+      "rest": 0,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for OSU yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26NOV28MICHOSU",
+    "fav_prob": 0.775,
+    "bid": 0.77,
+    "ask": 0.78
+   },
+   "locked_at": "2026-11-28T08:00:39-08:00",
+   "readout": {
+    "matchup": "MICH @ OSU",
+    "fav": "OSU",
+    "dog": "MICH",
+    "summary": "Every source picks Ohio State (7-4) to win at home, but the market and most new previews expect a tight, low-scoring game: the line has settled at 10-10.5, the total has dropped from 38.5 to 37-37.5 and the moneyline is about OSU -400 to -425. SI Betting, Covers and The Big Lead lay the points behind Jeremiah Smith against a Michigan offense ranked 112th in EPA per play; Saturday's RotoWire (OSU 16-13), TheSpread and Sharp Football join CBS and Predictem on Michigan +10.5. Freshman Luke Fahey makes his fifth start for the injured Julian Sayin (1-3 so far), and S Terry Moore and RT Phillip Daniels are doubtful. Michigan QB Bryce Underwood (hamstring) is still questionable but named the starter and expected to play; NBC's Under 37.5 is the most common extra bet.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan)",
+      "side": "fav",
+      "bet": "Ohio State -10 (-110)",
+      "note": "Michigan offense 112th EPA/play; Smith can exploit Michigan pass D"
+     },
+     {
+      "source": "Bleacher Nation (Data Skrive)",
+      "side": "fav",
+      "bet": "Buckeyes moneyline (-426); Over 37.5",
+      "price": "OSU -426",
+      "note": "Michigan scores 18.3 ppg (129th); OSU totals over in 7 of 11"
+     },
+     {
+      "source": "CBS Sports (David Cobb)",
+      "side": "fav",
+      "bet": "Spread pick: Michigan +10.5 (all nine CBS experts pick OSU straight up)",
+      "note": "Michigan defense holds up; low-scoring game; OSU on backup QB"
+     },
+     {
+      "source": "Predictem",
+      "side": "fav",
+      "bet": "Spread pick: Michigan +10.5",
+      "note": "OSU offense weaker without Sayin; Michigan 4-1 ATS last five meetings"
+     },
+     {
+      "source": "Yahoo Sports (Land-Grant Holy Land)",
+      "side": "fav",
+      "bet": "Ohio State to win, 28-13",
+      "note": "OSU motivated after Nebraska loss; Smith the main threat"
+     },
+     {
+      "source": "SI Wolverine Digest (5 staff)",
+      "side": "fav",
+      "bet": "All five pick Ohio State",
+      "note": "Michigan offense inconsistent; Smith too hard to stop"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Model favors Ohio State",
+      "price": "OSU 83.5% (ML -344)",
+      "note": "model line OSU -10.5"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "fav",
+      "bet": "Ohio State -10.5 (to -12.5); top pick Under 37.5",
+      "note": "Michigan offense 96th in success rate; Unders 9 of 11"
+     },
+     {
+      "source": "The Big Lead",
+      "side": "fav",
+      "bet": "Ohio State -10.5; Under 37.5",
+      "note": "Michigan No. 75 offense vs OSU No. 15 defense"
+     },
+     {
+      "source": "NBC Sports (Vaughn Dalzell)",
+      "side": "fav",
+      "bet": "Under 37.5 (total only; no side)",
+      "price": "OSU -425 (DK)",
+      "note": "Neither QB likely to reach 20; Michigan 9-2 to the Under"
+     },
+     {
+      "source": "RotoWire (Daniel Dobish)",
+      "side": "fav",
+      "bet": "Michigan +10.5; Under 37.5; OSU 16-13",
+      "price": "OSU -400",
+      "note": "OSU defense slipping; spread too big for a low-scoring game"
+     },
+     {
+      "source": "TheSpread",
+      "side": "dog",
+      "bet": "Michigan +10 (-112) and Under 37 (spread pick; no winner stated)",
+      "price": "OSU -410",
+      "note": "OSU 0-4 ATS last four, 2-4 ATS at home"
+     },
+     {
+      "source": "Sharp Football Analysis (Ryan McCrystal)",
+      "side": "dog",
+      "bet": "Michigan +10.5 (spread pick; says upset possible)",
+      "note": "Michigan pass rush vs Fahey; low-scoring game"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Yahoo Sports (Land-Grant Holy Land)",
+      "fav": 28,
+      "dog": 13
+     },
+     {
+      "source": "Predictem",
+      "fav": 23,
+      "dog": 16
+     },
+     {
+      "source": "SI Wolverine Digest (Knoop)",
+      "fav": 17,
+      "dog": 13
+     },
+     {
+      "source": "SI Wolverine Digest (Steiner)",
+      "fav": 24,
+      "dog": 17
+     },
+     {
+      "source": "SI Wolverine Digest (Reimink)",
+      "fav": 16,
+      "dog": 3
+     },
+     {
+      "source": "SI Wolverine Digest (Westendorf)",
+      "fav": 17,
+      "dog": 13
+     },
+     {
+      "source": "The Big Lead",
+      "fav": 27,
+      "dog": 10
+     },
+     {
+      "source": "RotoWire (Daniel Dobish)",
+      "fav": 16,
+      "dog": 13
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Julian Sayin",
+       "status": "Out",
+       "note": "QB, starter; fractured throwing elbow, fifth straight game missed; Luke Fahey starts (Friday report, Nov 27)"
+      },
+      {
+       "player": "Christian Alliegro",
+       "status": "Out",
+       "note": "LB (LGHL/Yahoo, Nov 27)"
+      },
+      {
+       "player": "Jay Timmons",
+       "status": "Questionable",
+       "note": "CB (Friday report, Nov 27)"
+      },
+      {
+       "player": "Jermaine Mathews Jr.",
+       "status": "Questionable",
+       "note": "CB, added Friday (Nov 27)"
+      },
+      {
+       "player": "Terry Moore",
+       "status": "Doubtful",
+       "note": "S, down from questionable (Friday report, Nov 27)"
+      },
+      {
+       "player": "Phillip Daniels",
+       "status": "Doubtful",
+       "note": "RT, down from questionable (Friday report, Nov 27)"
+      },
+      {
+       "player": "Deshawn Stewart",
+       "status": "Out",
+       "note": "S, down from questionable (Friday report, Nov 27)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Bryce Underwood",
+       "status": "Questionable",
+       "note": "QB, starter; hamstring, limited in practice; expected to start barring a setback (ESPN Thamel Nov 26); still questionable on Friday report (Nov 27); Tommy Carr backup; named starter, still provisional until he takes the field (TheSpread, Nov 28)"
+      },
+      {
+       "player": "Rod Moore",
+       "status": "Questionable",
+       "note": "S (Michigan initial report, Nov 25)"
+      },
+      {
+       "player": "John Henry Daley",
+       "status": "Questionable",
+       "note": "DE, 8 sacks (Nov 25)"
+      },
+      {
+       "player": "Jordan Marshall",
+       "status": "Questionable",
+       "note": "RB, sat out last week (Nov 25)"
+      },
+      {
+       "player": "Andrew Marsh",
+       "status": "Questionable",
+       "note": "WR, back from a one-game suspension; status could change (Nov 25-26)"
+      },
+      {
+       "player": "Brady Norton",
+       "status": "Questionable",
+       "note": "OL, starter (Nov 25)"
+      },
+      {
+       "player": "Blake Frazier",
+       "status": "Questionable",
+       "note": "OT, missed last week (Nov 25)"
+      },
+      {
+       "player": "Jalen Hoffman",
+       "status": "Questionable",
+       "note": "TE (Nov 25)"
+      },
+      {
+       "player": "Nathaniel Owusu-Boateng",
+       "status": "Doubtful",
+       "note": "LB, down from questionable (Friday report, Nov 27)"
+      },
+      {
+       "player": "Jaylen Pile",
+       "status": "Doubtful",
+       "note": "WR, down from questionable (Friday report, Nov 27)"
+      },
+      {
+       "player": "JJ Buchanan",
+       "status": "Out",
+       "note": "WR, shoulder, likely out for the season (Nov 25)"
+      },
+      {
+       "player": "Braydon Alford",
+       "status": "Out",
+       "note": "WR (Nov 25)"
+      },
+      {
+       "player": "Micah Ka'apana",
+       "status": "Out",
+       "note": "RB (Nov 25)"
+      },
+      {
+       "player": "Julius Holly",
+       "status": "Out",
+       "note": "DE (Nov 25)"
+      },
+      {
+       "player": "Ace Hamilton",
+       "status": "Out",
+       "note": "OL (Nov 25)"
+      },
+      {
+       "player": "Andrew Sprague",
+       "status": "Out",
+       "note": "OL (Nov 25)"
+      }
+     ],
+     "note": "Friday availability reports (Nov 27) via Detroit Sports Nation; Michigan questionables Moore, Marsh, Marshall, Norton, Frazier, Daley and Jalen Hoffman unchanged. Earlier rows from Nov 25-27 previews. Nothing new on Saturday morning (Nov 28): Underwood still questionable but expected to start."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/michigan-vs-ohio-state-prediction-odds-and-key-players-to-watch-for-college-football-week-13-2026"
+     },
+     {
+      "site": "Bleacher Nation",
+      "url": "https://www.bleachernation.com/picks/2026/11/25/ohio-state-vs-michigan-prediction-odds-picks-best-bets-november-28-2026/"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/ohio-state-michigan-prediction-picks-odds-spread-where-to-watch-live/"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/college-football/michigan-at-ohio-state-odds-prediction-the-game-2026-best-bet/"
+     },
+     {
+      "site": "Yahoo Sports (Land-Grant Holy Land)",
+      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-vs-michigan-2026-100100773.html"
+     },
+     {
+      "site": "SI Wolverine Digest",
+      "url": "https://www.si.com/college/michigan/football/predicting-final-score-of-michigan-football-vs-ohio-state-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_13_osu_mich"
+     },
+     {
+      "site": "Yahoo Sports (Michigan injury report)",
+      "url": "https://sports.yahoo.com/college-football/articles/bryce-underwood-rod-moore-headline-010508337.html"
+     },
+     {
+      "site": "Yahoo Sports (Underwood update)",
+      "url": "https://sports.yahoo.com/college-football/articles/michigan-football-gets-positive-bryce-212845168.html"
+     },
+     {
+      "site": "Yahoo Sports / USA TODAY (Underwood questionable)",
+      "url": "https://sports.yahoo.com/college-football/articles/bryce-underwood-injury-michigan-qb-014428895.html"
+     },
+     {
+      "site": "Detroit Sports Nation (Michigan Friday report)",
+      "url": "https://detroitsportsnation.com/michigan-football-friday-injury-report-ohio-state-2026/ddrysdale/college-sports/u-of-m-news/11/27/2026/511124/"
+     },
+     {
+      "site": "Detroit Sports Nation (Ohio State Friday report)",
+      "url": "https://detroitsportsnation.com/ohio-state-football-friday-injury-report-michigan-2026/ddrysdale/college-sports/u-of-m-news/11/27/2026/511129/"
+     },
+     {
+      "site": "ClickOnDetroit",
+      "url": "https://www.clickondetroit.com/all-about-ann-arbor/2026/11/26/michigan-football-qb-bryce-underwood-expected-to-play-vs-ohio-state-in-the-game-despite-hamstring-injury/"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/michigan-vs-ohio-state-prediction-picks-nov-28-2026"
+     },
+     {
+      "site": "The Big Lead",
+      "url": "https://www.thebiglead.com/week-13-college-football-best-bets-ohio-state-northwestern-tulsa-ndsu-army-tennessee-hawaii-rivalry-games/"
+     },
+     {
+      "site": "CBS Sports (SportsLine model)",
+      "url": "https://www.cbssports.com/betting/news/michigan-ohio-state-prediction-odds-time-2026-college-football-rivalry-week-picks/"
+     },
+     {
+      "site": "Covers (Top 25 roundup)",
+      "url": "https://www.covers.com/ncaaf/top-25-predictions-week-13-2026"
+     },
+     {
+      "site": "NBC Sports",
+      "url": "https://www.nbcsports.com/betting/college-football/news/ohio-state-vs-michigan-prediction-odds-expert-picks-team-and-player-news-betting-trends-and-stats"
+     },
+     {
+      "site": "RotoWire",
+      "url": "https://www.rotowire.com/cfootball/article/michigan-vs-ohio-state-predictions-odds-picks-week-13-148779"
+     },
+     {
+      "site": "TheSpread",
+      "url": "https://www.thespread.com/ncaaf-articles/michigan-vs-ohio-state-prediction-november-28-2026/"
+     },
+     {
+      "site": "Sharp Football Analysis",
+      "url": "https://www.sharpfootballanalysis.com/betting/michigan-ohio-state-college-football-prediction-2026/"
+     }
+    ],
+    "updated": "2026-11-28T05:49-08:00"
+   }
+  }
+ },
+ "401862842": {
+  "at": "2026-11-28T08:00:39-08:00",
+  "week": 13,
+  "game": {
+   "id": "401862842",
+   "kick_utc": "2026-11-28T17:00:00+00:00",
+   "kick_pt": "Sat 9:00 AM PT",
+   "day_et": "2026-11-28",
+   "state": "pre",
+   "detail": "11/28 - 12:00 PM EST",
+   "neutral": false,
+   "venue": "Jerry Richardson Stadium",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -16.5,
+   "open_spread": -16.5,
+   "line_source": "Draft Kings",
+   "total": 53.5,
+   "fav_ml": -800.0,
+   "movement": 0.0,
+   "home": {
+    "code": 2429,
+    "abbr": "CLT",
+    "name": "Charlotte",
+    "display": "Charlotte 49ers",
+    "season": {
+     "off_epa": -0.0946,
+     "off_sr": 0.3741,
+     "def_epa": 0.131,
+     "def_sr": 0.509,
+     "games": 11,
+     "ranks": {
+      "off_epa": 131,
+      "off_sr": 136,
+      "def_epa": 115,
+      "def_sr": 137
+     }
+    },
+    "last3": {
+     "off_epa": -0.3398,
+     "off_sr": 0.2762,
+     "def_epa": -0.0462,
+     "def_sr": 0.4885,
+     "games": 3,
+     "ranks": {
+      "off_epa": 138,
+      "off_sr": 138,
+      "def_epa": 38,
+      "def_sr": 119
+     }
+    },
+    "net": -0.2257,
+    "net_rank": 137,
+    "record": "1-10",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "L"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Conner Harrell",
+     "dropbacks": 212,
+     "epa_db": -0.134,
+     "rank": 124
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 136,
+     "fpi": 132,
+     "own_net": 137
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.125
+   },
+   "away": {
+    "code": 2426,
+    "abbr": "NAVY",
+    "name": "Navy",
+    "display": "Navy Midshipmen",
+    "season": {
+     "off_epa": 0.1589,
+     "off_sr": 0.4893,
+     "def_epa": 0.1568,
+     "def_sr": 0.4397,
+     "games": 10,
+     "ranks": {
+      "off_epa": 24,
+      "off_sr": 21,
+      "def_epa": 123,
+      "def_sr": 82
+     }
+    },
+    "last3": {
+     "off_epa": 0.1088,
+     "off_sr": 0.4745,
+     "def_epa": 0.1639,
+     "def_sr": 0.4309,
+     "games": 3,
+     "ranks": {
+      "off_epa": 45,
+      "off_sr": 27,
+      "def_epa": 118,
+      "def_sr": 71
+     }
+    },
+    "net": 0.002,
+    "net_rank": 83,
+    "record": "4-6",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Jackson Gutierrez",
+     "dropbacks": 104,
+     "epa_db": 0.147,
+     "rank": 44
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 84,
+     "fpi": 83,
+     "own_net": 83
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.875
+   },
+   "fav": 2426,
+   "dog": 2429,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 23 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 NAVY last-3 top 25 in 0 of 4 \u00b7 \u2713 CLT last-3 bottom 25 (114+) in 3 of 4 \u00b7 \u2717 NAVY season outside 1-69: Def EPA allowed #123, Def success allowed #82 \u00b7 \u2713 CLT season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "CLT: consensus #136, ESPN FPI #132"
+     }
+    ],
+    "fails": [
+     "Watch list: score 23 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 23,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 2,
+      "dog_weakness": 15,
+      "health": 4,
+      "home": 0,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for NAVY yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26NOV28NAVYCHAR",
+    "fav_prob": 0.865,
+    "bid": 0.86,
+    "ask": 0.87
+   },
+   "locked_at": "2026-11-28T08:00:39-08:00",
+   "readout": {
+    "matchup": "NAVY @ CLT",
+    "fav": "NAVY",
+    "dog": "CLT",
+    "summary": "Every source that names a winner picks Navy (4-6), which has won two straight, most recently 38-34 over Memphis with 335 rushing yards. Charlotte (1-10) has lost four in a row, the last 42-14 at Tulsa and is 0-5 at home. The key matchup is Navy's run game (about 302 rush yards per game) against a Charlotte defense allowing 184.7 rush yards and 36.7 points. Saturday's Athlon preview adds Navy 34-17 and -16.5, citing a 5-1 ATS run; PickDawgz and Sports Betting Dime also lay the points. The worries are a Navy defense allowing 30.8 points, an 0-4 road record and a possible letdown before Army, so Doc's Sports takes Charlotte +14.5 and BetMGM's model leans Charlotte to cover. The line holds at -16.5 (ML about -750 to -909); no injuries reported.",
+    "picks": [
+     {
+      "source": "PickDawgz",
+      "side": "fav",
+      "bet": "Navy -16.5",
+      "price": "NAVY -850",
+      "note": "Navy won two straight; Charlotte lost four, 42-14 at Tulsa"
+     },
+     {
+      "source": "BangTheBook",
+      "side": "fav",
+      "bet": "Navy moneyline -850",
+      "price": "NAVY -850",
+      "note": "Navy 302 rush yds/game vs Charlotte run D allowing 185"
+     },
+     {
+      "source": "BetMGM (model)",
+      "side": "fav",
+      "bet": "Navy to win; Charlotte +15 to cover (51.5%)",
+      "price": "NAVY 89.2% (ML -750)",
+      "note": "game simulations"
+     },
+     {
+      "source": "BettingNews (computer picks)",
+      "side": "fav",
+      "bet": "Navy to win; model -16 vs -16.5 line, no spread edge",
+      "price": "NAVY 82.9%",
+      "note": "Navy rushing strong; Charlotte pass offense below average"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "dog",
+      "bet": "Charlotte +14.5 (spread pick)",
+      "note": "Navy defense allows 30.8 points/game (119th)"
+     },
+     {
+      "source": "Sports Betting Dime",
+      "side": "fav",
+      "bet": "Navy -16.5 + Over 54.5 (prediction market, Novig)",
+      "price": "51c",
+      "note": "Navy sustains drives; Charlotte gives Navy short fields"
+     },
+     {
+      "source": "SB Nation (via Yahoo)",
+      "side": "fav",
+      "bet": "Navy to win, 35-14",
+      "note": "QB Jackson Gutierrez vs Charlotte run D 113th"
+     },
+     {
+      "source": "Athlon Sports",
+      "side": "fav",
+      "bet": "Navy -16.5; Navy 34-17",
+      "price": "NAVY -909",
+      "note": "Navy 5-1 ATS last six; Charlotte \u2264259 yards last three"
+     },
+     {
+      "source": "Parlae (projection)",
+      "side": "fav",
+      "bet": "Navy to win, 36-19 (projection)",
+      "note": "projected margin about 17, total about 55"
+     }
+    ],
+    "scores": [
+     {
+      "source": "BettingNews",
+      "fav": 34,
+      "dog": 18
+     },
+     {
+      "source": "SB Nation (via Yahoo)",
+      "fav": 35,
+      "dog": 14
+     },
+     {
+      "source": "Athlon Sports",
+      "fav": 34,
+      "dog": 17
+     },
+     {
+      "source": "Parlae",
+      "fav": 36,
+      "dog": 19
+     }
+    ],
+    "injuries": {
+     "fav": [],
+     "dog": [],
+     "note": "No player statuses in any source; BangTheBook (Nov 26) says no statuses came back and lineups are unconfirmed. No official availability report found. Saturday's Athlon preview (Nov 28) also lists no injuries."
+    },
+    "sources": [
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/college-football-picks/navy-vs-charlotte-prediction-11-28-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "BangTheBook",
+      "url": "https://bangthebook.com/navy-midshipmen-vs-charlotte-49ers-prediction-2026-11-28/"
+     },
+     {
+      "site": "BetMGM",
+      "url": "https://sports.betmgm.com/en/blog/college-football/navy-charlotte-prediction-odds-player-prop-bets-picks-ncaaf-week-13-jaa/"
+     },
+     {
+      "site": "BettingNews",
+      "url": "https://www.bettingnews.com/ncaaf/matchup/2026-11-28-navy_midshipmen-charlotte_49ers-n-1/"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/navy-midshipmen-vs-charlotte-49ers-prediction-11-28-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Pickswise (odds board)",
+      "url": "https://www.pickswise.com/college-football/games/charlotte-navy-college-football-2026-11-28-1100/"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/news/college-football/prediction-market-picks-week-13-saturday-best-bets-nov-28-2026/"
+     },
+     {
+      "site": "Yahoo Sports (SB Nation)",
+      "url": "https://sports.yahoo.com/college-football/articles/2026-week-13-american-conference-063509030.html"
+     },
+     {
+      "site": "Athlon Sports",
+      "url": "https://athlonsports.com/college-football/navy-midshipmen-at-charlotte-49ers-ncaaf-prediction-picks-odds-week13-2026"
+     },
+     {
+      "site": "Parlae",
+      "url": "https://parlae.io/cfb/predictions/charlotte-vs-navy"
+     }
+    ],
+    "updated": "2026-11-28T05:49-08:00"
+   }
+  }
  }
 }
