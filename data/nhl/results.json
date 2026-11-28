@@ -455,8 +455,8 @@
    "opponent": "UTA",
    "fav_site": "home",
    "fav_side": "home",
-   "line": "-155",
-   "line_num": 0.6078,
+   "line": "-148",
+   "line_num": 0.5968,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -1635,27 +1635,19 @@
    "period_label": "2026-11-28",
    "date": "2026-11-28",
    "start_utc": "2026-11-28T23:00:00+00:00",
-   "favorite": "FLA",
-   "opponent": "TBL",
-   "fav_site": "home",
-   "fav_side": "home",
-   "line": "-108",
-   "line_num": 0.5192,
+   "favorite": "TBL",
+   "opponent": "FLA",
+   "fav_site": "away",
+   "fav_side": "away",
+   "line": "-115",
+   "line_num": 0.5349,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
    "score": 14,
    "band": "red",
-   "flag": "No",
+   "flag": "Yes",
    "fav_team": {
-    "record": "15-8-3",
-    "form": "3-0-0",
-    "pr": 12,
-    "rest": "Yes",
-    "goalie": "Akira Schmid",
-    "goalie_role": "Backup"
-   },
-   "opp_team": {
     "record": "15-8-2",
     "form": "0-3-0",
     "pr": 4,
@@ -1663,17 +1655,81 @@
     "goalie": "Andrei Vasilevskiy",
     "goalie_role": "Starter"
    },
+   "opp_team": {
+    "record": "15-8-3",
+    "form": "3-0-0",
+    "pr": 12,
+    "rest": "Yes",
+    "goalie": "Akira Schmid",
+    "goalie_role": "Backup"
+   },
    "fav_metrics": {
+    "season": {
+     "xgf60": {
+      "v": "2.83",
+      "r": 4,
+      "c": "green"
+     },
+     "xga60": {
+      "v": "2.25",
+      "r": 7,
+      "c": "green"
+     },
+     "xgf": {
+      "v": "55.7%",
+      "r": 4,
+      "c": "green"
+     },
+     "gsax": {
+      "v": "-0.20",
+      "r": 19,
+      "c": "yellow"
+     },
+     "st": {
+      "v": "94.2",
+      "r": 22,
+      "c": "yellow"
+     }
+    },
+    "last5": {
+     "xgf60": {
+      "v": "2.74",
+      "r": 5,
+      "c": "green"
+     },
+     "xga60": {
+      "v": "2.15",
+      "r": 11,
+      "c": "yellow"
+     },
+     "xgf": {
+      "v": "56.0%",
+      "r": 6,
+      "c": "green"
+     },
+     "gsax": {
+      "v": "-0.75",
+      "r": 25,
+      "c": "red"
+     },
+     "st": {
+      "v": "113.9",
+      "r": 8,
+      "c": "green"
+     }
+    }
+   },
+   "opp_metrics": {
     "season": {
      "xgf60": {
       "v": "2.33",
       "r": 23,
-      "c": "red"
+      "c": "green"
      },
      "xga60": {
       "v": "2.23",
       "r": 5,
-      "c": "green"
+      "c": "deep-red"
      },
      "xgf": {
       "v": "51.1%",
@@ -1688,19 +1744,19 @@
      "st": {
       "v": "107.6",
       "r": 5,
-      "c": "green"
+      "c": "deep-red"
      }
     },
     "last5": {
      "xgf60": {
       "v": "1.98",
       "r": 27,
-      "c": "red"
+      "c": "green"
      },
      "xga60": {
       "v": "2.10",
       "r": 8,
-      "c": "green"
+      "c": "red"
      },
      "xgf": {
       "v": "48.5%",
@@ -1719,62 +1775,6 @@
      }
     }
    },
-   "opp_metrics": {
-    "season": {
-     "xgf60": {
-      "v": "2.83",
-      "r": 4,
-      "c": "deep-red"
-     },
-     "xga60": {
-      "v": "2.25",
-      "r": 7,
-      "c": "red"
-     },
-     "xgf": {
-      "v": "55.7%",
-      "r": 4,
-      "c": "deep-red"
-     },
-     "gsax": {
-      "v": "-0.20",
-      "r": 19,
-      "c": "yellow"
-     },
-     "st": {
-      "v": "94.2",
-      "r": 22,
-      "c": "yellow"
-     }
-    },
-    "last5": {
-     "xgf60": {
-      "v": "2.74",
-      "r": 5,
-      "c": "deep-red"
-     },
-     "xga60": {
-      "v": "2.15",
-      "r": 11,
-      "c": "yellow"
-     },
-     "xgf": {
-      "v": "56.0%",
-      "r": 6,
-      "c": "red"
-     },
-     "gsax": {
-      "v": "-0.75",
-      "r": 25,
-      "c": "green"
-     },
-     "st": {
-      "v": "113.9",
-      "r": 8,
-      "c": "red"
-     }
-    }
-   },
    "live_page": "nhl/game.html?g=401892811"
   },
   {
@@ -1787,8 +1787,8 @@
    "opponent": "MTL",
    "fav_site": "home",
    "fav_side": "home",
-   "line": "-118",
-   "line_num": 0.5413,
+   "line": "-112",
+   "line_num": 0.5283,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
