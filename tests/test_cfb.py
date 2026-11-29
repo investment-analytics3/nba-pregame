@@ -45,6 +45,10 @@ class Rules(unittest.TestCase):
             self.assertIn("any spread", scoring.range_label(d))
         self.assertFalse(scoring.in_band(-3, date(2027, 2, 1)))
         self.assertEqual(scoring.range_label(date(2027, 2, 1)), "favorite −10 to −20")
+        # readouts for every board game in the postseason, back to tracked / over 20 on Feb 1
+        low = {"tracked": False, "hero": {"score": 12}}
+        self.assertTrue(scoring.readout_ok(low, date(2026, 12, 5)))
+        self.assertFalse(scoring.readout_ok(low, date(2027, 2, 1)))
 
     def test_points_scale_to_138(self):
         self.assertEqual([scoring.fav_points(r) for r in (10, 11, 25, 26)], [2, 1, 1, 0])

@@ -113,7 +113,7 @@ def build(now: datetime | None = None, refresh: bool = True) -> dict:
     board = {"season": season, "week": None, "built_at": now.astimezone(PT).isoformat(timespec="seconds"),
              "built_label": now.astimezone(PT).strftime("%a %b %-d, %-I:%M %p PT"), "games": [], "notes": [],
              "spread_band": [scoring.SPREAD_MIN, scoring.SPREAD_MAX], "range_label": scoring.range_label(),
-             "range_short": scoring.range_short()}
+             "range_short": scoring.range_short(), "readout_all": scoring.postseason_open()}
     sched = sources.schedule(season, refresh)
     week = target_week(sched, now)
     board["week"] = week

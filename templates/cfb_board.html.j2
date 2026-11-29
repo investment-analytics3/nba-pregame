@@ -153,7 +153,8 @@ function detail(g){
 }
 
 // Analyst readout (owner Nov 10): written on game-day mornings for Qualified + Watch list games; information only.
-const readoutOk = sc => !!(sc.tracked ?? sc.qualified) || ((typeof sc.score==='number'?sc.score:(sc.hero||{}).score)||0) > 20;   // owner Nov 23: tracked or score over 20
+const readoutOk = sc => !!DATA.readout_all || !!(sc.tracked ?? sc.qualified) ||   // readout_all: postseason, owner Nov 29
+   ((typeof sc.score==='number'?sc.score:(sc.hero||{}).score)||0) > 20;   // owner Nov 23: tracked or score over 20
 // Analyst readout body (format v2, owner Nov 24): picks table with a tally, predicted scores with the average
 // margin, goalies (NHL) and injuries per team. Older v1 readouts (plain text fields) still show as text rows.
 function readoutBody(r){

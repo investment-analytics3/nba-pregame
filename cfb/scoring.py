@@ -200,7 +200,9 @@ def score_game(game: dict, fav: dict, dog: dict, n_fbs: int = 138) -> dict:
 READOUT_SCORE = 20
 
 
-def readout_ok(sc: dict) -> bool:
+def readout_ok(sc: dict, today: date | None = None) -> bool:
+    if postseason_open(today):              # owner Nov 29: every board game gets a readout until Feb 1, 2027
+        return True
     sc = sc or {}
     s = sc.get("score")
     if not isinstance(s, (int, float)):
