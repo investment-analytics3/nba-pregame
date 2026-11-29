@@ -1,5 +1,6 @@
 """Owner Nov 23: analyst readouts for tracked games and any game scoring over 20 (all boards)."""
 import unittest
+from datetime import date
 
 from nba import scoring as nba
 from nfl import scoring as nfl
@@ -16,7 +17,8 @@ class ReadoutOk(unittest.TestCase):
             self.assertTrue(m.readout_ok({"score": 12, "tracked": True}))
 
     def test_football_hero_score(self):
-        for m in (nfl, cfb):
-            self.assertTrue(m.readout_ok({"hero": {"score": 21}, "tracked": False}))
-            self.assertFalse(m.readout_ok({"hero": {"score": 19}, "tracked": False}))
-            self.assertFalse(m.readout_ok(None))
+        reg = {"today": date(2027, 9, 5)}      # college football: a regular-season date (postseason = every game)
+        for m, kw in ((nfl, {}), (cfb, reg)):
+            self.assertTrue(m.readout_ok({"hero": {"score": 21}, "tracked": False}, **kw))
+            self.assertFalse(m.readout_ok({"hero": {"score": 19}, "tracked": False}, **kw))
+            self.assertFalse(m.readout_ok(None, **kw))
