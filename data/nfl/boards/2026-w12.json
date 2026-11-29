@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 12,
- "built_at": "2026-11-29T10:00:49-08:00",
- "built_label": "Sun Nov 29, 10:00 AM PT",
+ "built_at": "2026-11-29T11:15:35-08:00",
+ "built_label": "Sun Nov 29, 11:15 AM PT",
  "games": [
   {
    "id": "401873087",
@@ -10,24 +10,24 @@
    "kick_utc": "2026-11-29T18:00:00+00:00",
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-11-29",
-   "state": "pre",
-   "detail": "11/29 - 1:00 PM EST",
+   "state": "in",
+   "detail": "1:01 - 2nd",
    "neutral": false,
    "venue": "Paycor Stadium",
    "home_code": "CIN",
    "away_code": "NO",
    "score": {
-    "home": 0,
+    "home": 9,
     "away": 0
    },
    "line_source": "DraftKings",
    "open_spread": -6.5,
    "total": 47.5,
    "total_open": 48.5,
-   "fav_ml": -517.0,
+   "fav_ml": -475.0,
    "favorite": "home",
-   "spread": -9.5,
-   "movement": 3.0,
+   "spread": -8.5,
+   "movement": 2.0,
    "total_move": -1.0,
    "fav_home": true,
    "home": {
@@ -140,8 +140,7 @@
      "consensus": 5,
      "fpi": 5,
      "nfl_com": 9
-    },
-    "fpi_win": 0.807
+    }
    },
    "away": {
     "code": "NO",
@@ -213,15 +212,21 @@
     "injuries_known": true,
     "key_out": [
      "Asim Richards",
-     "Nathan Shepherd",
      "Taliese Fuaga"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Quincy Riley"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Quincy Riley",
+      "pos": "CB",
+      "status": "Questionable"
+     },
      {
       "name": "Asim Richards",
       "pos": "OT",
@@ -241,19 +246,13 @@
       "name": "Zach Wilson",
       "pos": "QB",
       "status": "Out"
-     },
-     {
-      "name": "Nathan Shepherd",
-      "pos": "DT",
-      "status": "Out"
      }
     ],
     "power": {
      "consensus": 22,
      "fpi": 21,
      "nfl_com": 25
-    },
-    "fpi_win": 0.191
+    }
    },
    "fav": "CIN",
    "dog": "NO",
@@ -358,6 +357,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 7"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Quincy Riley"
      }
     ],
     "under": {
@@ -404,12 +407,6 @@
     ]
    },
    "fav_defense_top10": false,
-   "kalshi": {
-    "event": "KXNFLGAME-26NOV29NOCIN",
-    "fav_prob": 0.805,
-    "bid": 0.8,
-    "ask": 0.81
-   },
    "votes": {
     "fav": 5,
     "dog": 6,
@@ -634,21 +631,21 @@
    "kick_utc": "2026-11-29T18:00:00+00:00",
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-11-29",
-   "state": "pre",
-   "detail": "11/29 - 1:00 PM EST",
+   "state": "in",
+   "detail": "2:28 - 2nd",
    "neutral": false,
    "venue": "Reliant Stadium",
    "home_code": "HOU",
    "away_code": "BAL",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 6,
+    "away": 10
    },
    "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 47.5,
    "total_open": 45.5,
-   "fav_ml": -315.0,
+   "fav_ml": -301.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 5.0,
@@ -723,10 +720,12 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Danielle Hunter",
      "Keylan Rutledge"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Jake Hansen",
+     "Will Anderson"
+    ],
     "key_long_term": [],
     "interior_ol_out": [
      "Keylan Rutledge"
@@ -734,6 +733,21 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Jake Hansen",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Will Anderson Jr.",
+      "pos": "DE",
+      "status": "Questionable"
+     },
+     {
+      "name": "Wade Woodaz",
+      "pos": "LB",
+      "status": "Questionable"
+     },
      {
       "name": "Keylan Rutledge",
       "pos": "G",
@@ -743,29 +757,13 @@
       "name": "Nate Thomas",
       "pos": "OT",
       "status": "Out"
-     },
-     {
-      "name": "Brevin Jordan",
-      "pos": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Blake Fisher",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Danielle Hunter",
-      "pos": "DE",
-      "status": "Out"
      }
     ],
     "power": {
      "consensus": 12,
      "fpi": 9,
      "nfl_com": 15
-    },
-    "fpi_win": 0.834
+    }
    },
    "away": {
     "code": "BAL",
@@ -874,8 +872,7 @@
      "consensus": 25,
      "fpi": 28,
      "nfl_com": 23
-    },
-    "fpi_win": 0.164
+    }
    },
    "fav": "HOU",
    "dog": "BAL",
@@ -904,7 +901,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "HOU key starter out: Danielle Hunter, Keylan Rutledge"
+      "detail": "HOU key starter out: Keylan Rutledge"
      },
      {
       "rule": "Power",
@@ -944,11 +941,11 @@
      "def_sr"
     ],
     "fails": [
-     "HOU key starter out: Danielle Hunter, Keylan Rutledge",
+     "HOU key starter out: Keylan Rutledge",
      "Would be on the watch list otherwise (score 21)"
     ],
     "failed": [
-     "HOU key starter out: Danielle Hunter, Keylan Rutledge",
+     "HOU key starter out: Keylan Rutledge",
      "Would be on the watch list otherwise (score 21)"
     ],
     "hero": {
@@ -984,6 +981,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Jake Hansen, Will Anderson"
      }
     ],
     "under": {
@@ -1030,12 +1031,6 @@
     ]
    },
    "fav_defense_top10": false,
-   "kalshi": {
-    "event": "KXNFLGAME-26NOV29BALHOU",
-    "fav_prob": 0.725,
-    "bid": 0.72,
-    "ask": 0.73
-   },
    "votes": {
     "fav": 7,
     "dog": 6,
@@ -1302,24 +1297,24 @@
    "kick_utc": "2026-11-29T18:00:00+00:00",
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-11-29",
-   "state": "pre",
-   "detail": "11/29 - 1:00 PM EST",
+   "state": "in",
+   "detail": "4:00 - 2nd",
    "neutral": false,
    "venue": "Lucas Oil Stadium",
    "home_code": "IND",
    "away_code": "NYG",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 13,
+    "away": 20
    },
    "line_source": "DraftKings",
    "open_spread": 2.5,
    "total": 41.5,
    "total_open": 47.5,
-   "fav_ml": -214.0,
+   "fav_ml": -213.0,
    "favorite": "away",
-   "spread": -4.5,
-   "movement": 7.0,
+   "spread": -3.5,
+   "movement": 6.0,
    "total_move": -6.0,
    "fav_home": false,
    "home": {
@@ -1430,8 +1425,7 @@
      "consensus": 24,
      "fpi": 20,
      "nfl_com": 30
-    },
-    "fpi_win": 0.525
+    }
    },
    "away": {
     "code": "NYG",
@@ -1538,8 +1532,7 @@
      "consensus": 15,
      "fpi": 19,
      "nfl_com": 10
-    },
-    "fpi_win": 0.471
+    }
    },
    "fav": "NYG",
    "dog": "IND",
@@ -1634,7 +1627,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Line moved +7 toward the favorite (4+): downgrade"
+      "text": "Line moved +6 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
@@ -1685,12 +1678,6 @@
     ]
    },
    "fav_defense_top10": false,
-   "kalshi": {
-    "event": "KXNFLGAME-26NOV29NYGIND",
-    "fav_prob": 0.645,
-    "bid": 0.64,
-    "ask": 0.65
-   },
    "votes": {
     "fav": 8,
     "dog": 3,
@@ -1736,21 +1723,21 @@
    "kick_utc": "2026-11-29T18:00:00+00:00",
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-11-29",
-   "state": "pre",
-   "detail": "11/29 - 1:00 PM EST",
+   "state": "in",
+   "detail": "4:05 - 2nd",
    "neutral": false,
    "venue": "EverBank Stadium",
    "home_code": "JAX",
    "away_code": "TEN",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 21,
+    "away": 10
    },
    "line_source": "DraftKings",
    "open_spread": -5.5,
    "total": 47.5,
    "total_open": 45.5,
-   "fav_ml": -1020.0,
+   "fav_ml": -980.0,
    "favorite": "home",
    "spread": -13.5,
    "movement": 8.0,
@@ -1835,6 +1822,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Kaevon Merriweather",
+      "pos": "S",
+      "status": "Questionable"
+     },
+     {
       "name": "Danny Striggow",
       "pos": "DE",
       "status": "Out"
@@ -1853,19 +1845,13 @@
       "name": "Albert Regis",
       "pos": "DT",
       "status": "Out"
-     },
-     {
-      "name": "Matt Dickerson",
-      "pos": "DE",
-      "status": "Out"
      }
     ],
     "power": {
      "consensus": 3,
      "fpi": 4,
      "nfl_com": 6
-    },
-    "fpi_win": 0.893
+    }
    },
    "away": {
     "code": "TEN",
@@ -1972,8 +1958,7 @@
      "consensus": 30,
      "fpi": 29,
      "nfl_com": 28
-    },
-    "fpi_win": 0.106
+    }
    },
    "fav": "JAX",
    "dog": "TEN",
@@ -2124,12 +2109,6 @@
     ]
    },
    "fav_defense_top10": true,
-   "kalshi": {
-    "event": "KXNFLGAME-26NOV29TENJAC",
-    "fav_prob": 0.875,
-    "bid": 0.87,
-    "ask": 0.88
-   },
    "votes": {
     "fav": 7,
     "dog": 4,
@@ -2345,21 +2324,21 @@
    "kick_utc": "2026-11-29T18:00:00+00:00",
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-11-29",
-   "state": "pre",
-   "detail": "11/29 - 1:00 PM EST",
+   "state": "in",
+   "detail": "7:19 - 2nd",
    "neutral": false,
    "venue": "Hard Rock Stadium",
    "home_code": "MIA",
    "away_code": "NYJ",
    "score": {
     "home": 0,
-    "away": 0
+    "away": 3
    },
    "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 39.5,
    "total_open": 41.5,
-   "fav_ml": -304.0,
+   "fav_ml": -300.0,
    "favorite": "away",
    "spread": -6.5,
    "movement": 8.0,
@@ -2434,13 +2413,20 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [],
+    "key_questionable": [
+     "Malik Washington"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "qb_reset": "K.McCord, 71 dropbacks this season",
     "injury_list": [
+     {
+      "name": "Malik Washington",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Justin Joly",
       "pos": "TE",
@@ -2460,19 +2446,13 @@
       "name": "Jared Wayne",
       "pos": "WR",
       "status": "Out"
-     },
-     {
-      "name": "Bradley Pinion",
-      "pos": "P",
-      "status": "Out"
      }
     ],
     "power": {
      "consensus": 32,
      "fpi": 32,
      "nfl_com": 31
-    },
-    "fpi_win": 0.305
+    }
    },
    "away": {
     "code": "NYJ",
@@ -2579,8 +2559,7 @@
      "consensus": 21,
      "fpi": 22,
      "nfl_com": 22
-    },
-    "fpi_win": 0.693
+    }
    },
    "fav": "NYJ",
    "dog": "MIA",
@@ -2684,6 +2663,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Malik Washington"
      }
     ],
     "under": {
@@ -2730,12 +2713,6 @@
     ]
    },
    "fav_defense_top10": false,
-   "kalshi": {
-    "event": "KXNFLGAME-26NOV29NYJMIA",
-    "fav_prob": 0.725,
-    "bid": 0.72,
-    "ask": 0.73
-   },
    "votes": {
     "fav": 8,
     "dog": 3,
@@ -3109,21 +3086,21 @@
    "kick_utc": "2026-11-29T18:00:00+00:00",
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-11-29",
-   "state": "pre",
-   "detail": "11/29 - 1:00 PM EST",
+   "state": "in",
+   "detail": "2:00 - 2nd",
    "neutral": false,
    "venue": "U.S. Bank Stadium",
    "home_code": "MIN",
    "away_code": "ATL",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 14,
+    "away": 7
    },
    "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 41.5,
    "total_open": 43.5,
-   "fav_ml": -316.0,
+   "fav_ml": -323.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 2.0,
@@ -3238,8 +3215,7 @@
      "consensus": 11,
      "fpi": 10,
      "nfl_com": 8
-    },
-    "fpi_win": 0.803
+    }
    },
    "away": {
     "code": "ATL",
@@ -3310,17 +3286,24 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Jahan Dotson",
-     "Matthew Bergeron"
+     "Jahan Dotson"
     ],
     "key_questionable": [],
     "key_long_term": [],
-    "interior_ol_out": [
-     "Matthew Bergeron"
-    ],
+    "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Delarrin Turner-Yell",
+      "pos": "S",
+      "status": "Questionable"
+     },
+     {
+      "name": "Mike Ford Jr.",
+      "pos": "CB",
+      "status": "Questionable"
+     },
      {
       "name": "Jack Strand",
       "pos": "QB",
@@ -3335,24 +3318,13 @@
       "name": "Jahan Dotson",
       "pos": "WR",
       "status": "Out"
-     },
-     {
-      "name": "DeMarcco Hellams",
-      "pos": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Matthew Bergeron",
-      "pos": "G",
-      "status": "Out"
      }
     ],
     "power": {
      "consensus": 29,
      "fpi": 27,
      "nfl_com": 26
-    },
-    "fpi_win": 0.195
+    }
    },
    "fav": "MIN",
    "dog": "ATL",
@@ -3491,12 +3463,6 @@
     ]
    },
    "fav_defense_top10": false,
-   "kalshi": {
-    "event": "KXNFLGAME-26NOV29ATLMIN",
-    "fav_prob": 0.735,
-    "bid": 0.73,
-    "ask": 0.74
-   },
    "votes": {
     "fav": 5,
     "dog": 6,
@@ -4539,9 +4505,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26NOV29WASARI",
-    "fav_prob": 0.735,
-    "bid": 0.73,
-    "ask": 0.74
+    "fav_prob": 0.725,
+    "bid": 0.72,
+    "ask": 0.73
    },
    "votes": {
     "fav": 7,
@@ -5321,7 +5287,7 @@
    "open_spread": -2.5,
    "total": 37.5,
    "total_open": 39.5,
-   "fav_ml": -253.0,
+   "fav_ml": -254.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 3.5,
@@ -8573,13 +8539,13 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Trey Smith",
-      "pos": "G",
+      "name": "Jalen Royals",
+      "pos": "WR",
       "status": "Questionable"
      },
      {
-      "name": "Jalen Royals",
-      "pos": "WR",
+      "name": "Trey Smith",
+      "pos": "G",
       "status": "Questionable"
      },
      {
@@ -9517,12 +9483,12 @@
   "season": 2026,
   "week": 12,
   "games": 16,
-  "upcoming": 11,
+  "upcoming": 5,
   "tracked": 0,
   "qualified": 0,
   "watch": 3,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sun Nov 29, 10:00 AM PT"
+  "built_label": "Sun Nov 29, 11:15 AM PT"
  }
 }
