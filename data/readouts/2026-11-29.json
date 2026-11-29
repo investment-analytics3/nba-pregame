@@ -1,79 +1,336 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-28T22:43-08:00",
+  "updated": "2026-11-29T09:55-08:00",
   "games": {
     "401910058": {
       "matchup": "NO @ POR",
       "fav": "POR",
       "dog": "NO",
-      "summary": "No track: Damian Lillard out (official NBA report used by the board; score 26 would be Watch list otherwise). Every source tonight backs Portland: the iHeart/Fox computer model projects a 124-107 win and likes Portland -9.5, Bang The Book takes the Blazers moneyline on their better scoring margin and 5-2 home record, Picks and Parlays wants Portland -10.5 or better, and BettingNews' model makes Portland 81.3% with a 13.9-point margin. The common thread is New Orleans' defense, allowing about 121.6 points a game. Lillard's status is the swing: Hoops Nightly moved him from Out to Day-to-day (right calf) on Nov 28, while Bang The Book still lists him out. Portland is also without Ja Morant and Shaedon Sharpe; New Orleans is without Dejounte Murray. Split on the total: iHeart Over 228.5, Picks and Parlays Under 231.5.",
+      "summary": "No track: Damian Lillard out (official NBA report, Nov 29 6 AM ET; score 26 would be Watch list otherwise). The consensus still backs Portland: the iHeart/Fox model projects 124-107 and takes Portland -9.5, Predictem takes Portland -10.5 (121-106) on its defense and New Orleans' three-point deficit, Bang The Book and Picks and Parlays also side with the Blazers, and the models put Portland at 78-81% (Dimers 78.5%, BetMGM 80%, BettingNews 81.3%). New Orleans' defense (about 121.6 allowed) is the common thread. The contrarian view: Dimers calls Pelicans +9.5 its best value bet, and BetMGM's model gives New Orleans 70% to cover. The line moved from -9.5 to -10.5 toward Portland. Ja Morant was upgraded to Questionable on the morning report; Dejounte Murray is out and Bennedict Mathurin questionable.",
       "picks": [
-        {"source": "Fox Sports / iHeart model", "side": "fav", "bet": "POR -9.5; ML POR; Over 228.5", "price": "POR -412", "note": "computer projection 124-107, total 231"},
-        {"source": "Bang The Book", "side": "fav", "bet": "POR ML", "price": "POR -423", "note": "stronger scoring profile and 5-2 home record; NO allows 121.6"},
-        {"source": "Picks and Parlays", "side": "fav", "bet": "POR -10.5 or better; Under 231.5", "note": "better balance of scoring and defense; NO struggles to stop opponents"},
-        {"source": "BettingNews (BN model)", "side": "fav", "bet": "POR to win (80% confidence)", "price": "POR 81.3% (fair -436)", "note": "model margin 13.9 points from team ratings"}
+        {
+          "source": "Fox Sports / iHeart model",
+          "side": "fav",
+          "bet": "POR -9.5; ML POR; Over 228.5",
+          "price": "POR -412",
+          "note": "computer projection 124-107, total 231"
+        },
+        {
+          "source": "Bang The Book",
+          "side": "fav",
+          "bet": "POR ML",
+          "price": "POR -423",
+          "note": "stronger scoring profile and 5-2 home record; NO allows 121.6"
+        },
+        {
+          "source": "Picks and Parlays",
+          "side": "fav",
+          "bet": "POR -10.5 or better; Under 231.5",
+          "note": "better balance of scoring and defense; NO struggles to stop opponents"
+        },
+        {
+          "source": "BettingNews (BN model)",
+          "side": "fav",
+          "bet": "POR to win (80% confidence)",
+          "price": "POR 81.3% (fair -436)",
+          "note": "model margin 13.9 points from team ratings"
+        },
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "POR -10.5 (-110)",
+          "note": "Portland's defense; NO's three-point deficit; line moved from -9.5"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "NO +9.5 (best value bet)",
+          "price": "POR 78.5%",
+          "note": "model favors POR but sees value on NO cover (56.2%)"
+        },
+        {
+          "source": "BetMGM",
+          "side": "fav",
+          "bet": "no written pick (model only)",
+          "price": "POR 80.0%; POR -450",
+          "note": "model also gives NO 70% to cover, from recent ATS trends"
+        },
+        {
+          "source": "Beatline Sports",
+          "side": "fav",
+          "bet": "lean POR (no bet)",
+          "note": "Portland's defense and momentum; NO's injury list"
+        }
       ],
       "scores": [
-        {"source": "Fox Sports / iHeart model", "fav": 124, "dog": 107},
-        {"source": "BettingNews (BN model)", "fav": 121.7, "dog": 107.8}
+        {
+          "source": "Fox Sports / iHeart model",
+          "fav": 124,
+          "dog": 107
+        },
+        {
+          "source": "BettingNews (BN model)",
+          "fav": 121.7,
+          "dog": 107.8
+        },
+        {
+          "source": "Predictem",
+          "fav": 121,
+          "dog": 106
+        },
+        {
+          "source": "Dimers",
+          "fav": 119,
+          "dog": 109
+        },
+        {
+          "source": "Beatline Sports",
+          "fav": 108,
+          "dog": 98
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Damian Lillard", "status": "Day-to-day", "note": "right calf tightness/soreness; upgraded from Out, team hasn't said if he plays (Hoops Nightly, Nov 28); Out per Bang The Book (Nov 28)"},
-          {"player": "Ja Morant", "status": "Out", "note": "left hamstring (Hoops Nightly, Nov 28)"},
-          {"player": "Shaedon Sharpe", "status": "Out", "note": "right knee / meniscus (Hoops Nightly, iHeart, Nov 28-29)"},
-          {"player": "Vit Krejci", "status": "Out", "note": "left ankle (Hoops Nightly, Nov 28)"},
-          {"player": "Chris Youngblood", "status": "Out", "note": "right heel (Hoops Nightly, Nov 28; Day-to-day on iHeart)"},
-          {"player": "Yang Hansen", "status": "Out", "note": "ankle (Bang The Book, Nov 28)"}
+          {
+            "player": "Damian Lillard",
+            "status": "Out",
+            "note": "right calf tightness/soreness (official report, Nov 29 6 AM ET; also Out per Predictem, Beatline; Day-to-day per iHeart)"
+          },
+          {
+            "player": "Ja Morant",
+            "status": "Questionable",
+            "note": "left hamstring strain (official report, Nov 29 6 AM ET; Out per Predictem and iHeart)"
+          },
+          {
+            "player": "Shaedon Sharpe",
+            "status": "Out",
+            "note": "right meniscus surgery (official report, Nov 29)"
+          },
+          {
+            "player": "Vit Krejci",
+            "status": "Out",
+            "note": "left ankle fracture (official report, Nov 29)"
+          },
+          {
+            "player": "Chris Youngblood",
+            "status": "Out",
+            "note": "right heel contusion (official report, Nov 29)"
+          },
+          {
+            "player": "Yang Hansen",
+            "status": "Out",
+            "note": "left ankle sprain (official report, Nov 29)"
+          }
         ],
         "dog": [
-          {"player": "Dejounte Murray", "status": "Out", "note": "ankle (iHeart, Bang The Book, Nov 28-29)"},
-          {"player": "Bennedict Mathurin", "status": "Day-to-day", "note": "plantar/foot (iHeart); Out per Bang The Book (Nov 28)"},
-          {"player": "Julian Reese", "status": "Day-to-day", "note": "knee (Bang The Book, Nov 28)"}
+          {
+            "player": "Dejounte Murray",
+            "status": "Out",
+            "note": "left ankle sprain (official report, Nov 29 6 AM ET)"
+          },
+          {
+            "player": "Bennedict Mathurin",
+            "status": "Questionable",
+            "note": "left plantar fasciitis (official report, Nov 29; Out per Predictem and Beatline)"
+          },
+          {
+            "player": "Julian Reese",
+            "status": "Out",
+            "note": "G League two-way (official report, Nov 29)"
+          }
         ],
-        "note": "Sources disagree on Lillard and Mathurin; the board's gate uses the official NBA report (Nov 28, 10:45 PM ET), which has Lillard out. Recheck the morning report."
+        "note": "Statuses from the official NBA injury report, Nov 29 6:00 AM ET; previews disagree on Lillard, Morant and Mathurin. Beatline also lists Bradley Beal out for NO (not on the official report)."
       },
       "sources": [
-        {"site": "Fox Sports / iHeart (550 The Zone)", "url": "https://550thezone.iheart.com/content/2026-11-29-pelicans-vs-trail-blazers-predictions-odds-stats-nov-29/"},
-        {"site": "Bang The Book", "url": "https://bangthebook.com/new-orleans-pelicans-vs-portland-trail-blazers-prediction-2026-11-29/"},
-        {"site": "Picks and Parlays", "url": "https://picksandparlays.net/free-picks/nba/new-orleans-pelicans-vs-portland-trail-blazers-picks-and-prediction-for-sunday-november-29-2026"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nba/matchup/2026-11-29-new_orleans_pelicans-portland_trail_blazers-n-1/"},
-        {"site": "Hoops Nightly (injury)", "url": "https://hoopsnightly.com/injuries/2808-damian-lillard-day-to-day"}
+        {
+          "site": "Fox Sports / iHeart (550 The Zone)",
+          "url": "https://550thezone.iheart.com/content/2026-11-29-pelicans-vs-trail-blazers-predictions-odds-stats-nov-29/"
+        },
+        {
+          "site": "Bang The Book",
+          "url": "https://bangthebook.com/new-orleans-pelicans-vs-portland-trail-blazers-prediction-2026-11-29/"
+        },
+        {
+          "site": "Picks and Parlays",
+          "url": "https://picksandparlays.net/free-picks/nba/new-orleans-pelicans-vs-portland-trail-blazers-picks-and-prediction-for-sunday-november-29-2026"
+        },
+        {
+          "site": "BettingNews",
+          "url": "https://www.bettingnews.com/nba/matchup/2026-11-29-new_orleans_pelicans-portland_trail_blazers-n-1/"
+        },
+        {
+          "site": "Hoops Nightly (injury)",
+          "url": "https://hoopsnightly.com/injuries/2808-damian-lillard-day-to-day"
+        },
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/new-orleans-pelicans-at-portland-trail-blazers-pick-nba/"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/new-orleans-pelicans-vs-portland-trail-blazers-prediction-11-29-2026-ac"
+        },
+        {
+          "site": "BetMGM",
+          "url": "https://sports.betmgm.com/en/blog/nba/pelicans-trail-blazers-prediction-odds-lines-picks-nba-nov-29-jaa/"
+        },
+        {
+          "site": "Beatline Sports",
+          "url": "https://www.beatlinesports.com/2026/11/28/beatline-nba-no-at-por-2026-11-29/"
+        },
+        {
+          "site": "NBA official injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_00AM.pdf"
+        }
       ]
     },
     "401910060": {
       "matchup": "MIN @ SAC",
       "fav": "MIN",
       "dog": "SAC",
-      "summary": "No track: Anthony Edwards and LaMelo Ball out (score 26 would be Watch list otherwise). Even without Edwards, the two previews available tonight both take Minnesota. The iHeart/Fox computer model projects 119-105 and likes Minnesota -8.5 and the Over 220.5, citing the Wolves' 15-5 record against the spread and Sacramento's 2-16 mark as a moneyline underdog. Bang The Book takes the Wolves moneyline on their road record and scoring, against a Kings team 1-10 at home and allowing 119.9 points. Edwards had arthroscopic right knee surgery and is expected back around Dec 21 (Statz). Rudy Gobert is listed Day-to-day (foot) by Bang The Book; LaMelo Ball's status varies by source. Sacramento has Zach LaVine day-to-day (knee).",
+      "summary": "No track: Anthony Edwards and LaMelo Ball out (official NBA report, Nov 29 6 AM ET; score 26 would be Watch list otherwise). Most sources still expect Minnesota to win: the iHeart/Fox model projects 119-105 and takes Minnesota -8.5, Bang The Book takes the Wolves moneyline, Predictem projects 116-109 and plays the Over 220.5, and the models put Minnesota at about 75-77% (Dimers 74.6%, BetMGM 76.6%). Sacramento is 2-16 and 1-10 at home with one of the league's worst defenses. The contrarian view: Covers takes Kings +7.5 because Minnesota is short-handed, with Rudy Gobert questionable (foot). The spread has come down from 8.5 to 7.5 at some books. Zach LaVine is questionable (knee) for Sacramento.",
       "picks": [
-        {"source": "Fox Sports / iHeart model", "side": "fav", "bet": "MIN -8.5; ML MIN; Over 220.5", "price": "MIN -352", "note": "projection 119-105; MIN 15-5 ATS, SAC 2-16 as ML dog"},
-        {"source": "Bang The Book", "side": "fav", "bet": "MIN ML", "price": "MIN -356", "note": "stronger road record and scoring; SAC 1-10 at home"}
+        {
+          "source": "Fox Sports / iHeart model",
+          "side": "fav",
+          "bet": "MIN -8.5; ML MIN; Over 220.5",
+          "price": "MIN -352",
+          "note": "projection 119-105; MIN 15-5 ATS, SAC 2-16 as ML dog"
+        },
+        {
+          "source": "Bang The Book",
+          "side": "fav",
+          "bet": "MIN ML",
+          "price": "MIN -356",
+          "note": "stronger road record and scoring; SAC 1-10 at home"
+        },
+        {
+          "source": "Covers",
+          "side": "dog",
+          "bet": "SAC +7.5",
+          "price": "MIN 75% (odds)",
+          "note": "MIN short-handed: Ball out, Gobert questionable"
+        },
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "Over 220.5",
+          "note": "Sacramento's defense among the league's worst"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "no pick shown (paywall)",
+          "price": "MIN 74.6%; MIN -317",
+          "note": "model projection 114-106"
+        },
+        {
+          "source": "BetMGM",
+          "side": "fav",
+          "bet": "no written pick (model only)",
+          "price": "MIN 76.6%; MIN -350",
+          "note": "model gives MIN 57.8% to cover -8.5"
+        }
       ],
       "scores": [
-        {"source": "Fox Sports / iHeart model", "fav": 119, "dog": 105}
+        {
+          "source": "Fox Sports / iHeart model",
+          "fav": 119,
+          "dog": 105
+        },
+        {
+          "source": "Predictem",
+          "fav": 116,
+          "dog": 109
+        },
+        {
+          "source": "Dimers",
+          "fav": 114,
+          "dog": 106
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Anthony Edwards", "status": "Out", "note": "right knee, arthroscopic procedure; expected back ~Dec 21 (Statz, Nov 28)"},
-          {"player": "Rudy Gobert", "status": "Day-to-day", "note": "foot (Bang The Book, Nov 28); not listed by iHeart or Statz"},
-          {"player": "LaMelo Ball", "status": "Out", "note": "left ankle sprain (Statz, Bang The Book, Nov 28); Day-to-day per iHeart"},
-          {"player": "Donte DiVincenzo", "status": "Out", "note": "Achilles; expected back ~Jan 3 (Statz, Nov 28)"},
-          {"player": "Jaylen Clark", "status": "Out", "note": "right hamstring strain (Statz, Nov 28)"}
+          {
+            "player": "Anthony Edwards",
+            "status": "Out",
+            "note": "right knee arthroscopy (official report, Nov 29 6 AM ET); expected back ~Dec 21 (Statz)"
+          },
+          {
+            "player": "LaMelo Ball",
+            "status": "Out",
+            "note": "left ankle sprain (official report, Nov 29; also Covers, Predictem; Day-to-day per iHeart)"
+          },
+          {
+            "player": "Rudy Gobert",
+            "status": "Questionable",
+            "note": "right foot inflammation/soreness (official report, Nov 29)"
+          },
+          {
+            "player": "Donte DiVincenzo",
+            "status": "Out",
+            "note": "right Achilles repair (official report, Nov 29)"
+          },
+          {
+            "player": "Jaylen Clark",
+            "status": "Out",
+            "note": "right hamstring strain (official report, Nov 29)"
+          }
         ],
         "dog": [
-          {"player": "Zach LaVine", "status": "Day-to-day", "note": "knee (Statz, Bang The Book, iHeart, Nov 28)"},
-          {"player": "Maxime Raynaud", "status": "Out", "note": "right patellar subluxation; expected back ~Dec 2 (Statz, Nov 28)"},
-          {"player": "Ben Simmons", "status": "Out", "note": "torn right Achilles, out for season (Statz, Nov 28)"}
+          {
+            "player": "Zach LaVine",
+            "status": "Questionable",
+            "note": "right knee soreness (official report, Nov 29 6 AM ET)"
+          },
+          {
+            "player": "Maxime Raynaud",
+            "status": "Out",
+            "note": "right patella subluxation (official report, Nov 29)"
+          },
+          {
+            "player": "Ben Simmons",
+            "status": "Out",
+            "note": "right Achilles repair, out for season (official report, Nov 29)"
+          }
         ],
-        "note": "Statz table as of Nov 28, 1:40 AM ET; Bang The Book checked Nov 28, 10:02 PM ET. Sources disagree on Ball; only Bang The Book lists Gobert."
+        "note": "Statuses from the official NBA injury report, Nov 29 6:00 AM ET; iHeart still shows Ball day-to-day."
       },
       "sources": [
-        {"site": "Fox Sports / iHeart (KFAN)", "url": "https://kfan.iheart.com/content/2026-11-29-timberwolves-vs-kings-predictions-odds-stats-nov-29/"},
-        {"site": "Bang The Book", "url": "https://bangthebook.com/minnesota-timberwolves-vs-sacramento-kings-prediction-2026-11-29/"},
-        {"site": "Statz (injuries)", "url": "https://statz.ai/nba/news/kings-timberwolves-short-handed-lavine-day-to-day"}
+        {
+          "site": "Fox Sports / iHeart (KFAN)",
+          "url": "https://kfan.iheart.com/content/2026-11-29-timberwolves-vs-kings-predictions-odds-stats-nov-29/"
+        },
+        {
+          "site": "Bang The Book",
+          "url": "https://bangthebook.com/minnesota-timberwolves-vs-sacramento-kings-prediction-2026-11-29/"
+        },
+        {
+          "site": "Statz (injuries)",
+          "url": "https://statz.ai/nba/news/kings-timberwolves-short-handed-lavine-day-to-day"
+        },
+        {
+          "site": "Covers",
+          "url": "https://www.covers.com/nba/timberwolves-vs-kings-prediction-picks-nov-29-2026"
+        },
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/timberwolves-vs-kings-prediction-and-odds-for-nov-29-nba/"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/predictions/2026_41_sac_min"
+        },
+        {
+          "site": "BetMGM",
+          "url": "https://sports.betmgm.com/en/blog/nba/timberwolves-kings-prediction-odds-lines-picks-nba-nov-29-jaa/"
+        },
+        {
+          "site": "NBA official injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_00AM.pdf"
+        }
       ]
     }
   },
-  "notes": "Night-before pass (evening run, Nov 28 PT); the morning run will refresh it. No game is tracked on Nov 29; both games covered are No track with score 26 (over 20). Order by score (tie). FanDuel Research's Nov 29 predictions page failed to load; no Nov 29 previews yet from SI Betting, Action Network, Yahoo/Rotoworld or Sports Betting Dime. MIN @ SAC has only two sources with picks (Tony's Picks and Squawka pages failed to load). Injury statuses conflict across sources (Lillard, Mathurin, Ball, Gobert); recheck the morning official report."
+  "notes": "Morning refresh (Nov 29, 9:55 AM PT) of the night-before pass. No game is tracked on Nov 29; both covered games are No track with score 26 (over 20), tied, listed in slate order. Added Predictem, Dimers, BetMGM, Beatline (NO @ POR) and Covers, Predictem, Dimers, BetMGM (MIN @ SAC); injuries now from the official 6 AM ET report. Not available: FanDuel Research's Nov 29 page and the Dimers MIN @ SAC article failed to load; no Nov 29 previews found from SI Betting, Action Network, Yahoo/Rotoworld or Sports Betting Dime. Dimers pages show conflicting score figures (used the article text); BetMGM and Dimers give model numbers without a written pick. Decided: Dimers' NO +9.5 value pick is filed as side fav because its model expects Portland to win; Covers' SAC +7.5 is spread-only, filed as side dog."
 }
