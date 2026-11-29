@@ -8323,8 +8323,8 @@
    "kick_utc": "2026-11-28T20:30:00+00:00",
    "kick_pt": "Sat 12:30 PM PT",
    "day_et": "2026-11-28",
-   "state": "in",
-   "detail": "7:08 - 4th",
+   "state": "post",
+   "detail": "Final",
    "neutral": false,
    "venue": "Allegacy Federal Credit Union Stadium",
    "favorite": "home",
@@ -8840,8 +8840,8 @@
    "kick_utc": "2026-11-28T20:30:00+00:00",
    "kick_pt": "Sat 12:30 PM PT",
    "day_et": "2026-11-28",
-   "state": "in",
-   "detail": "10:17 - 4th",
+   "state": "post",
+   "detail": "Final",
    "neutral": false,
    "venue": "LaVell Edwards Stadium",
    "favorite": "home",
@@ -9064,8 +9064,8 @@
    "kick_utc": "2026-11-29T00:00:00+00:00",
    "kick_pt": "Sat 4:00 PM PT",
    "day_et": "2026-11-28",
-   "state": "pre",
-   "detail": "11/28 - 7:00 PM EST",
+   "state": "in",
+   "detail": "5:42 - 1st",
    "neutral": false,
    "venue": "FirstBank Stadium",
    "favorite": "away",
@@ -9756,7 +9756,11 @@
     "bid": 0.82,
     "ask": 0.83
    },
-   "locked_at": "2026-11-28T15:30:38-08:00"
+   "locked_at": "2026-11-28T15:30:38-08:00",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
   }
  },
  "401858541": {
@@ -9982,7 +9986,229 @@
     "bid": 0.82,
     "ask": 0.83
    },
-   "locked_at": "2026-11-28T15:30:38-08:00"
+   "locked_at": "2026-11-28T15:30:38-08:00",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ "401858315": {
+  "at": "2026-11-28T16:30:46-08:00",
+  "week": 13,
+  "game": {
+   "id": "401858315",
+   "kick_utc": "2026-11-29T00:30:00+00:00",
+   "kick_pt": "Sat 4:30 PM PT",
+   "day_et": "2026-11-28",
+   "state": "pre",
+   "detail": "11/28 - 7:30 PM EST",
+   "neutral": false,
+   "venue": "California Memorial Stadium",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -10.0,
+   "open_spread": 7.5,
+   "line_source": "Draft Kings",
+   "total": 47.5,
+   "fav_ml": -395.0,
+   "movement": 17.5,
+   "home": {
+    "code": 25,
+    "abbr": "CAL",
+    "name": "California",
+    "display": "California Golden Bears",
+    "season": {
+     "off_epa": -0.0816,
+     "off_sr": 0.3982,
+     "def_epa": 0.0726,
+     "def_sr": 0.4207,
+     "games": 11,
+     "ranks": {
+      "off_epa": 129,
+      "off_sr": 126,
+      "def_epa": 99,
+      "def_sr": 56
+     }
+    },
+    "last3": {
+     "off_epa": -0.1633,
+     "off_sr": 0.4129,
+     "def_epa": 0.0546,
+     "def_sr": 0.4041,
+     "games": 3,
+     "ranks": {
+      "off_epa": 124,
+      "off_sr": 91,
+      "def_epa": 73,
+      "def_sr": 42
+     }
+    },
+    "net": -0.1542,
+    "net_rank": 130,
+    "record": "3-8",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "L"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Jaron-Keawe Sagapolutele",
+     "dropbacks": 329,
+     "epa_db": -0.116,
+     "rank": 122
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 120,
+     "fpi": 100,
+     "own_net": 130
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.228
+   },
+   "away": {
+    "code": 221,
+    "abbr": "PITT",
+    "name": "Pitt",
+    "display": "Pittsburgh Panthers",
+    "season": {
+     "off_epa": -0.0016,
+     "off_sr": 0.4157,
+     "def_epa": -0.0598,
+     "def_sr": 0.373,
+     "games": 11,
+     "ranks": {
+      "off_epa": 104,
+      "off_sr": 113,
+      "def_epa": 26,
+      "def_sr": 6
+     }
+    },
+    "last3": {
+     "off_epa": -0.2701,
+     "off_sr": 0.3412,
+     "def_epa": -0.163,
+     "def_sr": 0.3679,
+     "games": 3,
+     "ranks": {
+      "off_epa": 137,
+      "off_sr": 129,
+      "def_epa": 15,
+      "def_sr": 18
+     }
+    },
+    "net": 0.0582,
+    "net_rank": 58,
+    "record": "6-5",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "L"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Holden Geriner",
+     "dropbacks": 158,
+     "epa_db": -0.116,
+     "rank": 123
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 53,
+     "fpi": 47,
+     "own_net": 58
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.772
+   },
+   "fav": 221,
+   "dog": 25,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 PITT last-3 top 25 in 2 of 4 \u00b7 \u2717 CAL last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2717 PITT season outside 1-69: Off EPA/play #104, Off success #113 \u00b7 \u2713 CAL season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "CAL: consensus #120, ESPN FPI #100"
+     }
+    ],
+    "fails": [
+     "Watch list: score 19 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 4,
+      "dog_weakness": 11,
+      "health": 4,
+      "home": 0,
+      "rest": 0,
+      "form": 0
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for PITT yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26NOV28PITTCAL",
+    "fav_prob": 0.765,
+    "bid": 0.76,
+    "ask": 0.77
+   },
+   "locked_at": "2026-11-28T16:30:46-08:00"
   }
  }
 }
