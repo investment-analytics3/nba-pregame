@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from nba import notify  # noqa: E402
-from cfb import board  # noqa: E402
+from cfb import board, scoring  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 PT = ZoneInfo("America/Los_Angeles")
@@ -37,7 +37,7 @@ def main() -> int:
         first = min(datetime.fromisoformat(g["kick_utc"]) for g in todays).astimezone(PT)
         name = lambda g: f"{(g['home'] if g['fav'] == g['home']['code'] else g['away'])['abbr']} over {(g['away'] if g['fav'] == g['home']['code'] else g['home'])['abbr']}"  # noqa: E731
         title = f"College Week {b['week']}: {len(q)} qualified today" if q else f"College Week {b['week']}: none qualified today"
-        body = (f"{len(todays)} games at -10 to -20, first kickoff {first:%-I:%M %p} PT"
+        body = (f"{len(todays)} board games ({scoring.range_short()}), first kickoff {first:%-I:%M %p} PT"
                 + (f" · {', '.join(name(g) for g in q[:3])}" if q else "") + (f" · Watch list: {len(w)}" if w else ""))
         try:
             notify.send_alert(title, body, click=board.PAGES_URL + "cfb/", priority="high" if q else "default", tags="football")

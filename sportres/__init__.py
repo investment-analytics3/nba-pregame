@@ -41,7 +41,7 @@ CONFIG = {
     "cfb": dict(name="College football", title="College Football Results", board="cfb/", weekly=True, window="last3",
                 window_label="Last 3 games", metrics=FOOT_METRICS, g=25, y=113, elite=10, pr=(25, 113), form_label="Last 2",
                 rest_label="Rest", cover_label="Spread covered", line_label="Spread", flag_label="Top-10 D (L3)",
-                buckets=[["s", "10 to 13.5", 0, 13.99], ["m", "14 to 16.5", 14, 16.99], ["l", "17 to 20", 17, 99]]),
+                buckets=[["s", "Under 10", 0, 9.99], ["m", "10 to 20", 10, 20], ["l", "Over 20", 20.01, 99]]),
     "cbb": dict(name="College basketball", title="College Basketball Results", board="cbb/", weekly=False, window="last3",
                 window_label="Last 3 games",
                 metrics=[("off", "Off Eff", f_1), ("efg", "eFG%", f_p), ("def", "Def Eff", f_1), ("opp_efg", "Opp eFG%", f_p)],
@@ -187,7 +187,8 @@ def collect(sport: str) -> dict:
         except Exception:
             continue
         if cfg["weekly"]:
-            period, label = f"{b.get('season')}-w{int(b.get('week') or 0):02d}", f"Week {b.get('week')}"
+            period = f"{b.get('season')}-w{int(b.get('week') or 0):02d}"
+            label = b.get("week_label") or f"Week {b.get('week')}"
         for g in b.get("games") or []:
             if not cfg["weekly"]:
                 period = g.get("day_et") or b.get("date") or ""

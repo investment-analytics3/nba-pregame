@@ -23,6 +23,9 @@ phone pushes for Qualified only.
 """
 from __future__ import annotations
 
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
+
 from .metrics import LABELS, METRICS
 
 SPREAD_MIN, SPREAD_MAX = 10.0, 20.0
@@ -45,8 +48,34 @@ LONG_TERM = {"Injured Reserve", "Out For Season", "Out for Season", "Suspension"
 POWER_SOURCES = (("AP Top 25", "ap"), ("CFP", "cfp"), ("ESPN FPI", "fpi"))
 
 
-def in_band(spread) -> bool:
-    return spread is not None and SPREAD_MIN <= abs(float(spread)) <= SPREAD_MAX
+# Postseason (owner Nov 29 2026): conference title games, bowls and the CFP -> every FBS-vs-FBS game with a line, any
+# spread, same tiers / pushes / readouts. The -10 to -20 band comes back by itself on POSTSEASON_OPEN_UNTIL (a scheduled
+# reminder also fires that day). To end it early, set the date to today.
+POSTSEASON_OPEN_UNTIL = date(2027, 2, 1)
+
+
+def postseason_open(today: date | None = None) -> bool:
+    today = today or datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    return today < POSTSEASON_OPEN_UNTIL
+
+
+def in_band(spread, today: date | None = None) -> bool:
+    if spread is None:
+        return False
+    if postseason_open(today):
+        return True
+    return SPREAD_MIN <= abs(float(spread)) <= SPREAD_MAX
+
+
+def range_label(today: date | None = None) -> str:
+    """How the page describes which games are on the board."""
+    if postseason_open(today):
+        return "every FBS game, any spread (postseason; the −10 to −20 range returns Feb 1, 2027)"
+    return "favorite −10 to −20"
+
+
+def range_short(today: date | None = None) -> str:
+    return "FBS games, any spread" if postseason_open(today) else "at −10 to −20"
 
 
 def fav_points(rank) -> int:

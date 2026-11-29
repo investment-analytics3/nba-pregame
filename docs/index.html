@@ -97,7 +97,7 @@ get('cfb/summary.json').then(s => {
   set('cfb', 'date', `Week ${esc(s.week ?? '–')}`);
   const q = s.qualified ?? 0, w = s.watch ?? 0;
   set('cfb', 'head', q ? `${q} game${q > 1 ? 's' : ''} qualified` : (w ? `${w} on the watch list` : 'No game qualifies yet'));
-  set('cfb', 'stat', stat([[s.games ?? 0, 'at −10 to −20'], [q, 'qualified'], [w, 'watch list']]));
+  set('cfb', 'stat', stat([[s.games ?? 0, s.range_short || 'at −10 to −20'], [q, 'qualified'], [w, 'watch list']]));
   set('cfb', 'list', `Updated ${esc(s.built_label || '')}`);
 }).catch(() => set('cfb', 'head', 'College board not built yet'));
 

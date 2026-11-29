@@ -33,8 +33,18 @@ def team(season, last3, abbr="T", l2=("W", "W"), power=None, key_out=(), injurie
 
 class Rules(unittest.TestCase):
     def test_spread_band(self):
-        self.assertTrue(scoring.in_band(-10) and scoring.in_band(20) and scoring.in_band(-14.5))
-        self.assertFalse(scoring.in_band(-9.5) or scoring.in_band(-20.5) or scoring.in_band(None))
+        reg = date(2027, 9, 5)                                  # regular season: -10 to -20 only
+        self.assertTrue(scoring.in_band(-10, reg) and scoring.in_band(20, reg) and scoring.in_band(-14.5, reg))
+        self.assertFalse(scoring.in_band(-9.5, reg) or scoring.in_band(-20.5, reg) or scoring.in_band(None, reg))
+
+    def test_postseason_opens_every_spread_until_feb_1(self):
+        # owner Nov 29 2026: title games, bowls and the CFP show every FBS game; the band returns Feb 1, 2027
+        for d in (date(2026, 11, 29), date(2027, 1, 31)):
+            self.assertTrue(scoring.in_band(-3, d) and scoring.in_band(-27.5, d) and scoring.in_band(0, d))
+            self.assertFalse(scoring.in_band(None, d))
+            self.assertIn("any spread", scoring.range_label(d))
+        self.assertFalse(scoring.in_band(-3, date(2027, 2, 1)))
+        self.assertEqual(scoring.range_label(date(2027, 2, 1)), "favorite −10 to −20")
 
     def test_points_scale_to_138(self):
         self.assertEqual([scoring.fav_points(r) for r in (10, 11, 25, 26)], [2, 1, 1, 0])

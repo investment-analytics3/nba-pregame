@@ -139,7 +139,13 @@ Workflows: `cfb.yml` (tick, dispatched by the NBA Scheduler after the NFL step; 
 (logger; inputs `once`, `send`). Tests: `tests/test_cfb.py`.
 
 College rules (owner decisions Nov 10 2026, spec "College Football Board"):
-- Games: FBS vs FBS, spread favorite -10 to -20 inclusive (ESPN/DraftKings line). Weekly board from Sunday (spreads settle
+- POSTSEASON (owner Nov 29 2026, until `scoring.POSTSEASON_OPEN_UNTIL` = Feb 1 2027, then automatic): every FBS-vs-FBS game
+  with a line, any spread (conference title games, bowls, CFP); same tiers, Live tracking, pushes and readouts
+  (`scoring.in_band(spread, today)`, `range_label`/`range_short` on the page and landing card). Bowls/CFP: both sources call
+  them postseason week 1; `sources.POST_OFFSET` = 20 renumbers them as board week 21 ("Bowls & CFP", ESPN seasontype 3) so
+  stats stay in order; the last regular week (Army-Navy) also shows the bowls already scheduled. A scheduled reminder
+  ("College football: back to -10 to -20") fires Feb 1 2027. Results page line buckets: under 10 / 10-20 / over 20.
+- Games (regular season): FBS vs FBS, spread favorite -10 to -20 inclusive (ESPN/DraftKings line). Weekly board from Sunday (spreads settle
   by Tuesday), refreshed morning (7 AM PT) + evening (6 PM PT), hourly on game days, every 15 min when an unlocked game kicks
   off within 75 min; tier LOCKS 1 h before kickoff (`locks.json`); games leaving the range drop off unless locked.
 - Ranks among 138 FBS: strong 1-25 (elite 1-10), weak 114-138. Hero 40: fav 16 (1-10 = 2, 11-25 = 1), dog 16 (26-113 = 1,

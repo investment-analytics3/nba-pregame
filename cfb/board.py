@@ -112,10 +112,17 @@ def build(now: datetime | None = None, refresh: bool = True) -> dict:
     season = season_for(now.astimezone(ET).date())
     board = {"season": season, "week": None, "built_at": now.astimezone(PT).isoformat(timespec="seconds"),
              "built_label": now.astimezone(PT).strftime("%a %b %-d, %-I:%M %p PT"), "games": [], "notes": [],
-             "spread_band": [scoring.SPREAD_MIN, scoring.SPREAD_MAX]}
+             "spread_band": [scoring.SPREAD_MIN, scoring.SPREAD_MAX], "range_label": scoring.range_label(),
+             "range_short": scoring.range_short()}
     sched = sources.schedule(season, refresh)
     week = target_week(sched, now)
     board["week"] = week
+    weeks = [week] if week is not None else []
+    reg = sched.loc[sched["season_type"] == "regular", "week"]
+    if week is not None and not sources.is_post_week(week) and len(reg) and week >= int(reg.max()) \
+            and (sched["week"] > sources.POST_OFFSET).any():
+        weeks.append(sources.POST_OFFSET + 1)            # last regular week (Army-Navy): bowls already lined go on too
+    board["week_label"] = " + ".join(sources.week_label(w) for w in weeks) if weeks else "–"
     if week is None:
         board["notes"].append("No upcoming FBS games on the schedule.")
         board["summary"] = {"season": season, "week": None, "games": 0, "qualified": 0, "watch": 0, "built_label": board["built_label"]}
@@ -125,14 +132,16 @@ def build(now: datetime | None = None, refresh: bool = True) -> dict:
     tg = metrics.team_games(pbp)
     wm = metrics.week_metrics(tg, week, fbs)
     pl = metrics.players(pbp, week)
-    board["data_through"] = f"Week {int(tg['week'].max())}" if len(tg) else "none"
+    board["data_through"] = sources.week_label(int(tg["week"].max())) if len(tg) else "none"
     board["n_fbs"] = len(fbs)
     pw = power_table(wm, board["notes"])
-    try:
-        events = espn.parse_events(espn.scoreboard_week(week))
-    except FetchError as e:
-        events = []
-        board["notes"].append(f"ESPN scoreboard unavailable ({e}).")
+    events = []
+    for w in weeks:
+        try:
+            sb = espn.scoreboard_week(w - sources.POST_OFFSET, 3) if sources.is_post_week(w) else espn.scoreboard_week(w)
+            events += espn.parse_events(sb)
+        except FetchError as e:
+            board["notes"].append(f"ESPN scoreboard unavailable for {sources.week_label(w)} ({e}).")
     try:
         k_events = kalshi.open_events()
     except FetchError:
@@ -172,7 +181,7 @@ def build(now: datetime | None = None, refresh: bool = True) -> dict:
     board["_locks"] = {k: v for k, v in locks.items() if v.get("week", 0) >= week - 1}
     board["games"].sort(key=lambda g: (g["state"] == "post", g["kick_utc"]))
     ahead = [g for g in board["games"] if g["state"] != "post"]
-    board["summary"] = {"season": season, "week": week, "games": len(board["games"]),
+    board["summary"] = {"season": season, "week": week, "games": len(board["games"]), "range_short": board.get("range_short"),
                         "upcoming": sum(1 for g in board["games"] if g["state"] == "pre"),
                         "qualified": sum(1 for g in ahead if g["scoring"]["tier"] == "qualified"),
                         "watch": sum(1 for g in ahead if g["scoring"]["tier"] == "watch"),
@@ -280,7 +289,7 @@ def write(board: dict) -> dict:
     if locks is not None:
         with open(os.path.join(DATA, "locks.json"), "w") as f:
             json.dump(_clean(locks), f, indent=1)
-    ctx = {"season": board["season"], "week": board["week"], "built_at": board["built_at"], "games": [context_row(g) for g in board["games"]]}
+    ctx = {"season": board["season"], "week": board["week"], "week_label": board.get("week_label"), "built_at": board["built_at"], "games": [context_row(g) for g in board["games"]]}
     for p in (os.path.join(DATA, "context.json"), os.path.join(DOCS, "context.json")):
         with open(p, "w") as f:
             json.dump(ctx, f, indent=1)

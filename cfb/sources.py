@@ -36,15 +36,35 @@ def _fetch(url: str, path: str, refresh: bool) -> str:
     return path
 
 
+# Postseason (bowls + CFP; owner Nov 29 2026): both sources number it "week 1" (ESPN seasontype 3). It becomes board
+# week POST_OFFSET + n so it sorts after every regular week (stats "as of a week" and the last 3 stay in order).
+POST_OFFSET = 20
+
+
+def is_post_week(week) -> bool:
+    return week is not None and int(week) > POST_OFFSET
+
+
+def week_label(week) -> str:
+    return "–" if week is None else ("Bowls & CFP" if is_post_week(week) else f"Week {int(week)}")
+
+
 def pbp(season: int, refresh: bool = True) -> pd.DataFrame:
     p = _fetch(PBP_URL.format(y=season), os.path.join(CACHE, f"pbp_{season}.parquet"), refresh)
-    return pd.read_parquet(p, columns=PBP_COLS)
+    df = pd.read_parquet(p, columns=PBP_COLS)
+    post = df["seasonType"].astype(str).isin(["3", "3.0", "postseason"])
+    if post.any():
+        df.loc[post, "week"] = df.loc[post, "week"] + POST_OFFSET
+    return df
 
 
 def schedule(season: int, refresh: bool = True) -> pd.DataFrame:
     p = _fetch(SCHED_URL.format(y=season), os.path.join(CACHE, f"sched_{season}.csv"), refresh)
     s = pd.read_csv(p)
-    return s[s["season_type"] == "regular"].copy()
+    s = s[s["season_type"].isin(["regular", "postseason"])].copy()
+    post = s["season_type"] == "postseason"
+    s.loc[post, "week"] = s.loc[post, "week"] + POST_OFFSET
+    return s
 
 
 def fbs_ids(sched: pd.DataFrame) -> set:
