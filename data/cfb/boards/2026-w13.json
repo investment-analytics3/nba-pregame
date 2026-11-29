@@ -1,495 +1,16 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-11-28T19:00:42-08:00",
- "built_label": "Sat Nov 28, 7:00 PM PT",
+ "built_at": "2026-11-28T19:56:38-08:00",
+ "built_label": "Sat Nov 28, 7:56 PM PT",
  "games": [
-  {
-   "id": "401856765",
-   "kick_utc": "2026-11-29T00:00:00+00:00",
-   "kick_pt": "Sat 4:00 PM PT",
-   "day_et": "2026-11-28",
-   "state": "in",
-   "detail": "9:14 - 4th",
-   "neutral": false,
-   "venue": "FirstBank Stadium",
-   "favorite": "away",
-   "fav_home": false,
-   "spread": -13.5,
-   "open_spread": -3.0,
-   "line_source": "Draft Kings",
-   "total": 42.5,
-   "fav_ml": -550.0,
-   "movement": 10.5,
-   "home": {
-    "code": 238,
-    "abbr": "VAN",
-    "name": "Vanderbilt",
-    "display": "Vanderbilt Commodores",
-    "season": {
-     "off_epa": -0.0022,
-     "off_sr": 0.4195,
-     "def_epa": 0.0699,
-     "def_sr": 0.4494,
-     "games": 11,
-     "ranks": {
-      "off_epa": 105,
-      "off_sr": 105,
-      "def_epa": 96,
-      "def_sr": 99
-     }
-    },
-    "last3": {
-     "off_epa": -0.1896,
-     "off_sr": 0.3596,
-     "def_epa": -0.0537,
-     "def_sr": 0.4293,
-     "games": 3,
-     "ranks": {
-      "off_epa": 129,
-      "off_sr": 124,
-      "def_epa": 36,
-      "def_sr": 69
-     }
-    },
-    "net": -0.0721,
-    "net_rank": 109,
-    "record": "4-7",
-    "last2_results": [
-     "L",
-     "L"
-    ],
-    "last3_results": [
-     "W",
-     "L",
-     "L"
-    ],
-    "rest": 7,
-    "qb": {
-     "regular": "Jared Curtis",
-     "dropbacks": 311,
-     "epa_db": -0.001,
-     "rank": 96
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 87,
-     "fpi": 62,
-     "own_net": 109
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.128
-   },
-   "away": {
-    "code": 2633,
-    "abbr": "TENN",
-    "name": "Tennessee",
-    "display": "Tennessee Volunteers",
-    "season": {
-     "off_epa": 0.0532,
-     "off_sr": 0.4505,
-     "def_epa": -0.1738,
-     "def_sr": 0.4029,
-     "games": 11,
-     "ranks": {
-      "off_epa": 77,
-      "off_sr": 50,
-      "def_epa": 3,
-      "def_sr": 38
-     }
-    },
-    "last3": {
-     "off_epa": -0.0747,
-     "off_sr": 0.4051,
-     "def_epa": -0.3208,
-     "def_sr": 0.3743,
-     "games": 3,
-     "ranks": {
-      "off_epa": 108,
-      "off_sr": 96,
-      "def_epa": 2,
-      "def_sr": 20
-     }
-    },
-    "net": 0.227,
-    "net_rank": 13,
-    "record": "9-2",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 7,
-    "qb": {
-     "regular": "George MacIntyre",
-     "dropbacks": 164,
-     "epa_db": -0.085,
-     "rank": 116
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 11,
-     "fpi": 12,
-     "own_net": 13,
-     "ap": 7,
-     "cfp": 5
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.872
-   },
-   "fav": 2633,
-   "dog": 238,
-   "scoring": {
-    "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 21 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 TENN last-3 top 25 in 2 of 4 \u00b7 \u2717 VAN last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2717 TENN season outside 1-69: Off EPA/play #77 \u00b7 \u2713 VAN season top 25 in none"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "VAN: consensus #87, ESPN FPI #62"
-     }
-    ],
-    "fails": [
-     "Watch list: score 21 (qualifies at 28)"
-    ],
-    "hero": {
-     "score": 21,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 5,
-      "dog_weakness": 10,
-      "health": 4,
-      "home": 0,
-      "rest": 0,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "Watch list",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for TENN yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26NOV28TENNVAN",
-    "fav_prob": 0.835,
-    "bid": 0.83,
-    "ask": 0.84
-   },
-   "locked_at": "2026-11-28T15:00:44-08:00",
-   "readout": {
-    "matchup": "TENN @ VAN",
-    "fav": "TENN",
-    "dog": "VAN",
-    "summary": "Seven of nine previews and models back Tennessee to win and cover -13.5; every one picks the Vols to win outright. Their case is a defense allowing 14.2 points per game that held LSU to 13, and a 213-yard run game against a Vanderbilt run defense ranked 92nd in opponent EPA per rush. Tennessee is 9-2, three straight wins, and a win puts it in the playoff; Vanderbilt is 4-7 after a 34-27 loss at Florida. The line moved from -11.5 to -13.5 on Monday and held (DK -550; Kalshi 83c on Nov 27). RB DeSean Bishop and LB Arion Carter are still questionable, with the final report 90 minutes before kickoff; Vanderbilt QB Jared Curtis (wrist) is not listed. The contrarian is the Dimers model (Tennessee 28-16, 80.8%), which leans Vanderbilt +13.5.",
-    "picks": [
-     {
-      "source": "SI Betting (Iain MacMillan)",
-      "side": "fav",
-      "bet": "Tennessee -13.5 (-115)",
-      "price": "TENN -550 (DK)",
-      "note": "Run-heavy Vols vs Vandy run D 92nd in EPA/rush"
-     },
-     {
-      "source": "BangTheBook",
-      "side": "fav",
-      "bet": "Tennessee moneyline -550",
-      "price": "TENN -550",
-      "note": "213 rush yds/game, D allows 14.2; Vandy allows 29.1"
-     },
-     {
-      "source": "Predictem",
-      "side": "fav",
-      "bet": "Tennessee -13.5",
-      "note": "Last four wins by 14+; Vandy 3.3 yds/carry; playoff motivation"
-     },
-     {
-      "source": "PickDawgz",
-      "side": "fav",
-      "bet": "Tennessee -13.5 (-110)",
-      "price": "TENN -550",
-      "note": "Three straight wins, 26 points allowed in that span"
-     },
-     {
-      "source": "Rocky Top Insider (model)",
-      "side": "fav",
-      "bet": "Vanderbilt +13.5 (spread pick); lean Over 42.5",
-      "price": "TENN 80.8%; Kalshi 85c",
-      "note": "Dimers model margin 12 falls short of 13.5"
-     },
-     {
-      "source": "Covers (Jason Ence)",
-      "side": "fav",
-      "bet": "Tennessee -13.5 (to -16.5); top pick Vanderbilt team total Under 15.5",
-      "note": "Vandy 7th percentile line yards allowed, 125th on 3rd down"
-     },
-     {
-      "source": "The Big Lead",
-      "side": "fav",
-      "bet": "Tennessee -13.5; Under 42.5",
-      "note": "Tennessee defense No. 1 in ESPN efficiency"
-     },
-     {
-      "source": "Dimers (model, Nov 28)",
-      "side": "fav",
-      "bet": "Over 42.5 (best bet); Vanderbilt +13.5 cover 54.5% (lean)",
-      "price": "TENN 80.8%",
-      "note": "model projects Tennessee 28-16"
-     },
-     {
-      "source": "Yahoo Sports (100 video-game simulations)",
-      "side": "fav",
-      "bet": "Tennessee wins 85 of 100 (avg 38.0-23.8)",
-      "note": "simulation line Tennessee -14"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Rocky Top Insider",
-      "fav": 29,
-      "dog": 17
-     },
-     {
-      "source": "Predictem",
-      "fav": 30,
-      "dog": 13
-     },
-     {
-      "source": "The Big Lead",
-      "fav": 27,
-      "dog": 10
-     },
-     {
-      "source": "Dimers (model)",
-      "fav": 28,
-      "dog": 16
-     },
-     {
-      "source": "Yahoo Sports (simulation average)",
-      "fav": 38,
-      "dog": 24
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "DeSean Bishop",
-       "status": "Questionable",
-       "note": "RB, leg/lower body, played through it vs LSU; questionable on Thu + Fri SEC reports (Nov 27); final report 90 min before kickoff"
-      },
-      {
-       "player": "Arion Carter",
-       "status": "Questionable",
-       "note": "LB, ankle/lower leg from LSU game; questionable on Thu + Fri SEC reports (Nov 27)"
-      },
-      {
-       "player": "Mike Matthews",
-       "status": "Out (season)",
-       "note": "WR, knee (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Daune Morris",
-       "status": "Out (season)",
-       "note": "RB, broken leg (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Wendell Moe",
-       "status": "Out (season)",
-       "note": "OL, lower leg (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Nic Moore",
-       "status": "Out (season)",
-       "note": "OL (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Tyree Weathersby",
-       "status": "Out (season)",
-       "note": "DE, knee (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Edrees Farooq",
-       "status": "Out (season)",
-       "note": "S, knee (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Jadais Richard",
-       "status": "Out (season)",
-       "note": "CB, upper body (Yahoo, Nov 26)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Jared Curtis",
-       "status": "Expected to play",
-       "note": "QB, wrist injury at Florida; not on the availability report (Rocky Top Insider + SI, Nov 27)"
-      },
-      {
-       "player": "Clinton Azubuike",
-       "status": "Questionable",
-       "note": "OL (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Cobey Sellers",
-       "status": "Out",
-       "note": "CB (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Blaze Berlowitz",
-       "status": "Out",
-       "note": "QB (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Evan Hampton",
-       "status": "Out",
-       "note": "RB (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Edwin Kolenge",
-       "status": "Out",
-       "note": "DL (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Aaron Bryant",
-       "status": "Out",
-       "note": "DL (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Josiah Broxton",
-       "status": "Out",
-       "note": "LB (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Daniel Vollmer Jr.",
-       "status": "Out",
-       "note": "LB (Yahoo, Nov 26)"
-      },
-      {
-       "player": "Gunner Givens",
-       "status": "Out",
-       "note": "OL (Yahoo, Nov 26)"
-      }
-     ],
-     "note": "Friday SEC availability report (SI Volunteers, Rocky Top Insider, Nov 27); final report is 90 minutes before kickoff and was not out at writing. Tennessee QB rotation (Faizon Brandon / George MacIntyre) ongoing per Yahoo; MacIntyre banged up but not listed."
-    },
-    "sources": [
-     {
-      "site": "SI Betting",
-      "url": "https://www.si.com/betting/tennessee-vs-vanderbilt-prediction-odds-and-key-players-to-watch-for-college-football-week-13-2026"
-     },
-     {
-      "site": "Rocky Top Insider",
-      "url": "https://www.rockytopinsider.com/2026/11/23/tennessee-vs-vanderbilt-prediction-odds-best-bets-2026/"
-     },
-     {
-      "site": "BangTheBook",
-      "url": "https://bangthebook.com/tennessee-volunteers-vs-vanderbilt-commodores-prediction-2026-11-28/"
-     },
-     {
-      "site": "Predictem",
-      "url": "https://www.predictem.com/college-football/tennessee-vs-vanderbilt-picks-rivalry-week-saturday-night-preview/"
-     },
-     {
-      "site": "PickDawgz",
-      "url": "https://pickdawgz.com/college-football-picks/tennessee-vs-vanderbilt-prediction-11-28-2026-todays-college-football-picks/"
-     },
-     {
-      "site": "Yahoo Sports (injury report)",
-      "url": "https://sports.yahoo.com/college-football/articles/tennessees-arion-carter-desean-bishop-012056966.html"
-     },
-     {
-      "site": "SI (Friday availability report)",
-      "url": "https://www.si.com/college/tennessee/football/tennessee-vs-vanderbilt-friday-night-availability-report-01m8fveg6p4h"
-     },
-     {
-      "site": "Rocky Top Insider (Friday report)",
-      "url": "https://www.rockytopinsider.com/2026/11/27/tennessee-football-at-vanderbilt-friday-availability-report/"
-     },
-     {
-      "site": "Covers",
-      "url": "https://www.covers.com/ncaaf/tennessee-vs-vanderbilt-prediction-picks-nov-28-2026"
-     },
-     {
-      "site": "The Big Lead",
-      "url": "https://www.thebiglead.com/week-13-college-football-best-bets-ohio-state-northwestern-tulsa-ndsu-army-tennessee-hawaii-rivalry-games/"
-     },
-     {
-      "site": "Covers (Top 25 roundup)",
-      "url": "https://www.covers.com/ncaaf/top-25-predictions-week-13-2026"
-     },
-     {
-      "site": "Rocky Top Insider (Kalshi/Polymarket)",
-      "url": "https://www.rockytopinsider.com/2026/11/27/tennessee-vs-vanderbilt-odds-kalshi-polymarket-code-rocky/"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/cfb/news/tennessee-vs-vanderbilt-prediction-11-28-2026-ac"
-     },
-     {
-      "site": "Yahoo Sports (simulations)",
-      "url": "https://sports.yahoo.com/college-football/articles/vols-gobble-commodores-across-100-100203629.html"
-     },
-     {
-      "site": "Wisevoter (Thursday SEC report)",
-      "url": "https://wisevoter.com/world/us/tn/nashville/2026/11/27/tennessee-vanderbilt-sec-availability-report-update"
-     }
-    ],
-    "updated": "2026-11-28T05:49-08:00"
-   },
-   "score": {
-    "home": 9,
-    "away": 26
-   }
-  },
   {
    "id": "401856757",
    "kick_utc": "2026-11-29T00:30:00+00:00",
    "kick_pt": "Sat 4:30 PM PT",
    "day_et": "2026-11-28",
    "state": "in",
-   "detail": "9:43 - 3rd",
+   "detail": "8:45 - 4th",
    "neutral": false,
    "venue": "Bryant-Denny Stadium",
    "favorite": "home",
@@ -700,7 +221,7 @@
    "locked_at": "2026-11-28T15:30:38-08:00",
    "score": {
     "home": 23,
-    "away": 21
+    "away": 30
    }
   },
   {
@@ -709,7 +230,7 @@
    "kick_pt": "Sat 4:30 PM PT",
    "day_et": "2026-11-28",
    "state": "in",
-   "detail": "5:50 - 3rd",
+   "detail": "3:18 - 4th",
    "neutral": false,
    "venue": "Autzen Stadium",
    "favorite": "home",
@@ -925,8 +446,8 @@
    },
    "locked_at": "2026-11-28T15:30:38-08:00",
    "score": {
-    "home": 13,
-    "away": 20
+    "home": 21,
+    "away": 27
    }
   },
   {
@@ -935,7 +456,7 @@
    "kick_pt": "Sat 4:30 PM PT",
    "day_et": "2026-11-28",
    "state": "in",
-   "detail": "3:10 - 3rd",
+   "detail": "0:36 - 4th",
    "neutral": false,
    "venue": "California Memorial Stadium",
    "favorite": "away",
@@ -1143,8 +664,8 @@
    },
    "locked_at": "2026-11-28T16:30:46-08:00",
    "score": {
-    "home": 20,
-    "away": 7
+    "home": 34,
+    "away": 17
    }
   },
   {
@@ -1359,7 +880,11 @@
     "bid": 0.82,
     "ask": 0.83
    },
-   "locked_at": "2026-11-28T19:00:42-08:00"
+   "locked_at": "2026-11-28T19:00:42-08:00",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
   },
   {
    "id": "401856879",
@@ -5892,6 +5417,485 @@
     "home": 42,
     "away": 10
    }
+  },
+  {
+   "id": "401856765",
+   "kick_utc": "2026-11-29T00:00:00+00:00",
+   "kick_pt": "Sat 4:00 PM PT",
+   "day_et": "2026-11-28",
+   "state": "post",
+   "detail": "Final",
+   "neutral": false,
+   "venue": "FirstBank Stadium",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -13.5,
+   "open_spread": -3.0,
+   "line_source": "Draft Kings",
+   "total": 42.5,
+   "fav_ml": -550.0,
+   "movement": 10.5,
+   "home": {
+    "code": 238,
+    "abbr": "VAN",
+    "name": "Vanderbilt",
+    "display": "Vanderbilt Commodores",
+    "season": {
+     "off_epa": -0.0022,
+     "off_sr": 0.4195,
+     "def_epa": 0.0699,
+     "def_sr": 0.4494,
+     "games": 11,
+     "ranks": {
+      "off_epa": 105,
+      "off_sr": 105,
+      "def_epa": 96,
+      "def_sr": 99
+     }
+    },
+    "last3": {
+     "off_epa": -0.1896,
+     "off_sr": 0.3596,
+     "def_epa": -0.0537,
+     "def_sr": 0.4293,
+     "games": 3,
+     "ranks": {
+      "off_epa": 129,
+      "off_sr": 124,
+      "def_epa": 36,
+      "def_sr": 69
+     }
+    },
+    "net": -0.0721,
+    "net_rank": 109,
+    "record": "4-7",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "L"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Jared Curtis",
+     "dropbacks": 311,
+     "epa_db": -0.001,
+     "rank": 96
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 87,
+     "fpi": 62,
+     "own_net": 109
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.128
+   },
+   "away": {
+    "code": 2633,
+    "abbr": "TENN",
+    "name": "Tennessee",
+    "display": "Tennessee Volunteers",
+    "season": {
+     "off_epa": 0.0532,
+     "off_sr": 0.4505,
+     "def_epa": -0.1738,
+     "def_sr": 0.4029,
+     "games": 11,
+     "ranks": {
+      "off_epa": 77,
+      "off_sr": 50,
+      "def_epa": 3,
+      "def_sr": 38
+     }
+    },
+    "last3": {
+     "off_epa": -0.0747,
+     "off_sr": 0.4051,
+     "def_epa": -0.3208,
+     "def_sr": 0.3743,
+     "games": 3,
+     "ranks": {
+      "off_epa": 108,
+      "off_sr": 96,
+      "def_epa": 2,
+      "def_sr": 20
+     }
+    },
+    "net": 0.227,
+    "net_rank": 13,
+    "record": "9-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "George MacIntyre",
+     "dropbacks": 164,
+     "epa_db": -0.085,
+     "rank": 116
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 11,
+     "fpi": 12,
+     "own_net": 13,
+     "ap": 7,
+     "cfp": 5
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.872
+   },
+   "fav": 2633,
+   "dog": 238,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 21 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 TENN last-3 top 25 in 2 of 4 \u00b7 \u2717 VAN last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2717 TENN season outside 1-69: Off EPA/play #77 \u00b7 \u2713 VAN season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "VAN: consensus #87, ESPN FPI #62"
+     }
+    ],
+    "fails": [
+     "Watch list: score 21 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 21,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 5,
+      "dog_weakness": 10,
+      "health": 4,
+      "home": 0,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for TENN yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26NOV28TENNVAN",
+    "fav_prob": 0.835,
+    "bid": 0.83,
+    "ask": 0.84
+   },
+   "locked_at": "2026-11-28T15:00:44-08:00",
+   "readout": {
+    "matchup": "TENN @ VAN",
+    "fav": "TENN",
+    "dog": "VAN",
+    "summary": "Seven of nine previews and models back Tennessee to win and cover -13.5; every one picks the Vols to win outright. Their case is a defense allowing 14.2 points per game that held LSU to 13, and a 213-yard run game against a Vanderbilt run defense ranked 92nd in opponent EPA per rush. Tennessee is 9-2, three straight wins, and a win puts it in the playoff; Vanderbilt is 4-7 after a 34-27 loss at Florida. The line moved from -11.5 to -13.5 on Monday and held (DK -550; Kalshi 83c on Nov 27). RB DeSean Bishop and LB Arion Carter are still questionable, with the final report 90 minutes before kickoff; Vanderbilt QB Jared Curtis (wrist) is not listed. The contrarian is the Dimers model (Tennessee 28-16, 80.8%), which leans Vanderbilt +13.5.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan)",
+      "side": "fav",
+      "bet": "Tennessee -13.5 (-115)",
+      "price": "TENN -550 (DK)",
+      "note": "Run-heavy Vols vs Vandy run D 92nd in EPA/rush"
+     },
+     {
+      "source": "BangTheBook",
+      "side": "fav",
+      "bet": "Tennessee moneyline -550",
+      "price": "TENN -550",
+      "note": "213 rush yds/game, D allows 14.2; Vandy allows 29.1"
+     },
+     {
+      "source": "Predictem",
+      "side": "fav",
+      "bet": "Tennessee -13.5",
+      "note": "Last four wins by 14+; Vandy 3.3 yds/carry; playoff motivation"
+     },
+     {
+      "source": "PickDawgz",
+      "side": "fav",
+      "bet": "Tennessee -13.5 (-110)",
+      "price": "TENN -550",
+      "note": "Three straight wins, 26 points allowed in that span"
+     },
+     {
+      "source": "Rocky Top Insider (model)",
+      "side": "fav",
+      "bet": "Vanderbilt +13.5 (spread pick); lean Over 42.5",
+      "price": "TENN 80.8%; Kalshi 85c",
+      "note": "Dimers model margin 12 falls short of 13.5"
+     },
+     {
+      "source": "Covers (Jason Ence)",
+      "side": "fav",
+      "bet": "Tennessee -13.5 (to -16.5); top pick Vanderbilt team total Under 15.5",
+      "note": "Vandy 7th percentile line yards allowed, 125th on 3rd down"
+     },
+     {
+      "source": "The Big Lead",
+      "side": "fav",
+      "bet": "Tennessee -13.5; Under 42.5",
+      "note": "Tennessee defense No. 1 in ESPN efficiency"
+     },
+     {
+      "source": "Dimers (model, Nov 28)",
+      "side": "fav",
+      "bet": "Over 42.5 (best bet); Vanderbilt +13.5 cover 54.5% (lean)",
+      "price": "TENN 80.8%",
+      "note": "model projects Tennessee 28-16"
+     },
+     {
+      "source": "Yahoo Sports (100 video-game simulations)",
+      "side": "fav",
+      "bet": "Tennessee wins 85 of 100 (avg 38.0-23.8)",
+      "note": "simulation line Tennessee -14"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Rocky Top Insider",
+      "fav": 29,
+      "dog": 17
+     },
+     {
+      "source": "Predictem",
+      "fav": 30,
+      "dog": 13
+     },
+     {
+      "source": "The Big Lead",
+      "fav": 27,
+      "dog": 10
+     },
+     {
+      "source": "Dimers (model)",
+      "fav": 28,
+      "dog": 16
+     },
+     {
+      "source": "Yahoo Sports (simulation average)",
+      "fav": 38,
+      "dog": 24
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "DeSean Bishop",
+       "status": "Questionable",
+       "note": "RB, leg/lower body, played through it vs LSU; questionable on Thu + Fri SEC reports (Nov 27); final report 90 min before kickoff"
+      },
+      {
+       "player": "Arion Carter",
+       "status": "Questionable",
+       "note": "LB, ankle/lower leg from LSU game; questionable on Thu + Fri SEC reports (Nov 27)"
+      },
+      {
+       "player": "Mike Matthews",
+       "status": "Out (season)",
+       "note": "WR, knee (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Daune Morris",
+       "status": "Out (season)",
+       "note": "RB, broken leg (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Wendell Moe",
+       "status": "Out (season)",
+       "note": "OL, lower leg (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Nic Moore",
+       "status": "Out (season)",
+       "note": "OL (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Tyree Weathersby",
+       "status": "Out (season)",
+       "note": "DE, knee (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Edrees Farooq",
+       "status": "Out (season)",
+       "note": "S, knee (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Jadais Richard",
+       "status": "Out (season)",
+       "note": "CB, upper body (Yahoo, Nov 26)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Jared Curtis",
+       "status": "Expected to play",
+       "note": "QB, wrist injury at Florida; not on the availability report (Rocky Top Insider + SI, Nov 27)"
+      },
+      {
+       "player": "Clinton Azubuike",
+       "status": "Questionable",
+       "note": "OL (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Cobey Sellers",
+       "status": "Out",
+       "note": "CB (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Blaze Berlowitz",
+       "status": "Out",
+       "note": "QB (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Evan Hampton",
+       "status": "Out",
+       "note": "RB (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Edwin Kolenge",
+       "status": "Out",
+       "note": "DL (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Aaron Bryant",
+       "status": "Out",
+       "note": "DL (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Josiah Broxton",
+       "status": "Out",
+       "note": "LB (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Daniel Vollmer Jr.",
+       "status": "Out",
+       "note": "LB (Yahoo, Nov 26)"
+      },
+      {
+       "player": "Gunner Givens",
+       "status": "Out",
+       "note": "OL (Yahoo, Nov 26)"
+      }
+     ],
+     "note": "Friday SEC availability report (SI Volunteers, Rocky Top Insider, Nov 27); final report is 90 minutes before kickoff and was not out at writing. Tennessee QB rotation (Faizon Brandon / George MacIntyre) ongoing per Yahoo; MacIntyre banged up but not listed."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/tennessee-vs-vanderbilt-prediction-odds-and-key-players-to-watch-for-college-football-week-13-2026"
+     },
+     {
+      "site": "Rocky Top Insider",
+      "url": "https://www.rockytopinsider.com/2026/11/23/tennessee-vs-vanderbilt-prediction-odds-best-bets-2026/"
+     },
+     {
+      "site": "BangTheBook",
+      "url": "https://bangthebook.com/tennessee-volunteers-vs-vanderbilt-commodores-prediction-2026-11-28/"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/college-football/tennessee-vs-vanderbilt-picks-rivalry-week-saturday-night-preview/"
+     },
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/college-football-picks/tennessee-vs-vanderbilt-prediction-11-28-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "Yahoo Sports (injury report)",
+      "url": "https://sports.yahoo.com/college-football/articles/tennessees-arion-carter-desean-bishop-012056966.html"
+     },
+     {
+      "site": "SI (Friday availability report)",
+      "url": "https://www.si.com/college/tennessee/football/tennessee-vs-vanderbilt-friday-night-availability-report-01m8fveg6p4h"
+     },
+     {
+      "site": "Rocky Top Insider (Friday report)",
+      "url": "https://www.rockytopinsider.com/2026/11/27/tennessee-football-at-vanderbilt-friday-availability-report/"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/tennessee-vs-vanderbilt-prediction-picks-nov-28-2026"
+     },
+     {
+      "site": "The Big Lead",
+      "url": "https://www.thebiglead.com/week-13-college-football-best-bets-ohio-state-northwestern-tulsa-ndsu-army-tennessee-hawaii-rivalry-games/"
+     },
+     {
+      "site": "Covers (Top 25 roundup)",
+      "url": "https://www.covers.com/ncaaf/top-25-predictions-week-13-2026"
+     },
+     {
+      "site": "Rocky Top Insider (Kalshi/Polymarket)",
+      "url": "https://www.rockytopinsider.com/2026/11/27/tennessee-vs-vanderbilt-odds-kalshi-polymarket-code-rocky/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/news/tennessee-vs-vanderbilt-prediction-11-28-2026-ac"
+     },
+     {
+      "site": "Yahoo Sports (simulations)",
+      "url": "https://sports.yahoo.com/college-football/articles/vols-gobble-commodores-across-100-100203629.html"
+     },
+     {
+      "site": "Wisevoter (Thursday SEC report)",
+      "url": "https://wisevoter.com/world/us/tn/nashville/2026/11/27/tennessee-vanderbilt-sec-availability-report-update"
+     }
+    ],
+    "updated": "2026-11-28T05:49-08:00"
+   },
+   "score": {
+    "home": 12,
+    "away": 26
+   }
   }
  ],
  "notes": [],
@@ -5901,15 +5905,15 @@
  ],
  "data_through": "Week 13",
  "n_fbs": 138,
- "other_fbs_games": 8,
+ "other_fbs_games": 5,
  "summary": {
   "season": 2026,
   "week": 13,
   "games": 18,
   "upcoming": 1,
   "qualified": 0,
-  "watch": 2,
-  "other_fbs_games": 8,
-  "built_label": "Sat Nov 28, 7:00 PM PT"
+  "watch": 1,
+  "other_fbs_games": 5,
+  "built_label": "Sat Nov 28, 7:56 PM PT"
  }
 }
