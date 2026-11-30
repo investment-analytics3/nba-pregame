@@ -3,8 +3,8 @@
  "date_label": "Monday, November 30",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-11-30T08:30:51-08:00",
- "built_label": "Mon Nov 30, 8:30 AM PT",
+ "built_at": "2026-11-30T08:45:46-08:00",
+ "built_label": "Mon Nov 30, 8:45 AM PT",
  "metrics_through": "2026-11-29",
  "metrics_through_label": "Nov 29",
  "max": 40,
@@ -1073,8 +1073,8 @@
       "name": "Chris Tanev",
       "last": "Tanev",
       "status": "Injured Reserve",
-      "date": "2026-11-28T15:52Z",
-      "comment": "Tanev (lower body) was placed on injured reserve Saturday, David Alter of The Hockey News reports."
+      "date": "2026-11-30T16:35Z",
+      "comment": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday."
      },
      {
       "name": "Cole McWard",
@@ -2936,12 +2936,12 @@
      "espn": 12
     },
     "goalie": {
-     "name": "Dylan Garand",
-     "last": "Garand",
-     "espn_id": "4697705",
-     "confirmed": false
+     "name": "Joonas Korpisalo",
+     "last": "Korpisalo",
+     "espn_id": "3069266",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "D. Garand",
     "goalies": [
      {
@@ -3174,12 +3174,12 @@
      "espn": 1
     },
     "goalie": {
-     "name": "Pyotr Kochetkov",
-     "last": "Kochetkov",
-     "espn_id": "4565259",
-     "confirmed": false
+     "name": "Brandon Bussi",
+     "last": "Bussi",
+     "espn_id": "4996097",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "P. Kochetkov",
     "goalies": [
      {
@@ -3241,13 +3241,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 18 of 40"
+      "detail": "Score 17 of 40"
      },
      {
       "rule": "Goalie",
       "name": "CAR's regular goalie starts",
-      "pass": true,
-      "detail": "Pyotr Kochetkov (probable)"
+      "pass": false,
+      "detail": "Brandon Bussi listed instead of P. Kochetkov: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -3259,11 +3259,15 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (CAR #1, NYR #11)"
     ],
-    "warnings": [],
-    "flags": [],
-    "score": 18,
+    "warnings": [
+     "Info: NYR starting its backup goalie (Joonas Korpisalo)"
+    ],
+    "flags": [
+     "CAR backup goalie starting (Brandon Bussi)"
+    ],
+    "score": 17,
     "max": 40,
-    "band": "yellow",
+    "band": "red",
     "parts": [
      {
       "key": "fav_metrics",
@@ -3280,7 +3284,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 2,
       "max": 4
      },
      {
@@ -3560,13 +3564,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (CAR #1, NYR #11). Pyotr Kochetkov in goal for CAR (probable). CAR 3-0-0 in its last 3, NYR 1-2-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (CAR #1, NYR #11). CAR start their backup goalie, Brandon Bussi (regular: P. Kochetkov). CAR 3-0-0 in its last 3, NYR 1-2-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26NOV30CARNYR",
-    "fav_prob": 0.655,
-    "bid": 0.65,
-    "ask": 0.66
+    "fav_prob": 0.645,
+    "bid": 0.64,
+    "ask": 0.65
    }
   },
   {
@@ -3768,13 +3772,6 @@
      "D. DeMelo"
     ],
     "injuries": [
-     {
-      "name": "Josh Morrissey",
-      "last": "Morrissey",
-      "status": "Day-To-Day",
-      "date": "2026-11-29T14:03Z",
-      "comment": "day-to-day"
-     },
      {
       "name": "Dylan DeMelo",
       "last": "DeMelo",
@@ -4381,9 +4378,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26NOV30CHIWPG",
-    "fav_prob": 0.715,
-    "bid": 0.71,
-    "ask": 0.72
+    "fav_prob": 0.725,
+    "bid": 0.72,
+    "ask": 0.73
    }
   },
   {
@@ -4552,12 +4549,12 @@
      "espn": 26
     },
     "goalie": {
-     "name": "Arturs Silovs",
-     "last": "Silovs",
-     "espn_id": "4576894",
-     "confirmed": false
+     "name": "Sergei Murashov",
+     "last": "Murashov",
+     "espn_id": "5188366",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "A. Silovs",
     "goalies": [
      {
@@ -4776,7 +4773,7 @@
      "name": "Cam Talbot",
      "last": "Talbot",
      "espn_id": "5734",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "C. Talbot",
@@ -4842,13 +4839,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 15 of 40"
+      "detail": "Score 13 of 40"
      },
      {
       "rule": "Goalie",
       "name": "PIT's regular goalie starts",
-      "pass": true,
-      "detail": "Arturs Silovs (probable)"
+      "pass": false,
+      "detail": "Sergei Murashov listed instead of A. Silovs: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -4861,8 +4858,10 @@
      "Not a top-7 vs bottom-7 matchup (PIT #23, CBJ #29)"
     ],
     "warnings": [],
-    "flags": [],
-    "score": 15,
+    "flags": [
+     "PIT backup goalie starting (Sergei Murashov)"
+    ],
+    "score": 13,
     "max": 40,
     "band": "red",
     "parts": [
@@ -4881,7 +4880,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 1,
       "max": 4
      },
      {
@@ -5161,7 +5160,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (PIT #23, CBJ #29). Arturs Silovs in goal for PIT (probable). PIT 2-1-0 in its last 3, CBJ 0-2-1.",
+   "summary": "Not a top-7 vs bottom-7 matchup (PIT #23, CBJ #29). PIT start their backup goalie, Sergei Murashov (regular: A. Silovs). PIT 2-1-0 in its last 3, CBJ 0-2-1.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26NOV30CBJPIT",
@@ -5180,7 +5179,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Mon Nov 30, 8:30 AM PT"
+  "built_label": "Mon Nov 30, 8:45 AM PT"
  },
  "power_table": [
   {
