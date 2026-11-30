@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 12,
- "built_at": "2026-11-30T06:00:50-08:00",
- "built_label": "Mon Nov 30, 6:00 AM PT",
+ "built_at": "2026-11-30T07:15:48-08:00",
+ "built_label": "Mon Nov 30, 7:15 AM PT",
  "games": [
   {
    "id": "401873094",
@@ -24,7 +24,7 @@
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 44.5,
-   "fav_ml": -189.0,
+   "fav_ml": -190.0,
    "favorite": "home",
    "spread": -3.5,
    "movement": 0.0,
@@ -3632,7 +3632,8 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Dalton Risner"
+     "Dalton Risner",
+     "Tee Higgins"
     ],
     "key_questionable": [
      "Joe Burrow"
@@ -3644,6 +3645,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Tee Higgins",
+      "pos": "WR",
+      "status": "Out"
+     },
      {
       "name": "Joe Burrow",
       "pos": "QB",
@@ -3662,11 +3668,6 @@
      {
       "name": "Landon Robinson",
       "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Myles Hinton",
-      "pos": "OT",
       "status": "Out"
      }
     ],
@@ -3815,7 +3816,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "CIN key starter out: Dalton Risner"
+      "detail": "CIN key starter out: Dalton Risner, Tee Higgins"
      },
      {
       "rule": "Power",
@@ -3855,11 +3856,11 @@
      "off_sr"
     ],
     "fails": [
-     "CIN key starter out: Dalton Risner",
+     "CIN key starter out: Dalton Risner, Tee Higgins",
      "Would be on the watch list otherwise (score 21)"
     ],
     "failed": [
-     "CIN key starter out: Dalton Risner",
+     "CIN key starter out: Dalton Risner, Tee Higgins",
      "Would be on the watch list otherwise (score 21)"
     ],
     "hero": {
@@ -5036,13 +5037,19 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Cam Skattebo"
+     "Cam Skattebo",
+     "Francis Mauigoa"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Francis Mauigoa",
+      "pos": "OT",
+      "status": "Questionable"
+     },
      {
       "name": "Cam Skattebo",
       "pos": "RB",
@@ -5061,11 +5068,6 @@
      {
       "name": "Dru Phillips",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Theo Johnson",
-      "pos": "TE",
       "status": "Out"
      }
     ],
@@ -5176,7 +5178,7 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Cam Skattebo"
+      "text": "Favorite questionable: Cam Skattebo, Francis Mauigoa"
      }
     ],
     "under": {
@@ -5369,6 +5371,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Walker Little",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
       "name": "Brenton Strange",
       "pos": "TE",
       "status": "Questionable"
@@ -5377,11 +5384,6 @@
       "name": "Jarrian Jones",
       "pos": "CB",
       "status": "Questionable"
-     },
-     {
-      "name": "Walker Little",
-      "pos": "OT",
-      "status": "Doubtful"
      },
      {
       "name": "Wyatt Milum",
@@ -9287,6 +9289,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Nov 30, 6:00 AM PT"
+  "built_label": "Mon Nov 30, 7:15 AM PT"
  }
 }
