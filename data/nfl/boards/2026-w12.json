@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 12,
- "built_at": "2026-11-30T13:30:51-08:00",
- "built_label": "Mon Nov 30, 1:30 PM PT",
+ "built_at": "2026-11-30T14:30:51-08:00",
+ "built_label": "Mon Nov 30, 2:30 PM PT",
  "games": [
   {
    "id": "401873094",
@@ -24,7 +24,7 @@
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 44.5,
-   "fav_ml": -187.0,
+   "fav_ml": -185.0,
    "favorite": "home",
    "spread": -3.5,
    "movement": 0.0,
@@ -98,15 +98,18 @@
      "rank": 33
     },
     "injuries_known": true,
-    "key_out": [
-     "Antoine Winfield Jr."
-    ],
+    "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Jalen McMillan",
+      "pos": "WR",
+      "status": "Injured Reserve"
+     },
      {
       "name": "Christian Rozeboom",
       "pos": "LB",
@@ -126,11 +129,6 @@
       "name": "Benjamin Morrison",
       "pos": "CB",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Antoine Winfield Jr.",
-      "pos": "S",
-      "status": "Out"
      }
     ],
     "power": {
@@ -219,6 +217,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Jonathon Brooks",
+      "pos": "RB",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Thomas Incoom",
       "pos": "LB",
       "status": "Questionable"
@@ -237,11 +240,6 @@
       "name": "Bobby Okereke",
       "pos": "LB",
       "status": "Out"
-     },
-     {
-      "name": "Jonathon Brooks",
-      "pos": "RB",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -266,7 +264,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 16 of 40"
+      "detail": "Score 17 of 40"
      },
      {
       "rule": "B",
@@ -277,8 +275,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "TB key starter out: Antoine Winfield Jr."
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -317,18 +315,18 @@
      "def_epa"
     ],
     "fails": [
-     "TB key starter out: Antoine Winfield Jr."
+     "Score 17 (watch list from 18, qualifies at 28)"
     ],
     "failed": [
-     "TB key starter out: Antoine Winfield Jr."
+     "Score 17 (watch list from 18, qualifies at 28)"
     ],
     "hero": {
-     "score": 16,
+     "score": 17,
      "band": "red",
      "parts": {
       "fav_strength": 3,
       "dog_weakness": 9,
-      "health": 3,
+      "health": 4,
       "home": 1,
       "rest": 0,
       "form": 0
@@ -662,6 +660,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Christian Watson",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
       "name": "Josh Jacobs",
       "pos": "RB",
       "status": "Out"
@@ -670,11 +673,6 @@
       "name": "Zaire Franklin",
       "pos": "LB",
       "status": "Out"
-     },
-     {
-      "name": "Christian Watson",
-      "pos": "WR",
-      "status": "Questionable"
      },
      {
       "name": "Barryn Sorrell",
@@ -1196,6 +1194,16 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Devin White",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Anthony Lucas",
+      "pos": "DE",
+      "status": "Out"
+     },
+     {
       "name": "DJ Wonnum",
       "pos": "LB",
       "status": "Out"
@@ -1209,16 +1217,6 @@
       "name": "Chuck Clark",
       "pos": "S",
       "status": "Out"
-     },
-     {
-      "name": "Skyler Gill-Howard",
-      "pos": "DT",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Cade Mays",
-      "pos": "C",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -2609,8 +2607,7 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Jaylon Moore",
-     "Kenneth Walker III"
+     "Jaylon Moore"
     ],
     "key_questionable": [
      "Trey Smith"
@@ -2621,9 +2618,9 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Kenneth Walker III",
-      "pos": "RB",
-      "status": "Out"
+      "name": "Joshua Ezeudu",
+      "pos": "G",
+      "status": "Questionable"
      },
      {
       "name": "Jaylon Moore",
@@ -4268,7 +4265,7 @@
      "Keylan Rutledge"
     ],
     "key_questionable": [
-     "Ed Ingram"
+     "Will Anderson"
     ],
     "key_long_term": [],
     "interior_ol_out": [
@@ -4278,13 +4275,18 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Keylan Rutledge",
-      "pos": "G",
+      "name": "Danielle Hunter",
+      "pos": "DE",
       "status": "Out"
      },
      {
-      "name": "Danielle Hunter",
+      "name": "Will Anderson Jr.",
       "pos": "DE",
+      "status": "Questionable"
+     },
+     {
+      "name": "Keylan Rutledge",
+      "pos": "G",
       "status": "Out"
      },
      {
@@ -4296,11 +4298,6 @@
       "name": "Kayshon Boutte",
       "pos": "WR",
       "status": "Out"
-     },
-     {
-      "name": "Ed Ingram",
-      "pos": "G",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -4532,7 +4529,7 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Ed Ingram"
+      "text": "Favorite questionable: Will Anderson"
      }
     ],
     "under": {
@@ -6876,6 +6873,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Delarrin Turner-Yell",
+      "pos": "S",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "DeMarcco Hellams",
       "pos": "S",
       "status": "Out"
@@ -6893,11 +6895,6 @@
      {
       "name": "Billy Bowman Jr.",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Zachariah Branch",
-      "pos": "WR",
       "status": "Out"
      }
     ],
@@ -7795,9 +7792,14 @@
     "qb_reset": "J.Johnson, 34 dropbacks this season",
     "injury_list": [
      {
-      "name": "Jon Gaines II",
-      "pos": "G",
-      "status": "Out"
+      "name": "Harrison Wallace III",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "status": "Injured Reserve"
      },
      {
       "name": "Carson Beck",
@@ -7805,17 +7807,12 @@
       "status": "Out"
      },
      {
+      "name": "Jon Gaines II",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
       "name": "Zaven Collins",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Bam Knight",
-      "pos": "RB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Cody Simon",
       "pos": "LB",
       "status": "Questionable"
      }
@@ -9315,6 +9312,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Nov 30, 1:30 PM PT"
+  "built_label": "Mon Nov 30, 2:30 PM PT"
  }
 }
