@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 12,
- "built_at": "2026-11-30T12:30:44-08:00",
- "built_label": "Mon Nov 30, 12:30 PM PT",
+ "built_at": "2026-11-30T13:30:51-08:00",
+ "built_label": "Mon Nov 30, 1:30 PM PT",
  "games": [
   {
    "id": "401873094",
@@ -24,7 +24,7 @@
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 44.5,
-   "fav_ml": -189.0,
+   "fav_ml": -187.0,
    "favorite": "home",
    "spread": -3.5,
    "movement": 0.0,
@@ -108,6 +108,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Christian Rozeboom",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "Josh Hayes",
       "pos": "CB",
       "status": "Injured Reserve"
@@ -126,11 +131,6 @@
       "name": "Antoine Winfield Jr.",
       "pos": "S",
       "status": "Out"
-     },
-     {
-      "name": "Jalen McMillan",
-      "pos": "WR",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -219,6 +219,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Thomas Incoom",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "Patrick Jones II",
       "pos": "LB",
       "status": "Out"
@@ -236,11 +241,6 @@
      {
       "name": "Jonathon Brooks",
       "pos": "RB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Thomas Incoom",
-      "pos": "LB",
       "status": "Injured Reserve"
      }
     ],
@@ -1632,18 +1632,23 @@
     "injuries_known": true,
     "key_out": [
      "Jake Ferguson",
+     "T.J. Bass",
      "Tyler Booker"
     ],
-    "key_questionable": [
-     "Quinnen Williams"
-    ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [
+     "T.J. Bass",
      "Tyler Booker"
     ],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "T.J. Bass",
+      "pos": "G",
+      "status": "Doubtful"
+     },
      {
       "name": "Jake Ferguson",
       "pos": "TE",
@@ -1663,11 +1668,6 @@
       "name": "Tyler Booker",
       "pos": "G",
       "status": "Out"
-     },
-     {
-      "name": "Quinnen Williams",
-      "pos": "DT",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -1814,7 +1814,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "DAL key starter out: Jake Ferguson, Tyler Booker"
+      "detail": "DAL key starter out: Jake Ferguson, T.J. Bass, Tyler Booker"
      },
      {
       "rule": "Power",
@@ -1854,11 +1854,11 @@
      "off_sr"
     ],
     "fails": [
-     "DAL key starter out: Jake Ferguson, Tyler Booker",
+     "DAL key starter out: Jake Ferguson, T.J. Bass, Tyler Booker",
      "Would be on the watch list otherwise (score 24)"
     ],
     "failed": [
-     "DAL key starter out: Jake Ferguson, Tyler Booker",
+     "DAL key starter out: Jake Ferguson, T.J. Bass, Tyler Booker",
      "Would be on the watch list otherwise (score 24)"
     ],
     "hero": {
@@ -1889,7 +1889,7 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite interior OL out: Tyler Booker"
+      "text": "Favorite interior OL out: T.J. Bass, Tyler Booker"
      },
      {
       "level": "yellow",
@@ -1898,10 +1898,6 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3, 7"
-     },
-     {
-      "level": "yellow",
-      "text": "Favorite questionable: Quinnen Williams"
      },
      {
       "level": "yellow",
@@ -3652,6 +3648,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "status": "Questionable"
+     },
+     {
       "name": "Tee Higgins",
       "pos": "WR",
       "status": "Out"
@@ -3660,11 +3661,6 @@
       "name": "Dalton Risner",
       "pos": "G",
       "status": "Out"
-     },
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "status": "Questionable"
      },
      {
       "name": "Jalen Davis",
@@ -4395,6 +4391,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Lamar Jackson",
+      "pos": "QB",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Jaylinn Hawkins",
       "pos": "S",
       "status": "Out"
@@ -4408,11 +4409,6 @@
       "name": "Nnamdi Madubuike",
       "pos": "DT",
       "status": "Out"
-     },
-     {
-      "name": "Lamar Jackson",
-      "pos": "QB",
-      "status": "Injured Reserve"
      },
      {
       "name": "Adisa Isaac",
@@ -5060,6 +5056,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Elijah Campbell",
       "pos": "S",
       "status": "Out"
@@ -5077,11 +5078,6 @@
      {
       "name": "Cam Skattebo",
       "pos": "RB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Tyler Nubin",
-      "pos": "S",
       "status": "Questionable"
      }
     ],
@@ -8494,11 +8490,6 @@
     "qb_reset": "Brock Purdy out",
     "injury_list": [
      {
-      "name": "Jordan Watkins",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
       "name": "Brock Purdy",
       "pos": "QB",
       "status": "Out"
@@ -8507,6 +8498,11 @@
       "name": "Deebo Samuel Sr.",
       "pos": "WR",
       "status": "Questionable"
+     },
+     {
+      "name": "Jordan Watkins",
+      "pos": "WR",
+      "status": "Out"
      },
      {
       "name": "Dominick Puni",
@@ -9319,6 +9315,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Nov 30, 12:30 PM PT"
+  "built_label": "Mon Nov 30, 1:30 PM PT"
  }
 }
