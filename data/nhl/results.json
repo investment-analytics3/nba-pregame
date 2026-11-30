@@ -7,27 +7,19 @@
    "period_label": "2026-11-30",
    "date": "2026-11-30",
    "start_utc": "2026-12-01T02:30:00+00:00",
-   "favorite": "UTA",
-   "opponent": "MTL",
-   "fav_site": "home",
-   "fav_side": "home",
-   "line": "-110",
-   "line_num": 0.5238,
+   "favorite": "MTL",
+   "opponent": "UTA",
+   "fav_site": "away",
+   "fav_side": "away",
+   "line": "-120",
+   "line_num": 0.5455,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 21,
-   "band": "yellow",
+   "score": 13,
+   "band": "red",
    "flag": "No",
    "fav_team": {
-    "record": "14-11-3",
-    "form": "2-1-0",
-    "pr": 13,
-    "rest": "No",
-    "goalie": "Karel Vejmelka",
-    "goalie_role": "Starter"
-   },
-   "opp_team": {
     "record": "14-9-4",
     "form": "0-3-0",
     "pr": 12,
@@ -35,63 +27,15 @@
     "goalie": "Jacob Fowler",
     "goalie_role": "Starter"
    },
-   "fav_metrics": {
-    "season": {
-     "xgf60": {
-      "v": "2.89",
-      "r": 2,
-      "c": "green"
-     },
-     "xga60": {
-      "v": "2.17",
-      "r": 2,
-      "c": "green"
-     },
-     "xgf": {
-      "v": "57.1%",
-      "r": 2,
-      "c": "green"
-     },
-     "gsax": {
-      "v": "-0.72",
-      "r": 31,
-      "c": "red"
-     },
-     "st": {
-      "v": "101.5",
-      "r": 16,
-      "c": "yellow"
-     }
-    },
-    "last5": {
-     "xgf60": {
-      "v": "2.88",
-      "r": 4,
-      "c": "green"
-     },
-     "xga60": {
-      "v": "2.22",
-      "r": 11,
-      "c": "yellow"
-     },
-     "xgf": {
-      "v": "56.4%",
-      "r": 6,
-      "c": "green"
-     },
-     "gsax": {
-      "v": "-1.41",
-      "r": 31,
-      "c": "red"
-     },
-     "st": {
-      "v": "85.0",
-      "r": 29,
-      "c": "red"
-     }
-    }
+   "opp_team": {
+    "record": "14-11-3",
+    "form": "2-1-0",
+    "pr": 13,
+    "rest": "No",
+    "goalie": "Karel Vejmelka",
+    "goalie_role": "Starter"
    },
-   "opp_metrics": {
+   "fav_metrics": {
     "season": {
      "xgf60": {
       "v": "2.58",
@@ -111,12 +55,12 @@
      "gsax": {
       "v": "+0.05",
       "r": 9,
-      "c": "red"
+      "c": "green"
      },
      "st": {
       "v": "90.7",
       "r": 26,
-      "c": "green"
+      "c": "red"
      }
     },
     "last5": {
@@ -138,11 +82,67 @@
      "gsax": {
       "v": "-0.89",
       "r": 25,
-      "c": "green"
+      "c": "red"
      },
      "st": {
       "v": "75.0",
       "r": 31,
+      "c": "red"
+     }
+    }
+   },
+   "opp_metrics": {
+    "season": {
+     "xgf60": {
+      "v": "2.89",
+      "r": 2,
+      "c": "deep-red"
+     },
+     "xga60": {
+      "v": "2.17",
+      "r": 2,
+      "c": "deep-red"
+     },
+     "xgf": {
+      "v": "57.1%",
+      "r": 2,
+      "c": "deep-red"
+     },
+     "gsax": {
+      "v": "-0.72",
+      "r": 31,
+      "c": "green"
+     },
+     "st": {
+      "v": "101.5",
+      "r": 16,
+      "c": "yellow"
+     }
+    },
+    "last5": {
+     "xgf60": {
+      "v": "2.88",
+      "r": 4,
+      "c": "deep-red"
+     },
+     "xga60": {
+      "v": "2.22",
+      "r": 11,
+      "c": "yellow"
+     },
+     "xgf": {
+      "v": "56.4%",
+      "r": 6,
+      "c": "red"
+     },
+     "gsax": {
+      "v": "-1.41",
+      "r": 31,
+      "c": "green"
+     },
+     "st": {
+      "v": "85.0",
+      "r": 29,
       "c": "green"
      }
     }
