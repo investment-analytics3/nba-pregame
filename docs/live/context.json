@@ -1,8 +1,103 @@
 {
  "date": "2026-11-30",
- "built_at": "2026-11-29T23:30:27-05:00",
- "games": [],
- "closers": {},
+ "built_at": "2026-11-30T01:44:22-05:00",
+ "games": [
+  {
+   "id": "401910066",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 50.83,
+      "r": 4
+     },
+     "def": {
+      "v": 104.11,
+      "r": 2
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 50.37,
+      "r": 7
+     },
+     "def": {
+      "v": 103.95,
+      "r": 6
+     }
+    }
+   },
+   "fav_b2b": true,
+   "tip_utc": "2026-12-01T01:00Z",
+   "tip_pt": "5:00 PM PT",
+   "fav": "SA",
+   "dog": "MIL",
+   "qualifiers": [
+    "Opp eFG%",
+    "Def Eff"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 22,
+   "band": "yellow",
+   "spread": "SA -13.5",
+   "away": {
+    "id": "24",
+    "abbr": "SA",
+    "name": "Spurs",
+    "display": "San Antonio Spurs",
+    "record": "17-4"
+   },
+   "home": {
+    "id": "15",
+    "abbr": "MIL",
+    "name": "Bucks",
+    "display": "Milwaukee Bucks",
+    "record": "3-18"
+   }
+  }
+ ],
+ "closers": {
+  "SA": {
+   "closers": [
+    "Victor Wembanyama",
+    "Dylan Harper"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Victor Wembanyama": {
+     "ppm": 1.002,
+     "ppg": 30.9,
+     "gp": 20
+    },
+    "Dylan Harper": {
+     "ppm": 0.591,
+     "ppg": 18.3,
+     "gp": 17
+    }
+   }
+  },
+  "MIL": {
+   "closers": [
+    "Tyler Herro",
+    "Jaime Jaquez Jr."
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Tyler Herro": {
+     "ppm": 0.702,
+     "ppg": 22.2,
+     "gp": 19
+    },
+    "Jaime Jaquez Jr.": {
+     "ppm": 0.525,
+     "ppg": 14.6,
+     "gp": 20
+    }
+   }
+  }
+ },
  "league": {
   "opp_efg": [
    49.81,
