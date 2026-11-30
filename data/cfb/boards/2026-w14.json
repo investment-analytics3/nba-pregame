@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-11-29T10:18:27-08:00",
- "built_label": "Sun Nov 29, 10:18 AM PT",
+ "built_at": "2026-11-29T18:00:43-08:00",
+ "built_label": "Sun Nov 29, 6:00 PM PT",
  "games": [
   {
    "id": "401869535",
@@ -18,8 +18,8 @@
    "spread": -13.5,
    "open_spread": -12.5,
    "line_source": "DraftKings",
-   "total": 52.5,
-   "fav_ml": -600.0,
+   "total": 51.5,
+   "fav_ml": -550.0,
    "movement": 1.0,
    "home": {
     "code": 2335,
@@ -75,7 +75,8 @@
     "power": {
      "consensus": 22,
      "fpi": 48,
-     "own_net": 4
+     "own_net": 4,
+     "ap": 22
     },
     "key_out": [],
     "key_long_term": [],
@@ -212,9 +213,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC04JVSTLIB",
-    "fav_prob": 0.825,
+    "fav_prob": 0.815,
     "bid": 0.81,
-    "ask": 0.84
+    "ask": 0.82
    }
   },
   {
@@ -231,8 +232,8 @@
    "spread": -3.5,
    "open_spread": -3.5,
    "line_source": "DraftKings",
-   "total": 50.5,
-   "fav_ml": -155.0,
+   "total": 51.5,
+   "fav_ml": -162.0,
    "movement": 0.0,
    "home": {
     "code": 290,
@@ -425,9 +426,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC04LTGASO",
-    "fav_prob": 0.6,
+    "fav_prob": 0.595,
     "bid": 0.59,
-    "ask": 0.61
+    "ask": 0.6
    }
   },
   {
@@ -444,7 +445,7 @@
    "spread": -2.5,
    "open_spread": -2.5,
    "line_source": "DraftKings",
-   "total": 60.5,
+   "total": 61.5,
    "fav_ml": -142.0,
    "movement": 0.0,
    "home": {
@@ -501,7 +502,8 @@
     "power": {
      "consensus": 10,
      "fpi": 10,
-     "own_net": 15
+     "own_net": 15,
+     "ap": 2
     },
     "key_out": [],
     "key_long_term": [],
@@ -565,7 +567,8 @@
     "power": {
      "consensus": 19,
      "fpi": 14,
-     "own_net": 35
+     "own_net": 35,
+     "ap": 8
     },
     "key_out": [],
     "key_long_term": [],
@@ -608,11 +611,11 @@
       "rule": "Power",
       "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
       "pass": false,
-      "detail": "TTU ranked: ESPN FPI #14"
+      "detail": "TTU ranked: AP Top 25 #8, ESPN FPI #14"
      }
     ],
     "fails": [
-     "TTU ranked: ESPN FPI #14"
+     "TTU ranked: AP Top 25 #8, ESPN FPI #14"
     ],
     "hero": {
      "score": 16,
@@ -631,7 +634,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "TTU ranked: ESPN FPI #14 (no track)"
+      "text": "TTU ranked: AP Top 25 #8, ESPN FPI #14 (no track)"
      },
      {
       "level": "yellow",
@@ -718,7 +721,8 @@
     "power": {
      "consensus": 29,
      "fpi": 35,
-     "own_net": 31
+     "own_net": 31,
+     "ap": 23
     },
     "key_out": [],
     "key_long_term": [],
@@ -855,9 +859,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC04SDSUBSU",
-    "fav_prob": 0.865,
-    "bid": 0.86,
-    "ask": 0.87
+    "fav_prob": 0.855,
+    "bid": 0.85,
+    "ask": 0.86
    }
   },
   {
@@ -874,7 +878,7 @@
    "spread": -7.0,
    "open_spread": -7.5,
    "line_source": "DraftKings",
-   "total": 41.5,
+   "total": 39.5,
    "fav_ml": -270.0,
    "movement": -0.5,
    "home": {
@@ -938,7 +942,8 @@
     "key_questionable": [],
     "qb_out": [],
     "qb_active": true,
-    "injury_list": []
+    "injury_list": [],
+    "fpi_win": 0.775
    },
    "away": {
     "code": 2449,
@@ -1001,7 +1006,8 @@
     "key_questionable": [],
     "qb_out": [],
     "qb_active": true,
-    "injury_list": []
+    "injury_list": [],
+    "fpi_win": 0.225
    },
    "fav": 167,
    "dog": 2449,
@@ -1063,7 +1069,13 @@
      }
     ]
    },
-   "fav_defense_top25": false
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC04NDSUUNM",
+    "fav_prob": 0.7,
+    "bid": 0.69,
+    "ask": 0.71
+   }
   },
   {
    "id": "401858318",
@@ -1080,7 +1092,7 @@
    "open_spread": -3.0,
    "line_source": "DraftKings",
    "total": 58.5,
-   "fav_ml": -162.0,
+   "fav_ml": -166.0,
    "movement": 0.0,
    "home": {
     "code": 2390,
@@ -1136,7 +1148,8 @@
     "power": {
      "consensus": 4,
      "fpi": 5,
-     "own_net": 5
+     "own_net": 5,
+     "ap": 4
     },
     "key_out": [],
     "key_long_term": [],
@@ -1200,7 +1213,8 @@
     "power": {
      "consensus": 3,
      "fpi": 8,
-     "own_net": 1
+     "own_net": 1,
+     "ap": 7
     },
     "key_out": [],
     "key_long_term": [],
@@ -1243,11 +1257,11 @@
       "rule": "Power",
       "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
       "pass": false,
-      "detail": "WAKE ranked: ESPN FPI #8"
+      "detail": "WAKE ranked: AP Top 25 #7, ESPN FPI #8"
      }
     ],
     "fails": [
-     "WAKE ranked: ESPN FPI #8",
+     "WAKE ranked: AP Top 25 #7, ESPN FPI #8",
      "Would be on the watch list otherwise (score 18)"
     ],
     "hero": {
@@ -1267,7 +1281,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "WAKE ranked: ESPN FPI #8 (no track)"
+      "text": "WAKE ranked: AP Top 25 #7, ESPN FPI #8 (no track)"
      },
      {
       "level": "yellow",
@@ -1278,9 +1292,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC05WAKEMIA",
-    "fav_prob": 0.585,
-    "bid": 0.58,
-    "ask": 0.59
+    "fav_prob": 0.595,
+    "bid": 0.59,
+    "ask": 0.6
    }
   },
   {
@@ -1294,12 +1308,12 @@
    "venue": "Ford Field",
    "favorite": "away",
    "fav_home": false,
-   "spread": -7.0,
+   "spread": -7.5,
    "open_spread": -6.0,
    "line_source": "DraftKings",
    "total": 49.5,
-   "fav_ml": -265.0,
-   "movement": 1.0,
+   "fav_ml": -298.0,
+   "movement": 1.5,
    "home": {
     "code": 2084,
     "abbr": "BUFF",
@@ -1491,9 +1505,9 @@
    "fav_defense_top25": true,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC05TOLBUFF",
-    "fav_prob": 0.725,
-    "bid": 0.72,
-    "ask": 0.73
+    "fav_prob": 0.735,
+    "bid": 0.73,
+    "ask": 0.74
    }
   },
   {
@@ -1567,7 +1581,8 @@
     "power": {
      "consensus": 1,
      "fpi": 1,
-     "own_net": 3
+     "own_net": 3,
+     "ap": 1
     },
     "key_out": [],
     "key_long_term": [],
@@ -1631,7 +1646,8 @@
     "power": {
      "consensus": 11,
      "fpi": 3,
-     "own_net": 24
+     "own_net": 24,
+     "ap": 5
     },
     "key_out": [],
     "key_long_term": [],
@@ -1674,11 +1690,11 @@
       "rule": "Power",
       "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
       "pass": false,
-      "detail": "TEX ranked: ESPN FPI #3"
+      "detail": "TEX ranked: AP Top 25 #5, ESPN FPI #3"
      }
     ],
     "fails": [
-     "TEX ranked: ESPN FPI #3",
+     "TEX ranked: AP Top 25 #5, ESPN FPI #3",
      "Would be on the watch list otherwise (score 19)"
     ],
     "hero": {
@@ -1698,7 +1714,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "TEX ranked: ESPN FPI #3 (no track)"
+      "text": "TEX ranked: AP Top 25 #5, ESPN FPI #3 (no track)"
      },
      {
       "level": "yellow",
@@ -1709,9 +1725,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC05TEXUGA",
-    "fav_prob": 0.75,
+    "fav_prob": 0.745,
     "bid": 0.74,
-    "ask": 0.76
+    "ask": 0.75
    }
   },
   {
@@ -1725,12 +1741,12 @@
    "venue": "Lucas Oil Stadium",
    "favorite": "away",
    "fav_home": false,
-   "spread": -13.5,
+   "spread": -14.0,
    "open_spread": -11.5,
    "line_source": "DraftKings",
-   "total": 39.5,
-   "fav_ml": -520.0,
-   "movement": 2.0,
+   "total": 38.5,
+   "fav_ml": -575.0,
+   "movement": 2.5,
    "home": {
     "code": 26,
     "abbr": "UCLA",
@@ -1785,7 +1801,8 @@
     "power": {
      "consensus": 17,
      "fpi": 33,
-     "own_net": 14
+     "own_net": 14,
+     "ap": 15
     },
     "key_out": [],
     "key_long_term": [],
@@ -1849,7 +1866,8 @@
     "power": {
      "consensus": 6,
      "fpi": 7,
-     "own_net": 6
+     "own_net": 6,
+     "ap": 10
     },
     "key_out": [],
     "key_long_term": [],
@@ -1891,12 +1909,12 @@
      {
       "rule": "Power",
       "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "UCLA: consensus #17, ESPN FPI #33"
+      "pass": false,
+      "detail": "UCLA ranked: AP Top 25 #15"
      }
     ],
     "fails": [
-     "Score 17 (watch list from 18, qualifies at 28)"
+     "UCLA ranked: AP Top 25 #15"
     ],
     "hero": {
      "score": 17,
@@ -1914,6 +1932,10 @@
     "call": "No track",
     "flags": [
      {
+      "level": "red",
+      "text": "UCLA ranked: AP Top 25 #15 (no track)"
+     },
+     {
       "level": "yellow",
       "text": "No injury report for IU yet: check before betting"
      }
@@ -1922,9 +1944,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC05INDUCLA",
-    "fav_prob": 0.84,
+    "fav_prob": 0.835,
     "bid": 0.83,
-    "ask": 0.85
+    "ask": 0.84
    }
   },
   {
@@ -1941,8 +1963,8 @@
    "spread": -7.5,
    "open_spread": -7.5,
    "line_source": "DraftKings",
-   "total": 53.5,
-   "fav_ml": -285.0,
+   "total": 52.5,
+   "fav_ml": -305.0,
    "movement": 0.0,
    "home": {
     "code": 2636,
@@ -2135,8 +2157,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC05UNTUTSA",
-    "fav_prob": 0.73,
-    "bid": 0.72,
+    "fav_prob": 0.725,
+    "bid": 0.71,
     "ask": 0.74
    }
   }
@@ -2162,6 +2184,6 @@
   "qualified": 0,
   "watch": 5,
   "other_fbs_games": 0,
-  "built_label": "Sun Nov 29, 10:18 AM PT"
+  "built_label": "Sun Nov 29, 6:00 PM PT"
  }
 }
