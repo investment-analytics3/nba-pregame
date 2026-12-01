@@ -1,36 +1,156 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-11-30T22:55-08:00",
+  "updated": "2026-12-01T09:55-08:00",
   "games": {
     "401910072": {
       "matchup": "TOR @ HOU",
       "fav": "HOU",
       "dog": "TOR",
-      "summary": "Early previews expect Houston (15-5 before Monday, 10-1 at home) to beat Toronto (8-11, 4-4 on the road); the line is about HOU -9.5 to -10 (BetAnything ML HOU -227 / TOR +228), BettingNews' model gives Houston 73.7% and a 9-point margin, and the market-implied projection on Parlae is 112-106. The case against a big margin is rest: Houston is on the second night of a back-to-back after hosting the Lakers on Monday, so The Rx takes Toronto +10 and cites Scottie Barnes and Immanuel Quickley's recent scoring (Toronto beat Denver and Brooklyn in its last two). Toronto is short-handed, with RJ Barrett (right hamstring) and Kawhi Leonard (left knee) both out. Both The Rx and Dimers' model lean to the Over (219.5 / 217.5).",
+      "summary": "Analysts expect Houston (16-5, four straight wins, 11-1 at home per Predictem) to beat Toronto (8-11), but the line has fallen from about -10 the night before to HOU -5.5 (DraftKings ML HOU -222 / TOR +182) because Houston is on the second night of a back-to-back after beating the Lakers 110-105 on Monday. Models give Houston 67.7% (Dimers) to 68% (Polymarket, via Covers); predicted scores run from 111-106 to 118-107. SI, Predictem and iHeart's model all lay the 5.5, with Predictem saying the market is overcharging for tired legs, while The Rx (written at +10) backs Toronto behind Scottie Barnes, who scored 41 vs Denver. Toronto is without Kawhi Leonard and RJ Barrett. Houston's report was not filed by morning: Fred VanVleet and Steven Adams are listed game-time decisions on SB Nation/Yahoo, and SI and Predictem would pass if Durant or VanVleet rest.",
       "picks": [
-        {"source": "BettingNews (BN model)", "side": "fav", "bet": "Houston to win (79% confidence, 'strong edge'); HOU -9.5 vs model -9 = no spread edge", "price": "HOU 73.7% / TOR 26.3% (BN fair odds -281 / +281)", "note": "model projection, no written reason"},
-        {"source": "The Rx", "side": "dog", "bet": "TOR +10; Over 219.5", "price": "HOU -227 / TOR +228 (BetAnything)", "note": "spread pick only; Houston on second night of a back-to-back"}
+        {
+          "source": "SI Betting",
+          "side": "fav",
+          "bet": "HOU -5.5 (-115, DraftKings); prop Barnes Over 25.5 pts",
+          "price": "HOU -222 / TOR +182 (DraftKings)",
+          "note": "Houston 2-1 ATS on second nights; TOR 1-4 ATS as road dogs"
+        },
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "HOU -5.5",
+          "note": "line fell two points only for the back-to-back; market overcharges tired legs"
+        },
+        {
+          "source": "iHeart / Fox Sports model",
+          "side": "fav",
+          "bet": "HOU ML -224; HOU -5.5; Over 217.5",
+          "price": "HOU -224",
+          "note": "model projects 225.2 total; HOU 9-2 when favored -224 or more"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "Rockets moneyline",
+          "price": "HOU 68% (Polymarket)",
+          "note": "best home record (10-1); HOU putbacks vs TOR 28th putback D"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "Over 215.5 (52c Novig); model side Rockets",
+          "price": "HOU 67.7% / TOR 32.3%",
+          "note": "best value is the total; TOR +5.5 covers 52.3%"
+        },
+        {
+          "source": "BettingNews (BN model)",
+          "side": "fav",
+          "bet": "Houston to win (79% confidence); no spread edge at -9.5",
+          "price": "HOU 73.7% / TOR 26.3%",
+          "note": "model projection from Nov 30, at the old -9.5 line"
+        },
+        {
+          "source": "The Rx",
+          "side": "dog",
+          "bet": "TOR +10; Over 219.5",
+          "price": "HOU -227 / TOR +228 (BetAnything, Nov 30)",
+          "note": "spread pick at the old +10 line; Houston on a back-to-back, Barnes in form"
+        }
       ],
       "scores": [
-        {"source": "BettingNews (BN model)", "fav": 121.5, "dog": 112.5},
-        {"source": "Parlae (market-implied)", "fav": 112, "dog": 106}
+        {
+          "source": "Predictem",
+          "fav": 115,
+          "dog": 105
+        },
+        {
+          "source": "iHeart / Fox Sports model",
+          "fav": 118,
+          "dog": 107
+        },
+        {
+          "source": "Dimers",
+          "fav": 111,
+          "dog": 106
+        },
+        {
+          "source": "The Rx",
+          "fav": 116,
+          "dog": 108
+        },
+        {
+          "source": "BettingNews (BN model)",
+          "fav": 121.5,
+          "dog": 112.5
+        }
       ],
       "injuries": {
-        "fav": [],
-        "dog": [
-          {"player": "RJ Barrett", "status": "Out", "note": "right hamstring strain; two-week reassessment (The Rx, Nov 30; Parlae, Dec 1)"},
-          {"player": "Kawhi Leonard", "status": "Out", "note": "left knee swelling; resumed on-court work but unavailable (The Rx, Nov 30; Parlae, Dec 1)"},
-          {"player": "Allen Graves", "status": "Questionable", "note": "hip (Parlae, Dec 1)"}
+        "fav": [
+          {
+            "player": "Fred VanVleet",
+            "status": "Day-to-day",
+            "note": "game-time decision, back-to-back rest (SB Nation/Yahoo, Dec 1); not on iHeart's list"
+          },
+          {
+            "player": "Steven Adams",
+            "status": "Day-to-day",
+            "note": "game-time decision (SB Nation/Yahoo, Dec 1); played Monday vs the Lakers per The Rx"
+          }
         ],
-        "note": "No Houston injury status for this game in the sources read (The Rx only says Steven Adams was available for Monday vs the Lakers). Check the official NBA report on game day."
+        "dog": [
+          {
+            "player": "Kawhi Leonard",
+            "status": "Out",
+            "note": "left knee (SI, iHeart, Predictem, Dec 1)"
+          },
+          {
+            "player": "RJ Barrett",
+            "status": "Out",
+            "note": "right hamstring strain (SI, iHeart, Predictem, Dec 1)"
+          },
+          {
+            "player": "Allen Graves",
+            "status": "Questionable",
+            "note": "hip (SI, Predictem, Dec 1; iHeart says day-to-day)"
+          }
+        ],
+        "note": "Houston's official report had not been filed when SI and Predictem wrote (Dec 1 morning); iHeart lists no Houston injuries. Kevin Durant and VanVleet are rest candidates on the back-to-back: check the official NBA report before tip."
       },
       "sources": [
-        {"site": "The Rx", "url": "https://www.therx.com/nba/raptors-rockets-betting-guide-dec-1-2026/56494/"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nba/matchup/2026-12-01-toronto_raptors-houston_rockets-n-1/"},
-        {"site": "Parlae", "url": "https://parlae.io/fantasy/nba/predictions/raptors-vs-rockets"},
-        {"site": "Dimers (best bets, Over 217.5 +102, 53.2%)", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-01-2026-ac"}
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/raptors-vs-rockets-prediction-odds-and-best-nba-prop-bets-for-tuesday-dec-1-2026"
+        },
+        {
+          "site": "Yahoo Sports (SB Nation preview)",
+          "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-toronto-raptors-130000224.html"
+        },
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/raptors-at-rockets-best-bet-nba-tuesday-odds-and-preview/"
+        },
+        {
+          "site": "iHeart (Fox Sports model)",
+          "url": "https://am1300thezone.iheart.com/content/2026-12-01-raptors-vs-rockets-predictions-odds-stats-dec-1/"
+        },
+        {
+          "site": "Covers",
+          "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-1-2026"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/toronto-raptors-vs-houston-rockets-prediction-12-01-2026-ac"
+        },
+        {
+          "site": "The Rx",
+          "url": "https://www.therx.com/nba/raptors-rockets-betting-guide-dec-1-2026/56494/"
+        },
+        {
+          "site": "BettingNews",
+          "url": "https://www.bettingnews.com/nba/matchup/2026-12-01-toronto_raptors-houston_rockets-n-1/"
+        }
       ]
     }
   },
-  "notes": "Night-before pass (evening run, Nov 30 PT); the morning run will refresh it. Only one game is covered: TOR @ HOU is the only tracked game (Watch list, score 20) and no other game scores over 20. None of the preferred sources (Yahoo/NBC, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) had a Dec 1 preview yet; FanDuel's Dec 1 page, Bang The Book, Tony's Picks and The Playoffs could not be opened. Beatline's preview was left out (it dates the game Dec 2 and its dates don't line up). Dimers only gives a total (Over 217.5), so it is in sources, not the picks table. Houston's Monday result vs the Lakers was not in any source read."
+  "notes": "Morning game-day refresh (Dec 1, 9:55 AM PT) of the night-before pass. Only TOR @ HOU is covered: it is the only tracked game (Watch list, score 20) and no other game scores over 20. The line moved from HOU -10 the night before to -5.5 this morning (Houston on a back-to-back); The Rx and BettingNews were written at the old line and are kept, marked as such. Parlae (market-implied 112-106 at the old line) was dropped. Action Network and Bleacher Nation pages could not be opened; FanDuel Research and Sports Betting Dime had no game preview found. The Covers Raptors-Rockets section was read from a partial page extract. Houston's official injury report was not out when the sources were written."
 }
