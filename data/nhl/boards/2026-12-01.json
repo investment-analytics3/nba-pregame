@@ -3,8 +3,8 @@
  "date_label": "Tuesday, December 1",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-01T10:49:13-08:00",
- "built_label": "Tue Dec 1, 10:49 AM PT",
+ "built_at": "2026-12-01T11:26:50-08:00",
+ "built_label": "Tue Dec 1, 11:26 AM PT",
  "metrics_through": "2026-11-30",
  "metrics_through_label": "Nov 30",
  "max": 40,
@@ -31,7 +31,7 @@
    "favorite": "home",
    "line": {
     "details": "NJ -285",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -285,
     "ml_away": null,
     "puck_line": -1.5,
@@ -40,7 +40,7 @@
    },
    "spread": {
     "details": "NJ -285",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -224,20 +224,6 @@
       "status": "Suspension",
       "date": "2026-11-26T19:20Z",
       "comment": "suspension"
-     },
-     {
-      "name": "Anthony Mantha",
-      "last": "Mantha",
-      "status": "Injured Reserve",
-      "date": "2026-11-17T18:07Z",
-      "comment": "Mantha (neck) is expected to miss about one month after undergoing surgery, per Kristy Flannery of The Hockey News."
-     },
-     {
-      "name": "Johnathan Kovacevic",
-      "last": "Kovacevic",
-      "status": "Injured Reserve",
-      "date": "2026-11-17T17:39Z",
-      "comment": "Kovacevic (ankle) is expected to be sidelined for 4-6 weeks, per Kristy Flannery of The Hockey News."
      }
     ],
     "injuries_known": true,
@@ -816,8 +802,22 @@
     "matchup": "SJS @ NJD",
     "fav": "NJD",
     "dog": "SJS",
-    "summary": "Every preview found backs New Jersey. The Devils are 19-8 (12-3 at home) on a four-game win streak, and the Fox Sports/iHeart model projects a 5-2 Devils win. Their case: New Jersey scores 3.67 a game (5th) and is 2nd in shots, while San Jose allows 3.66 (28th), is 31st in shots allowed and gave up 5+ goals in three of its last five, including 7-0 at Anaheim. Connor Hellebuyck (10-1, .906) is the expected Devils starter. San Jose's goalie is unclear: Daily Faceoff lists Alex Nedeljkovic, RotoWire and Parlae list Yaroslav Askarov. The caution is New Jersey's special teams (penalty kill 30th, power play 27th); Parlae's model has it close (1.8 to 1.6 projected goals). Moneyline about NJD -255 to -275 (~72%).",
+    "summary": "Every source found expects New Jersey to win; the only disagreement is the margin. The Devils are 19-8 (12-3 at home) on a four-game win streak; they score 3.67 a game (5th) and average 32.6 shots, while San Jose allows 3.66 (28th) and ranks 31st in shot and xG suppression. Sports Betting Dime, PickDawgz and Covers take Devils -1.5, and Fox Sports/iHeart projects 5-2. Models are cooler: Dimers gives New Jersey 67%, the BetMGM model 70%, and both lean to the Sharks +1.5. Connor Hellebuyck (10-1, 2.48 GAA) is expected to start; Yaroslav Askarov (7-10-1, .893) is expected for San Jose. New Jersey's caution is special teams (penalty kill 30th, power play 27th). It is still without Dillon (suspended), Mantha and Kovacevic. Moneyline about NJD -265 (~71%).",
     "picks": [
+     {
+      "source": "Sports Betting Dime",
+      "side": "fav",
+      "bet": "Devils -1.5",
+      "price": "-108",
+      "note": "NJ 3.67 goals, 32.6 shots a game; SJ allows 3.66"
+     },
+     {
+      "source": "Covers",
+      "side": "fav",
+      "bet": "Devils ML (moneyline column); Devils -1.5 + Timo Meier 1+ points (preview)",
+      "price": "NJD 71% (Novig)",
+      "note": "12-3 at home; SJ 31st in shot and xG suppression"
+     },
      {
       "source": "Fox Sports / iHeart",
       "side": "fav",
@@ -831,6 +831,27 @@
       "bet": "New Jersey Devils to win Moneyline",
       "price": "NJD -265",
       "note": "NJ 12-3 at home; SJ allowed 5+ in 3 of last 5"
+     },
+     {
+      "source": "PickDawgz",
+      "side": "fav",
+      "bet": "Devils -1.5",
+      "price": "-108",
+      "note": "four straight wins; NJ covered 5 of last 6 at home vs Pacific"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Sharks +1.5 (value pick)",
+      "price": "NJD 67.3%",
+      "note": "model favors NJ but sees value in SJ +1.5 (54.5%)"
+     },
+     {
+      "source": "BetMGM (model)",
+      "side": "fav",
+      "bet": "Devils to win; Sharks +1.5 spread model",
+      "price": "NJD 69.9%",
+      "note": "simulations; SJ +1.5 a near coin flip (50.9%)"
      },
      {
       "source": "Beatline Sports",
@@ -850,6 +871,11 @@
       "dog": 2
      },
      {
+      "source": "Sports Betting Dime",
+      "fav": 4,
+      "dog": 1
+     },
+     {
       "source": "Beatline Sports",
       "fav": 4,
       "dog": 2
@@ -861,8 +887,8 @@
       "status": "Expected"
      },
      "dog": {
-      "name": "Yaroslav Askarov or Alex Nedeljkovic (sources split)",
-      "status": "Unknown"
+      "name": "Yaroslav Askarov",
+      "status": "Expected"
      }
     },
     "injuries": {
@@ -870,49 +896,94 @@
       {
        "player": "Brenden Dillon",
        "status": "Out",
-       "note": "D; ESPN lists out, BangTheBook says suspension (Nov 30)"
+       "note": "D, suspended, back about Dec 5 (Inside the Rink, Dec 1)"
       },
       {
        "player": "Anthony Mantha",
        "status": "Out",
-       "note": "RW, neck surgery, IR about a month (Nov 30)"
+       "note": "RW, neck, IR, about Dec 17 (Dec 1)"
       },
       {
        "player": "Johnathan Kovacevic",
        "status": "Out",
-       "note": "D, ankle, IR 4-6 weeks (Nov 30)"
+       "note": "D, ankle, IR, about Dec 12 (Dec 1)"
       }
      ],
      "dog": [
       {
        "player": "Jacob Trouba",
        "status": "Day-to-day",
-       "note": "D, lower body; RotoWire calls him a game-time decision (Nov 30)"
+       "note": "D, lower body; listed to return Dec 1 (Inside the Rink, Dec 1)"
       },
       {
        "player": "Kiefer Sherwood",
        "status": "Out",
-       "note": "LW, IR (Nov 30)"
+       "note": "LW, upper body, IR; listed to return Dec 1 (Dec 1)"
       },
       {
        "player": "Igor Chernyshov",
        "status": "Out",
-       "note": "LW, IR (Nov 30)"
+       "note": "LW, upper body, IR, about Dec 8 (Dec 1)"
       },
       {
        "player": "Quentin Musty",
        "status": "Out",
-       "note": "LW, IR (Nov 30)"
+       "note": "LW, upper body, IR, about Jan 1 (Dec 1)"
+      },
+      {
+       "player": "Kyle Keyser",
+       "status": "Out",
+       "note": "G, upper body, IR (Dec 1)"
       },
       {
        "player": "Logan Couture",
        "status": "Out",
-       "note": "long-term (CBS)"
+       "note": "long-term (CBS, Nov 30)"
       }
      ],
-     "note": "ESPN, BangTheBook (Nov 30) and CBS. No key NJ forward or Hellebuyck listed out. Beatline's NJ injury list didn't match other sources and was not used."
+     "note": "Inside the Rink (Dec 1) and CBS. No key NJ forward or Hellebuyck listed out. Goalies: Hellebuyck per the Devils' site via CBS (Dec 1), Askarov per San Jose Hockey Now via RotoWire (Dec 1); Daily Faceoff still Unconfirmed at ~11:30 AM PT."
     },
     "sources": [
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+     },
+     {
+      "site": "Covers (preview)",
+      "url": "https://www.covers.com/nhl/sharks-vs-devils-prediction-picks-dec-1-2026"
+     },
+     {
+      "site": "Covers (moneyline picks)",
+      "url": "https://www.covers.com/nhl/moneyline-picks-dec-1-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nhl/news/san-jose-sharks-vs-new-jersey-devils-prediction-12-01-2026-ac"
+     },
+     {
+      "site": "BetMGM",
+      "url": "https://sports.betmgm.com/en/blog/nhl/sharks-devils-prediction-odds-picks-dec-1-2026-jaa/"
+     },
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/nhl-picks/sharks-vs-devils-prediction-12-1-2026-todays-nhl-picks/"
+     },
+     {
+      "site": "CBS Sports (Hellebuyck start)",
+      "url": "https://www.cbssports.com/fantasy/hockey/news/devils-connor-hellebuyck-set-to-start-tuesday/"
+     },
+     {
+      "site": "RotoWire (Askarov start)",
+      "url": "https://rotowire.com/hockey/headlines/yaroslav-askarov-news-tending-twine-tuesday-601880"
+     },
+     {
+      "site": "Inside the Rink (lines, injuries)",
+      "url": "https://insidetherink.com/nhl-game-preview-san-jose-sharks-at-new-jersey-devils-with-line-combinations-12-01-2026/"
+     },
+     {
+      "site": "Daily Faceoff (goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"
+     },
      {
       "site": "Fox Sports / iHeart",
       "url": "https://foxsportsam1280.iheart.com/content/2026-11-30-sharks-vs-devils-prediction-picks-dec-1/"
@@ -930,23 +1001,11 @@
       "url": "https://parlae.io/fantasy/nhl/predictions/devils-vs-sharks"
      },
      {
-      "site": "BettingNews (odds)",
-      "url": "https://www.bettingnews.com/nhl/matchup/2026-12-01-san_jose_sharks-new_jersey_devils-n-1/"
-     },
-     {
-      "site": "ESPN",
-      "url": "https://africa.espn.com/nhl/game/_/gameId/401892832/sharks-devils"
-     },
-     {
-      "site": "Daily Faceoff (goalies)",
-      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"
-     },
-     {
       "site": "CBS Sports",
       "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261201_SJ@NJ/"
      }
     ],
-    "updated": "2026-11-30T22:25-08:00"
+    "updated": "2026-12-01T11:26-08:00"
    }
   },
   {
@@ -961,7 +1020,7 @@
    "favorite": "home",
    "line": {
     "details": "WSH -375",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -375,
     "ml_away": null,
     "puck_line": -1.5,
@@ -970,7 +1029,7 @@
    },
    "spread": {
     "details": "WSH -375",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -1375,13 +1434,6 @@
       "comment": "Pettersson (upper body) was placed on injured reserve Saturday."
      },
      {
-      "name": "Brendan Gallagher",
-      "last": "Gallagher",
-      "status": "Injured Reserve",
-      "date": "2026-11-21T17:13Z",
-      "comment": "Gallagher (lower body) was placed on injured reserve Saturday."
-     },
-     {
       "name": "Guillaume Brisebois",
       "last": "Brisebois",
       "status": "Injured Reserve",
@@ -1394,13 +1446,6 @@
       "status": "Injured Reserve",
       "date": "2026-09-29T17:03Z",
       "comment": "ir-nr"
-     },
-     {
-      "name": "Thatcher Demko",
-      "last": "Demko",
-      "status": "Injured Reserve",
-      "date": "2026-09-28T17:58Z",
-      "comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
      }
     ],
     "injuries_known": true,
@@ -1764,16 +1809,36 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01VANWSH",
-    "fav_prob": 0.765,
-    "bid": 0.76,
-    "ask": 0.77
+    "fav_prob": 0.775,
+    "bid": 0.77,
+    "ask": 0.78
    },
    "readout": {
     "matchup": "VAN @ WSH",
     "fav": "WSH",
     "dog": "VAN",
-    "summary": "No track: not a top-7 vs bottom-7 game (Washington sits 14th in the consensus power rank), though it scores 30. All three picks found take Washington. Vancouver is 6-21-2, has lost four straight and is 3-6-1 in its last 10, allowing 4.41 goals a game (32nd) with a 58.9% penalty kill (32nd). Washington scores 3.54 (7th) with a 24.2% power play, but its own goals against (3.75, 30th) keeps the picks from being certain. The Fox Sports/iHeart model says 5-2 Capitals; PuckCast gives Washington 74%. Vancouver is without Elias Pettersson (C), Chytil and goalie Demko. Goalies: Leevi Merilainen expected for Vancouver; Washington is unclear (Daily Faceoff lists Clay Stevenson, RotoWire Logan Thompson). Moneyline about WSH -295 to -340.",
+    "summary": "No track: not a top-7 vs bottom-7 game (Washington sits 14th in the consensus power rank), though it scores 30. Every winner pick found takes Washington. Vancouver is 6-21-2, has lost four straight (trailing 2-0 in all four), and allows 4.41 goals a game (32nd) with a 58.9% penalty kill; Washington scores 3.54 (7th) and has a power-play goal in five straight. Covers, Sports Betting Dime, Bettors Insider, BangTheBook and Fox Sports/iHeart all back the Caps; predicted scores run 4-2 to 5-2. Caveats: Washington is 4-8 in its last 12, plays its first game without Jakob Chychrun (IR), and coach Spencer Carbery is out ill (Scott Allen coaches). Logan Thompson is expected in goal; Vancouver's starter is split between Kevin Lankinen (morning-skate report) and Leevi Merilainen. Moneyline about WSH -325 to -335.",
     "picks": [
+     {
+      "source": "Sports Betting Dime",
+      "side": "fav",
+      "bet": "Capitals to win",
+      "note": "predictions table only, no write-up"
+     },
+     {
+      "source": "Covers",
+      "side": "fav",
+      "bet": "Washington Capitals moneyline",
+      "price": "WSH 75% (Novig)",
+      "note": "VAN lost four straight, -11; near-last in 5v5 xG for"
+     },
+     {
+      "source": "Bettors Insider",
+      "side": "fav",
+      "bet": "Capitals moneyline",
+      "price": "WSH -325 to -330",
+      "note": "WSH 7th in scoring; VAN allows a league-worst 4.41"
+     },
      {
       "source": "Fox Sports / iHeart",
       "side": "fav",
@@ -1800,66 +1865,118 @@
       "source": "Fox Sports / iHeart",
       "fav": 5,
       "dog": 2
+     },
+     {
+      "source": "Sports Betting Dime",
+      "fav": 4,
+      "dog": 2
+     },
+     {
+      "source": "Bettors Insider",
+      "fav": 4,
+      "dog": 2
      }
     ],
     "goalies": {
      "fav": {
-      "name": "Clay Stevenson or Logan Thompson (sources split)",
-      "status": "Unknown"
+      "name": "Logan Thompson",
+      "status": "Expected"
      },
      "dog": {
-      "name": "Leevi Merilainen",
-      "status": "Expected"
+      "name": "Kevin Lankinen or Leevi Merilainen (sources split)",
+      "status": "Unknown"
      }
     },
     "injuries": {
      "fav": [
       {
-       "player": "Kyrou",
+       "player": "Jakob Chychrun",
        "status": "Out",
-       "note": "RW, upper body, IR (CBS: out until at least Dec 1)"
+       "note": "D, upper body, IR; first game without him this season (RMNB morning skate, Dec 1)"
       },
       {
-       "player": "Sandin",
+       "player": "Jordan Kyrou",
        "status": "Out",
-       "note": "D, knee, about Dec 15 (CBS)"
+       "note": "RW, upper body, IR; scratched (Dec 1)"
       },
       {
-       "player": "Chychrun",
-       "status": "Day-to-day",
-       "note": "D, upper body; CBS day-to-day, RotoWire/BangTheBook IR (Nov 30)"
+       "player": "Rasmus Sandin",
+       "status": "Out",
+       "note": "D, knee, long-term IR (Dec 1)"
+      },
+      {
+       "player": "Vincent Desharnais",
+       "status": "Out",
+       "note": "D, appendectomy, day-to-day (Dec 1)"
       }
      ],
      "dog": [
       {
        "player": "Elias Pettersson",
        "status": "Out",
-       "note": "C, upper body, IR Nov 28"
+       "note": "C, upper body, IR, about Dec 4 (Inside the Rink, Dec 1)"
       },
       {
-       "player": "Chytil",
+       "player": "Elias N. Pettersson",
+       "status": "Day-to-day",
+       "note": "D, upper body; game-time decision, skated in the morning (Canucks Army, Dec 1)"
+      },
+      {
+       "player": "Filip Chytil",
        "status": "Out",
-       "note": "C, upper body, IR (CBS: at least Dec 4)"
+       "note": "C, upper body, IR, about Dec 5 (Dec 1)"
       },
       {
        "player": "Thatcher Demko",
        "status": "Out",
-       "note": "G, hip, at least Dec 21 (CBS)"
+       "note": "G, hip, IR, about Dec 21 (Dec 1)"
       },
       {
-       "player": "Brisebois",
+       "player": "Brendan Gallagher",
        "status": "Out",
-       "note": "D, IR (CBS: at least Dec 7)"
+       "note": "RW, lower body, IR (Dec 1)"
       },
       {
-       "player": "Gallagher",
+       "player": "Guillaume Brisebois",
        "status": "Out",
-       "note": "RW, lower body; IR per RotoWire, CBS out until about Dec 1"
+       "note": "D, IR, about Dec 7 (Dec 1)"
       }
      ],
-     "note": "CBS, BangTheBook (Nov 30) and RotoWire news through Nov 29; surnames only where the sources gave no first name."
+     "note": "RMNB and Canucks Army morning skates, Inside the Rink (Dec 1). Washington coach Spencer Carbery is out ill; assistant Scott Allen coaches. Vancouver goalie: Canucks Army says all indications are Lankinen (1-8, .815; first start since Nov 3); Daily Faceoff (Unconfirmed) and Bettors Insider list Merilainen."
     },
     "sources": [
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+     },
+     {
+      "site": "Covers (moneyline picks)",
+      "url": "https://www.covers.com/nhl/moneyline-picks-dec-1-2026"
+     },
+     {
+      "site": "Bettors Insider",
+      "url": "https://bettorsinsider.com/nhl/2026/12/01/canucks-vs-capitals-prediction-washington-heavy-favorite/"
+     },
+     {
+      "site": "Action Network / Yahoo Sports (prop only)",
+      "url": "https://sports.yahoo.com/betting/articles/canucks-vs-capitals-prediction-picks-153712385.html"
+     },
+     {
+      "site": "RMNB (morning skate)",
+      "url": "https://russianmachineneverbreaks.com/2026/12/01/capitals-morning-skate-scott-allen-spencer-carbery-illness-thompson-starts-projected-lineup-chychrun-out-canucks/"
+     },
+     {
+      "site": "Canucks Army (morning skate)",
+      "url": "https://canucksarmy.com/news/scenes-morning-skate-kevin-lankinen-first-start-month-vancouver-canucks-wrap-road-trip-washington-capitals"
+     },
+     {
+      "site": "Inside the Rink (lines, injuries)",
+      "url": "https://insidetherink.com/nhl-game-preview-vancouver-canucks-at-washington-capitals-with-line-combinations-12-01-2026/"
+     },
+     {
+      "site": "Daily Faceoff (goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"
+     },
      {
       "site": "Fox Sports / iHeart",
       "url": "https://550thezone.iheart.com/content/2026-11-30-canucks-vs-capitals-prediction-picks-dec-1/"
@@ -1871,21 +1988,9 @@
      {
       "site": "PuckCast.ai",
       "url": "https://puckcast.ai/matchup/2026020439"
-     },
-     {
-      "site": "RotoWire",
-      "url": "https://www.rotowire.com/betting/nhl/game/capitals-vs-canucks-odds-2026-12-01-2998658"
-     },
-     {
-      "site": "Daily Faceoff (goalies)",
-      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"
-     },
-     {
-      "site": "CBS Sports",
-      "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261201_VAN@WAS/"
      }
     ],
-    "updated": "2026-11-30T22:25-08:00"
+    "updated": "2026-12-01T11:26-08:00"
    }
   },
   {
@@ -1900,7 +2005,7 @@
    "favorite": "away",
    "line": {
     "details": "DAL -180",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": null,
     "ml_away": -180,
     "puck_line": 1.5,
@@ -1909,7 +2014,7 @@
    },
    "spread": {
     "details": "DAL -180",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": 1.5
    },
    "home": {
@@ -2109,13 +2214,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-19T20:30Z",
       "comment": "The Kraken indicated Thursday that O'Brien (lower body) remains week-to-week, Mike Benton of the Kraken Audio Network reports."
-     },
-     {
-      "name": "Jared McCann",
-      "last": "McCann",
-      "status": "Injured Reserve",
-      "date": "2026-10-25T17:08Z",
-      "comment": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday."
      }
     ],
     "injuries_known": true,
@@ -2314,13 +2412,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-14T15:10Z",
       "comment": "Bichsel (lower body) was placed on injured reserve Saturday."
-     },
-     {
-      "name": "Matt Duchene",
-      "last": "Duchene",
-      "status": "Injured Reserve",
-      "date": "2026-10-12T16:46Z",
-      "comment": "Duchene will be out for approximately three months after undergoing surgery to repair a core injury, the team announced Monday."
      }
     ],
     "injuries_known": true,
@@ -2687,14 +2778,48 @@
     "matchup": "DAL @ SEA",
     "fav": "DAL",
     "dog": "SEA",
-    "summary": "No track: not a top-7 vs bottom-7 game (Dallas 10th, Seattle 24th in the consensus power rank), though it scores 28. Three of four picks take Dallas (16-8-2, 7-3 in its last 10, 6-2-2 on the road), pointing to its defense (2.54 goals allowed, 3rd) and an 88.5% penalty kill, plus its 25% power play against Seattle's 65.7% kill (31st). Jake Oettinger (14-5-1, .910; 7-1-1, .934 career vs Seattle) is expected; Joey Daccord (.882) is expected for Seattle with Philipp Grubauer on IR. Contrarian: the Fox Sports/iHeart model picks Seattle 4-3 at +146. Dallas has Roope Hintz day-to-day and Matt Duchene out; Seattle is without Jared McCann. Moneyline about DAL -150 to -172.",
+    "summary": "No track: not a top-7 vs bottom-7 game (Dallas 10th, Seattle 24th in the consensus power rank), though it scores 25. Most picks take Dallas (16-8-2, 6-2-2 on the road), led by Action Network's best bet on the Stars moneyline at -180; Covers, BangTheBook and DocSports also back the Stars, and PickDawgz and therx take Dallas -1.5. Their case: Dallas allows 2.54 goals (3rd) with an 88.5% penalty kill, has won the last 10 meetings, and its power play faces Seattle's 65.7% kill (31st). Seattle is thinner after putting Berkly Catton (its points leader) and Bobby McMann on IR. Contrarian: the Fox Sports/iHeart model picks Seattle 4-3, and Dimers (Dallas 57.5%) calls the Kraken moneyline the value. Jake Oettinger and Joey Daccord are expected. Roope Hintz is day-to-day but expected to play. Moneyline about DAL -170 to -180.",
     "picks": [
+     {
+      "source": "Action Network / Yahoo Sports",
+      "side": "fav",
+      "bet": "Stars ML",
+      "price": "DAL -180",
+      "note": "rested road favorite system; DAL 12-2-0 scoring 3+"
+     },
+     {
+      "source": "Sports Betting Dime",
+      "side": "fav",
+      "bet": "Under 5.5",
+      "note": "low shot volumes both sides; DAL 88.5% penalty kill"
+     },
+     {
+      "source": "Covers",
+      "side": "fav",
+      "bet": "Dallas Stars moneyline",
+      "price": "DAL 60% (Novig)",
+      "note": "DAL 2.54 goals allowed (3rd); SEA without Catton"
+     },
      {
       "source": "BangTheBook",
       "side": "fav",
       "bet": "Dallas Stars to win Moneyline",
       "price": "DAL -170",
       "note": "better defense and penalty kill; Robertson 33 points"
+     },
+     {
+      "source": "DocSports",
+      "side": "fav",
+      "bet": "Take Dallas",
+      "price": "DAL -170",
+      "note": "stronger record; SEA 65.7% penalty kill"
+     },
+     {
+      "source": "PickDawgz",
+      "side": "fav",
+      "bet": "Stars -1.5",
+      "price": "+142",
+      "note": "DAL won the last 10 meetings; SEA 31st on the penalty kill"
      },
      {
       "source": "therx",
@@ -2709,6 +2834,13 @@
       "note": "narrow Dallas edge, 1.6 to 1.5 projected goals"
      },
      {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Kraken ML (value pick)",
+      "price": "DAL 57.5%",
+      "note": "model favors DAL but rates SEA 42.4% vs a 38.5% price"
+     },
+     {
       "source": "Fox Sports / iHeart",
       "side": "dog",
       "bet": "Kraken ML; Kraken +1.5; Over 5.5",
@@ -2717,6 +2849,11 @@
      }
     ],
     "scores": [
+     {
+      "source": "Sports Betting Dime",
+      "fav": 3,
+      "dog": 1
+     },
      {
       "source": "Fox Sports / iHeart",
       "fav": 3,
@@ -2738,59 +2875,95 @@
       {
        "player": "Roope Hintz",
        "status": "Day-to-day",
-       "note": "C, upper body (Nov 30)"
+       "note": "C, upper body; missed practice, coach expects him to play (Inside the Rink, Dec 1)"
+      },
+      {
+       "player": "Justin Hryckowian",
+       "status": "Probable",
+       "note": "missed practice, coach expects him to play (Dec 1)"
       },
       {
        "player": "Matt Duchene",
        "status": "Out",
-       "note": "core muscle surgery, IR (Nov 30)"
+       "note": "C, abdomen, IR, about Jan 12 (Dec 1)"
       },
       {
        "player": "Lian Bichsel",
        "status": "Out",
-       "note": "D, lower body, IR (Nov 30)"
+       "note": "D, lower body, IR, about Dec 9 (Dec 1)"
       },
       {
        "player": "Kyle Capobianco",
        "status": "Out",
-       "note": "D, leg, IR (Nov 30)"
-      },
-      {
-       "player": "Tyler Myers",
-       "status": "Unknown",
-       "note": "availability needs confirmation (therx only)"
+       "note": "D, leg, IR, about Dec 12 (Dec 1)"
       }
      ],
      "dog": [
       {
+       "player": "Berkly Catton",
+       "status": "Out",
+       "note": "C, lower body, placed on IR Nov 30, at least three games; Seattle's points leader"
+      },
+      {
+       "player": "Bobby McMann",
+       "status": "Out",
+       "note": "upper body, placed on IR Nov 30"
+      },
+      {
        "player": "Jared McCann",
        "status": "Out",
-       "note": "lower body, IR (Nov 30)"
+       "note": "LW, lower body, IR, about Jan 2 (Dec 1)"
       },
       {
        "player": "Philipp Grubauer",
        "status": "Out",
-       "note": "G, upper body, IR (Nov 30)"
+       "note": "G, upper body, IR, about Dec 6 (Dec 1)"
       },
       {
        "player": "Jake O'Brien",
        "status": "Out",
-       "note": "lower body, IR (Nov 30)"
-      },
-      {
-       "player": "Berkly Catton",
-       "status": "Day-to-day",
-       "note": "lower body; leads Seattle with 19 points (Nov 30)"
-      },
-      {
-       "player": "Bobby McMann",
-       "status": "Day-to-day",
-       "note": "upper body (Nov 30)"
+       "note": "lower body, IR, about Dec 10 (Dec 1)"
       }
      ],
-     "note": "BangTheBook (Nov 30), therx, Bleacher Report/CBS injury lists."
+     "note": "Inside the Rink, Wisevoter and PickDawgz (Dec 1). Seattle recalled Jani Nyman and Jagger Firkus. No source confirms a starter yet: Daily Faceoff lists Oettinger and Daccord as Unconfirmed; Grubauer is on IR."
     },
     "sources": [
+     {
+      "site": "Action Network / Yahoo Sports",
+      "url": "https://sports.yahoo.com/betting/articles/stars-vs-kraken-prediction-picks-164118223.html"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+     },
+     {
+      "site": "Covers (moneyline picks)",
+      "url": "https://www.covers.com/nhl/moneyline-picks-dec-1-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nhl/news/dallas-stars-vs-seattle-kraken-prediction-12-01-2026-ac"
+     },
+     {
+      "site": "DocSports",
+      "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/dallas-stars-vs-seattle-kraken-prediction-12-1-2026-nhl-picks-best-bets-odds.html"
+     },
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/nhl-picks/stars-vs-kraken-prediction-12-1-2026-todays-nhl-picks/"
+     },
+     {
+      "site": "Inside the Rink (lines, injuries)",
+      "url": "https://insidetherink.com/nhl-game-preview-dallas-stars-at-seattle-kraken-with-line-combinations-12-01-2026/"
+     },
+     {
+      "site": "Wisevoter (Kraken IR moves)",
+      "url": "https://wisevoter.com/world/us/wa/seattle/2026/12/01/kraken-catton-mcmann-injured-reserve"
+     },
+     {
+      "site": "Daily Faceoff (goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"
+     },
      {
       "site": "BangTheBook",
       "url": "https://bangthebook.com/dallas-stars-vs-seattle-kraken-prediction-2026-12-01/"
@@ -2806,21 +2979,798 @@
      {
       "site": "Fox Sports / iHeart",
       "url": "https://550thezone.iheart.com/content/2026-11-30-stars-vs-kraken-prediction-picks-dec-1/"
-     },
-     {
-      "site": "Southern Sports Today (AP preview)",
-      "url": "https://www.southernsportstoday.com/2026/12/01/stars-aim-to-stay-in-central-division-race-as-they-visit-kraken/"
-     },
-     {
-      "site": "BettingNews (odds)",
-      "url": "https://www.bettingnews.com/nhl/matchup/2026-12-01-dallas_stars-seattle_kraken-n-1/"
-     },
-     {
-      "site": "Bleacher Report",
-      "url": "https://bleacherreport.com/game/dallas-stars-vs-seattle-kraken-2026-12-1-20-40"
      }
     ],
-    "updated": "2026-11-30T22:25-08:00"
+    "updated": "2026-12-01T11:26-08:00"
+   }
+  },
+  {
+   "id": "401892838",
+   "tip_utc": "2026-12-02T03:00:00+00:00",
+   "tip_pt": "7:00 PM PT",
+   "day_et": "2026-12-01",
+   "state": "pre",
+   "detail": "12/1 - 10:00 PM EST",
+   "neutral": false,
+   "venue": "Honda Center",
+   "favorite": "away",
+   "line": {
+    "details": "MIN -162",
+    "provider": "Draft Kings",
+    "ml_home": null,
+    "ml_away": -162,
+    "puck_line": 1.5,
+    "total": 6.5,
+    "fav_price": 0.6183
+   },
+   "spread": {
+    "details": "MIN -162",
+    "provider": "Draft Kings",
+    "puck_line": 1.5
+   },
+   "home": {
+    "id": "25",
+    "abbr": "ANA",
+    "espn_abbr": "ANA",
+    "name": "Anaheim",
+    "display": "Anaheim Ducks",
+    "record": "12-15-1",
+    "l3_record": "1-2-0",
+    "games": 28,
+    "pts_pct": 0.446,
+    "season": {
+     "xgf": 46.46,
+     "xga60": 2.819,
+     "xgf60": 2.447,
+     "cf": 49.19,
+     "gsax": -0.544,
+     "st": 114.2,
+     "pp": 35.1,
+     "pk": 79.1,
+     "ranks": {
+      "xgf": 27,
+      "xga60": 30,
+      "gsax": 30,
+      "st": 1,
+      "xgf60": 18
+     }
+    },
+    "last5": {
+     "xgf": 49.82,
+     "xga60": 2.211,
+     "xgf60": 2.195,
+     "cf": 50.88,
+     "gsax": -0.508,
+     "st": 117.3,
+     "pp": 25.0,
+     "pk": 92.3,
+     "ranks": {
+      "xgf": 16,
+      "xga60": 10,
+      "gsax": 21,
+      "st": 8,
+      "xgf60": 23
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 2026020426,
+      "date": "2026-11-28",
+      "site": "away",
+      "opp": "LAK",
+      "pts": 4,
+      "opp_pts": 5,
+      "extra": false,
+      "opp_power_rank": 21
+     },
+     {
+      "game_id": 2026020409,
+      "date": "2026-11-27",
+      "site": "home",
+      "opp": "LAK",
+      "pts": 3,
+      "opp_pts": 5,
+      "extra": false,
+      "opp_power_rank": 21
+     },
+     {
+      "game_id": 2026020398,
+      "date": "2026-11-25",
+      "site": "home",
+      "opp": "SJS",
+      "pts": 7,
+      "opp_pts": 0,
+      "extra": false,
+      "opp_power_rank": 29
+     }
+    ],
+    "trend_games": [
+     {
+      "date": "2026-11-21",
+      "opp": "UTA",
+      "metrics": {
+       "xgf": 51.29,
+       "xga60": 2.131,
+       "xgf60": 2.244,
+       "gsax": -0.078,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-11-23",
+      "opp": "SEA",
+      "metrics": {
+       "xgf": 56.18,
+       "xga60": 2.037,
+       "xgf60": 2.612,
+       "gsax": -0.971,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-11-25",
+      "opp": "SJS",
+      "metrics": {
+       "xgf": 48.4,
+       "xga60": 2.58,
+       "xgf60": 2.42,
+       "gsax": 2.505,
+       "st": 150.0
+      }
+     },
+     {
+      "date": "2026-11-27",
+      "opp": "LAK",
+      "metrics": {
+       "xgf": 45.07,
+       "xga60": 1.928,
+       "xgf60": 1.582,
+       "gsax": -1.884,
+       "st": 133.3
+      }
+     },
+     {
+      "date": "2026-11-28",
+      "opp": "LAK",
+      "metrics": {
+       "xgf": 47.15,
+       "xga60": 2.341,
+       "xgf60": 2.089,
+       "gsax": -2.111,
+       "st": 75.0
+      }
+     }
+    ],
+    "is_fav": false,
+    "b2b": false,
+    "power": {
+     "rank": 30,
+     "own": 30,
+     "avg": 30.0,
+     "nhl_com": null
+    },
+    "goalie": {
+     "name": "Laurent Brossoit",
+     "last": "Brossoit",
+     "espn_id": "3026526",
+     "confirmed": true
+    },
+    "goalie_status": "backup",
+    "regular_goalie_name": "L. Dostal",
+    "goalies": [
+     {
+      "id": "8480843",
+      "name": "L. Dostal",
+      "starts": 14
+     },
+     {
+      "id": "8476316",
+      "name": "L. Brossoit",
+      "starts": 7
+     },
+     {
+      "id": "8478024",
+      "name": "V. Husso",
+      "starts": 7
+     }
+    ],
+    "key_skaters": [
+     "J. LaCombe",
+     "M. Granlund",
+     "T. Luneau",
+     "B. Sennecke",
+     "L. Carlsson",
+     "C. Gauthier"
+    ],
+    "injuries": [
+     {
+      "name": "Roger McQueen",
+      "last": "McQueen",
+      "status": "Out",
+      "date": "2026-12-01T18:57Z",
+      "comment": "out"
+     },
+     {
+      "name": "A.J. Greer",
+      "last": "Greer",
+      "status": "Injured Reserve",
+      "date": "2026-12-01T18:15Z",
+      "comment": "Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News."
+     },
+     {
+      "name": "Leo Carlsson",
+      "last": "Carlsson",
+      "status": "Injured Reserve",
+      "date": "2026-11-27T17:05Z",
+      "comment": "ir"
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [],
+    "key_long_term": [
+     "Leo Carlsson"
+    ],
+    "spread_text": ""
+   },
+   "away": {
+    "id": "30",
+    "abbr": "MIN",
+    "espn_abbr": "MIN",
+    "name": "Minnesota",
+    "display": "Minnesota Wild",
+    "record": "18-5-6",
+    "l3_record": "0-2-1",
+    "games": 29,
+    "pts_pct": 0.724,
+    "season": {
+     "xgf": 51.91,
+     "xga60": 2.245,
+     "xgf60": 2.423,
+     "cf": 51.88,
+     "gsax": 0.307,
+     "st": 103.7,
+     "pp": 23.9,
+     "pk": 79.8,
+     "ranks": {
+      "xgf": 12,
+      "xga60": 7,
+      "gsax": 3,
+      "st": 14,
+      "xgf60": 20
+     }
+    },
+    "last5": {
+     "xgf": 53.15,
+     "xga60": 1.634,
+     "xgf60": 1.854,
+     "cf": 51.61,
+     "gsax": -0.981,
+     "st": 81.7,
+     "pp": 12.5,
+     "pk": 69.2,
+     "ranks": {
+      "xgf": 10,
+      "xga60": 1,
+      "gsax": 28,
+      "st": 29,
+      "xgf60": 32
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 2026020428,
+      "date": "2026-11-29",
+      "site": "away",
+      "opp": "CHI",
+      "pts": 2,
+      "opp_pts": 3,
+      "extra": false,
+      "opp_power_rank": 28
+     },
+     {
+      "game_id": 2026020408,
+      "date": "2026-11-27",
+      "site": "home",
+      "opp": "COL",
+      "pts": 3,
+      "opp_pts": 4,
+      "extra": true,
+      "opp_power_rank": 9
+     },
+     {
+      "game_id": 2026020396,
+      "date": "2026-11-25",
+      "site": "home",
+      "opp": "UTA",
+      "pts": 3,
+      "opp_pts": 4,
+      "extra": false,
+      "opp_power_rank": 11
+     }
+    ],
+    "trend_games": [
+     {
+      "date": "2026-11-21",
+      "opp": "VAN",
+      "metrics": {
+       "xgf": 66.61,
+       "xga60": 1.149,
+       "xgf60": 2.293,
+       "gsax": -1.122,
+       "st": 50.0
+      }
+     },
+     {
+      "date": "2026-11-23",
+      "opp": "SJS",
+      "metrics": {
+       "xgf": 35.2,
+       "xga60": 1.56,
+       "xgf60": 0.848,
+       "gsax": -0.481,
+       "st": 113.3
+      }
+     },
+     {
+      "date": "2026-11-25",
+      "opp": "UTA",
+      "metrics": {
+       "xgf": 52.23,
+       "xga60": 2.235,
+       "xgf60": 2.443,
+       "gsax": -2.033,
+       "st": 70.0
+      }
+     },
+     {
+      "date": "2026-11-27",
+      "opp": "COL",
+      "metrics": {
+       "xgf": 47.98,
+       "xga60": 1.511,
+       "xgf60": 1.394,
+       "gsax": -0.146,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "CHI",
+      "metrics": {
+       "xgf": 54.77,
+       "xga60": 1.833,
+       "xgf60": 2.22,
+       "gsax": -1.123,
+       "st": 50.0
+      }
+     }
+    ],
+    "is_fav": true,
+    "b2b": false,
+    "power": {
+     "rank": 2,
+     "own": 6,
+     "avg": 4.0,
+     "nhl_com": 2
+    },
+    "goalie": {
+     "name": "Jesper Wallstedt",
+     "last": "Wallstedt",
+     "espn_id": "4874737",
+     "confirmed": false
+    },
+    "goalie_status": "regular",
+    "regular_goalie_name": "J. Wallstedt",
+    "goalies": [
+     {
+      "id": "8482661",
+      "name": "J. Wallstedt",
+      "starts": 24
+     },
+     {
+      "id": "8475717",
+      "name": "C. Pickard",
+      "starts": 3
+     },
+     {
+      "id": "8479406",
+      "name": "F. Gustavsson",
+      "starts": 2
+     }
+    ],
+    "key_skaters": [
+     "Q. Hughes",
+     "J. Brodin",
+     "K. Kaprizov",
+     "M. Boldy",
+     "J. Spurgeon",
+     "J. Eriksson Ek"
+    ],
+    "injuries": [
+     {
+      "name": "Danila Yurov",
+      "last": "Yurov",
+      "status": "Out",
+      "date": "2026-11-30T16:28Z",
+      "comment": "out"
+     },
+     {
+      "name": "Olli Maatta",
+      "last": "Maatta",
+      "status": "Injured Reserve",
+      "date": "2026-11-28T17:38Z",
+      "comment": "Maatta(upper body) is expected to travel with Minnesota during the team's upcoming three-game road trip, per Michael Russo of The Athletic."
+     },
+     {
+      "name": "Quinn Hughes",
+      "last": "Hughes",
+      "status": "Injured Reserve",
+      "date": "2026-11-26T04:22Z",
+      "comment": "Hughes (upper body) is doubtful to play Friday versus the Avalanche but is expected to join the wild on their road trip, which begins Sunday in Chicago, Michael Russo of The Athletic reports."
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [],
+    "key_long_term": [
+     "Quinn Hughes"
+    ],
+    "spread_text": "-162"
+   },
+   "scoring": {
+    "scored": true,
+    "fav": "MIN",
+    "dog": "ANA",
+    "in_range": true,
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "qualifiers": [],
+    "would_qualify": false,
+    "rules": [
+     {
+      "rule": "Range",
+      "name": "Top-7 team vs bottom-7 team (consensus power rank)",
+      "pass": true,
+      "detail": "MIN #2 vs ANA #30"
+     },
+     {
+      "rule": "A",
+      "name": "Analysis Score 22+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "Goalie",
+      "name": "MIN's regular goalie starts",
+      "pass": true,
+      "detail": "Jesper Wallstedt (probable)"
+     },
+     {
+      "rule": "Matchup",
+      "name": "MIN top 7 vs ANA bottom 7 in a matchup (last 5)",
+      "pass": false,
+      "detail": "None: offense vs offense, defense vs defense or defense vs offense (xGF/60, xGA/60): capped at the Watch list"
+     }
+    ],
+    "fails": [
+     "Score 19 (qualifies at 22)"
+    ],
+    "warnings": [
+     "Info: ANA starting its backup goalie (Laurent Brossoit)"
+    ],
+    "flags": [],
+    "score": 19,
+    "max": 40,
+    "band": "yellow",
+    "parts": [
+     {
+      "key": "fav_metrics",
+      "label": "Favorite metrics",
+      "points": 6,
+      "max": 16
+     },
+     {
+      "key": "dog_metrics",
+      "label": "Underdog metrics",
+      "points": 8,
+      "max": 16
+     },
+     {
+      "key": "goalies",
+      "label": "Goalies + health",
+      "points": 4,
+      "max": 4
+     },
+     {
+      "key": "home",
+      "label": "Home ice",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "form",
+      "label": "Last-3 form",
+      "points": 0,
+      "max": 2
+     }
+    ],
+    "grid": [
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xga60",
+      "scored": false,
+      "cells": [
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 20,
+        "color": "yellow"
+       },
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 32,
+        "color": "red"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 30,
+        "color": "green"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 10,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "xga60",
+      "dog_metric": "xgf60",
+      "scored": false,
+      "cells": [
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 7,
+        "color": "green"
+       },
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 1,
+        "color": "green"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 18,
+        "color": "yellow"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 23,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "key": "share",
+      "label": "Shot share",
+      "fav_metric": "xgf",
+      "dog_metric": "xgf",
+      "scored": true,
+      "cells": [
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 12,
+        "color": "yellow"
+       },
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 10,
+        "color": "green"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 27,
+        "color": "green"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 16,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "goalie",
+      "label": "Goaltending",
+      "fav_metric": "gsax",
+      "dog_metric": "gsax",
+      "scored": true,
+      "cells": [
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 3,
+        "color": "green"
+       },
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 28,
+        "color": "red"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 30,
+        "color": "green"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 21,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "st",
+      "label": "Special teams",
+      "fav_metric": "st",
+      "dog_metric": "st",
+      "scored": true,
+      "cells": [
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "season",
+        "metric": "st",
+        "rank": 14,
+        "color": "yellow"
+       },
+       {
+        "team": "MIN",
+        "role": "fav",
+        "window": "last5",
+        "metric": "st",
+        "rank": 29,
+        "color": "red"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "season",
+        "metric": "st",
+        "rank": 1,
+        "color": "deep-red"
+       },
+       {
+        "team": "ANA",
+        "role": "dog",
+        "window": "last5",
+        "metric": "st",
+        "rank": 8,
+        "color": "red"
+       }
+      ]
+     }
+    ],
+    "matchups": [
+     {
+      "key": "off_off",
+      "label": "Offense vs offense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xgf60",
+      "fav_rank": 32,
+      "dog_rank": 23,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "xga60",
+      "dog_metric": "xga60",
+      "fav_rank": 1,
+      "dog_rank": 10,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "xga60",
+      "dog_metric": "xgf60",
+      "fav_rank": 1,
+      "dog_rank": 23,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xga60",
+      "fav_rank": 32,
+      "dog_rank": 10,
+      "counts": false,
+      "met": false
+     }
+    ],
+    "labels": {
+     "xgf60": "xGF/60 5v5",
+     "xgf": "xGF% 5v5",
+     "xga60": "xGA/60 5v5",
+     "gsax": "GSAx/gm",
+     "st": "PP%+PK%",
+     "pts": "Points %"
+    }
+   },
+   "summary": "Score 19 (qualifies at 22). Jesper Wallstedt in goal for MIN (probable). MIN 0-2-1 in its last 3, ANA 1-2-0.",
+   "lean": "No lean",
+   "kalshi": {
+    "event": "KXNHLGAME-26DEC01MINANA",
+    "fav_prob": 0.605,
+    "bid": 0.6,
+    "ask": 0.61
    }
   },
   {
@@ -2835,7 +3785,7 @@
    "favorite": "away",
    "line": {
     "details": "VGK -125",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": null,
     "ml_away": -125,
     "puck_line": 1.5,
@@ -2844,7 +3794,7 @@
    },
    "spread": {
     "details": "VGK -125",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": 1.5
    },
    "home": {
@@ -3580,17 +4530,17 @@
    "venue": "Little Caesars Arena",
    "favorite": "home",
    "line": {
-    "details": "DET -142",
-    "provider": "DraftKings",
-    "ml_home": -142,
+    "details": "DET -148",
+    "provider": "Draft Kings",
+    "ml_home": -148,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 5.5,
-    "fav_price": 0.5868
+    "fav_price": 0.5968
    },
    "spread": {
-    "details": "DET -142",
-    "provider": "DraftKings",
+    "details": "DET -148",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -3788,20 +4738,13 @@
       "status": "Injured Reserve",
       "date": "2026-11-23T02:02Z",
       "comment": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick were traded to the Red Wings from the Canadiens on Sunday in exchange for Dylan Larkin, a 2028 second-round pick and a 2027 third-round pick."
-     },
-     {
-      "name": "Simon Edvinsson",
-      "last": "Edvinsson",
-      "status": "Injured Reserve",
-      "date": "2026-10-14T15:15Z",
-      "comment": "Edvinsson (contract dispute) is on the Red Wings' injured, non-roster list, per the NHL media site Wednesday."
      }
     ],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-142"
+    "spread_text": "-148"
    },
    "away": {
     "id": "3",
@@ -4360,789 +5303,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01CGYDET",
-    "fav_prob": 0.575,
-    "bid": 0.57,
-    "ask": 0.58
-   }
-  },
-  {
-   "id": "401892838",
-   "tip_utc": "2026-12-02T03:00:00+00:00",
-   "tip_pt": "7:00 PM PT",
-   "day_et": "2026-12-01",
-   "state": "pre",
-   "detail": "12/1 - 10:00 PM EST",
-   "neutral": false,
-   "venue": "Honda Center",
-   "favorite": "away",
-   "line": {
-    "details": "MIN -162",
-    "provider": "DraftKings",
-    "ml_home": null,
-    "ml_away": -162,
-    "puck_line": 1.5,
-    "total": 6.5,
-    "fav_price": 0.6183
-   },
-   "spread": {
-    "details": "MIN -162",
-    "provider": "DraftKings",
-    "puck_line": 1.5
-   },
-   "home": {
-    "id": "25",
-    "abbr": "ANA",
-    "espn_abbr": "ANA",
-    "name": "Anaheim",
-    "display": "Anaheim Ducks",
-    "record": "12-15-1",
-    "l3_record": "1-2-0",
-    "games": 28,
-    "pts_pct": 0.446,
-    "season": {
-     "xgf": 46.46,
-     "xga60": 2.819,
-     "xgf60": 2.447,
-     "cf": 49.19,
-     "gsax": -0.544,
-     "st": 114.2,
-     "pp": 35.1,
-     "pk": 79.1,
-     "ranks": {
-      "xgf": 27,
-      "xga60": 30,
-      "gsax": 30,
-      "st": 1,
-      "xgf60": 18
-     }
-    },
-    "last5": {
-     "xgf": 49.82,
-     "xga60": 2.211,
-     "xgf60": 2.195,
-     "cf": 50.88,
-     "gsax": -0.508,
-     "st": 117.3,
-     "pp": 25.0,
-     "pk": 92.3,
-     "ranks": {
-      "xgf": 16,
-      "xga60": 10,
-      "gsax": 21,
-      "st": 8,
-      "xgf60": 23
-     }
-    },
-    "last3_games": [
-     {
-      "game_id": 2026020426,
-      "date": "2026-11-28",
-      "site": "away",
-      "opp": "LAK",
-      "pts": 4,
-      "opp_pts": 5,
-      "extra": false,
-      "opp_power_rank": 21
-     },
-     {
-      "game_id": 2026020409,
-      "date": "2026-11-27",
-      "site": "home",
-      "opp": "LAK",
-      "pts": 3,
-      "opp_pts": 5,
-      "extra": false,
-      "opp_power_rank": 21
-     },
-     {
-      "game_id": 2026020398,
-      "date": "2026-11-25",
-      "site": "home",
-      "opp": "SJS",
-      "pts": 7,
-      "opp_pts": 0,
-      "extra": false,
-      "opp_power_rank": 29
-     }
-    ],
-    "trend_games": [
-     {
-      "date": "2026-11-21",
-      "opp": "UTA",
-      "metrics": {
-       "xgf": 51.29,
-       "xga60": 2.131,
-       "xgf60": 2.244,
-       "gsax": -0.078,
-       "st": 100.0
-      }
-     },
-     {
-      "date": "2026-11-23",
-      "opp": "SEA",
-      "metrics": {
-       "xgf": 56.18,
-       "xga60": 2.037,
-       "xgf60": 2.612,
-       "gsax": -0.971,
-       "st": 100.0
-      }
-     },
-     {
-      "date": "2026-11-25",
-      "opp": "SJS",
-      "metrics": {
-       "xgf": 48.4,
-       "xga60": 2.58,
-       "xgf60": 2.42,
-       "gsax": 2.505,
-       "st": 150.0
-      }
-     },
-     {
-      "date": "2026-11-27",
-      "opp": "LAK",
-      "metrics": {
-       "xgf": 45.07,
-       "xga60": 1.928,
-       "xgf60": 1.582,
-       "gsax": -1.884,
-       "st": 133.3
-      }
-     },
-     {
-      "date": "2026-11-28",
-      "opp": "LAK",
-      "metrics": {
-       "xgf": 47.15,
-       "xga60": 2.341,
-       "xgf60": 2.089,
-       "gsax": -2.111,
-       "st": 75.0
-      }
-     }
-    ],
-    "is_fav": false,
-    "b2b": false,
-    "power": {
-     "rank": 30,
-     "own": 30,
-     "avg": 30.0,
-     "nhl_com": null
-    },
-    "goalie": {
-     "name": "Lukas Dostal",
-     "last": "Dostal",
-     "espn_id": "4588165",
-     "confirmed": false
-    },
-    "goalie_status": "regular",
-    "regular_goalie_name": "L. Dostal",
-    "goalies": [
-     {
-      "id": "8480843",
-      "name": "L. Dostal",
-      "starts": 14
-     },
-     {
-      "id": "8476316",
-      "name": "L. Brossoit",
-      "starts": 7
-     },
-     {
-      "id": "8478024",
-      "name": "V. Husso",
-      "starts": 7
-     }
-    ],
-    "key_skaters": [
-     "J. LaCombe",
-     "M. Granlund",
-     "T. Luneau",
-     "B. Sennecke",
-     "L. Carlsson",
-     "C. Gauthier"
-    ],
-    "injuries": [
-     {
-      "name": "A.J. Greer",
-      "last": "Greer",
-      "status": "Injured Reserve",
-      "date": "2026-12-01T18:15Z",
-      "comment": "Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News."
-     },
-     {
-      "name": "Leo Carlsson",
-      "last": "Carlsson",
-      "status": "Injured Reserve",
-      "date": "2026-11-27T17:05Z",
-      "comment": "ir"
-     }
-    ],
-    "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [],
-    "key_long_term": [
-     "Leo Carlsson"
-    ],
-    "spread_text": ""
-   },
-   "away": {
-    "id": "30",
-    "abbr": "MIN",
-    "espn_abbr": "MIN",
-    "name": "Minnesota",
-    "display": "Minnesota Wild",
-    "record": "18-5-6",
-    "l3_record": "0-2-1",
-    "games": 29,
-    "pts_pct": 0.724,
-    "season": {
-     "xgf": 51.91,
-     "xga60": 2.245,
-     "xgf60": 2.423,
-     "cf": 51.88,
-     "gsax": 0.307,
-     "st": 103.7,
-     "pp": 23.9,
-     "pk": 79.8,
-     "ranks": {
-      "xgf": 12,
-      "xga60": 7,
-      "gsax": 3,
-      "st": 14,
-      "xgf60": 20
-     }
-    },
-    "last5": {
-     "xgf": 53.15,
-     "xga60": 1.634,
-     "xgf60": 1.854,
-     "cf": 51.61,
-     "gsax": -0.981,
-     "st": 81.7,
-     "pp": 12.5,
-     "pk": 69.2,
-     "ranks": {
-      "xgf": 10,
-      "xga60": 1,
-      "gsax": 28,
-      "st": 29,
-      "xgf60": 32
-     }
-    },
-    "last3_games": [
-     {
-      "game_id": 2026020428,
-      "date": "2026-11-29",
-      "site": "away",
-      "opp": "CHI",
-      "pts": 2,
-      "opp_pts": 3,
-      "extra": false,
-      "opp_power_rank": 28
-     },
-     {
-      "game_id": 2026020408,
-      "date": "2026-11-27",
-      "site": "home",
-      "opp": "COL",
-      "pts": 3,
-      "opp_pts": 4,
-      "extra": true,
-      "opp_power_rank": 9
-     },
-     {
-      "game_id": 2026020396,
-      "date": "2026-11-25",
-      "site": "home",
-      "opp": "UTA",
-      "pts": 3,
-      "opp_pts": 4,
-      "extra": false,
-      "opp_power_rank": 11
-     }
-    ],
-    "trend_games": [
-     {
-      "date": "2026-11-21",
-      "opp": "VAN",
-      "metrics": {
-       "xgf": 66.61,
-       "xga60": 1.149,
-       "xgf60": 2.293,
-       "gsax": -1.122,
-       "st": 50.0
-      }
-     },
-     {
-      "date": "2026-11-23",
-      "opp": "SJS",
-      "metrics": {
-       "xgf": 35.2,
-       "xga60": 1.56,
-       "xgf60": 0.848,
-       "gsax": -0.481,
-       "st": 113.3
-      }
-     },
-     {
-      "date": "2026-11-25",
-      "opp": "UTA",
-      "metrics": {
-       "xgf": 52.23,
-       "xga60": 2.235,
-       "xgf60": 2.443,
-       "gsax": -2.033,
-       "st": 70.0
-      }
-     },
-     {
-      "date": "2026-11-27",
-      "opp": "COL",
-      "metrics": {
-       "xgf": 47.98,
-       "xga60": 1.511,
-       "xgf60": 1.394,
-       "gsax": -0.146,
-       "st": 100.0
-      }
-     },
-     {
-      "date": "2026-11-29",
-      "opp": "CHI",
-      "metrics": {
-       "xgf": 54.77,
-       "xga60": 1.833,
-       "xgf60": 2.22,
-       "gsax": -1.123,
-       "st": 50.0
-      }
-     }
-    ],
-    "is_fav": true,
-    "b2b": false,
-    "power": {
-     "rank": 2,
-     "own": 6,
-     "avg": 4.0,
-     "nhl_com": 2
-    },
-    "goalie": {
-     "name": "Jesper Wallstedt",
-     "last": "Wallstedt",
-     "espn_id": "4874737",
-     "confirmed": false
-    },
-    "goalie_status": "regular",
-    "regular_goalie_name": "J. Wallstedt",
-    "goalies": [
-     {
-      "id": "8482661",
-      "name": "J. Wallstedt",
-      "starts": 24
-     },
-     {
-      "id": "8475717",
-      "name": "C. Pickard",
-      "starts": 3
-     },
-     {
-      "id": "8479406",
-      "name": "F. Gustavsson",
-      "starts": 2
-     }
-    ],
-    "key_skaters": [
-     "Q. Hughes",
-     "J. Brodin",
-     "K. Kaprizov",
-     "M. Boldy",
-     "J. Spurgeon",
-     "J. Eriksson Ek"
-    ],
-    "injuries": [
-     {
-      "name": "Danila Yurov",
-      "last": "Yurov",
-      "status": "Out",
-      "date": "2026-11-30T16:28Z",
-      "comment": "out"
-     },
-     {
-      "name": "Olli Maatta",
-      "last": "Maatta",
-      "status": "Injured Reserve",
-      "date": "2026-11-28T17:38Z",
-      "comment": "Maatta(upper body) is expected to travel with Minnesota during the team's upcoming three-game road trip, per Michael Russo of The Athletic."
-     },
-     {
-      "name": "Quinn Hughes",
-      "last": "Hughes",
-      "status": "Injured Reserve",
-      "date": "2026-11-26T04:22Z",
-      "comment": "Hughes (upper body) is doubtful to play Friday versus the Avalanche but is expected to join the wild on their road trip, which begins Sunday in Chicago, Michael Russo of The Athletic reports."
-     }
-    ],
-    "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [],
-    "key_long_term": [
-     "Quinn Hughes"
-    ],
-    "spread_text": "-162"
-   },
-   "scoring": {
-    "scored": true,
-    "fav": "MIN",
-    "dog": "ANA",
-    "in_range": true,
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "qualifiers": [],
-    "would_qualify": false,
-    "rules": [
-     {
-      "rule": "Range",
-      "name": "Top-7 team vs bottom-7 team (consensus power rank)",
-      "pass": true,
-      "detail": "MIN #2 vs ANA #30"
-     },
-     {
-      "rule": "A",
-      "name": "Analysis Score 22+",
-      "pass": false,
-      "detail": "Score 18 of 40"
-     },
-     {
-      "rule": "Goalie",
-      "name": "MIN's regular goalie starts",
-      "pass": true,
-      "detail": "Jesper Wallstedt (probable)"
-     },
-     {
-      "rule": "Matchup",
-      "name": "MIN top 7 vs ANA bottom 7 in a matchup (last 5)",
-      "pass": false,
-      "detail": "None: offense vs offense, defense vs defense or defense vs offense (xGF/60, xGA/60): capped at the Watch list"
-     }
-    ],
-    "fails": [
-     "Score 18 (qualifies at 22)"
-    ],
-    "warnings": [],
-    "flags": [],
-    "score": 18,
-    "max": 40,
-    "band": "yellow",
-    "parts": [
-     {
-      "key": "fav_metrics",
-      "label": "Favorite metrics",
-      "points": 6,
-      "max": 16
-     },
-     {
-      "key": "dog_metrics",
-      "label": "Underdog metrics",
-      "points": 8,
-      "max": 16
-     },
-     {
-      "key": "goalies",
-      "label": "Goalies + health",
-      "points": 3,
-      "max": 4
-     },
-     {
-      "key": "home",
-      "label": "Home ice",
-      "points": 0,
-      "max": 1
-     },
-     {
-      "key": "rest",
-      "label": "Rest",
-      "points": 1,
-      "max": 1
-     },
-     {
-      "key": "form",
-      "label": "Last-3 form",
-      "points": 0,
-      "max": 2
-     }
-    ],
-    "grid": [
-     {
-      "key": "off_def",
-      "label": "Offense vs defense",
-      "fav_metric": "xgf60",
-      "dog_metric": "xga60",
-      "scored": false,
-      "cells": [
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "season",
-        "metric": "xgf60",
-        "rank": 20,
-        "color": "yellow"
-       },
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xgf60",
-        "rank": 32,
-        "color": "red"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "season",
-        "metric": "xga60",
-        "rank": 30,
-        "color": "green"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "last5",
-        "metric": "xga60",
-        "rank": 10,
-        "color": "red"
-       }
-      ]
-     },
-     {
-      "key": "def_off",
-      "label": "Defense vs offense",
-      "fav_metric": "xga60",
-      "dog_metric": "xgf60",
-      "scored": false,
-      "cells": [
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "season",
-        "metric": "xga60",
-        "rank": 7,
-        "color": "green"
-       },
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xga60",
-        "rank": 1,
-        "color": "green"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "season",
-        "metric": "xgf60",
-        "rank": 18,
-        "color": "yellow"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "last5",
-        "metric": "xgf60",
-        "rank": 23,
-        "color": "green"
-       }
-      ]
-     },
-     {
-      "key": "share",
-      "label": "Shot share",
-      "fav_metric": "xgf",
-      "dog_metric": "xgf",
-      "scored": true,
-      "cells": [
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "season",
-        "metric": "xgf",
-        "rank": 12,
-        "color": "yellow"
-       },
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xgf",
-        "rank": 10,
-        "color": "green"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "season",
-        "metric": "xgf",
-        "rank": 27,
-        "color": "green"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "last5",
-        "metric": "xgf",
-        "rank": 16,
-        "color": "yellow"
-       }
-      ]
-     },
-     {
-      "key": "goalie",
-      "label": "Goaltending",
-      "fav_metric": "gsax",
-      "dog_metric": "gsax",
-      "scored": true,
-      "cells": [
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "season",
-        "metric": "gsax",
-        "rank": 3,
-        "color": "green"
-       },
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "last5",
-        "metric": "gsax",
-        "rank": 28,
-        "color": "red"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "season",
-        "metric": "gsax",
-        "rank": 30,
-        "color": "green"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "last5",
-        "metric": "gsax",
-        "rank": 21,
-        "color": "yellow"
-       }
-      ]
-     },
-     {
-      "key": "st",
-      "label": "Special teams",
-      "fav_metric": "st",
-      "dog_metric": "st",
-      "scored": true,
-      "cells": [
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "season",
-        "metric": "st",
-        "rank": 14,
-        "color": "yellow"
-       },
-       {
-        "team": "MIN",
-        "role": "fav",
-        "window": "last5",
-        "metric": "st",
-        "rank": 29,
-        "color": "red"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "season",
-        "metric": "st",
-        "rank": 1,
-        "color": "deep-red"
-       },
-       {
-        "team": "ANA",
-        "role": "dog",
-        "window": "last5",
-        "metric": "st",
-        "rank": 8,
-        "color": "red"
-       }
-      ]
-     }
-    ],
-    "matchups": [
-     {
-      "key": "off_off",
-      "label": "Offense vs offense",
-      "fav_metric": "xgf60",
-      "dog_metric": "xgf60",
-      "fav_rank": 32,
-      "dog_rank": 23,
-      "counts": true,
-      "met": false
-     },
-     {
-      "key": "def_def",
-      "label": "Defense vs defense",
-      "fav_metric": "xga60",
-      "dog_metric": "xga60",
-      "fav_rank": 1,
-      "dog_rank": 10,
-      "counts": true,
-      "met": false
-     },
-     {
-      "key": "def_off",
-      "label": "Defense vs offense",
-      "fav_metric": "xga60",
-      "dog_metric": "xgf60",
-      "fav_rank": 1,
-      "dog_rank": 23,
-      "counts": true,
-      "met": false
-     },
-     {
-      "key": "off_def",
-      "label": "Offense vs defense",
-      "fav_metric": "xgf60",
-      "dog_metric": "xga60",
-      "fav_rank": 32,
-      "dog_rank": 10,
-      "counts": false,
-      "met": false
-     }
-    ],
-    "labels": {
-     "xgf60": "xGF/60 5v5",
-     "xgf": "xGF% 5v5",
-     "xga60": "xGA/60 5v5",
-     "gsax": "GSAx/gm",
-     "st": "PP%+PK%",
-     "pts": "Points %"
-    }
-   },
-   "summary": "Score 18 (qualifies at 22). Jesper Wallstedt in goal for MIN (probable). MIN 0-2-1 in its last 3, ANA 1-2-0.",
-   "lean": "No lean",
-   "kalshi": {
-    "event": "KXNHLGAME-26DEC01MINANA",
-    "fav_prob": 0.605,
-    "bid": 0.6,
-    "ask": 0.61
+    "fav_prob": 0.565,
+    "bid": 0.56,
+    "ask": 0.57
    }
   },
   {
@@ -5157,7 +5320,7 @@
    "favorite": "home",
    "line": {
     "details": "EDM -142",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -142,
     "ml_away": null,
     "puck_line": -1.5,
@@ -5166,7 +5329,7 @@
    },
    "spread": {
     "details": "EDM -142",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -5588,13 +5751,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-27T19:25Z",
       "comment": "ir"
-     },
-     {
-      "name": "Matt Grzelcyk",
-      "last": "Grzelcyk",
-      "status": "Injured Reserve",
-      "date": "2026-10-13T20:51Z",
-      "comment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
      }
     ],
     "injuries_known": true,
@@ -5972,7 +6128,7 @@
    "favorite": "away",
    "line": {
     "details": "FLA -130",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": null,
     "ml_away": -130,
     "puck_line": 1.5,
@@ -5981,7 +6137,7 @@
    },
    "spread": {
     "details": "FLA -130",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": 1.5
    },
    "home": {
@@ -6174,13 +6330,6 @@
       "status": "Out",
       "date": "2026-11-24T17:11Z",
       "comment": "Pulock (shoulder) is expected to miss 1-2 weeks, Andrew Gross of Newsday reports Tuesday."
-     },
-     {
-      "name": "Alexander Romanov",
-      "last": "Romanov",
-      "status": "Injured Reserve",
-      "date": "2026-10-19T13:56Z",
-      "comment": "ir"
      }
     ],
     "injuries_known": true,
@@ -6370,13 +6519,6 @@
       "status": "Out",
       "date": "2026-11-28T21:05Z",
       "comment": "Hathaway (lower body) is expected to miss the next 1-3 weeks, George Richards of Florida Hockey Now reports Saturday."
-     },
-     {
-      "name": "Jonah Gadjovich",
-      "last": "Gadjovich",
-      "status": "Injured Reserve",
-      "date": "2026-11-19T16:20Z",
-      "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
      }
     ],
     "injuries_known": true,
@@ -6750,7 +6892,7 @@
    "favorite": "away",
    "line": {
     "details": "COL -120",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": null,
     "ml_away": -120,
     "puck_line": 1.5,
@@ -6759,7 +6901,7 @@
    },
    "spread": {
     "details": "COL -120",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": 1.5
    },
    "home": {
@@ -7146,13 +7288,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-28T18:52Z",
       "comment": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site."
-     },
-     {
-      "name": "Josh Manson",
-      "last": "Manson",
-      "status": "Injured Reserve",
-      "date": "2026-11-09T22:18Z",
-      "comment": "ir"
      }
     ],
     "injuries_known": true,
@@ -7530,7 +7665,7 @@
   "in_range": 2,
   "qualified": 0,
   "watch": 1,
-  "built_label": "Tue Dec 1, 10:49 AM PT"
+  "built_label": "Tue Dec 1, 11:26 AM PT"
  },
  "power_table": [
   {
