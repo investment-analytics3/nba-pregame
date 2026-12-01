@@ -1,138 +1,601 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-11-30T22:25-08:00",
+  "updated": "2026-12-01T11:26-08:00",
   "games": {
     "401892832": {
       "matchup": "SJS @ NJD",
       "fav": "NJD",
       "dog": "SJS",
-      "summary": "Every preview found backs New Jersey. The Devils are 19-8 (12-3 at home) on a four-game win streak, and the Fox Sports/iHeart model projects a 5-2 Devils win. Their case: New Jersey scores 3.67 a game (5th) and is 2nd in shots, while San Jose allows 3.66 (28th), is 31st in shots allowed and gave up 5+ goals in three of its last five, including 7-0 at Anaheim. Connor Hellebuyck (10-1, .906) is the expected Devils starter. San Jose's goalie is unclear: Daily Faceoff lists Alex Nedeljkovic, RotoWire and Parlae list Yaroslav Askarov. The caution is New Jersey's special teams (penalty kill 30th, power play 27th); Parlae's model has it close (1.8 to 1.6 projected goals). Moneyline about NJD -255 to -275 (~72%).",
+      "summary": "Every source found expects New Jersey to win; the only disagreement is the margin. The Devils are 19-8 (12-3 at home) on a four-game win streak; they score 3.67 a game (5th) and average 32.6 shots, while San Jose allows 3.66 (28th) and ranks 31st in shot and xG suppression. Sports Betting Dime, PickDawgz and Covers take Devils -1.5, and Fox Sports/iHeart projects 5-2. Models are cooler: Dimers gives New Jersey 67%, the BetMGM model 70%, and both lean to the Sharks +1.5. Connor Hellebuyck (10-1, 2.48 GAA) is expected to start; Yaroslav Askarov (7-10-1, .893) is expected for San Jose. New Jersey's caution is special teams (penalty kill 30th, power play 27th). It is still without Dillon (suspended), Mantha and Kovacevic. Moneyline about NJD -265 (~71%).",
       "picks": [
-        {"source": "Fox Sports / iHeart", "side": "fav", "bet": "Devils ML; Devils -1.5", "price": "NJD -275", "note": "NJ 5th in scoring, 2nd in shots; SJ 28th in goals allowed"},
-        {"source": "BangTheBook", "side": "fav", "bet": "New Jersey Devils to win Moneyline", "price": "NJD -265", "note": "NJ 12-3 at home; SJ allowed 5+ in 3 of last 5"},
-        {"source": "Beatline Sports", "side": "fav", "note": "win streak, home ice, better defense and depth; Celebrini SJ's threat"},
-        {"source": "Parlae (model)", "side": "fav", "note": "projects only a narrow NJ edge, 1.8 to 1.6 goals"}
+        {
+          "source": "Sports Betting Dime",
+          "side": "fav",
+          "bet": "Devils -1.5",
+          "price": "-108",
+          "note": "NJ 3.67 goals, 32.6 shots a game; SJ allows 3.66"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "Devils ML (moneyline column); Devils -1.5 + Timo Meier 1+ points (preview)",
+          "price": "NJD 71% (Novig)",
+          "note": "12-3 at home; SJ 31st in shot and xG suppression"
+        },
+        {
+          "source": "Fox Sports / iHeart",
+          "side": "fav",
+          "bet": "Devils ML; Devils -1.5",
+          "price": "NJD -275",
+          "note": "NJ 5th in scoring, 2nd in shots; SJ 28th in goals allowed"
+        },
+        {
+          "source": "BangTheBook",
+          "side": "fav",
+          "bet": "New Jersey Devils to win Moneyline",
+          "price": "NJD -265",
+          "note": "NJ 12-3 at home; SJ allowed 5+ in 3 of last 5"
+        },
+        {
+          "source": "PickDawgz",
+          "side": "fav",
+          "bet": "Devils -1.5",
+          "price": "-108",
+          "note": "four straight wins; NJ covered 5 of last 6 at home vs Pacific"
+        },
+        {
+          "source": "Dimers (model)",
+          "side": "fav",
+          "bet": "Sharks +1.5 (value pick)",
+          "price": "NJD 67.3%",
+          "note": "model favors NJ but sees value in SJ +1.5 (54.5%)"
+        },
+        {
+          "source": "BetMGM (model)",
+          "side": "fav",
+          "bet": "Devils to win; Sharks +1.5 spread model",
+          "price": "NJD 69.9%",
+          "note": "simulations; SJ +1.5 a near coin flip (50.9%)"
+        },
+        {
+          "source": "Beatline Sports",
+          "side": "fav",
+          "note": "win streak, home ice, better defense and depth; Celebrini SJ's threat"
+        },
+        {
+          "source": "Parlae (model)",
+          "side": "fav",
+          "note": "projects only a narrow NJ edge, 1.8 to 1.6 goals"
+        }
       ],
       "scores": [
-        {"source": "Fox Sports / iHeart", "fav": 5, "dog": 2},
-        {"source": "Beatline Sports", "fav": 4, "dog": 2}
+        {
+          "source": "Fox Sports / iHeart",
+          "fav": 5,
+          "dog": 2
+        },
+        {
+          "source": "Sports Betting Dime",
+          "fav": 4,
+          "dog": 1
+        },
+        {
+          "source": "Beatline Sports",
+          "fav": 4,
+          "dog": 2
+        }
       ],
       "goalies": {
-        "fav": {"name": "Connor Hellebuyck", "status": "Expected"},
-        "dog": {"name": "Yaroslav Askarov or Alex Nedeljkovic (sources split)", "status": "Unknown"}
+        "fav": {
+          "name": "Connor Hellebuyck",
+          "status": "Expected"
+        },
+        "dog": {
+          "name": "Yaroslav Askarov",
+          "status": "Expected"
+        }
       },
       "injuries": {
         "fav": [
-          {"player": "Brenden Dillon", "status": "Out", "note": "D; ESPN lists out, BangTheBook says suspension (Nov 30)"},
-          {"player": "Anthony Mantha", "status": "Out", "note": "RW, neck surgery, IR about a month (Nov 30)"},
-          {"player": "Johnathan Kovacevic", "status": "Out", "note": "D, ankle, IR 4-6 weeks (Nov 30)"}
+          {
+            "player": "Brenden Dillon",
+            "status": "Out",
+            "note": "D, suspended, back about Dec 5 (Inside the Rink, Dec 1)"
+          },
+          {
+            "player": "Anthony Mantha",
+            "status": "Out",
+            "note": "RW, neck, IR, about Dec 17 (Dec 1)"
+          },
+          {
+            "player": "Johnathan Kovacevic",
+            "status": "Out",
+            "note": "D, ankle, IR, about Dec 12 (Dec 1)"
+          }
         ],
         "dog": [
-          {"player": "Jacob Trouba", "status": "Day-to-day", "note": "D, lower body; RotoWire calls him a game-time decision (Nov 30)"},
-          {"player": "Kiefer Sherwood", "status": "Out", "note": "LW, IR (Nov 30)"},
-          {"player": "Igor Chernyshov", "status": "Out", "note": "LW, IR (Nov 30)"},
-          {"player": "Quentin Musty", "status": "Out", "note": "LW, IR (Nov 30)"},
-          {"player": "Logan Couture", "status": "Out", "note": "long-term (CBS)"}
+          {
+            "player": "Jacob Trouba",
+            "status": "Day-to-day",
+            "note": "D, lower body; listed to return Dec 1 (Inside the Rink, Dec 1)"
+          },
+          {
+            "player": "Kiefer Sherwood",
+            "status": "Out",
+            "note": "LW, upper body, IR; listed to return Dec 1 (Dec 1)"
+          },
+          {
+            "player": "Igor Chernyshov",
+            "status": "Out",
+            "note": "LW, upper body, IR, about Dec 8 (Dec 1)"
+          },
+          {
+            "player": "Quentin Musty",
+            "status": "Out",
+            "note": "LW, upper body, IR, about Jan 1 (Dec 1)"
+          },
+          {
+            "player": "Kyle Keyser",
+            "status": "Out",
+            "note": "G, upper body, IR (Dec 1)"
+          },
+          {
+            "player": "Logan Couture",
+            "status": "Out",
+            "note": "long-term (CBS, Nov 30)"
+          }
         ],
-        "note": "ESPN, BangTheBook (Nov 30) and CBS. No key NJ forward or Hellebuyck listed out. Beatline's NJ injury list didn't match other sources and was not used."
+        "note": "Inside the Rink (Dec 1) and CBS. No key NJ forward or Hellebuyck listed out. Goalies: Hellebuyck per the Devils' site via CBS (Dec 1), Askarov per San Jose Hockey Now via RotoWire (Dec 1); Daily Faceoff still Unconfirmed at ~11:30 AM PT."
       },
       "sources": [
-        {"site": "Fox Sports / iHeart", "url": "https://foxsportsam1280.iheart.com/content/2026-11-30-sharks-vs-devils-prediction-picks-dec-1/"},
-        {"site": "BangTheBook", "url": "https://bangthebook.com/san-jose-sharks-vs-new-jersey-devils-prediction-2026-12-01/"},
-        {"site": "Beatline Sports", "url": "https://www.beatlinesports.com/2026/11/29/beatline-nhl-sj-at-nj-2026-12-02/"},
-        {"site": "Parlae", "url": "https://parlae.io/fantasy/nhl/predictions/devils-vs-sharks"},
-        {"site": "BettingNews (odds)", "url": "https://www.bettingnews.com/nhl/matchup/2026-12-01-san_jose_sharks-new_jersey_devils-n-1/"},
-        {"site": "ESPN", "url": "https://africa.espn.com/nhl/game/_/gameId/401892832/sharks-devils"},
-        {"site": "Daily Faceoff (goalies)", "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"},
-        {"site": "CBS Sports", "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261201_SJ@NJ/"}
+        {
+          "site": "Sports Betting Dime",
+          "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+        },
+        {
+          "site": "Covers (preview)",
+          "url": "https://www.covers.com/nhl/sharks-vs-devils-prediction-picks-dec-1-2026"
+        },
+        {
+          "site": "Covers (moneyline picks)",
+          "url": "https://www.covers.com/nhl/moneyline-picks-dec-1-2026"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nhl/news/san-jose-sharks-vs-new-jersey-devils-prediction-12-01-2026-ac"
+        },
+        {
+          "site": "BetMGM",
+          "url": "https://sports.betmgm.com/en/blog/nhl/sharks-devils-prediction-odds-picks-dec-1-2026-jaa/"
+        },
+        {
+          "site": "PickDawgz",
+          "url": "https://pickdawgz.com/nhl-picks/sharks-vs-devils-prediction-12-1-2026-todays-nhl-picks/"
+        },
+        {
+          "site": "CBS Sports (Hellebuyck start)",
+          "url": "https://www.cbssports.com/fantasy/hockey/news/devils-connor-hellebuyck-set-to-start-tuesday/"
+        },
+        {
+          "site": "RotoWire (Askarov start)",
+          "url": "https://rotowire.com/hockey/headlines/yaroslav-askarov-news-tending-twine-tuesday-601880"
+        },
+        {
+          "site": "Inside the Rink (lines, injuries)",
+          "url": "https://insidetherink.com/nhl-game-preview-san-jose-sharks-at-new-jersey-devils-with-line-combinations-12-01-2026/"
+        },
+        {
+          "site": "Daily Faceoff (goalies)",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"
+        },
+        {
+          "site": "Fox Sports / iHeart",
+          "url": "https://foxsportsam1280.iheart.com/content/2026-11-30-sharks-vs-devils-prediction-picks-dec-1/"
+        },
+        {
+          "site": "BangTheBook",
+          "url": "https://bangthebook.com/san-jose-sharks-vs-new-jersey-devils-prediction-2026-12-01/"
+        },
+        {
+          "site": "Beatline Sports",
+          "url": "https://www.beatlinesports.com/2026/11/29/beatline-nhl-sj-at-nj-2026-12-02/"
+        },
+        {
+          "site": "Parlae",
+          "url": "https://parlae.io/fantasy/nhl/predictions/devils-vs-sharks"
+        },
+        {
+          "site": "CBS Sports",
+          "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261201_SJ@NJ/"
+        }
       ]
     },
     "401892834": {
       "matchup": "VAN @ WSH",
       "fav": "WSH",
       "dog": "VAN",
-      "summary": "No track: not a top-7 vs bottom-7 game (Washington sits 14th in the consensus power rank), though it scores 30. All three picks found take Washington. Vancouver is 6-21-2, has lost four straight and is 3-6-1 in its last 10, allowing 4.41 goals a game (32nd) with a 58.9% penalty kill (32nd). Washington scores 3.54 (7th) with a 24.2% power play, but its own goals against (3.75, 30th) keeps the picks from being certain. The Fox Sports/iHeart model says 5-2 Capitals; PuckCast gives Washington 74%. Vancouver is without Elias Pettersson (C), Chytil and goalie Demko. Goalies: Leevi Merilainen expected for Vancouver; Washington is unclear (Daily Faceoff lists Clay Stevenson, RotoWire Logan Thompson). Moneyline about WSH -295 to -340.",
+      "summary": "No track: not a top-7 vs bottom-7 game (Washington sits 14th in the consensus power rank), though it scores 30. Every winner pick found takes Washington. Vancouver is 6-21-2, has lost four straight (trailing 2-0 in all four), and allows 4.41 goals a game (32nd) with a 58.9% penalty kill; Washington scores 3.54 (7th) and has a power-play goal in five straight. Covers, Sports Betting Dime, Bettors Insider, BangTheBook and Fox Sports/iHeart all back the Caps; predicted scores run 4-2 to 5-2. Caveats: Washington is 4-8 in its last 12, plays its first game without Jakob Chychrun (IR), and coach Spencer Carbery is out ill (Scott Allen coaches). Logan Thompson is expected in goal; Vancouver's starter is split between Kevin Lankinen (morning-skate report) and Leevi Merilainen. Moneyline about WSH -325 to -335.",
       "picks": [
-        {"source": "Fox Sports / iHeart", "side": "fav", "bet": "Capitals ML; Capitals -1.5; Over 6.5", "price": "WSH -340", "note": "VAN lost four straight, 24-38 goals in last 10"},
-        {"source": "BangTheBook", "side": "fav", "bet": "Washington Capitals to win Moneyline", "price": "WSH -325", "note": "WSH power play vs VAN's 58.9% penalty kill"},
-        {"source": "PuckCast.ai (model)", "side": "fav", "price": "WSH 74.3%", "note": "big power-index gap; goal differential -5 vs -48"}
+        {
+          "source": "Sports Betting Dime",
+          "side": "fav",
+          "bet": "Capitals to win",
+          "note": "predictions table only, no write-up"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "Washington Capitals moneyline",
+          "price": "WSH 75% (Novig)",
+          "note": "VAN lost four straight, -11; near-last in 5v5 xG for"
+        },
+        {
+          "source": "Bettors Insider",
+          "side": "fav",
+          "bet": "Capitals moneyline",
+          "price": "WSH -325 to -330",
+          "note": "WSH 7th in scoring; VAN allows a league-worst 4.41"
+        },
+        {
+          "source": "Fox Sports / iHeart",
+          "side": "fav",
+          "bet": "Capitals ML; Capitals -1.5; Over 6.5",
+          "price": "WSH -340",
+          "note": "VAN lost four straight, 24-38 goals in last 10"
+        },
+        {
+          "source": "BangTheBook",
+          "side": "fav",
+          "bet": "Washington Capitals to win Moneyline",
+          "price": "WSH -325",
+          "note": "WSH power play vs VAN's 58.9% penalty kill"
+        },
+        {
+          "source": "PuckCast.ai (model)",
+          "side": "fav",
+          "price": "WSH 74.3%",
+          "note": "big power-index gap; goal differential -5 vs -48"
+        }
       ],
       "scores": [
-        {"source": "Fox Sports / iHeart", "fav": 5, "dog": 2}
+        {
+          "source": "Fox Sports / iHeart",
+          "fav": 5,
+          "dog": 2
+        },
+        {
+          "source": "Sports Betting Dime",
+          "fav": 4,
+          "dog": 2
+        },
+        {
+          "source": "Bettors Insider",
+          "fav": 4,
+          "dog": 2
+        }
       ],
       "goalies": {
-        "fav": {"name": "Clay Stevenson or Logan Thompson (sources split)", "status": "Unknown"},
-        "dog": {"name": "Leevi Merilainen", "status": "Expected"}
+        "fav": {
+          "name": "Logan Thompson",
+          "status": "Expected"
+        },
+        "dog": {
+          "name": "Kevin Lankinen or Leevi Merilainen (sources split)",
+          "status": "Unknown"
+        }
       },
       "injuries": {
         "fav": [
-          {"player": "Kyrou", "status": "Out", "note": "RW, upper body, IR (CBS: out until at least Dec 1)"},
-          {"player": "Sandin", "status": "Out", "note": "D, knee, about Dec 15 (CBS)"},
-          {"player": "Chychrun", "status": "Day-to-day", "note": "D, upper body; CBS day-to-day, RotoWire/BangTheBook IR (Nov 30)"}
+          {
+            "player": "Jakob Chychrun",
+            "status": "Out",
+            "note": "D, upper body, IR; first game without him this season (RMNB morning skate, Dec 1)"
+          },
+          {
+            "player": "Jordan Kyrou",
+            "status": "Out",
+            "note": "RW, upper body, IR; scratched (Dec 1)"
+          },
+          {
+            "player": "Rasmus Sandin",
+            "status": "Out",
+            "note": "D, knee, long-term IR (Dec 1)"
+          },
+          {
+            "player": "Vincent Desharnais",
+            "status": "Out",
+            "note": "D, appendectomy, day-to-day (Dec 1)"
+          }
         ],
         "dog": [
-          {"player": "Elias Pettersson", "status": "Out", "note": "C, upper body, IR Nov 28"},
-          {"player": "Chytil", "status": "Out", "note": "C, upper body, IR (CBS: at least Dec 4)"},
-          {"player": "Thatcher Demko", "status": "Out", "note": "G, hip, at least Dec 21 (CBS)"},
-          {"player": "Brisebois", "status": "Out", "note": "D, IR (CBS: at least Dec 7)"},
-          {"player": "Gallagher", "status": "Out", "note": "RW, lower body; IR per RotoWire, CBS out until about Dec 1"}
+          {
+            "player": "Elias Pettersson",
+            "status": "Out",
+            "note": "C, upper body, IR, about Dec 4 (Inside the Rink, Dec 1)"
+          },
+          {
+            "player": "Elias N. Pettersson",
+            "status": "Day-to-day",
+            "note": "D, upper body; game-time decision, skated in the morning (Canucks Army, Dec 1)"
+          },
+          {
+            "player": "Filip Chytil",
+            "status": "Out",
+            "note": "C, upper body, IR, about Dec 5 (Dec 1)"
+          },
+          {
+            "player": "Thatcher Demko",
+            "status": "Out",
+            "note": "G, hip, IR, about Dec 21 (Dec 1)"
+          },
+          {
+            "player": "Brendan Gallagher",
+            "status": "Out",
+            "note": "RW, lower body, IR (Dec 1)"
+          },
+          {
+            "player": "Guillaume Brisebois",
+            "status": "Out",
+            "note": "D, IR, about Dec 7 (Dec 1)"
+          }
         ],
-        "note": "CBS, BangTheBook (Nov 30) and RotoWire news through Nov 29; surnames only where the sources gave no first name."
+        "note": "RMNB and Canucks Army morning skates, Inside the Rink (Dec 1). Washington coach Spencer Carbery is out ill; assistant Scott Allen coaches. Vancouver goalie: Canucks Army says all indications are Lankinen (1-8, .815; first start since Nov 3); Daily Faceoff (Unconfirmed) and Bettors Insider list Merilainen."
       },
       "sources": [
-        {"site": "Fox Sports / iHeart", "url": "https://550thezone.iheart.com/content/2026-11-30-canucks-vs-capitals-prediction-picks-dec-1/"},
-        {"site": "BangTheBook", "url": "https://bangthebook.com/vancouver-canucks-vs-washington-capitals-prediction-2026-12-01/"},
-        {"site": "PuckCast.ai", "url": "https://puckcast.ai/matchup/2026020439"},
-        {"site": "RotoWire", "url": "https://www.rotowire.com/betting/nhl/game/capitals-vs-canucks-odds-2026-12-01-2998658"},
-        {"site": "Daily Faceoff (goalies)", "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"},
-        {"site": "CBS Sports", "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261201_VAN@WAS/"}
+        {
+          "site": "Sports Betting Dime",
+          "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+        },
+        {
+          "site": "Covers (moneyline picks)",
+          "url": "https://www.covers.com/nhl/moneyline-picks-dec-1-2026"
+        },
+        {
+          "site": "Bettors Insider",
+          "url": "https://bettorsinsider.com/nhl/2026/12/01/canucks-vs-capitals-prediction-washington-heavy-favorite/"
+        },
+        {
+          "site": "Action Network / Yahoo Sports (prop only)",
+          "url": "https://sports.yahoo.com/betting/articles/canucks-vs-capitals-prediction-picks-153712385.html"
+        },
+        {
+          "site": "RMNB (morning skate)",
+          "url": "https://russianmachineneverbreaks.com/2026/12/01/capitals-morning-skate-scott-allen-spencer-carbery-illness-thompson-starts-projected-lineup-chychrun-out-canucks/"
+        },
+        {
+          "site": "Canucks Army (morning skate)",
+          "url": "https://canucksarmy.com/news/scenes-morning-skate-kevin-lankinen-first-start-month-vancouver-canucks-wrap-road-trip-washington-capitals"
+        },
+        {
+          "site": "Inside the Rink (lines, injuries)",
+          "url": "https://insidetherink.com/nhl-game-preview-vancouver-canucks-at-washington-capitals-with-line-combinations-12-01-2026/"
+        },
+        {
+          "site": "Daily Faceoff (goalies)",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"
+        },
+        {
+          "site": "Fox Sports / iHeart",
+          "url": "https://550thezone.iheart.com/content/2026-11-30-canucks-vs-capitals-prediction-picks-dec-1/"
+        },
+        {
+          "site": "BangTheBook",
+          "url": "https://bangthebook.com/vancouver-canucks-vs-washington-capitals-prediction-2026-12-01/"
+        },
+        {
+          "site": "PuckCast.ai",
+          "url": "https://puckcast.ai/matchup/2026020439"
+        }
       ]
     },
     "401892837": {
       "matchup": "DAL @ SEA",
       "fav": "DAL",
       "dog": "SEA",
-      "summary": "No track: not a top-7 vs bottom-7 game (Dallas 10th, Seattle 24th in the consensus power rank), though it scores 28. Three of four picks take Dallas (16-8-2, 7-3 in its last 10, 6-2-2 on the road), pointing to its defense (2.54 goals allowed, 3rd) and an 88.5% penalty kill, plus its 25% power play against Seattle's 65.7% kill (31st). Jake Oettinger (14-5-1, .910; 7-1-1, .934 career vs Seattle) is expected; Joey Daccord (.882) is expected for Seattle with Philipp Grubauer on IR. Contrarian: the Fox Sports/iHeart model picks Seattle 4-3 at +146. Dallas has Roope Hintz day-to-day and Matt Duchene out; Seattle is without Jared McCann. Moneyline about DAL -150 to -172.",
+      "summary": "No track: not a top-7 vs bottom-7 game (Dallas 10th, Seattle 24th in the consensus power rank), though it scores 25. Most picks take Dallas (16-8-2, 6-2-2 on the road), led by Action Network's best bet on the Stars moneyline at -180; Covers, BangTheBook and DocSports also back the Stars, and PickDawgz and therx take Dallas -1.5. Their case: Dallas allows 2.54 goals (3rd) with an 88.5% penalty kill, has won the last 10 meetings, and its power play faces Seattle's 65.7% kill (31st). Seattle is thinner after putting Berkly Catton (its points leader) and Bobby McMann on IR. Contrarian: the Fox Sports/iHeart model picks Seattle 4-3, and Dimers (Dallas 57.5%) calls the Kraken moneyline the value. Jake Oettinger and Joey Daccord are expected. Roope Hintz is day-to-day but expected to play. Moneyline about DAL -170 to -180.",
       "picks": [
-        {"source": "BangTheBook", "side": "fav", "bet": "Dallas Stars to win Moneyline", "price": "DAL -170", "note": "better defense and penalty kill; Robertson 33 points"},
-        {"source": "therx", "side": "fav", "bet": "Dallas -1.5; Under 5.5 (+106)", "price": "DAL -150", "note": "Dallas power play vs Seattle's weak penalty kill"},
-        {"source": "Parlae (model)", "side": "fav", "note": "narrow Dallas edge, 1.6 to 1.5 projected goals"},
-        {"source": "Fox Sports / iHeart", "side": "dog", "bet": "Kraken ML; Kraken +1.5; Over 5.5", "price": "SEA +146", "note": "computer model pick"}
+        {
+          "source": "Action Network / Yahoo Sports",
+          "side": "fav",
+          "bet": "Stars ML",
+          "price": "DAL -180",
+          "note": "rested road favorite system; DAL 12-2-0 scoring 3+"
+        },
+        {
+          "source": "Sports Betting Dime",
+          "side": "fav",
+          "bet": "Under 5.5",
+          "note": "low shot volumes both sides; DAL 88.5% penalty kill"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "Dallas Stars moneyline",
+          "price": "DAL 60% (Novig)",
+          "note": "DAL 2.54 goals allowed (3rd); SEA without Catton"
+        },
+        {
+          "source": "BangTheBook",
+          "side": "fav",
+          "bet": "Dallas Stars to win Moneyline",
+          "price": "DAL -170",
+          "note": "better defense and penalty kill; Robertson 33 points"
+        },
+        {
+          "source": "DocSports",
+          "side": "fav",
+          "bet": "Take Dallas",
+          "price": "DAL -170",
+          "note": "stronger record; SEA 65.7% penalty kill"
+        },
+        {
+          "source": "PickDawgz",
+          "side": "fav",
+          "bet": "Stars -1.5",
+          "price": "+142",
+          "note": "DAL won the last 10 meetings; SEA 31st on the penalty kill"
+        },
+        {
+          "source": "therx",
+          "side": "fav",
+          "bet": "Dallas -1.5; Under 5.5 (+106)",
+          "price": "DAL -150",
+          "note": "Dallas power play vs Seattle's weak penalty kill"
+        },
+        {
+          "source": "Parlae (model)",
+          "side": "fav",
+          "note": "narrow Dallas edge, 1.6 to 1.5 projected goals"
+        },
+        {
+          "source": "Dimers (model)",
+          "side": "fav",
+          "bet": "Kraken ML (value pick)",
+          "price": "DAL 57.5%",
+          "note": "model favors DAL but rates SEA 42.4% vs a 38.5% price"
+        },
+        {
+          "source": "Fox Sports / iHeart",
+          "side": "dog",
+          "bet": "Kraken ML; Kraken +1.5; Over 5.5",
+          "price": "SEA +146",
+          "note": "computer model pick"
+        }
       ],
       "scores": [
-        {"source": "Fox Sports / iHeart", "fav": 3, "dog": 4}
+        {
+          "source": "Sports Betting Dime",
+          "fav": 3,
+          "dog": 1
+        },
+        {
+          "source": "Fox Sports / iHeart",
+          "fav": 3,
+          "dog": 4
+        }
       ],
       "goalies": {
-        "fav": {"name": "Jake Oettinger", "status": "Expected"},
-        "dog": {"name": "Joey Daccord", "status": "Expected"}
+        "fav": {
+          "name": "Jake Oettinger",
+          "status": "Expected"
+        },
+        "dog": {
+          "name": "Joey Daccord",
+          "status": "Expected"
+        }
       },
       "injuries": {
         "fav": [
-          {"player": "Roope Hintz", "status": "Day-to-day", "note": "C, upper body (Nov 30)"},
-          {"player": "Matt Duchene", "status": "Out", "note": "core muscle surgery, IR (Nov 30)"},
-          {"player": "Lian Bichsel", "status": "Out", "note": "D, lower body, IR (Nov 30)"},
-          {"player": "Kyle Capobianco", "status": "Out", "note": "D, leg, IR (Nov 30)"},
-          {"player": "Tyler Myers", "status": "Unknown", "note": "availability needs confirmation (therx only)"}
+          {
+            "player": "Roope Hintz",
+            "status": "Day-to-day",
+            "note": "C, upper body; missed practice, coach expects him to play (Inside the Rink, Dec 1)"
+          },
+          {
+            "player": "Justin Hryckowian",
+            "status": "Probable",
+            "note": "missed practice, coach expects him to play (Dec 1)"
+          },
+          {
+            "player": "Matt Duchene",
+            "status": "Out",
+            "note": "C, abdomen, IR, about Jan 12 (Dec 1)"
+          },
+          {
+            "player": "Lian Bichsel",
+            "status": "Out",
+            "note": "D, lower body, IR, about Dec 9 (Dec 1)"
+          },
+          {
+            "player": "Kyle Capobianco",
+            "status": "Out",
+            "note": "D, leg, IR, about Dec 12 (Dec 1)"
+          }
         ],
         "dog": [
-          {"player": "Jared McCann", "status": "Out", "note": "lower body, IR (Nov 30)"},
-          {"player": "Philipp Grubauer", "status": "Out", "note": "G, upper body, IR (Nov 30)"},
-          {"player": "Jake O'Brien", "status": "Out", "note": "lower body, IR (Nov 30)"},
-          {"player": "Berkly Catton", "status": "Day-to-day", "note": "lower body; leads Seattle with 19 points (Nov 30)"},
-          {"player": "Bobby McMann", "status": "Day-to-day", "note": "upper body (Nov 30)"}
+          {
+            "player": "Berkly Catton",
+            "status": "Out",
+            "note": "C, lower body, placed on IR Nov 30, at least three games; Seattle's points leader"
+          },
+          {
+            "player": "Bobby McMann",
+            "status": "Out",
+            "note": "upper body, placed on IR Nov 30"
+          },
+          {
+            "player": "Jared McCann",
+            "status": "Out",
+            "note": "LW, lower body, IR, about Jan 2 (Dec 1)"
+          },
+          {
+            "player": "Philipp Grubauer",
+            "status": "Out",
+            "note": "G, upper body, IR, about Dec 6 (Dec 1)"
+          },
+          {
+            "player": "Jake O'Brien",
+            "status": "Out",
+            "note": "lower body, IR, about Dec 10 (Dec 1)"
+          }
         ],
-        "note": "BangTheBook (Nov 30), therx, Bleacher Report/CBS injury lists."
+        "note": "Inside the Rink, Wisevoter and PickDawgz (Dec 1). Seattle recalled Jani Nyman and Jagger Firkus. No source confirms a starter yet: Daily Faceoff lists Oettinger and Daccord as Unconfirmed; Grubauer is on IR."
       },
       "sources": [
-        {"site": "BangTheBook", "url": "https://bangthebook.com/dallas-stars-vs-seattle-kraken-prediction-2026-12-01/"},
-        {"site": "therx", "url": "https://www.therx.com/nhl/stars-kraken-betting-picks-dec-1-2026/56439/"},
-        {"site": "Parlae", "url": "https://parlae.io/fantasy/nhl/predictions/kraken-vs-stars"},
-        {"site": "Fox Sports / iHeart", "url": "https://550thezone.iheart.com/content/2026-11-30-stars-vs-kraken-prediction-picks-dec-1/"},
-        {"site": "Southern Sports Today (AP preview)", "url": "https://www.southernsportstoday.com/2026/12/01/stars-aim-to-stay-in-central-division-race-as-they-visit-kraken/"},
-        {"site": "BettingNews (odds)", "url": "https://www.bettingnews.com/nhl/matchup/2026-12-01-dallas_stars-seattle_kraken-n-1/"},
-        {"site": "Bleacher Report", "url": "https://bleacherreport.com/game/dallas-stars-vs-seattle-kraken-2026-12-1-20-40"}
+        {
+          "site": "Action Network / Yahoo Sports",
+          "url": "https://sports.yahoo.com/betting/articles/stars-vs-kraken-prediction-picks-164118223.html"
+        },
+        {
+          "site": "Sports Betting Dime",
+          "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+        },
+        {
+          "site": "Covers (moneyline picks)",
+          "url": "https://www.covers.com/nhl/moneyline-picks-dec-1-2026"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nhl/news/dallas-stars-vs-seattle-kraken-prediction-12-01-2026-ac"
+        },
+        {
+          "site": "DocSports",
+          "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/dallas-stars-vs-seattle-kraken-prediction-12-1-2026-nhl-picks-best-bets-odds.html"
+        },
+        {
+          "site": "PickDawgz",
+          "url": "https://pickdawgz.com/nhl-picks/stars-vs-kraken-prediction-12-1-2026-todays-nhl-picks/"
+        },
+        {
+          "site": "Inside the Rink (lines, injuries)",
+          "url": "https://insidetherink.com/nhl-game-preview-dallas-stars-at-seattle-kraken-with-line-combinations-12-01-2026/"
+        },
+        {
+          "site": "Wisevoter (Kraken IR moves)",
+          "url": "https://wisevoter.com/world/us/wa/seattle/2026/12/01/kraken-catton-mcmann-injured-reserve"
+        },
+        {
+          "site": "Daily Faceoff (goalies)",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01"
+        },
+        {
+          "site": "BangTheBook",
+          "url": "https://bangthebook.com/dallas-stars-vs-seattle-kraken-prediction-2026-12-01/"
+        },
+        {
+          "site": "therx",
+          "url": "https://www.therx.com/nhl/stars-kraken-betting-picks-dec-1-2026/56439/"
+        },
+        {
+          "site": "Parlae",
+          "url": "https://parlae.io/fantasy/nhl/predictions/kraken-vs-stars"
+        },
+        {
+          "site": "Fox Sports / iHeart",
+          "url": "https://550thezone.iheart.com/content/2026-11-30-stars-vs-kraken-prediction-picks-dec-1/"
+        }
       ]
     }
   },
-  "notes": "Night-before pass (evening run, Nov 30 ~10:25 PM PT); the morning run will refresh it. Covered: 1 tracked (SJS@NJD, Watch list) and 2 not tracked but scoring over 20 (VAN@WSH 30, DAL@SEA 28). None of the preferred outlets (Yahoo/NBC Rotoworld, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) had a preview for these games yet; Covers, Dimers, Pickswise and NHL.com results were all older games and were ignored. No goalie is confirmed (Daily Faceoff 0 of 18). Sources split on the SJS and WSH starters, so both are marked Unknown. Parlae's projected goals are fractional and are not listed as predicted scores."
+  "notes": "Game-day refresh (morning run, Dec 1 ~11:30 AM PT) of the night-before pass. Covered: 1 tracked (SJS@NJD, Watch list) and 2 not tracked but scoring over 20 (VAN@WSH 30, DAL@SEA 25; DAL@SEA was 28 last night). Added today: Sports Betting Dime (all three games), Action Network via Yahoo Sports (DAL@SEA moneyline pick; VAN@WSH only a goalscorer prop, so no pick row), Covers, Dimers, BetMGM, PickDawgz, DocSports, Bettors Insider, plus morning-skate goalie and injury reports. No SI Betting, FanDuel Research or NBC/Rotoworld preview for these games was found. Daily Faceoff showed 2 of 18 starters confirmed, none in these games; goalie statuses are Expected from team reporters. Vancouver's starter is split (Canucks Army: Lankinen; Daily Faceoff and Bettors Insider: Merilainen), so it is Unknown. Model sites that favor the favorite but recommend the underdog as value (Dimers) are counted on the favorite's side, with the bet as written. Fractional model projections (Parlae) are not listed as predicted scores. Covers and SportsbookReview game pages for some games failed to load and were not used."
 }
