@@ -3,8 +3,8 @@
  "date_label": "Tuesday, December 1",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-01T10:01:02-08:00",
- "built_label": "Tue Dec 1, 10:01 AM PT",
+ "built_at": "2026-12-01T10:49:13-08:00",
+ "built_label": "Tue Dec 1, 10:49 AM PT",
  "metrics_through": "2026-11-30",
  "metrics_through_label": "Nov 30",
  "max": 40,
@@ -12,7 +12,12 @@
  "bottom_from": 26,
  "match_top": 7,
  "match_bottom_from": 26,
- "power_sources": {},
+ "power_sources": {
+  "nhl_com": {
+   "date": "2026-11-26",
+   "url": "https://www.nhl.com/news/super-16-nhl-power-rankings-november-26-2026"
+  }
+ },
  "games": [
   {
    "id": "401892832",
@@ -174,9 +179,10 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 2,
+     "rank": 5,
      "own": 2,
-     "avg": 2.0
+     "avg": 5.0,
+     "nhl_com": 8
     },
     "goalie": {
      "name": "Connor Hellebuyck",
@@ -293,7 +299,7 @@
       "pts": 3,
       "opp_pts": 6,
       "extra": false,
-      "opp_power_rank": 5
+      "opp_power_rank": 9
      },
      {
       "game_id": 2026020410,
@@ -303,7 +309,7 @@
       "pts": 4,
       "opp_pts": 1,
       "extra": false,
-      "opp_power_rank": 7
+      "opp_power_rank": 6
      },
      {
       "game_id": 2026020398,
@@ -378,13 +384,14 @@
     "power": {
      "rank": 29,
      "own": 29,
-     "avg": 29.0
+     "avg": 29.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Yaroslav Askarov",
      "last": "Askarov",
      "espn_id": "4697394",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "Y. Askarov",
@@ -472,7 +479,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": true,
-      "detail": "NJD #2 vs SJS #29"
+      "detail": "NJD #5 vs SJS #29"
      },
      {
       "rule": "A",
@@ -801,9 +808,9 @@
    "lean": "Lean: NJD (watch list)",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01SJNJ",
-    "fav_prob": 0.715,
-    "bid": 0.71,
-    "ask": 0.72
+    "fav_prob": 0.705,
+    "bid": 0.7,
+    "ask": 0.71
    },
    "readout": {
     "matchup": "SJS @ NJD",
@@ -1019,7 +1026,7 @@
       "pts": 4,
       "opp_pts": 1,
       "extra": false,
-      "opp_power_rank": 16
+      "opp_power_rank": 17
      },
      {
       "game_id": 2026020406,
@@ -1029,7 +1036,7 @@
       "pts": 2,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 11
+      "opp_power_rank": 12
      },
      {
       "game_id": 2026020392,
@@ -1102,9 +1109,10 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 13,
+     "rank": 14,
      "own": 13,
-     "avg": 13.0
+     "avg": 13.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Logan Thompson",
@@ -1223,7 +1231,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 8
+      "opp_power_rank": 10
      },
      {
       "game_id": 2026020405,
@@ -1308,7 +1316,8 @@
     "power": {
      "rank": 32,
      "own": 32,
-     "avg": 32.0
+     "avg": 32.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Kevin Lankinen",
@@ -1424,7 +1433,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "WSH #13 vs VAN #32"
+      "detail": "WSH #14 vs VAN #32"
      },
      {
       "rule": "A",
@@ -1446,7 +1455,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (WSH #13, VAN #32)"
+     "Not a top-7 vs bottom-7 matchup (WSH #14, VAN #32)"
     ],
     "warnings": [
      "Info: VAN starting its backup goalie (Kevin Lankinen)"
@@ -1751,7 +1760,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (WSH #13, VAN #32). Logan Thompson in goal for WSH (confirmed). Biggest edge over the last 5: xGF% 5v5 (WSH #5, VAN #32). WSH 2-1-0 in its last 3, VAN 0-2-1.",
+   "summary": "Not a top-7 vs bottom-7 matchup (WSH #14, VAN #32). Logan Thompson in goal for WSH (confirmed). Biggest edge over the last 5: xGF% 5v5 (WSH #5, VAN #32). WSH 2-1-0 in its last 3, VAN 0-2-1.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01VANWSH",
@@ -1956,7 +1965,7 @@
       "pts": 2,
       "opp_pts": 3,
       "extra": true,
-      "opp_power_rank": 12
+      "opp_power_rank": 8
      },
      {
       "game_id": 2026020414,
@@ -1966,7 +1975,7 @@
       "pts": 4,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 12
+      "opp_power_rank": 8
      },
      {
       "game_id": 2026020399,
@@ -2041,7 +2050,8 @@
     "power": {
      "rank": 24,
      "own": 24,
-     "avg": 24.0
+     "avg": 24.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Joey Daccord",
@@ -2167,7 +2177,7 @@
       "pts": 7,
       "opp_pts": 4,
       "extra": false,
-      "opp_power_rank": 9
+      "opp_power_rank": 11
      },
      {
       "game_id": 2026020403,
@@ -2177,7 +2187,7 @@
       "pts": 3,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 16
+      "opp_power_rank": 17
      },
      {
       "game_id": 2026020395,
@@ -2187,7 +2197,7 @@
       "pts": 1,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 18
+      "opp_power_rank": 16
      }
     ],
     "trend_games": [
@@ -2250,9 +2260,10 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 10,
+     "rank": 7,
      "own": 10,
-     "avg": 10.0
+     "avg": 7.0,
+     "nhl_com": 4
     },
     "goalie": {
      "name": "Jake Oettinger",
@@ -2337,7 +2348,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "DAL #10 vs SEA #24"
+      "detail": "DAL #7 vs SEA #24"
      },
      {
       "rule": "A",
@@ -2359,7 +2370,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (DAL #10, SEA #24)"
+     "Not a top-7 vs bottom-7 matchup (DAL #7, SEA #24)"
     ],
     "warnings": [
      "Info: SEA starting its backup goalie (Joey Daccord)"
@@ -2664,7 +2675,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (DAL #10, SEA #24). Jake Oettinger in goal for DAL (probable). Biggest edge over the last 5: PP%+PK% (DAL #6, SEA #25). DAL 1-2-0 in its last 3, SEA 1-1-1.",
+   "summary": "Not a top-7 vs bottom-7 matchup (DAL #7, SEA #24). Jake Oettinger in goal for DAL (probable). Biggest edge over the last 5: PP%+PK% (DAL #6, SEA #25). DAL 1-2-0 in its last 3, SEA 1-1-1.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01DALSEA",
@@ -2909,7 +2920,7 @@
       "pts": 2,
       "opp_pts": 1,
       "extra": false,
-      "opp_power_rank": 14
+      "opp_power_rank": 13
      }
     ],
     "trend_games": [
@@ -2974,7 +2985,8 @@
     "power": {
      "rank": 21,
      "own": 21,
-     "avg": 21.0
+     "avg": 21.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Darcy Kuemper",
@@ -3081,7 +3093,7 @@
       "pts": 6,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 14
+      "opp_power_rank": 13
      },
      {
       "game_id": 2026020410,
@@ -3101,7 +3113,7 @@
       "pts": 5,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 12
+      "opp_power_rank": 8
      }
     ],
     "trend_games": [
@@ -3164,9 +3176,10 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 7,
+     "rank": 6,
      "own": 7,
-     "avg": 7.0
+     "avg": 7.0,
+     "nhl_com": 7
     },
     "goalie": {
      "name": "Carter Hart",
@@ -3222,7 +3235,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "VGK #7 vs LAK #21"
+      "detail": "VGK #6 vs LAK #21"
      },
      {
       "rule": "A",
@@ -3244,7 +3257,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (VGK #7, LAK #21)"
+     "Not a top-7 vs bottom-7 matchup (VGK #6, LAK #21)"
     ],
     "warnings": [],
     "flags": [],
@@ -3547,7 +3560,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (VGK #7, LAK #21). Carter Hart in goal for VGK (probable). VGK 2-1-0 in its last 3, LAK 3-0-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (VGK #6, LAK #21). Carter Hart in goal for VGK (probable). VGK 2-1-0 in its last 3, LAK 3-0-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01VGKLA",
@@ -3633,7 +3646,7 @@
       "pts": 2,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 18
+      "opp_power_rank": 16
      },
      {
       "game_id": 2026020407,
@@ -3718,7 +3731,8 @@
     "power": {
      "rank": 23,
      "own": 23,
-     "avg": 23.0
+     "avg": 23.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Daniil Tarasov",
@@ -3852,7 +3866,7 @@
       "pts": 3,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 2
+      "opp_power_rank": 5
      },
      {
       "game_id": 2026020391,
@@ -3927,7 +3941,8 @@
     "power": {
      "rank": 26,
      "own": 26,
-     "avg": 26.0
+     "avg": 26.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Devin Cooley",
@@ -4512,7 +4527,8 @@
     "power": {
      "rank": 30,
      "own": 30,
-     "avg": 30.0
+     "avg": 30.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Lukas Dostal",
@@ -4549,18 +4565,11 @@
     ],
     "injuries": [
      {
-      "name": "Laurent Brossoit",
-      "last": "Brossoit",
-      "status": "Day-To-Day",
-      "date": "2026-11-30T18:49Z",
-      "comment": "day-to-day"
-     },
-     {
       "name": "A.J. Greer",
       "last": "Greer",
       "status": "Injured Reserve",
-      "date": "2026-11-28T20:09Z",
-      "comment": "Greer (upper body) was placed on long-term injured reserve Saturday, according to Zach Cavanagh of The Sporting Tribune."
+      "date": "2026-12-01T18:15Z",
+      "comment": "Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News."
      },
      {
       "name": "Leo Carlsson",
@@ -4641,7 +4650,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 5
+      "opp_power_rank": 9
      },
      {
       "game_id": 2026020396,
@@ -4651,7 +4660,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": false,
-      "opp_power_rank": 9
+      "opp_power_rank": 11
      }
     ],
     "trend_games": [
@@ -4714,9 +4723,10 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 6,
+     "rank": 2,
      "own": 6,
-     "avg": 6.0
+     "avg": 4.0,
+     "nhl_com": 2
     },
     "goalie": {
      "name": "Jesper Wallstedt",
@@ -4801,7 +4811,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": true,
-      "detail": "MIN #6 vs ANA #30"
+      "detail": "MIN #2 vs ANA #30"
      },
      {
       "rule": "A",
@@ -5232,7 +5242,7 @@
       "pts": 3,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 7
+      "opp_power_rank": 6
      }
     ],
     "trend_games": [
@@ -5295,9 +5305,10 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 12,
+     "rank": 8,
      "own": 12,
-     "avg": 12.0
+     "avg": 7.5,
+     "nhl_com": 3
     },
     "goalie": {
      "name": "Devon Levi",
@@ -5520,7 +5531,8 @@
     "power": {
      "rank": 20,
      "own": 20,
-     "avg": 20.0
+     "avg": 20.0,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Colten Ellis",
@@ -5612,7 +5624,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "EDM #12 vs BUF #20"
+      "detail": "EDM #8 vs BUF #20"
      },
      {
       "rule": "A",
@@ -5634,7 +5646,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (EDM #12, BUF #20)"
+     "Not a top-7 vs bottom-7 matchup (EDM #8, BUF #20)"
     ],
     "warnings": [
      "Info: BUF starting its backup goalie (Colten Ellis)"
@@ -5939,7 +5951,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (EDM #12, BUF #20). Devon Levi in goal for EDM (confirmed). EDM 1-2-0 in its last 3, BUF 2-1-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (EDM #8, BUF #20). Devon Levi in goal for EDM (confirmed). EDM 1-2-0 in its last 3, BUF 2-1-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01BUFEDM",
@@ -6045,7 +6057,7 @@
       "pts": 3,
       "opp_pts": 2,
       "extra": true,
-      "opp_power_rank": 16
+      "opp_power_rank": 17
      }
     ],
     "trend_games": [
@@ -6108,9 +6120,10 @@
     "is_fav": false,
     "b2b": false,
     "power": {
-     "rank": 17,
+     "rank": 18,
      "own": 17,
-     "avg": 17.0
+     "avg": 16.5,
+     "nhl_com": 16
     },
     "goalie": {
      "name": "Ilya Sorokin",
@@ -6239,7 +6252,7 @@
       "pts": 3,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 13
+      "opp_power_rank": 14
      },
      {
       "game_id": 2026020389,
@@ -6312,9 +6325,10 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 11,
+     "rank": 12,
      "own": 11,
-     "avg": 11.0
+     "avg": 12.0,
+     "nhl_com": 13
     },
     "goalie": {
      "name": "Jacob Markstrom",
@@ -6390,7 +6404,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "FLA #11 vs NYI #17"
+      "detail": "FLA #12 vs NYI #18"
      },
      {
       "rule": "A",
@@ -6412,7 +6426,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (FLA #11, NYI #17)"
+     "Not a top-7 vs bottom-7 matchup (FLA #12, NYI #18)"
     ],
     "warnings": [],
     "flags": [],
@@ -6715,7 +6729,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (FLA #11, NYI #17). Jacob Markstrom in goal for FLA (probable). FLA 2-1-0 in its last 3, NYI 2-1-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (FLA #12, NYI #18). Jacob Markstrom in goal for FLA (probable). FLA 2-1-0 in its last 3, NYI 2-1-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01FLANYI",
@@ -6884,9 +6898,10 @@
     "is_fav": false,
     "b2b": false,
     "power": {
-     "rank": 8,
+     "rank": 10,
      "own": 8,
-     "avg": 8.0
+     "avg": 8.5,
+     "nhl_com": 9
     },
     "goalie": {
      "name": "Jeremy Swayman",
@@ -7004,7 +7019,7 @@
       "pts": 4,
       "opp_pts": 3,
       "extra": true,
-      "opp_power_rank": 6
+      "opp_power_rank": 2
      },
      {
       "game_id": 2026020397,
@@ -7014,7 +7029,7 @@
       "pts": 6,
       "opp_pts": 0,
       "extra": false,
-      "opp_power_rank": 14
+      "opp_power_rank": 13
      }
     ],
     "trend_games": [
@@ -7077,9 +7092,10 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 5,
+     "rank": 9,
      "own": 5,
-     "avg": 5.0
+     "avg": 8.0,
+     "nhl_com": 11
     },
     "goalie": {
      "name": "Mackenzie Blackwood",
@@ -7168,7 +7184,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "COL #5 vs BOS #8"
+      "detail": "COL #9 vs BOS #10"
      },
      {
       "rule": "A",
@@ -7190,7 +7206,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (COL #5, BOS #8)"
+     "Not a top-7 vs bottom-7 matchup (COL #9, BOS #10)"
     ],
     "warnings": [
      "COL key skater out: Martin Necas"
@@ -7495,7 +7511,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (COL #5, BOS #8). Mackenzie Blackwood in goal for COL (confirmed). Biggest edge over the last 5: GSAx/gm (COL #2, BOS #17). COL 3-0-0 in its last 3, BOS 1-2-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (COL #9, BOS #10). Mackenzie Blackwood in goal for COL (confirmed). Biggest edge over the last 5: GSAx/gm (COL #2, BOS #17). COL 3-0-0 in its last 3, BOS 1-2-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC01COLBOS",
@@ -7505,9 +7521,7 @@
    }
   }
  ],
- "notes": [
-  "No published power rankings saved yet: the consensus is our own rank only."
- ],
+ "notes": [],
  "summary": {
   "date": "2026-12-01",
   "date_label": "Tuesday, December 1",
@@ -7516,200 +7530,232 @@
   "in_range": 2,
   "qualified": 0,
   "watch": 1,
-  "built_label": "Tue Dec 1, 10:01 AM PT"
+  "built_label": "Tue Dec 1, 10:49 AM PT"
  },
  "power_table": [
   {
    "abbr": "CAR",
    "rank": 1,
    "own": 1,
-   "avg": 1.0
+   "avg": 1.0,
+   "nhl_com": 1
   },
   {
-   "abbr": "NJD",
+   "abbr": "MIN",
    "rank": 2,
-   "own": 2,
-   "avg": 2.0
+   "own": 6,
+   "avg": 4.0,
+   "nhl_com": 2
   },
   {
    "abbr": "OTT",
    "rank": 3,
    "own": 3,
-   "avg": 3.0
+   "avg": 4.5,
+   "nhl_com": 6
   },
   {
    "abbr": "TBL",
    "rank": 4,
    "own": 4,
-   "avg": 4.0
+   "avg": 4.5,
+   "nhl_com": 5
   },
   {
-   "abbr": "COL",
+   "abbr": "NJD",
    "rank": 5,
-   "own": 5,
-   "avg": 5.0
-  },
-  {
-   "abbr": "MIN",
-   "rank": 6,
-   "own": 6,
-   "avg": 6.0
+   "own": 2,
+   "avg": 5.0,
+   "nhl_com": 8
   },
   {
    "abbr": "VGK",
-   "rank": 7,
+   "rank": 6,
    "own": 7,
-   "avg": 7.0
-  },
-  {
-   "abbr": "BOS",
-   "rank": 8,
-   "own": 8,
-   "avg": 8.0
-  },
-  {
-   "abbr": "UTA",
-   "rank": 9,
-   "own": 9,
-   "avg": 9.0
+   "avg": 7.0,
+   "nhl_com": 7
   },
   {
    "abbr": "DAL",
-   "rank": 10,
+   "rank": 7,
    "own": 10,
-   "avg": 10.0
-  },
-  {
-   "abbr": "FLA",
-   "rank": 11,
-   "own": 11,
-   "avg": 11.0
+   "avg": 7.0,
+   "nhl_com": 4
   },
   {
    "abbr": "EDM",
-   "rank": 12,
+   "rank": 8,
    "own": 12,
-   "avg": 12.0
+   "avg": 7.5,
+   "nhl_com": 3
   },
   {
-   "abbr": "WSH",
-   "rank": 13,
-   "own": 13,
-   "avg": 13.0
+   "abbr": "COL",
+   "rank": 9,
+   "own": 5,
+   "avg": 8.0,
+   "nhl_com": 11
+  },
+  {
+   "abbr": "BOS",
+   "rank": 10,
+   "own": 8,
+   "avg": 8.5,
+   "nhl_com": 9
+  },
+  {
+   "abbr": "UTA",
+   "rank": 11,
+   "own": 9,
+   "avg": 9.0,
+   "nhl_com": null
+  },
+  {
+   "abbr": "FLA",
+   "rank": 12,
+   "own": 11,
+   "avg": 12.0,
+   "nhl_com": 13
   },
   {
    "abbr": "MTL",
-   "rank": 14,
+   "rank": 13,
    "own": 14,
-   "avg": 14.0
+   "avg": 12.0,
+   "nhl_com": 10
+  },
+  {
+   "abbr": "WSH",
+   "rank": 14,
+   "own": 13,
+   "avg": 13.0,
+   "nhl_com": null
   },
   {
    "abbr": "NYR",
    "rank": 15,
    "own": 15,
-   "avg": 15.0
-  },
-  {
-   "abbr": "STL",
-   "rank": 16,
-   "own": 16,
-   "avg": 16.0
-  },
-  {
-   "abbr": "NYI",
-   "rank": 17,
-   "own": 17,
-   "avg": 17.0
+   "avg": 14.5,
+   "nhl_com": 14
   },
   {
    "abbr": "NSH",
-   "rank": 18,
+   "rank": 16,
    "own": 18,
-   "avg": 18.0
+   "avg": 15.0,
+   "nhl_com": 12
+  },
+  {
+   "abbr": "STL",
+   "rank": 17,
+   "own": 16,
+   "avg": 15.5,
+   "nhl_com": 15
+  },
+  {
+   "abbr": "NYI",
+   "rank": 18,
+   "own": 17,
+   "avg": 16.5,
+   "nhl_com": 16
   },
   {
    "abbr": "WPG",
    "rank": 19,
    "own": 19,
-   "avg": 19.0
+   "avg": 19.0,
+   "nhl_com": null
   },
   {
    "abbr": "BUF",
    "rank": 20,
    "own": 20,
-   "avg": 20.0
+   "avg": 20.0,
+   "nhl_com": null
   },
   {
    "abbr": "LAK",
    "rank": 21,
    "own": 21,
-   "avg": 21.0
+   "avg": 21.0,
+   "nhl_com": null
   },
   {
    "abbr": "PIT",
    "rank": 22,
    "own": 22,
-   "avg": 22.0
+   "avg": 22.0,
+   "nhl_com": null
   },
   {
    "abbr": "DET",
    "rank": 23,
    "own": 23,
-   "avg": 23.0
+   "avg": 23.0,
+   "nhl_com": null
   },
   {
    "abbr": "SEA",
    "rank": 24,
    "own": 24,
-   "avg": 24.0
+   "avg": 24.0,
+   "nhl_com": null
   },
   {
    "abbr": "TOR",
    "rank": 25,
    "own": 25,
-   "avg": 25.0
+   "avg": 25.0,
+   "nhl_com": null
   },
   {
    "abbr": "CGY",
    "rank": 26,
    "own": 26,
-   "avg": 26.0
+   "avg": 26.0,
+   "nhl_com": null
   },
   {
    "abbr": "CBJ",
    "rank": 27,
    "own": 27,
-   "avg": 27.0
+   "avg": 27.0,
+   "nhl_com": null
   },
   {
    "abbr": "CHI",
    "rank": 28,
    "own": 28,
-   "avg": 28.0
+   "avg": 28.0,
+   "nhl_com": null
   },
   {
    "abbr": "SJS",
    "rank": 29,
    "own": 29,
-   "avg": 29.0
+   "avg": 29.0,
+   "nhl_com": null
   },
   {
    "abbr": "ANA",
    "rank": 30,
    "own": 30,
-   "avg": 30.0
+   "avg": 30.0,
+   "nhl_com": null
   },
   {
    "abbr": "PHI",
    "rank": 31,
    "own": 31,
-   "avg": 31.0
+   "avg": 31.0,
+   "nhl_com": null
   },
   {
    "abbr": "VAN",
    "rank": 32,
    "own": 32,
-   "avg": 32.0
+   "avg": 32.0,
+   "nhl_com": null
   }
  ]
 }
