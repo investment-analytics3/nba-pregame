@@ -3,8 +3,8 @@
  "date_label": "Wednesday, December 2",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-02T08:01:01-08:00",
- "built_label": "Wed Dec 2, 8:01 AM PT",
+ "built_at": "2026-12-02T09:00:56-08:00",
+ "built_label": "Wed Dec 2, 9:00 AM PT",
  "metrics_through": "2026-12-01",
  "metrics_through_label": "Dec 1",
  "max": 40,
@@ -1809,12 +1809,12 @@
      "nhl_com": 10
     },
     "goalie": {
-     "name": "Jakub Dobes",
-     "last": "Dobes",
-     "espn_id": "4697686",
-     "confirmed": false
+     "name": "Jacob Fowler",
+     "last": "Fowler",
+     "espn_id": "5188437",
+     "confirmed": true
     },
-    "goalie_status": "backup",
+    "goalie_status": "regular",
     "regular_goalie_name": "J. Fowler",
     "goalies": [
      {
@@ -1840,16 +1840,16 @@
      {
       "name": "Kaiden Guhle",
       "last": "Guhle",
-      "status": "Day-To-Day",
-      "date": "2026-12-01T13:59Z",
-      "comment": "day-to-day"
+      "status": "Out",
+      "date": "2026-12-02T16:21Z",
+      "comment": "Guhle (upper body) isn't expected to play Wednesday versus Tampa Bay, per Renaud Lavoie of TVA Sports."
      },
      {
       "name": "Zack Bolduc",
       "last": "Bolduc",
-      "status": "Day-To-Day",
-      "date": "2026-12-01T13:59Z",
-      "comment": "day-to-day"
+      "status": "Out",
+      "date": "2026-12-02T16:20Z",
+      "comment": "Bolduc (undisclosed) will not be in the lineup for Wednesday's matchup with Tampa Bay, Renaud Lavoie of TVA Sports reports."
      },
      {
       "name": "Mike Matheson",
@@ -1857,13 +1857,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-24T14:59Z",
       "comment": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports."
-     },
-     {
-      "name": "Josh Anderson",
-      "last": "Anderson",
-      "status": "Injured Reserve",
-      "date": "2026-11-15T22:15Z",
-      "comment": "Anderson (lower body) will be out for approximately 3-4 weeks, per Renaud Lavoie of TVA Sports on Sunday."
      },
      {
       "name": "Chris Kreider",
@@ -1881,10 +1874,10 @@
      }
     ],
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
+    "key_out": [
      "Kaiden Guhle"
     ],
+    "key_questionable": [],
     "key_long_term": [],
     "spread_text": "-135"
    },
@@ -2135,13 +2128,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 9 of 40"
+      "detail": "Score 10 of 40"
      },
      {
       "rule": "Goalie",
       "name": "MTL's regular goalie starts",
-      "pass": false,
-      "detail": "Jakub Dobes listed instead of J. Fowler: capped at the Watch list"
+      "pass": true,
+      "detail": "Jacob Fowler (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -2153,11 +2146,11 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (MTL #13, TBL #5)"
     ],
-    "warnings": [],
-    "flags": [
-     "MTL backup goalie starting (Jakub Dobes)"
+    "warnings": [
+     "MTL key skater out: Kaiden Guhle"
     ],
-    "score": 9,
+    "flags": [],
+    "score": 10,
     "max": 40,
     "band": "red",
     "parts": [
@@ -2176,7 +2169,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 1,
+      "points": 2,
       "max": 4
      },
      {
@@ -2456,7 +2449,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (MTL #13, TBL #5). MTL start their backup goalie, Jakub Dobes (regular: J. Fowler). MTL 0-2-1 in its last 3, TBL 1-2-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (MTL #13, TBL #5). Jacob Fowler in goal for MTL (confirmed). MTL 0-2-1 in its last 3, TBL 1-2-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC02TBMTL",
@@ -2475,7 +2468,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Wed Dec 2, 8:01 AM PT"
+  "built_label": "Wed Dec 2, 9:00 AM PT"
  },
  "power_table": [
   {
