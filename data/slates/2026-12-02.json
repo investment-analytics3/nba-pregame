@@ -1,11 +1,11 @@
 {
  "date": "2026-12-02",
- "built_at": "2026-12-02T09:46:17-08:00",
+ "built_at": "2026-12-02T12:00:32-08:00",
  "retro": false,
  "metrics_through": "2026-12-01",
  "injury_source": "NBA official injury report + ESPN backup",
- "injury_report_time": "2026-12-02T12:45:00-05:00",
- "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_12_45PM.pdf",
+ "injury_report_time": "2026-12-02T15:00:00-05:00",
+ "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_00PM.pdf",
  "first_tip_utc": "2026-12-03T00:00Z",
  "games": [
   {
@@ -296,8 +296,8 @@
     "spread": 12.5,
     "details": "BOS -12.5",
     "provider": "DraftKings",
-    "ml_home": -610,
-    "ml_away": 448
+    "ml_home": -598,
+    "ml_away": 443
    },
    "favorite": "home",
    "scoring": {
@@ -845,8 +845,8 @@
     "injuries": [
      {
       "player": "Matisse Thybulle",
-      "status": "Questionable",
-      "reason": "Injury: Back Spasm",
+      "status": "Available",
+      "reason": "Injury: Left Finger Splint",
       "is_key": true,
       "key_info": {
        "name": "Matisse Thybulle",
@@ -884,9 +884,7 @@
     ],
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "Matisse Thybulle"
-    ]
+    "key_questionable": []
    },
    "home": {
     "id": "3",
@@ -1006,7 +1004,7 @@
      },
      {
       "player": "Herbert Jones",
-      "status": "Questionable",
+      "status": "Out",
       "reason": "Injury: Right Knee Tendinitis",
       "is_key": true,
       "key_info": {
@@ -1017,7 +1015,7 @@
        "ppg": 6.4,
        "why": "starter"
       },
-      "counts_as_out": false
+      "counts_as_out": true
      },
      {
       "player": "Trey Murphy III",
@@ -1035,8 +1033,16 @@
       "counts_as_out": false
      },
      {
+      "player": "Bennedict Mathurin",
+      "status": "Out",
+      "reason": "Injury: Left Plantar Fasciitis",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
       "player": "Julian Reese",
-      "status": "Doubtful",
+      "status": "Out",
       "reason": "G League two-way",
       "is_key": false,
       "key_info": null,
@@ -1044,19 +1050,11 @@
      },
      {
       "player": "Malik Dia",
-      "status": "Doubtful",
+      "status": "Out",
       "reason": "G League two-way",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
-     },
-     {
-      "player": "Bennedict Mathurin",
-      "status": "Questionable",
-      "reason": "Injury: Left Plantar Fasciitis",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": false
      },
      {
       "player": "Jaron Pierre Jr.",
@@ -1068,7 +1066,7 @@
      },
      {
       "player": "Yves Missi",
-      "status": "Questionable",
+      "status": "Probable",
       "reason": "Injury: Left Knee Soreness",
       "is_key": false,
       "key_info": null,
@@ -1077,19 +1075,18 @@
     ],
     "injuries_known": true,
     "key_out": [
-     "Dejounte Murray"
-    ],
-    "key_questionable": [
+     "Dejounte Murray",
      "Herbert Jones"
-    ]
+    ],
+    "key_questionable": []
    },
    "spread": {
     "favorite_id": "13",
     "spread": 8.5,
     "details": "LAL -8.5",
     "provider": "DraftKings",
-    "ml_home": 286,
-    "ml_away": -359
+    "ml_home": 262,
+    "ml_away": -326
    },
    "favorite": "away",
    "scoring": {
@@ -1107,8 +1104,7 @@
      "Watch list: score 19 (qualifies at 28)"
     ],
     "warnings": [
-     "LAL key player questionable: Matisse Thybulle",
-     "Info: NO without Dejounte Murray"
+     "Info: NO without Dejounte Murray, Herbert Jones"
     ],
     "rules": [
      {
@@ -1662,7 +1658,7 @@
      {
       "player": "Ben Simmons",
       "status": "Out",
-      "reason": "Injury: Right Achilles Tendon Repair/Surgery",
+      "reason": "Injury: Right Achilles Tendon",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -2983,752 +2979,6 @@
    }
   },
   {
-   "id": "401910076",
-   "state": "pre",
-   "neutral": false,
-   "tip_utc": "2026-12-03T00:00Z",
-   "tip_pt": "4:00 PM PT",
-   "away": {
-    "id": "29",
-    "abbr": "MEM",
-    "name": "Grizzlies",
-    "display": "Memphis Grizzlies",
-    "record": "15-7",
-    "l3_record": "1-2",
-    "games_played": 22,
-    "b2b": true,
-    "b2b_record": "3-0",
-    "season": {
-     "efg": 55.55,
-     "opp_efg": 52.05,
-     "off": 116.36,
-     "def": 108.76,
-     "net": 7.6,
-     "poss_per_game": 101.1,
-     "ranks": {
-      "efg": 4,
-      "opp_efg": 8,
-      "off": 2,
-      "def": 8,
-      "net": 5
-     }
-    },
-    "last3": {
-     "efg": 49.81,
-     "opp_efg": 53.69,
-     "off": 106.25,
-     "def": 109.38,
-     "net": -3.12,
-     "poss_per_game": 96.0,
-     "ranks": {
-      "efg": 24,
-      "opp_efg": 15,
-      "off": 23,
-      "def": 16,
-      "net": 22
-     }
-    },
-    "power": {
-     "rank": 11,
-     "split": true,
-     "own_net": 5,
-     "bpi": 17,
-     "nba_com": 8
-    },
-    "last3_games": [
-     {
-      "game_id": "401910069",
-      "date": "2026-12-01",
-      "site": "away",
-      "opp_id": "20",
-      "opp": "PHI",
-      "pts": 97,
-      "opp_pts": 103,
-      "metrics": {
-       "efg": 50.0,
-       "opp_efg": 49.43,
-       "off": 100.54,
-       "def": 106.76,
-       "net": -6.22
-      },
-      "opp_power_rank": 13
-     },
-     {
-      "game_id": "401910051",
-      "date": "2026-11-29",
-      "site": "home",
-      "opp_id": "13",
-      "opp": "LAL",
-      "pts": 95,
-      "opp_pts": 103,
-      "metrics": {
-       "efg": 44.71,
-       "opp_efg": 49.39,
-       "off": 101.37,
-       "def": 109.9,
-       "net": -8.54
-      },
-      "opp_power_rank": 8
-     },
-     {
-      "game_id": "401909331",
-      "date": "2026-11-27",
-      "site": "away",
-      "opp_id": "16",
-      "opp": "MIN",
-      "pts": 114,
-      "opp_pts": 109,
-      "metrics": {
-       "efg": 54.3,
-       "opp_efg": 63.33,
-       "off": 116.56,
-       "def": 111.45,
-       "net": 5.11
-      },
-      "opp_power_rank": 3
-     }
-    ],
-    "injuries": [],
-    "injuries_known": true,
-    "key_out": [],
-    "key_questionable": []
-   },
-   "home": {
-    "id": "8",
-    "abbr": "DET",
-    "name": "Pistons",
-    "display": "Detroit Pistons",
-    "record": "13-7",
-    "l3_record": "2-1",
-    "games_played": 20,
-    "b2b": false,
-    "b2b_record": "4-0",
-    "season": {
-     "efg": 54.23,
-     "opp_efg": 50.9,
-     "off": 111.75,
-     "def": 105.97,
-     "net": 5.78,
-     "poss_per_game": 100.4,
-     "ranks": {
-      "efg": 9,
-      "opp_efg": 4,
-      "off": 13,
-      "def": 4,
-      "net": 7
-     }
-    },
-    "last3": {
-     "efg": 53.77,
-     "opp_efg": 51.6,
-     "off": 110.11,
-     "def": 103.02,
-     "net": 7.09,
-     "poss_per_game": 98.7,
-     "ranks": {
-      "efg": 12,
-      "opp_efg": 8,
-      "off": 11,
-      "def": 3,
-      "net": 4
-     }
-    },
-    "power": {
-     "rank": 5,
-     "split": false,
-     "own_net": 7,
-     "bpi": 5,
-     "nba_com": 14
-    },
-    "last3_games": [
-     {
-      "game_id": "401910062",
-      "date": "2026-11-30",
-      "site": "home",
-      "opp_id": "7",
-      "opp": "DEN",
-      "pts": 112,
-      "opp_pts": 99,
-      "metrics": {
-       "efg": 57.47,
-       "opp_efg": 48.8,
-       "off": 109.25,
-       "def": 96.57,
-       "net": 12.68
-      },
-      "opp_power_rank": 15
-     },
-     {
-      "game_id": "401910055",
-      "date": "2026-11-29",
-      "site": "home",
-      "opp_id": "19",
-      "opp": "ORL",
-      "pts": 101,
-      "opp_pts": 108,
-      "metrics": {
-       "efg": 52.35,
-       "opp_efg": 55.62,
-       "off": 109.57,
-       "def": 117.16,
-       "net": -7.59
-      },
-      "opp_power_rank": 19
-     },
-     {
-      "game_id": "401909327",
-      "date": "2026-11-27",
-      "site": "home",
-      "opp_id": "15",
-      "opp": "MIL",
-      "pts": 113,
-      "opp_pts": 98,
-      "metrics": {
-       "efg": 51.61,
-       "opp_efg": 50.57,
-       "off": 111.48,
-       "def": 96.69,
-       "net": 14.8
-      },
-      "opp_power_rank": 29
-     }
-    ],
-    "injuries": [
-     {
-      "player": "Cade Cunningham",
-      "status": "Questionable",
-      "reason": "Injury: Right Knee Tendinopathy",
-      "is_key": true,
-      "key_info": {
-       "name": "Cade Cunningham",
-       "starts": 15,
-       "team_games": 20,
-       "mpg": 34.9,
-       "ppg": 24.2,
-       "why": "starter"
-      },
-      "counts_as_out": false
-     },
-     {
-      "player": "Kevin Huerter",
-      "status": "Questionable",
-      "reason": "Injury: Left Calf Contusion",
-      "is_key": true,
-      "key_info": {
-       "name": "Kevin Huerter",
-       "starts": 7,
-       "team_games": 20,
-       "mpg": 27.1,
-       "ppg": 10.1,
-       "why": "top-5 minutes"
-      },
-      "counts_as_out": false
-     },
-     {
-      "player": "Ebuka Okorie",
-      "status": "Out",
-      "reason": "Injury: Left Oblique Strain",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Jalen Duren",
-      "status": "Out",
-      "reason": "Injury: Right Hamstring Strain",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Taurean Prince",
-      "status": "Out",
-      "reason": "Injury: Right Knee Arthroscopy",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Ugonna Onyenso",
-      "status": "Out",
-      "reason": "G League two-way",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Isaac Jones",
-      "status": "Questionable",
-      "reason": "G League two-way",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": false
-     },
-     {
-      "player": "Paul Reed",
-      "status": "Questionable",
-      "reason": "Injury: Right Wrist Sprain",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": false
-     }
-    ],
-    "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
-     "Cade Cunningham",
-     "Kevin Huerter"
-    ]
-   },
-   "spread": {
-    "favorite_id": "8",
-    "spread": 6.5,
-    "details": "DET -6.5",
-    "provider": "DraftKings",
-    "ml_home": -242,
-    "ml_away": 200
-   },
-   "favorite": "home",
-   "scoring": {
-    "scored": true,
-    "favorite_side": "home",
-    "fav": "DET",
-    "dog": "MEM",
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "routes": [],
-    "route": "",
-    "fails": [
-     "MEM top 10 in power ranking: our net rating #5, NBA.com #8"
-    ],
-    "warnings": [
-     "DET key player questionable: Cade Cunningham",
-     "DET key player questionable: Kevin Huerter",
-     "MEM power rank: NBA.com disagrees enough to change its top/bottom-10 group"
-    ],
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Analysis Score 28+",
-      "pass": false,
-      "detail": "Score 15 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 DET last-3 top 10 in 2 of 4 \u00b7 \u2717 MEM last-3 bottom 10 in 2 of 4 \u00b7 \u2713 DET season top 15 in all four \u00b7 \u2717 MEM season top 10: eFG% #4, Off Eff #2, Opp eFG% #8, Def Eff #8"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player out for the favorite",
-      "pass": true,
-      "detail": "Clear"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not top 10 in any power ranking",
-      "pass": false,
-      "detail": "MEM top 10 in power ranking: our net rating #5, NBA.com #8"
-     }
-    ],
-    "context": [
-     {
-      "check": "Favorite top 10 in a metric, season and last 3",
-      "pass": true,
-      "detail": "Opp eFG%, Def Eff"
-     },
-     {
-      "check": "Underdog not top 10 in any metric over its last 3",
-      "pass": true,
-      "detail": "none"
-     },
-     {
-      "check": "Underdog not 3-0 in its last 3",
-      "pass": true,
-      "detail": "1-2"
-     }
-    ],
-    "qualifiers": [
-     "Opp eFG%",
-     "Def Eff"
-    ],
-    "score": 15,
-    "max": 40,
-    "band": "red",
-    "parts": [
-     {
-      "key": "fav_metrics",
-      "label": "Favorite metrics",
-      "points": 8,
-      "max": 16
-     },
-     {
-      "key": "dog_metrics",
-      "label": "Underdog metrics",
-      "points": 2,
-      "max": 16
-     },
-     {
-      "key": "net",
-      "label": "Net rating",
-      "points": 1,
-      "max": 2
-     },
-     {
-      "key": "form",
-      "label": "Last-3 form",
-      "points": 1,
-      "max": 2
-     },
-     {
-      "key": "power",
-      "label": "Power rank",
-      "points": 0,
-      "max": 1
-     },
-     {
-      "key": "home",
-      "label": "Home court",
-      "points": 1,
-      "max": 1
-     },
-     {
-      "key": "health",
-      "label": "Health",
-      "points": 1,
-      "max": 1
-     },
-     {
-      "key": "rest",
-      "label": "Rest",
-      "points": 1,
-      "max": 1
-     }
-    ],
-    "pills": [
-     {
-      "team": "DET",
-      "role": "fav",
-      "window": "season",
-      "cells": [
-       {
-        "metric": "efg",
-        "rank": 9,
-        "color": "green"
-       },
-       {
-        "metric": "off",
-        "rank": 13,
-        "color": "yellow"
-       },
-       {
-        "metric": "opp_efg",
-        "rank": 4,
-        "color": "green"
-       },
-       {
-        "metric": "def",
-        "rank": 4,
-        "color": "green"
-       }
-      ]
-     },
-     {
-      "team": "DET",
-      "role": "fav",
-      "window": "last3",
-      "cells": [
-       {
-        "metric": "efg",
-        "rank": 12,
-        "color": "yellow"
-       },
-       {
-        "metric": "off",
-        "rank": 11,
-        "color": "yellow"
-       },
-       {
-        "metric": "opp_efg",
-        "rank": 8,
-        "color": "green"
-       },
-       {
-        "metric": "def",
-        "rank": 3,
-        "color": "green"
-       }
-      ]
-     },
-     {
-      "team": "MEM",
-      "role": "dog",
-      "window": "season",
-      "cells": [
-       {
-        "metric": "opp_efg",
-        "rank": 8,
-        "color": "red"
-       },
-       {
-        "metric": "def",
-        "rank": 8,
-        "color": "red"
-       },
-       {
-        "metric": "efg",
-        "rank": 4,
-        "color": "deep-red"
-       },
-       {
-        "metric": "off",
-        "rank": 2,
-        "color": "deep-red"
-       }
-      ]
-     },
-     {
-      "team": "MEM",
-      "role": "dog",
-      "window": "last3",
-      "cells": [
-       {
-        "metric": "opp_efg",
-        "rank": 15,
-        "color": "yellow"
-       },
-       {
-        "metric": "def",
-        "rank": 16,
-        "color": "yellow"
-       },
-       {
-        "metric": "efg",
-        "rank": 24,
-        "color": "green"
-       },
-       {
-        "metric": "off",
-        "rank": 23,
-        "color": "green"
-       }
-      ]
-     }
-    ],
-    "grid": [
-     {
-      "key": "off_def",
-      "label": "Offense vs defense",
-      "fav_metric": "off",
-      "dog_metric": "def",
-      "cells": [
-       {
-        "team": "DET",
-        "role": "fav",
-        "window": "season",
-        "metric": "off",
-        "rank": 13,
-        "color": "yellow"
-       },
-       {
-        "team": "DET",
-        "role": "fav",
-        "window": "last3",
-        "metric": "off",
-        "rank": 11,
-        "color": "yellow"
-       },
-       {
-        "team": "MEM",
-        "role": "dog",
-        "window": "season",
-        "metric": "def",
-        "rank": 8,
-        "color": "red"
-       },
-       {
-        "team": "MEM",
-        "role": "dog",
-        "window": "last3",
-        "metric": "def",
-        "rank": 16,
-        "color": "yellow"
-       }
-      ]
-     },
-     {
-      "key": "shoot",
-      "label": "Shooting vs shot defense",
-      "fav_metric": "efg",
-      "dog_metric": "opp_efg",
-      "cells": [
-       {
-        "team": "DET",
-        "role": "fav",
-        "window": "season",
-        "metric": "efg",
-        "rank": 9,
-        "color": "green"
-       },
-       {
-        "team": "DET",
-        "role": "fav",
-        "window": "last3",
-        "metric": "efg",
-        "rank": 12,
-        "color": "yellow"
-       },
-       {
-        "team": "MEM",
-        "role": "dog",
-        "window": "season",
-        "metric": "opp_efg",
-        "rank": 8,
-        "color": "red"
-       },
-       {
-        "team": "MEM",
-        "role": "dog",
-        "window": "last3",
-        "metric": "opp_efg",
-        "rank": 15,
-        "color": "yellow"
-       }
-      ]
-     },
-     {
-      "key": "def_off",
-      "label": "Defense vs offense",
-      "fav_metric": "def",
-      "dog_metric": "off",
-      "cells": [
-       {
-        "team": "DET",
-        "role": "fav",
-        "window": "season",
-        "metric": "def",
-        "rank": 4,
-        "color": "green"
-       },
-       {
-        "team": "DET",
-        "role": "fav",
-        "window": "last3",
-        "metric": "def",
-        "rank": 3,
-        "color": "green"
-       },
-       {
-        "team": "MEM",
-        "role": "dog",
-        "window": "season",
-        "metric": "off",
-        "rank": 2,
-        "color": "deep-red"
-       },
-       {
-        "team": "MEM",
-        "role": "dog",
-        "window": "last3",
-        "metric": "off",
-        "rank": 23,
-        "color": "green"
-       }
-      ]
-     },
-     {
-      "key": "shotd",
-      "label": "Shot defense vs shooting",
-      "fav_metric": "opp_efg",
-      "dog_metric": "efg",
-      "cells": [
-       {
-        "team": "DET",
-        "role": "fav",
-        "window": "season",
-        "metric": "opp_efg",
-        "rank": 4,
-        "color": "green"
-       },
-       {
-        "team": "DET",
-        "role": "fav",
-        "window": "last3",
-        "metric": "opp_efg",
-        "rank": 8,
-        "color": "green"
-       },
-       {
-        "team": "MEM",
-        "role": "dog",
-        "window": "season",
-        "metric": "efg",
-        "rank": 4,
-        "color": "deep-red"
-       },
-       {
-        "team": "MEM",
-        "role": "dog",
-        "window": "last3",
-        "metric": "efg",
-        "rank": 24,
-        "color": "green"
-       }
-      ]
-     }
-    ],
-    "matchups": [
-     {
-      "key": "off_off",
-      "label": "Offense vs offense",
-      "fav_metric": "off",
-      "dog_metric": "off",
-      "fav_rank": 11,
-      "dog_rank": 23,
-      "counts": true,
-      "in_range": false,
-      "met": false
-     },
-     {
-      "key": "def_def",
-      "label": "Defense vs defense",
-      "fav_metric": "def",
-      "dog_metric": "def",
-      "fav_rank": 3,
-      "dog_rank": 16,
-      "counts": true,
-      "in_range": false,
-      "met": false
-     },
-     {
-      "key": "def_off",
-      "label": "Defense vs offense",
-      "fav_metric": "def",
-      "dog_metric": "off",
-      "fav_rank": 3,
-      "dog_rank": 23,
-      "counts": true,
-      "in_range": false,
-      "met": false
-     },
-     {
-      "key": "off_def",
-      "label": "Offense vs defense",
-      "fav_metric": "off",
-      "dog_metric": "def",
-      "fav_rank": 11,
-      "dog_rank": 16,
-      "counts": true,
-      "in_range": false,
-      "met": false
-     }
-    ]
-   }
-  },
-  {
    "id": "401910088",
    "state": "pre",
    "neutral": false,
@@ -3834,10 +3084,77 @@
       "opp_power_rank": 28
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "Immanuel Quickley",
+      "status": "Out",
+      "reason": "Injury: Right Plantarfasciitis-injurymanagement",
+      "is_key": true,
+      "key_info": {
+       "name": "Immanuel Quickley",
+       "starts": 18,
+       "team_games": 20,
+       "mpg": 32.5,
+       "ppg": 17.7,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "RJ Barrett",
+      "status": "Out",
+      "reason": "Injury: Right Hamstring Strain",
+      "is_key": true,
+      "key_info": {
+       "name": "RJ Barrett",
+       "starts": 14,
+       "team_games": 20,
+       "mpg": 34.1,
+       "ppg": 20.9,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Scottie Barnes",
+      "status": "Questionable",
+      "reason": "Injury: Right Knee Soreness",
+      "is_key": true,
+      "key_info": {
+       "name": "Scottie Barnes",
+       "starts": 15,
+       "team_games": 20,
+       "mpg": 34.9,
+       "ppg": 27.5,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Collin Murray-Boyles",
+      "status": "Out",
+      "reason": "Injury: Left Shin/Tibia Contusion",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Kawhi Leonard",
+      "status": "Out",
+      "reason": "Injury: Left Knee Injury Management",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     }
+    ],
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": []
+    "key_out": [
+     "Immanuel Quickley",
+     "RJ Barrett"
+    ],
+    "key_questionable": [
+     "Scottie Barnes"
+    ]
    },
    "home": {
     "id": "24",
@@ -3991,8 +3308,8 @@
     "spread": 14.5,
     "details": "SA -14.5",
     "provider": "DraftKings",
-    "ml_home": -700,
-    "ml_away": 505
+    "ml_home": -840,
+    "ml_away": 580
    },
    "favorite": "home",
    "scoring": {
@@ -4010,7 +3327,9 @@
      "TOR top 10 in power ranking: ESPN BPI #10",
      "Favorite key player out: Stephon Castle"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: TOR without Immanuel Quickley, RJ Barrett"
+    ],
     "rules": [
      {
       "rule": "A",
@@ -4423,6 +3742,812 @@
       "dog_metric": "def",
       "fav_rank": 6,
       "dog_rank": 20,
+      "counts": true,
+      "in_range": false,
+      "met": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "401910076",
+   "state": "pre",
+   "neutral": false,
+   "tip_utc": "2026-12-03T00:00Z",
+   "tip_pt": "4:00 PM PT",
+   "away": {
+    "id": "29",
+    "abbr": "MEM",
+    "name": "Grizzlies",
+    "display": "Memphis Grizzlies",
+    "record": "15-7",
+    "l3_record": "1-2",
+    "games_played": 22,
+    "b2b": true,
+    "b2b_record": "3-0",
+    "season": {
+     "efg": 55.55,
+     "opp_efg": 52.05,
+     "off": 116.36,
+     "def": 108.76,
+     "net": 7.6,
+     "poss_per_game": 101.1,
+     "ranks": {
+      "efg": 4,
+      "opp_efg": 8,
+      "off": 2,
+      "def": 8,
+      "net": 5
+     }
+    },
+    "last3": {
+     "efg": 49.81,
+     "opp_efg": 53.69,
+     "off": 106.25,
+     "def": 109.38,
+     "net": -3.12,
+     "poss_per_game": 96.0,
+     "ranks": {
+      "efg": 24,
+      "opp_efg": 15,
+      "off": 23,
+      "def": 16,
+      "net": 22
+     }
+    },
+    "power": {
+     "rank": 11,
+     "split": true,
+     "own_net": 5,
+     "bpi": 17,
+     "nba_com": 8
+    },
+    "last3_games": [
+     {
+      "game_id": "401910069",
+      "date": "2026-12-01",
+      "site": "away",
+      "opp_id": "20",
+      "opp": "PHI",
+      "pts": 97,
+      "opp_pts": 103,
+      "metrics": {
+       "efg": 50.0,
+       "opp_efg": 49.43,
+       "off": 100.54,
+       "def": 106.76,
+       "net": -6.22
+      },
+      "opp_power_rank": 13
+     },
+     {
+      "game_id": "401910051",
+      "date": "2026-11-29",
+      "site": "home",
+      "opp_id": "13",
+      "opp": "LAL",
+      "pts": 95,
+      "opp_pts": 103,
+      "metrics": {
+       "efg": 44.71,
+       "opp_efg": 49.39,
+       "off": 101.37,
+       "def": 109.9,
+       "net": -8.54
+      },
+      "opp_power_rank": 8
+     },
+     {
+      "game_id": "401909331",
+      "date": "2026-11-27",
+      "site": "away",
+      "opp_id": "16",
+      "opp": "MIN",
+      "pts": 114,
+      "opp_pts": 109,
+      "metrics": {
+       "efg": 54.3,
+       "opp_efg": 63.33,
+       "off": 116.56,
+       "def": 111.45,
+       "net": 5.11
+      },
+      "opp_power_rank": 3
+     }
+    ],
+    "injuries": [
+     {
+      "player": "Cameron Boozer",
+      "status": "Out",
+      "reason": "Injury: Right Medial Ankle Sprain",
+      "is_key": true,
+      "key_info": {
+       "name": "Cameron Boozer",
+       "starts": 16,
+       "team_games": 22,
+       "mpg": 30.8,
+       "ppg": 16.6,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "GG Jackson",
+      "status": "Out",
+      "reason": "Injury: Left5th Metatarsal Fracture",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Jerami Grant",
+      "status": "Out",
+      "reason": "Injury: Left Calf Strain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Karim Lopez",
+      "status": "Out",
+      "reason": "GLeague-On Assignment",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Richie Saunders",
+      "status": "Out",
+      "reason": "Injury: Right Knee Surgery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Scotty Pippen Jr.",
+      "status": "Out",
+      "reason": "Injury: Lumbar Disc Herniation",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [
+     "Cameron Boozer"
+    ],
+    "key_questionable": []
+   },
+   "home": {
+    "id": "8",
+    "abbr": "DET",
+    "name": "Pistons",
+    "display": "Detroit Pistons",
+    "record": "13-7",
+    "l3_record": "2-1",
+    "games_played": 20,
+    "b2b": false,
+    "b2b_record": "4-0",
+    "season": {
+     "efg": 54.23,
+     "opp_efg": 50.9,
+     "off": 111.75,
+     "def": 105.97,
+     "net": 5.78,
+     "poss_per_game": 100.4,
+     "ranks": {
+      "efg": 9,
+      "opp_efg": 4,
+      "off": 13,
+      "def": 4,
+      "net": 7
+     }
+    },
+    "last3": {
+     "efg": 53.77,
+     "opp_efg": 51.6,
+     "off": 110.11,
+     "def": 103.02,
+     "net": 7.09,
+     "poss_per_game": 98.7,
+     "ranks": {
+      "efg": 12,
+      "opp_efg": 8,
+      "off": 11,
+      "def": 3,
+      "net": 4
+     }
+    },
+    "power": {
+     "rank": 5,
+     "split": false,
+     "own_net": 7,
+     "bpi": 5,
+     "nba_com": 14
+    },
+    "last3_games": [
+     {
+      "game_id": "401910062",
+      "date": "2026-11-30",
+      "site": "home",
+      "opp_id": "7",
+      "opp": "DEN",
+      "pts": 112,
+      "opp_pts": 99,
+      "metrics": {
+       "efg": 57.47,
+       "opp_efg": 48.8,
+       "off": 109.25,
+       "def": 96.57,
+       "net": 12.68
+      },
+      "opp_power_rank": 15
+     },
+     {
+      "game_id": "401910055",
+      "date": "2026-11-29",
+      "site": "home",
+      "opp_id": "19",
+      "opp": "ORL",
+      "pts": 101,
+      "opp_pts": 108,
+      "metrics": {
+       "efg": 52.35,
+       "opp_efg": 55.62,
+       "off": 109.57,
+       "def": 117.16,
+       "net": -7.59
+      },
+      "opp_power_rank": 19
+     },
+     {
+      "game_id": "401909327",
+      "date": "2026-11-27",
+      "site": "home",
+      "opp_id": "15",
+      "opp": "MIL",
+      "pts": 113,
+      "opp_pts": 98,
+      "metrics": {
+       "efg": 51.61,
+       "opp_efg": 50.57,
+       "off": 111.48,
+       "def": 96.69,
+       "net": 14.8
+      },
+      "opp_power_rank": 29
+     }
+    ],
+    "injuries": [
+     {
+      "player": "Cade Cunningham",
+      "status": "Out",
+      "reason": "Injury: Right Knee Tendinopathy",
+      "is_key": true,
+      "key_info": {
+       "name": "Cade Cunningham",
+       "starts": 15,
+       "team_games": 20,
+       "mpg": 34.9,
+       "ppg": 24.2,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Kevin Huerter",
+      "status": "Questionable",
+      "reason": "Injury: Left Calf Contusion",
+      "is_key": true,
+      "key_info": {
+       "name": "Kevin Huerter",
+       "starts": 7,
+       "team_games": 20,
+       "mpg": 27.1,
+       "ppg": 10.1,
+       "why": "top-5 minutes"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Ebuka Okorie",
+      "status": "Out",
+      "reason": "Injury: Left Oblique Strain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Jalen Duren",
+      "status": "Out",
+      "reason": "Injury: Right Hamstring Strain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Taurean Prince",
+      "status": "Out",
+      "reason": "Injury: Right Knee Arthroscopy",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Ugonna Onyenso",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Isaac Jones",
+      "status": "Questionable",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Paul Reed",
+      "status": "Questionable",
+      "reason": "Injury: Right Wrist Sprain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [
+     "Cade Cunningham"
+    ],
+    "key_questionable": [
+     "Kevin Huerter"
+    ]
+   },
+   "spread": {
+    "favorite_id": "8",
+    "spread": 3.5,
+    "details": "DET -3.5",
+    "provider": "DraftKings",
+    "ml_home": -168,
+    "ml_away": 141
+   },
+   "favorite": "home",
+   "scoring": {
+    "scored": true,
+    "favorite_side": "home",
+    "fav": "DET",
+    "dog": "MEM",
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "routes": [],
+    "route": "",
+    "fails": [
+     "MEM top 10 in power ranking: our net rating #5, NBA.com #8",
+     "Favorite key player out: Cade Cunningham"
+    ],
+    "warnings": [
+     "DET key player questionable: Kevin Huerter",
+     "Info: MEM without Cameron Boozer",
+     "MEM power rank: NBA.com disagrees enough to change its top/bottom-10 group"
+    ],
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Analysis Score 28+",
+      "pass": false,
+      "detail": "Score 14 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 DET last-3 top 10 in 2 of 4 \u00b7 \u2717 MEM last-3 bottom 10 in 2 of 4 \u00b7 \u2713 DET season top 15 in all four \u00b7 \u2717 MEM season top 10: eFG% #4, Off Eff #2, Opp eFG% #8, Def Eff #8"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player out for the favorite",
+      "pass": false,
+      "detail": "Favorite key player out: Cade Cunningham"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not top 10 in any power ranking",
+      "pass": false,
+      "detail": "MEM top 10 in power ranking: our net rating #5, NBA.com #8"
+     }
+    ],
+    "context": [
+     {
+      "check": "Favorite top 10 in a metric, season and last 3",
+      "pass": true,
+      "detail": "Opp eFG%, Def Eff"
+     },
+     {
+      "check": "Underdog not top 10 in any metric over its last 3",
+      "pass": true,
+      "detail": "none"
+     },
+     {
+      "check": "Underdog not 3-0 in its last 3",
+      "pass": true,
+      "detail": "1-2"
+     }
+    ],
+    "qualifiers": [
+     "Opp eFG%",
+     "Def Eff"
+    ],
+    "score": 14,
+    "max": 40,
+    "band": "red",
+    "parts": [
+     {
+      "key": "fav_metrics",
+      "label": "Favorite metrics",
+      "points": 8,
+      "max": 16
+     },
+     {
+      "key": "dog_metrics",
+      "label": "Underdog metrics",
+      "points": 2,
+      "max": 16
+     },
+     {
+      "key": "net",
+      "label": "Net rating",
+      "points": 1,
+      "max": 2
+     },
+     {
+      "key": "form",
+      "label": "Last-3 form",
+      "points": 1,
+      "max": 2
+     },
+     {
+      "key": "power",
+      "label": "Power rank",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "home",
+      "label": "Home court",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "health",
+      "label": "Health",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "points": 1,
+      "max": 1
+     }
+    ],
+    "pills": [
+     {
+      "team": "DET",
+      "role": "fav",
+      "window": "season",
+      "cells": [
+       {
+        "metric": "efg",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "metric": "off",
+        "rank": 13,
+        "color": "yellow"
+       },
+       {
+        "metric": "opp_efg",
+        "rank": 4,
+        "color": "green"
+       },
+       {
+        "metric": "def",
+        "rank": 4,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "team": "DET",
+      "role": "fav",
+      "window": "last3",
+      "cells": [
+       {
+        "metric": "efg",
+        "rank": 12,
+        "color": "yellow"
+       },
+       {
+        "metric": "off",
+        "rank": 11,
+        "color": "yellow"
+       },
+       {
+        "metric": "opp_efg",
+        "rank": 8,
+        "color": "green"
+       },
+       {
+        "metric": "def",
+        "rank": 3,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "team": "MEM",
+      "role": "dog",
+      "window": "season",
+      "cells": [
+       {
+        "metric": "opp_efg",
+        "rank": 8,
+        "color": "red"
+       },
+       {
+        "metric": "def",
+        "rank": 8,
+        "color": "red"
+       },
+       {
+        "metric": "efg",
+        "rank": 4,
+        "color": "deep-red"
+       },
+       {
+        "metric": "off",
+        "rank": 2,
+        "color": "deep-red"
+       }
+      ]
+     },
+     {
+      "team": "MEM",
+      "role": "dog",
+      "window": "last3",
+      "cells": [
+       {
+        "metric": "opp_efg",
+        "rank": 15,
+        "color": "yellow"
+       },
+       {
+        "metric": "def",
+        "rank": 16,
+        "color": "yellow"
+       },
+       {
+        "metric": "efg",
+        "rank": 24,
+        "color": "green"
+       },
+       {
+        "metric": "off",
+        "rank": 23,
+        "color": "green"
+       }
+      ]
+     }
+    ],
+    "grid": [
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off",
+      "dog_metric": "def",
+      "cells": [
+       {
+        "team": "DET",
+        "role": "fav",
+        "window": "season",
+        "metric": "off",
+        "rank": 13,
+        "color": "yellow"
+       },
+       {
+        "team": "DET",
+        "role": "fav",
+        "window": "last3",
+        "metric": "off",
+        "rank": 11,
+        "color": "yellow"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "season",
+        "metric": "def",
+        "rank": 8,
+        "color": "red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "last3",
+        "metric": "def",
+        "rank": 16,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "shoot",
+      "label": "Shooting vs shot defense",
+      "fav_metric": "efg",
+      "dog_metric": "opp_efg",
+      "cells": [
+       {
+        "team": "DET",
+        "role": "fav",
+        "window": "season",
+        "metric": "efg",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "team": "DET",
+        "role": "fav",
+        "window": "last3",
+        "metric": "efg",
+        "rank": 12,
+        "color": "yellow"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "season",
+        "metric": "opp_efg",
+        "rank": 8,
+        "color": "red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "last3",
+        "metric": "opp_efg",
+        "rank": 15,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def",
+      "dog_metric": "off",
+      "cells": [
+       {
+        "team": "DET",
+        "role": "fav",
+        "window": "season",
+        "metric": "def",
+        "rank": 4,
+        "color": "green"
+       },
+       {
+        "team": "DET",
+        "role": "fav",
+        "window": "last3",
+        "metric": "def",
+        "rank": 3,
+        "color": "green"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "season",
+        "metric": "off",
+        "rank": 2,
+        "color": "deep-red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "last3",
+        "metric": "off",
+        "rank": 23,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "key": "shotd",
+      "label": "Shot defense vs shooting",
+      "fav_metric": "opp_efg",
+      "dog_metric": "efg",
+      "cells": [
+       {
+        "team": "DET",
+        "role": "fav",
+        "window": "season",
+        "metric": "opp_efg",
+        "rank": 4,
+        "color": "green"
+       },
+       {
+        "team": "DET",
+        "role": "fav",
+        "window": "last3",
+        "metric": "opp_efg",
+        "rank": 8,
+        "color": "green"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "season",
+        "metric": "efg",
+        "rank": 4,
+        "color": "deep-red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "last3",
+        "metric": "efg",
+        "rank": 24,
+        "color": "green"
+       }
+      ]
+     }
+    ],
+    "matchups": [
+     {
+      "key": "off_off",
+      "label": "Offense vs offense",
+      "fav_metric": "off",
+      "dog_metric": "off",
+      "fav_rank": 11,
+      "dog_rank": 23,
+      "counts": true,
+      "in_range": false,
+      "met": false
+     },
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "def",
+      "dog_metric": "def",
+      "fav_rank": 3,
+      "dog_rank": 16,
+      "counts": true,
+      "in_range": false,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def",
+      "dog_metric": "off",
+      "fav_rank": 3,
+      "dog_rank": 23,
+      "counts": true,
+      "in_range": false,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off",
+      "dog_metric": "def",
+      "fav_rank": 11,
+      "dog_rank": 16,
       "counts": true,
       "in_range": false,
       "met": false
@@ -5308,8 +5433,7 @@
      {
       "player": "Tyrese Haliburton",
       "status": "Out",
-      "reason": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
-      "source": "ESPN",
+      "reason": "Injury: Left Hamstring Injury Management",
       "is_key": true,
       "key_info": {
        "name": "Tyrese Haliburton",
@@ -5324,8 +5448,7 @@
      {
       "player": "Ben Sheppard",
       "status": "Out",
-      "reason": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
-      "source": "ESPN",
+      "reason": "Injury: Left Meniscus Tear",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -5333,8 +5456,15 @@
      {
       "player": "Johnny Furphy",
       "status": "Out",
-      "reason": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-      "source": "ESPN",
+      "reason": "Injury: Right ACLRepair/Surgery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "T.J. McConnell",
+      "status": "Out",
+      "reason": "Injury: Left Hamstring Injury Management",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -5450,8 +5580,7 @@
      {
       "player": "CJ McCollum",
       "status": "Out",
-      "reason": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
-      "source": "ESPN",
+      "reason": "Injury: Left Calf Strain",
       "is_key": true,
       "key_info": {
        "name": "CJ McCollum",
@@ -5466,8 +5595,7 @@
      {
       "player": "Asa Newell",
       "status": "Out",
-      "reason": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
-      "source": "ESPN",
+      "reason": "Injury: Left Great Toe Surgery",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -5475,17 +5603,7 @@
      {
       "player": "Henri Veesaar",
       "status": "Out",
-      "reason": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
-      "source": "ESPN",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Jock Landale",
-      "status": "Out",
-      "reason": "Landale (toe) is out for Tuesday's game against Miami.",
-      "source": "ESPN",
+      "reason": "Injury: Right ACLRepair/Surgery",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -5493,11 +5611,34 @@
      {
       "player": "Mouhamed Gueye",
       "status": "Out",
-      "reason": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-      "source": "ESPN",
+      "reason": "Injury: Left Foot Fracture",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
+     },
+     {
+      "player": "Jalen Wilson",
+      "status": "Questionable",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Jock Landale",
+      "status": "Questionable",
+      "reason": "Injury: Right Great Toe Sprain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Rafael Castro",
+      "status": "Questionable",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
      }
     ],
     "injuries_known": true,
@@ -5508,11 +5649,11 @@
    },
    "spread": {
     "favorite_id": "1",
-    "spread": 5.5,
-    "details": "ATL -5.5",
+    "spread": 6.5,
+    "details": "ATL -6.5",
     "provider": "DraftKings",
-    "ml_home": -217,
-    "ml_away": 180
+    "ml_home": -237,
+    "ml_away": 196
    },
    "favorite": "home",
    "scoring": {
@@ -6057,10 +6198,44 @@
       "opp_power_rank": 14
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "Josh Hart",
+      "status": "Questionable",
+      "reason": "Injury: Left Calf Tightness",
+      "is_key": true,
+      "key_info": {
+       "name": "Josh Hart",
+       "starts": 16,
+       "team_games": 21,
+       "mpg": 31.1,
+       "ppg": 7.1,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Andre Drummond",
+      "status": "Out",
+      "reason": "Injury: Concussion",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Jordan Clarkson",
+      "status": "Out",
+      "reason": "Injury: Right Plantar Fasciitis",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     }
+    ],
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": []
+    "key_questionable": [
+     "Josh Hart"
+    ]
    },
    "home": {
     "id": "15",
@@ -6196,7 +6371,7 @@
      {
       "player": "Kasparas Jakucionis",
       "status": "Out",
-      "reason": "GLeague-On Assignment",
+      "reason": "Coach's Decision",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -6234,6 +6409,7 @@
      "Score 11 (watch list from 18, qualifies at 28)"
     ],
     "warnings": [
+     "NY key player questionable: Josh Hart",
      "Info: MIL without Myles Turner"
     ],
     "rules": [
@@ -6914,18 +7090,92 @@
       "opp_power_rank": 20
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "Jaylen Brown",
+      "status": "Out",
+      "reason": "Injury: Left Hamstring Injury Management",
+      "is_key": true,
+      "key_info": {
+       "name": "Jaylen Brown",
+       "starts": 16,
+       "team_games": 22,
+       "mpg": 33.2,
+       "ppg": 21.4,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Joel Embiid",
+      "status": "Out",
+      "reason": "Injury: Right Foot Plantar Fascia Injury Management",
+      "is_key": true,
+      "key_info": {
+       "name": "Joel Embiid",
+       "starts": 16,
+       "team_games": 22,
+       "mpg": 31.9,
+       "ppg": 19.6,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "LeBron James",
+      "status": "Doubtful",
+      "reason": "Injury: Low Back/Sciatica Management",
+      "is_key": true,
+      "key_info": {
+       "name": "LeBron James",
+       "starts": 17,
+       "team_games": 22,
+       "mpg": 32.6,
+       "ppg": 17.5,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Ariel Hukporti",
+      "status": "Out",
+      "reason": "Injury: Right Achilles Tendon Rupture/Tear",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Dean Wade",
+      "status": "Out",
+      "reason": "Injury: Left Hamstring Injury Management",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Dominick Barlow",
+      "status": "Out",
+      "reason": "Injury: Low Back Injury Management",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     }
+    ],
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Jaylen Brown",
+     "Joel Embiid",
+     "LeBron James"
+    ],
     "key_questionable": []
    },
    "spread": {
     "favorite_id": "7",
-    "spread": 7.5,
-    "details": "DEN -7.5",
+    "spread": 8.5,
+    "details": "DEN -8.5",
     "provider": "DraftKings",
-    "ml_home": 196,
-    "ml_away": -237
+    "ml_home": 235,
+    "ml_away": -289
    },
    "favorite": "away",
    "scoring": {
@@ -6943,7 +7193,8 @@
      "PHI top 10 in power ranking: NBA.com #6"
     ],
     "warnings": [
-     "DEN key player questionable: Christian Braun"
+     "DEN key player questionable: Christian Braun",
+     "Info: PHI without Jaylen Brown, Joel Embiid, LeBron James"
     ],
     "rules": [
      {
@@ -7488,7 +7739,7 @@
      {
       "player": "Jonathan Isaac",
       "status": "Out",
-      "reason": "Injury: Left Knee Injury",
+      "reason": "Injury: Left Knee Injury Management",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
