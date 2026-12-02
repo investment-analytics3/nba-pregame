@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "built_at": "2026-12-02T01:45:33-05:00",
+ "built_at": "2026-12-02T06:00:40-05:00",
  "games": [
   {
    "id": "401910078",
@@ -38,7 +38,7 @@
    "route": "",
    "score": 22,
    "band": "yellow",
-   "spread": "BOS -12.5",
+   "spread": "BOS -11.5",
    "away": {
     "id": "30",
     "abbr": "CHA",
@@ -90,7 +90,7 @@
    "route": "",
    "score": 19,
    "band": "yellow",
-   "spread": "LAL -9.5",
+   "spread": "LAL -8.5",
    "away": {
     "id": "13",
     "abbr": "LAL",
@@ -158,26 +158,6 @@
   }
  ],
  "closers": {
-  "PHX": {
-   "closers": [
-    "Devin Booker",
-    "Miles Bridges"
-   ],
-   "elite": [],
-   "source": "draft",
-   "season": {
-    "Devin Booker": {
-     "ppm": 0.695,
-     "ppg": 24.2,
-     "gp": 20
-    },
-    "Miles Bridges": {
-     "ppm": 0.481,
-     "ppg": 14.2,
-     "gp": 20
-    }
-   }
-  },
   "SAC": {
    "closers": [
     "Darius Acuff Jr.",
@@ -198,43 +178,23 @@
     }
    }
   },
-  "BOS": {
+  "LAL": {
    "closers": [
-    "Jayson Tatum",
-    "Paul George"
+    "Luka Doncic",
+    "Austin Reaves"
    ],
    "elite": [],
    "source": "draft",
    "season": {
-    "Jayson Tatum": {
-     "ppm": 0.768,
-     "ppg": 26.4,
+    "Luka Doncic": {
+     "ppm": 0.987,
+     "ppg": 35.8,
      "gp": 19
     },
-    "Paul George": {
-     "ppm": 0.639,
-     "ppg": 19.2,
-     "gp": 17
-    }
-   }
-  },
-  "NO": {
-   "closers": [
-    "Zion Williamson",
-    "Jeremiah Fears"
-   ],
-   "elite": [],
-   "source": "draft",
-   "season": {
-    "Zion Williamson": {
-     "ppm": 0.686,
-     "ppg": 22.7,
-     "gp": 19
-    },
-    "Jeremiah Fears": {
-     "ppm": 0.509,
-     "ppg": 15.9,
-     "gp": 22
+    "Austin Reaves": {
+     "ppm": 0.675,
+     "ppg": 24.1,
+     "gp": 15
     }
    }
   },
@@ -258,23 +218,63 @@
     }
    }
   },
-  "LAL": {
+  "NO": {
    "closers": [
-    "Luka Doncic",
-    "Austin Reaves"
+    "Zion Williamson",
+    "Jeremiah Fears"
    ],
    "elite": [],
    "source": "draft",
    "season": {
-    "Luka Doncic": {
-     "ppm": 0.987,
-     "ppg": 35.8,
+    "Zion Williamson": {
+     "ppm": 0.686,
+     "ppg": 22.7,
      "gp": 19
     },
-    "Austin Reaves": {
-     "ppm": 0.675,
-     "ppg": 24.1,
-     "gp": 15
+    "Jeremiah Fears": {
+     "ppm": 0.509,
+     "ppg": 15.9,
+     "gp": 22
+    }
+   }
+  },
+  "PHX": {
+   "closers": [
+    "Devin Booker",
+    "Miles Bridges"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Devin Booker": {
+     "ppm": 0.695,
+     "ppg": 24.2,
+     "gp": 20
+    },
+    "Miles Bridges": {
+     "ppm": 0.481,
+     "ppg": 14.2,
+     "gp": 20
+    }
+   }
+  },
+  "BOS": {
+   "closers": [
+    "Jayson Tatum",
+    "Paul George"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Jayson Tatum": {
+     "ppm": 0.768,
+     "ppg": 26.4,
+     "gp": 19
+    },
+    "Paul George": {
+     "ppm": 0.639,
+     "ppg": 19.2,
+     "gp": 17
     }
    }
   }
