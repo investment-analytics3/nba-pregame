@@ -1,69 +1,345 @@
 {
- "date": "2026-12-01",
- "built_at": "2026-12-01T17:30:27-05:00",
- "games": [],
- "closers": {},
+ "date": "2026-12-02",
+ "built_at": "2026-12-02T01:45:33-05:00",
+ "games": [
+  {
+   "id": "401910078",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 50.62,
+      "r": 3
+     },
+     "def": {
+      "v": 104.01,
+      "r": 2
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 52.9,
+      "r": 13
+     },
+     "def": {
+      "v": 104.51,
+      "r": 5
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-03T00:30Z",
+   "tip_pt": "4:30 PM PT",
+   "fav": "BOS",
+   "dog": "CHA",
+   "qualifiers": [
+    "Def Eff"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 22,
+   "band": "yellow",
+   "spread": "BOS -12.5",
+   "away": {
+    "id": "30",
+    "abbr": "CHA",
+    "name": "Hornets",
+    "display": "Charlotte Hornets",
+    "record": "5-14"
+   },
+   "home": {
+    "id": "2",
+    "abbr": "BOS",
+    "name": "Celtics",
+    "display": "Boston Celtics",
+    "record": "13-8"
+   }
+  },
+  {
+   "id": "401910081",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 53.68,
+      "r": 13
+     },
+     "def": {
+      "v": 109.39,
+      "r": 10
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 52.44,
+      "r": 12
+     },
+     "def": {
+      "v": 105.49,
+      "r": 8
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-03T01:00Z",
+   "tip_pt": "5:00 PM PT",
+   "fav": "LAL",
+   "dog": "NO",
+   "qualifiers": [
+    "Def Eff"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 19,
+   "band": "yellow",
+   "spread": "LAL -9.5",
+   "away": {
+    "id": "13",
+    "abbr": "LAL",
+    "name": "Lakers",
+    "display": "Los Angeles Lakers",
+    "record": "16-5"
+   },
+   "home": {
+    "id": "3",
+    "abbr": "NO",
+    "name": "Pelicans",
+    "display": "New Orleans Pelicans",
+    "record": "7-15"
+   }
+  },
+  {
+   "id": "401910083",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 54.49,
+      "r": 20
+     },
+     "def": {
+      "v": 113.15,
+      "r": 21
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 55.73,
+      "r": 23
+     },
+     "def": {
+      "v": 112.85,
+      "r": 21
+     }
+    }
+   },
+   "fav_b2b": true,
+   "tip_utc": "2026-12-03T02:00Z",
+   "tip_pt": "6:00 PM PT",
+   "fav": "PHX",
+   "dog": "SAC",
+   "qualifiers": [],
+   "tier": "watch",
+   "route": "",
+   "score": 19,
+   "band": "yellow",
+   "spread": "PHX -10.5",
+   "away": {
+    "id": "23",
+    "abbr": "SAC",
+    "name": "Kings",
+    "display": "Sacramento Kings",
+    "record": "2-18"
+   },
+   "home": {
+    "id": "21",
+    "abbr": "PHX",
+    "name": "Suns",
+    "display": "Phoenix Suns",
+    "record": "9-11"
+   }
+  }
+ ],
+ "closers": {
+  "PHX": {
+   "closers": [
+    "Devin Booker",
+    "Miles Bridges"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Devin Booker": {
+     "ppm": 0.695,
+     "ppg": 24.2,
+     "gp": 20
+    },
+    "Miles Bridges": {
+     "ppm": 0.481,
+     "ppg": 14.2,
+     "gp": 20
+    }
+   }
+  },
+  "SAC": {
+   "closers": [
+    "Darius Acuff Jr.",
+    "Domantas Sabonis"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Darius Acuff Jr.": {
+     "ppm": 0.682,
+     "ppg": 25.1,
+     "gp": 20
+    },
+    "Domantas Sabonis": {
+     "ppm": 0.453,
+     "ppg": 14.7,
+     "gp": 19
+    }
+   }
+  },
+  "BOS": {
+   "closers": [
+    "Jayson Tatum",
+    "Paul George"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Jayson Tatum": {
+     "ppm": 0.768,
+     "ppg": 26.4,
+     "gp": 19
+    },
+    "Paul George": {
+     "ppm": 0.639,
+     "ppg": 19.2,
+     "gp": 17
+    }
+   }
+  },
+  "NO": {
+   "closers": [
+    "Zion Williamson",
+    "Jeremiah Fears"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Zion Williamson": {
+     "ppm": 0.686,
+     "ppg": 22.7,
+     "gp": 19
+    },
+    "Jeremiah Fears": {
+     "ppm": 0.509,
+     "ppg": 15.9,
+     "gp": 22
+    }
+   }
+  },
+  "CHA": {
+   "closers": [
+    "Brandon Miller",
+    "Dennis Schroder"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Brandon Miller": {
+     "ppm": 0.64,
+     "ppg": 20.1,
+     "gp": 17
+    },
+    "Dennis Schroder": {
+     "ppm": 0.341,
+     "ppg": 10.2,
+     "gp": 9
+    }
+   }
+  },
+  "LAL": {
+   "closers": [
+    "Luka Doncic",
+    "Austin Reaves"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Luka Doncic": {
+     "ppm": 0.987,
+     "ppg": 35.8,
+     "gp": 19
+    },
+    "Austin Reaves": {
+     "ppm": 0.675,
+     "ppg": 24.1,
+     "gp": 15
+    }
+   }
+  }
+ },
  "league": {
   "opp_efg": [
-   49.81,
-   50.26,
+   49.67,
+   50.27,
    50.62,
    50.9,
-   51.4,
    51.45,
-   52.12,
+   51.6,
+   52.0,
+   52.05,
    52.15,
-   52.18,
-   52.73,
+   52.89,
    53.37,
-   53.56,
-   53.67,
+   53.49,
    53.68,
-   53.93,
-   54.09,
-   54.24,
+   53.75,
+   53.81,
+   54.2,
    54.26,
+   54.45,
    54.46,
-   54.46,
-   54.47,
+   54.49,
    54.69,
-   54.98,
+   54.85,
    55.28,
+   55.46,
+   55.52,
    55.53,
-   55.93,
-   55.95,
+   55.66,
    56.4,
    56.63,
    56.69
   ],
   "def": [
-   102.61,
+   102.66,
    104.01,
    105.23,
    105.97,
-   106.3,
-   106.68,
-   106.98,
-   108.85,
+   106.48,
+   106.97,
+   107.24,
+   108.76,
    108.96,
    109.39,
-   109.56,
+   109.78,
    110.53,
-   110.7,
-   110.81,
+   110.62,
+   111.05,
+   111.14,
    111.49,
-   111.53,
-   112.09,
-   112.84,
+   111.8,
+   112.39,
+   112.53,
    112.96,
-   113.29,
+   113.15,
    113.42,
-   113.43,
-   114.34,
-   114.51,
+   113.68,
+   114.74,
    114.88,
    115.29,
-   115.41,
+   115.35,
    117.25,
    117.25,
    117.25
