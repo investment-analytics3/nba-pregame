@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-03T10:45:40-08:00",
- "built_label": "Thu Dec 3, 10:45 AM PT",
+ "built_at": "2026-12-03T11:45:40-08:00",
+ "built_label": "Thu Dec 3, 11:45 AM PT",
  "games": [
   {
    "id": "401873096",
@@ -20,7 +20,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 3.5,
    "total": 43.5,
    "total_open": 47.5,
@@ -413,9 +413,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC03KCLAR",
-    "fav_prob": 0.525,
-    "bid": 0.52,
-    "ask": 0.53
+    "fav_prob": 0.515,
+    "bid": 0.51,
+    "ask": 0.52
    },
    "votes": {
     "fav": 7,
@@ -472,7 +472,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 54.5,
    "total_open": 47.5,
@@ -911,11 +911,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -2.5,
    "total": 44.5,
    "total_open": 47.5,
-   "fav_ml": -165.0,
+   "fav_ml": -160.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": 0.5,
@@ -989,15 +989,18 @@
      "rank": 9
     },
     "injuries_known": true,
-    "key_out": [
-     "Colston Loveland"
-    ],
+    "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Caden Barnett",
+      "pos": "G",
+      "status": "Out"
+     },
      {
       "name": "Elijah Hicks",
       "pos": "S",
@@ -1017,11 +1020,6 @@
       "name": "Kyler Gordon",
       "pos": "CB",
       "status": "Questionable"
-     },
-     {
-      "name": "Colston Loveland",
-      "pos": "TE",
-      "status": "Out"
      }
     ],
     "power": {
@@ -1158,7 +1156,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 12 of 40"
+      "detail": "Score 13 of 40"
      },
      {
       "rule": "B",
@@ -1169,8 +1167,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "CHI key starter out: Colston Loveland"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -1210,20 +1208,18 @@
      "def_epa"
     ],
     "fails": [
-     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6",
-     "CHI key starter out: Colston Loveland"
+     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6"
     ],
     "failed": [
-     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6",
-     "CHI key starter out: Colston Loveland"
+     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6"
     ],
     "hero": {
-     "score": 12,
+     "score": 13,
      "band": "red",
      "parts": {
       "fav_strength": 4,
       "dog_weakness": 2,
-      "health": 3,
+      "health": 4,
       "home": 1,
       "rest": 0,
       "form": 2
@@ -1363,15 +1359,15 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
-   "total": 41.5,
+   "total": 42.5,
    "total_open": 45.5,
-   "fav_ml": -352.0,
+   "fav_ml": -354.0,
    "favorite": "away",
    "spread": -7.0,
    "movement": 2.5,
-   "total_move": -4.0,
+   "total_move": -3.0,
    "fav_home": false,
    "home": {
     "code": "CLE",
@@ -1455,6 +1451,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "status": "Questionable"
@@ -1467,11 +1468,6 @@
      {
       "name": "Mason Graham",
       "pos": "DT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Denzel Boston",
-      "pos": "WR",
       "status": "Questionable"
      },
      {
@@ -1566,11 +1562,6 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "B.J. Hill",
-      "pos": "DT",
-      "status": "Questionable"
-     },
-     {
       "name": "Joe Burrow",
       "pos": "QB",
       "status": "Questionable"
@@ -1578,6 +1569,11 @@
      {
       "name": "Tee Higgins",
       "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "B.J. Hill",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
@@ -1711,7 +1707,7 @@
       2,
       23
      ],
-     "total_move": -4.0,
+     "total_move": -3.0,
      "note": ""
     },
     "call": "Watch list",
@@ -1816,7 +1812,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 43.5,
    "total_open": 45.5,
@@ -2263,11 +2259,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.0,
    "total": 46.5,
    "total_open": 47.5,
-   "fav_ml": -314.0,
+   "fav_ml": -316.0,
    "favorite": "away",
    "spread": -6.5,
    "movement": 3.5,
@@ -2344,14 +2340,24 @@
     "key_out": [],
     "key_questionable": [
      "Abdul Carter",
-     "D.J. Reader",
-     "Deonte Banks"
+     "Cam Skattebo",
+     "Malik Nabers"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Korie Black",
       "pos": "CB",
@@ -2365,16 +2371,6 @@
      {
       "name": "Abdul Carter",
       "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Deonte Banks",
-      "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "DJ Reader",
-      "pos": "DT",
       "status": "Questionable"
      }
     ],
@@ -2606,7 +2602,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Abdul Carter, D.J. Reader, Deonte Banks"
+      "text": "Underdog questionable: Abdul Carter, Cam Skattebo, Malik Nabers"
      }
     ],
     "under": {
@@ -2720,7 +2716,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 40.5,
    "total_open": 46.5,
@@ -3159,15 +3155,15 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
-   "total": 44.5,
+   "total": 43.5,
    "total_open": 46.5,
-   "fav_ml": -200.0,
+   "fav_ml": -201.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 2.0,
-   "total_move": -2.0,
+   "total_move": -3.0,
    "fav_home": false,
    "home": {
     "code": "TEN",
@@ -3502,7 +3498,7 @@
       18,
       24
      ],
-     "total_move": -2.0,
+     "total_move": -3.0,
      "note": ""
     },
     "call": "Watch list",
@@ -3595,11 +3591,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -8.5,
    "total": 38.5,
    "total_open": 43.5,
-   "fav_ml": -216.0,
+   "fav_ml": -218.0,
    "favorite": "away",
    "spread": -4.5,
    "movement": -4.0,
@@ -4033,7 +4029,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -9.5,
    "total": 36.5,
    "total_open": 42.5,
@@ -4474,7 +4470,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 44.5,
    "total_open": 42.5,
@@ -4924,7 +4920,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 44.5,
    "total_open": 48.5,
@@ -5315,9 +5311,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06BUFNE",
-    "fav_prob": 0.815,
-    "bid": 0.81,
-    "ask": 0.82
+    "fav_prob": 0.805,
+    "bid": 0.8,
+    "ask": 0.81
    },
    "votes": {
     "fav": 7,
@@ -5374,15 +5370,15 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
-   "total": 38.5,
+   "total": 37.5,
    "total_open": 41.5,
-   "fav_ml": -135.0,
+   "fav_ml": -133.0,
    "favorite": "away",
    "spread": -2.5,
    "movement": 1.0,
-   "total_move": -3.0,
+   "total_move": -4.0,
    "fav_home": false,
    "home": {
     "code": "PIT",
@@ -5706,7 +5702,7 @@
       9,
       20
      ],
-     "total_move": -3.0,
+     "total_move": -4.0,
      "note": ""
     },
     "call": "Watch list",
@@ -5811,7 +5807,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 51.5,
    "total_open": 48.5,
@@ -5902,6 +5898,11 @@
     "qb_reset": "Drew Lock out",
     "injury_list": [
      {
+      "name": "Chris Stoll",
+      "pos": "LS",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Drew Lock",
       "pos": "QB",
       "status": "Injured Reserve"
@@ -5919,11 +5920,6 @@
      {
       "name": "Quenton Nelson",
       "pos": "G",
-      "status": "Questionable"
-     },
-     {
-      "name": "Chris Stoll",
-      "pos": "LS",
       "status": "Questionable"
      }
     ],
@@ -6281,6 +6277,6 @@
   "watch": 9,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Thu Dec 3, 10:45 AM PT"
+  "built_label": "Thu Dec 3, 11:45 AM PT"
  }
 }
