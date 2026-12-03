@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-03T12:45:40-08:00",
- "built_label": "Thu Dec 3, 12:45 PM PT",
+ "built_at": "2026-12-03T13:45:58-08:00",
+ "built_label": "Thu Dec 3, 1:45 PM PT",
  "games": [
   {
    "id": "401873096",
@@ -413,9 +413,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC03KCLAR",
-    "fav_prob": 0.515,
-    "bid": 0.51,
-    "ask": 0.52
+    "fav_prob": 0.505,
+    "bid": 0.5,
+    "ask": 0.51
    },
    "votes": {
     "fav": 7,
@@ -553,6 +553,7 @@
     "key_out": [],
     "key_questionable": [
      "Cameron Thomas",
+     "Jahan Dotson",
      "Kendal Daniels"
     ],
     "key_long_term": [],
@@ -560,6 +561,16 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Zachariah Branch",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Cameron Thomas",
       "pos": "DE",
@@ -573,16 +584,6 @@
      {
       "name": "Kendal Daniels",
       "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "DeMarcco Hellams",
-      "pos": "S",
       "status": "Questionable"
      }
     ],
@@ -803,7 +804,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Cameron Thomas, Kendal Daniels"
+      "text": "Underdog questionable: Cameron Thomas, Jahan Dotson, Kendal Daniels"
      }
     ],
     "under": {
@@ -915,7 +916,7 @@
    "open_spread": -2.5,
    "total": 44.5,
    "total_open": 47.5,
-   "fav_ml": -160.0,
+   "fav_ml": -164.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": 0.5,
@@ -1111,11 +1112,6 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Brenton Strange",
-      "pos": "TE",
-      "status": "Questionable"
-     },
-     {
       "name": "Parker Washington",
       "pos": "WR",
       "status": "Questionable"
@@ -1123,6 +1119,11 @@
      {
       "name": "Bhayshul Tuten",
       "pos": "RB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Brenton Strange",
+      "pos": "TE",
       "status": "Questionable"
      },
      {
@@ -1369,7 +1370,7 @@
    "open_spread": -4.5,
    "total": 42.5,
    "total_open": 45.5,
-   "fav_ml": -353.0,
+   "fav_ml": -354.0,
    "favorite": "away",
    "spread": -7.0,
    "movement": 2.5,
@@ -1446,8 +1447,8 @@
     "key_out": [],
     "key_questionable": [
      "Denzel Boston",
-     "Grant Delpit",
      "Harold Fannin",
+     "Jerry Jeudy",
      "Mason Graham"
     ],
     "key_long_term": [],
@@ -1471,13 +1472,13 @@
       "status": "Questionable"
      },
      {
-      "name": "Grant Delpit",
-      "pos": "S",
+      "name": "Mason Graham",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
-      "name": "Mason Graham",
-      "pos": "DT",
+      "name": "Jerry Jeudy",
+      "pos": "WR",
       "status": "Questionable"
      }
     ],
@@ -1558,7 +1559,6 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Joe Burrow",
      "Tee Higgins"
     ],
     "key_long_term": [],
@@ -1566,11 +1566,6 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "status": "Questionable"
-     },
      {
       "name": "Tee Higgins",
       "pos": "WR",
@@ -1582,13 +1577,18 @@
       "status": "Questionable"
      },
      {
-      "name": "Jalen Davis",
-      "pos": "CB",
+      "name": "Oren Burks",
+      "pos": "LB",
       "status": "Injured Reserve"
      },
      {
-      "name": "Oren Burks",
-      "pos": "LB",
+      "name": "Cashius Howell",
+      "pos": "DE",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Erick All Jr.",
+      "pos": "TE",
       "status": "Injured Reserve"
      }
     ],
@@ -1699,11 +1699,11 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Joe Burrow, Tee Higgins"
+      "text": "Favorite questionable: Tee Higgins"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Denzel Boston, Grant Delpit, Harold Fannin, Mason Graham"
+      "text": "Underdog questionable: Denzel Boston, Harold Fannin, Jerry Jeudy, Mason Graham"
      }
     ],
     "under": {
@@ -2268,7 +2268,7 @@
    "open_spread": -3.0,
    "total": 46.5,
    "total_open": 47.5,
-   "fav_ml": -311.0,
+   "fav_ml": -315.0,
    "favorite": "away",
    "spread": -6.5,
    "movement": 3.5,
@@ -2344,7 +2344,6 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Abdul Carter",
      "Cam Skattebo",
      "Malik Nabers"
     ],
@@ -2354,6 +2353,21 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Jameis Winston",
+      "pos": "QB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jordan Stout",
+      "pos": "P",
+      "status": "Questionable"
+     },
+     {
       "name": "Cam Skattebo",
       "pos": "RB",
       "status": "Questionable"
@@ -2361,21 +2375,6 @@
      {
       "name": "Malik Nabers",
       "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Korie Black",
-      "pos": "CB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Tavierre Thomas",
-      "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Abdul Carter",
-      "pos": "LB",
       "status": "Questionable"
      }
     ],
@@ -2607,7 +2606,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Abdul Carter, Cam Skattebo, Malik Nabers"
+      "text": "Underdog questionable: Cam Skattebo, Malik Nabers"
      }
     ],
     "under": {
@@ -2723,13 +2722,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": 1.5,
-   "total": 40.5,
+   "total": 41.5,
    "total_open": 46.5,
-   "fav_ml": -297.0,
+   "fav_ml": -277.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 7.5,
-   "total_move": -6.0,
+   "total_move": -5.0,
    "fav_home": true,
    "home": {
     "code": "TB",
@@ -3067,7 +3066,7 @@
       25,
       32
      ],
-     "total_move": -6.0,
+     "total_move": -5.0,
      "note": ""
     },
     "call": "Watch list",
@@ -3164,7 +3163,7 @@
    "open_spread": -1.5,
    "total": 43.5,
    "total_open": 46.5,
-   "fav_ml": -209.0,
+   "fav_ml": -206.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 2.0,
@@ -3240,8 +3239,8 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Alontae Taylor",
      "Carnell Tate",
+     "Dan Moore",
      "John Franklin-Myers"
     ],
     "key_long_term": [],
@@ -3249,6 +3248,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Carnell Tate",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Chimere Dike",
       "pos": "WR",
@@ -3260,18 +3264,13 @@
       "status": "Injured Reserve"
      },
      {
-      "name": "Alontae Taylor",
-      "pos": "CB",
-      "status": "Questionable"
-     },
-     {
       "name": "John Franklin-Myers",
       "pos": "DE",
       "status": "Questionable"
      },
      {
-      "name": "Carnell Tate",
-      "pos": "WR",
+      "name": "Dan Moore Jr.",
+      "pos": "OT",
       "status": "Questionable"
      }
     ],
@@ -3352,6 +3351,7 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
+     "Lucas Patrick",
      "Treylon Burks"
     ],
     "key_long_term": [],
@@ -3380,7 +3380,7 @@
       "status": "Injured Reserve"
      },
      {
-      "name": "Andrew Wylie",
+      "name": "Lucas Patrick",
       "pos": "G",
       "status": "Questionable"
      }
@@ -3489,11 +3489,11 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Treylon Burks"
+      "text": "Favorite questionable: Lucas Patrick, Treylon Burks"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Alontae Taylor, Carnell Tate, John Franklin-Myers"
+      "text": "Underdog questionable: Carnell Tate, Dan Moore, John Franklin-Myers"
      }
     ],
     "under": {
@@ -3599,7 +3599,7 @@
    "open_spread": -8.5,
    "total": 38.5,
    "total_open": 43.5,
-   "fav_ml": -219.0,
+   "fav_ml": -216.0,
    "favorite": "away",
    "spread": -4.5,
    "movement": -4.0,
@@ -3682,6 +3682,11 @@
     "qb_reset": "J.Johnson, 50 dropbacks this season",
     "injury_list": [
      {
+      "name": "Zaven Collins",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "Bam Knight",
       "pos": "RB",
       "status": "Doubtful"
@@ -3699,11 +3704,6 @@
      {
       "name": "Harrison Wallace III",
       "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Eku Leota",
-      "pos": "LB",
       "status": "Questionable"
      }
     ],
@@ -4935,7 +4935,7 @@
    "open_spread": 1.5,
    "total": 44.5,
    "total_open": 48.5,
-   "fav_ml": -481.0,
+   "fav_ml": -480.0,
    "favorite": "away",
    "spread": -8.5,
    "movement": 10.0,
@@ -5462,13 +5462,24 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "D.K. Metcalf"
+     "D.K. Metcalf",
+     "Pat Freiermuth"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Michael Pittman Jr.",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Pat Freiermuth",
+      "pos": "TE",
+      "status": "Questionable"
+     },
      {
       "name": "DK Metcalf",
       "pos": "WR",
@@ -5482,16 +5493,6 @@
      {
       "name": "Brandin Echols",
       "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Derrick Harmon",
-      "pos": "DT",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Jack Sawyer",
-      "pos": "LB",
       "status": "Questionable"
      }
     ],
@@ -5571,22 +5572,20 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "Will Anderson"
-    ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Nikko Remigio",
+      "name": "Marvin Harrison Jr.",
       "pos": "WR",
       "status": "Questionable"
      },
      {
-      "name": "Will Anderson Jr.",
-      "pos": "DE",
+      "name": "Nikko Remigio",
+      "pos": "WR",
       "status": "Questionable"
      },
      {
@@ -5707,11 +5706,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Will Anderson"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: D.K. Metcalf"
+      "text": "Underdog questionable: D.K. Metcalf, Pat Freiermuth"
      }
     ],
     "under": {
@@ -5916,13 +5911,13 @@
     "qb_reset": "Drew Lock out",
     "injury_list": [
      {
-      "name": "Chris Stoll",
-      "pos": "LS",
+      "name": "Drew Lock",
+      "pos": "QB",
       "status": "Injured Reserve"
      },
      {
-      "name": "Drew Lock",
-      "pos": "QB",
+      "name": "Chris Stoll",
+      "pos": "LS",
       "status": "Injured Reserve"
      },
      {
@@ -6295,6 +6290,6 @@
   "watch": 8,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Thu Dec 3, 12:45 PM PT"
+  "built_label": "Thu Dec 3, 1:45 PM PT"
  }
 }
