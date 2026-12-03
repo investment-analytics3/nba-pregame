@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-02T07:00:55-08:00",
- "built_label": "Wed Dec 2, 7:00 AM PT",
+ "built_at": "2026-12-02T21:00:43-08:00",
+ "built_label": "Wed Dec 2, 9:00 PM PT",
  "games": [
   {
    "id": "401873096",
@@ -24,10 +24,10 @@
    "open_spread": 3.5,
    "total": 42.5,
    "total_open": 47.5,
-   "fav_ml": -130.0,
+   "fav_ml": -121.0,
    "favorite": "away",
-   "spread": -2.5,
-   "movement": 6.0,
+   "spread": -1.5,
+   "movement": 5.0,
    "total_move": -5.0,
    "fav_home": false,
    "home": {
@@ -101,11 +101,11 @@
     "key_out": [
      "Coleman Shelton"
     ],
-    "key_questionable": [
-     "Kyren Williams",
-     "Tyler Higbee"
+    "key_questionable": [],
+    "key_long_term": [
+     "Davante Adams",
+     "Davis Allen"
     ],
-    "key_long_term": [],
     "interior_ol_out": [
      "Coleman Shelton"
     ],
@@ -113,29 +113,29 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Tyler Higbee",
-      "pos": "TE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Kyren Williams",
-      "pos": "RB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Kam Curl",
-      "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Myles Garrett",
-      "pos": "DE",
-      "status": "Questionable"
-     },
-     {
       "name": "Coleman Shelton",
       "pos": "C",
       "status": "Out"
+     },
+     {
+      "name": "Bill Murray",
+      "pos": "G",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Davis Allen",
+      "pos": "TE",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Davante Adams",
+      "pos": "WR",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Terrance Ferguson",
+      "pos": "TE",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -213,39 +213,42 @@
      "rank": 6
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
-     "Jaylon Moore"
+    "key_out": [
+     "Jaylon Moore",
+     "Trey Smith"
     ],
+    "key_questionable": [],
     "key_long_term": [],
-    "interior_ol_out": [],
+    "interior_ol_out": [
+     "Trey Smith"
+    ],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Joshua Ezeudu",
+      "pos": "G",
+      "status": "Questionable"
+     },
      {
       "name": "Peter Woods",
       "pos": "DT",
       "status": "Questionable"
      },
      {
-      "name": "Jalen Royals",
-      "pos": "WR",
-      "status": "Questionable"
+      "name": "Jaylon Moore",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "name": "Trey Smith",
+      "pos": "G",
+      "status": "Out"
      },
      {
       "name": "Omarr Norman-Lott",
       "pos": "DT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Jaylon Moore",
-      "pos": "OT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Joshua Ezeudu",
-      "pos": "G",
-      "status": "Questionable"
+      "status": "Out"
      }
     ],
     "power": {
@@ -270,7 +273,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 15 of 40"
+      "detail": "Score 13 of 40"
      },
      {
       "rule": "B",
@@ -281,8 +284,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "KC key starter out: Jaylon Moore, Trey Smith"
      },
      {
       "rule": "Power",
@@ -322,18 +325,20 @@
      "def_epa"
     ],
     "fails": [
-     "LAR top 10 in power ranking: consensus #7, ESPN FPI #3"
+     "LAR top 10 in power ranking: consensus #7, ESPN FPI #3",
+     "KC key starter out: Jaylon Moore, Trey Smith"
     ],
     "failed": [
-     "LAR top 10 in power ranking: consensus #7, ESPN FPI #3"
+     "LAR top 10 in power ranking: consensus #7, ESPN FPI #3",
+     "KC key starter out: Jaylon Moore, Trey Smith"
     ],
     "hero": {
-     "score": 15,
+     "score": 13,
      "band": "red",
      "parts": {
       "fav_strength": 10,
       "dog_weakness": 0,
-      "health": 4,
+      "health": 2,
       "home": 0,
       "rest": 0,
       "form": 1
@@ -355,15 +360,11 @@
      },
      {
       "level": "yellow",
-      "text": "Line moved +6 toward the favorite (4+): downgrade"
+      "text": "Favorite interior OL out: Trey Smith"
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Jaylon Moore"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Kyren Williams, Tyler Higbee"
+      "text": "Line moved +5 toward the favorite (4+): downgrade"
      }
     ],
     "under": {
@@ -412,9 +413,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC03KCLAR",
-    "fav_prob": 0.55,
-    "bid": 0.54,
-    "ask": 0.56
+    "fav_prob": 0.535,
+    "bid": 0.53,
+    "ask": 0.54
    }
   },
   {
@@ -437,10 +438,10 @@
    "open_spread": -3.5,
    "total": 54.5,
    "total_open": 47.5,
-   "fav_ml": -257.0,
+   "fav_ml": -247.0,
    "favorite": "away",
-   "spread": -5.5,
-   "movement": 2.0,
+   "spread": -4.5,
+   "movement": 1.0,
    "total_move": 7.0,
    "fav_home": false,
    "home": {
@@ -522,13 +523,13 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Jahan Dotson",
-      "pos": "WR",
+      "name": "DeMarcco Hellams",
+      "pos": "S",
       "status": "Questionable"
      },
      {
-      "name": "DeMarcco Hellams",
-      "pos": "S",
+      "name": "Jahan Dotson",
+      "pos": "WR",
       "status": "Questionable"
      },
      {
@@ -542,9 +543,9 @@
       "status": "Questionable"
      },
      {
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "status": "Questionable"
+      "name": "Delarrin Turner-Yell",
+      "pos": "S",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -624,39 +625,37 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Chuck Clark"
+     "Tate Ratledge"
     ],
-    "key_long_term": [
-     "Jack Campbell"
-    ],
+    "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "DJ Wonnum",
+      "name": "Malcolm Rodriguez",
       "pos": "LB",
       "status": "Questionable"
      },
      {
-      "name": "Ennis Rakestraw Jr.",
-      "pos": "CB",
-      "status": "Questionable"
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Chuck Clark",
+      "name": "Brian Branch",
       "pos": "S",
       "status": "Questionable"
      },
      {
-      "name": "Devin White",
-      "pos": "LB",
+      "name": "Tate Ratledge",
+      "pos": "G",
       "status": "Questionable"
      },
      {
-      "name": "Jack Campbell",
-      "pos": "LB",
-      "status": "Injured Reserve"
+      "name": "Derrick Moore",
+      "pos": "DE",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -693,7 +692,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": true,
-      "detail": "Clear (on injured reserve, not counted: Jack Campbell)"
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -762,7 +761,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Chuck Clark"
+      "text": "Favorite questionable: Tate Ratledge"
      },
      {
       "level": "yellow",
@@ -840,10 +839,10 @@
    "open_spread": -2.5,
    "total": 45.5,
    "total_open": 47.5,
-   "fav_ml": -185.0,
+   "fav_ml": -157.0,
    "favorite": "home",
-   "spread": -3.5,
-   "movement": 1.0,
+   "spread": -3.0,
+   "movement": 0.5,
    "total_move": -2.0,
    "fav_home": true,
    "home": {
@@ -914,13 +913,20 @@
      "rank": 9
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Colston Loveland"
+    ],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Elijah Hicks",
+      "pos": "S",
+      "status": "Questionable"
+     },
      {
       "name": "Hayden Large",
       "pos": "TE",
@@ -932,19 +938,14 @@
       "status": "Injured Reserve"
      },
      {
-      "name": "Roschon Johnson",
-      "pos": "RB",
-      "status": "Questionable"
-     },
-     {
       "name": "Kyler Gordon",
       "pos": "CB",
       "status": "Questionable"
      },
      {
-      "name": "Elijah Hicks",
-      "pos": "S",
-      "status": "Questionable"
+      "name": "Colston Loveland",
+      "pos": "TE",
+      "status": "Out"
      }
     ],
     "power": {
@@ -1023,43 +1024,38 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Jarrian Jones",
-     "Walker Little"
+     "Jarrian Jones"
     ],
-    "key_questionable": [
-     "Bhayshul Tuten",
-     "Brenton Strange",
-     "Parker Washington"
-    ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Parker Washington",
-      "pos": "WR",
+      "name": "Kaevon Merriweather",
+      "pos": "S",
       "status": "Questionable"
      },
      {
-      "name": "Bhayshul Tuten",
-      "pos": "RB",
+      "name": "Wyatt Milum",
+      "pos": "G",
+      "status": "Questionable"
+     },
+     {
+      "name": "B.J. Green II",
+      "pos": "DE",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Quintin Morris",
+      "pos": "TE",
       "status": "Questionable"
      },
      {
       "name": "Jarrian Jones",
       "pos": "CB",
       "status": "Out"
-     },
-     {
-      "name": "Walker Little",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Brenton Strange",
-      "pos": "TE",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -1084,7 +1080,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 13 of 40"
+      "detail": "Score 12 of 40"
      },
      {
       "rule": "B",
@@ -1095,8 +1091,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "CHI key starter out: Colston Loveland"
      },
      {
       "rule": "Power",
@@ -1136,18 +1132,20 @@
      "def_epa"
     ],
     "fails": [
-     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6"
+     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6",
+     "CHI key starter out: Colston Loveland"
     ],
     "failed": [
-     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6"
+     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6",
+     "CHI key starter out: Colston Loveland"
     ],
     "hero": {
-     "score": 13,
+     "score": 12,
      "band": "red",
      "parts": {
       "fav_strength": 4,
       "dog_weakness": 2,
-      "health": 4,
+      "health": 3,
       "home": 1,
       "rest": 0,
       "form": 2
@@ -1170,10 +1168,6 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Bhayshul Tuten, Brenton Strange, Parker Washington"
      }
     ],
     "under": {
@@ -1222,9 +1216,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06JACCHI",
-    "fav_prob": 0.635,
-    "bid": 0.63,
-    "ask": 0.64
+    "fav_prob": 0.605,
+    "bid": 0.6,
+    "ask": 0.61
    }
   },
   {
@@ -1247,10 +1241,10 @@
    "open_spread": -4.5,
    "total": 42.5,
    "total_open": 45.5,
-   "fav_ml": -296.0,
+   "fav_ml": -336.0,
    "favorite": "away",
-   "spread": -6.5,
-   "movement": 2.0,
+   "spread": -7.0,
+   "movement": 2.5,
    "total_move": -3.0,
    "fav_home": false,
    "home": {
@@ -1323,26 +1317,25 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Denzel Boston"
+     "Denzel Boston",
+     "Elgton Jenkins",
+     "Grant Delpit",
+     "Jerry Jeudy",
+     "Mason Graham"
     ],
-    "key_long_term": [
-     "Deshaun Watson"
-    ],
+    "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [
-     "Deshaun Watson"
-    ],
-    "qb_active": false,
-    "qb_reset": "Deshaun Watson out",
+    "qb_out": [],
+    "qb_active": true,
     "injury_list": [
      {
-      "name": "Deshaun Watson",
-      "pos": "QB",
-      "status": "Injured Reserve"
+      "name": "Grant Delpit",
+      "pos": "S",
+      "status": "Questionable"
      },
      {
-      "name": "Derek Barnett",
-      "pos": "DE",
+      "name": "Mason Graham",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
@@ -1351,14 +1344,14 @@
       "status": "Questionable"
      },
      {
-      "name": "Malachi Corley",
+      "name": "Jerry Jeudy",
       "pos": "WR",
       "status": "Questionable"
      },
      {
-      "name": "Michael Burton",
-      "pos": "FB",
-      "status": "Injured Reserve"
+      "name": "Elgton Jenkins",
+      "pos": "C",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -1438,7 +1431,6 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Dalton Risner",
      "Joe Burrow",
      "Tee Higgins"
     ],
@@ -1448,8 +1440,8 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Dalton Risner",
-      "pos": "G",
+      "name": "B.J. Hill",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
@@ -1575,16 +1567,16 @@
     },
     "flags": [
      {
-      "level": "red",
-      "text": "Underdog QB change (Deshaun Watson out): call capped at Lean"
+      "level": "yellow",
+      "text": "Line crossed key number 7"
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Dalton Risner, Joe Burrow, Tee Higgins"
+      "text": "Favorite questionable: Joe Burrow, Tee Higgins"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Denzel Boston"
+      "text": "Underdog questionable: Denzel Boston, Elgton Jenkins, Grant Delpit, Jerry Jeudy"
      }
     ],
     "under": {
@@ -1605,7 +1597,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 10,
       "dog_rank": 8,
-      "in_range": false,
+      "in_range": true,
       "met": false
      },
      {
@@ -1615,8 +1607,8 @@
       "dog_metric": "off_sr",
       "fav_rank": 10,
       "dog_rank": 26,
-      "in_range": false,
-      "met": false
+      "in_range": true,
+      "met": true
      },
      {
       "key": "off_def",
@@ -1625,7 +1617,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 8,
       "dog_rank": 8,
-      "in_range": false,
+      "in_range": true,
       "met": false
      }
     ]
@@ -1633,9 +1625,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06CINCLE",
-    "fav_prob": 0.745,
-    "bid": 0.74,
-    "ask": 0.75
+    "fav_prob": 0.755,
+    "bid": 0.75,
+    "ask": 0.76
    }
   },
   {
@@ -1658,10 +1650,10 @@
    "open_spread": -4.5,
    "total": 43.5,
    "total_open": 45.5,
-   "fav_ml": -303.0,
+   "fav_ml": -279.0,
    "favorite": "away",
-   "spread": -6.5,
-   "movement": 2.0,
+   "spread": -5.5,
+   "movement": 1.0,
    "total_move": -2.0,
    "fav_home": false,
    "home": {
@@ -1737,9 +1729,8 @@
     ],
     "key_questionable": [
      "Asim Richards",
-     "Juwan Johnson",
-     "Quincy Riley",
-     "Taliese Fuaga"
+     "David Edwards",
+     "Juwan Johnson"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -1750,13 +1741,8 @@
     "qb_reset": "Tyler Shough out",
     "injury_list": [
      {
-      "name": "Tyler Shough",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Asim Richards",
-      "pos": "OT",
+      "name": "Noah Fant",
+      "pos": "TE",
       "status": "Questionable"
      },
      {
@@ -1765,13 +1751,18 @@
       "status": "Questionable"
      },
      {
-      "name": "Taliese Fuaga",
-      "pos": "OT",
+      "name": "David Edwards",
+      "pos": "G",
       "status": "Questionable"
      },
      {
-      "name": "Quincy Riley",
-      "pos": "CB",
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Asim Richards",
+      "pos": "OT",
       "status": "Questionable"
      }
     ],
@@ -1853,7 +1844,7 @@
     "key_out": [],
     "key_questionable": [
      "Christian Watson",
-     "Zaire Franklin"
+     "Matthew Golden"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -1861,13 +1852,18 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Josh Jacobs",
-      "pos": "RB",
+      "name": "Jonathan Ford",
+      "pos": "DT",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Matthew Golden",
+      "pos": "WR",
       "status": "Questionable"
      },
      {
-      "name": "Zaire Franklin",
-      "pos": "LB",
+      "name": "Josh Jacobs",
+      "pos": "RB",
       "status": "Questionable"
      },
      {
@@ -1876,14 +1872,9 @@
       "status": "Questionable"
      },
      {
-      "name": "Barryn Sorrell",
+      "name": "Micah Parsons",
       "pos": "DE",
       "status": "Questionable"
-     },
-     {
-      "name": "Luke Musgrave",
-      "pos": "TE",
-      "status": "Out"
      }
     ],
     "power": {
@@ -1990,11 +1981,11 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Christian Watson, Zaire Franklin"
+      "text": "Favorite questionable: Christian Watson, Matthew Golden"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Asim Richards, Juwan Johnson, Quincy Riley, Taliese Fuaga"
+      "text": "Underdog questionable: Asim Richards, David Edwards, Juwan Johnson"
      }
     ],
     "under": {
@@ -2043,9 +2034,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06GBNO",
-    "fav_prob": 0.745,
-    "bid": 0.74,
-    "ask": 0.75
+    "fav_prob": 0.725,
+    "bid": 0.72,
+    "ask": 0.73
    }
   },
   {
@@ -2066,13 +2057,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -3.0,
-   "total": 45.5,
+   "total": 46.5,
    "total_open": 47.5,
-   "fav_ml": -287.0,
+   "fav_ml": -297.0,
    "favorite": "away",
    "spread": -6.5,
    "movement": 3.5,
-   "total_move": -2.0,
+   "total_move": -1.0,
    "fav_home": false,
    "home": {
     "code": "NYG",
@@ -2144,8 +2135,9 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Francis Mauigoa",
-     "Shelby Harris"
+     "Abdul Carter",
+     "D.J. Reader",
+     "Deonte Banks"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -2153,28 +2145,28 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Jameis Winston",
-      "pos": "QB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Dru Phillips",
+      "name": "Korie Black",
       "pos": "CB",
-      "status": "Questionable"
+      "status": "Injured Reserve"
      },
      {
-      "name": "Elijah Campbell",
+      "name": "Tavierre Thomas",
       "pos": "S",
       "status": "Questionable"
      },
      {
-      "name": "Shelby Harris",
-      "pos": "DT",
+      "name": "Abdul Carter",
+      "pos": "LB",
       "status": "Questionable"
      },
      {
-      "name": "Francis Mauigoa",
-      "pos": "OT",
+      "name": "Deonte Banks",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "DJ Reader",
+      "pos": "DT",
       "status": "Questionable"
      }
     ],
@@ -2253,44 +2245,39 @@
      "rank": 1
     },
     "injuries_known": true,
-    "key_out": [
-     "Dominick Puni"
-    ],
+    "key_out": [],
     "key_questionable": [
-     "Brock Purdy",
-     "Deebo Samuel",
-     "Renardo Green"
+     "Ji'Ayir Brown",
+     "Upton Stout"
     ],
     "key_long_term": [],
-    "interior_ol_out": [
-     "Dominick Puni"
-    ],
+    "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Dominick Puni",
-      "pos": "G",
-      "status": "Doubtful"
-     },
-     {
-      "name": "Jordan Watkins",
-      "pos": "WR",
+      "name": "Siran Neal",
+      "pos": "S",
       "status": "Questionable"
      },
      {
-      "name": "Brock Purdy",
-      "pos": "QB",
+      "name": "DeForest Buckner",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
-      "name": "Deebo Samuel Sr.",
-      "pos": "WR",
+      "name": "C.J. West",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
-      "name": "Renardo Green",
+      "name": "Upton Stout",
       "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Ji'Ayir Brown",
+      "pos": "S",
       "status": "Questionable"
      }
     ],
@@ -2316,7 +2303,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 19 of 40"
+      "detail": "Score 21 of 40"
      },
      {
       "rule": "B",
@@ -2327,8 +2314,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "SF key starter out: Dominick Puni"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -2369,21 +2356,19 @@
     ],
     "fails": [
      "NYG top 10 in power ranking: NFL.com #9",
-     "SF key starter out: Dominick Puni",
-     "Would be on the watch list otherwise (score 19)"
+     "Would be on the watch list otherwise (score 21)"
     ],
     "failed": [
      "NYG top 10 in power ranking: NFL.com #9",
-     "SF key starter out: Dominick Puni",
-     "Would be on the watch list otherwise (score 19)"
+     "Would be on the watch list otherwise (score 21)"
     ],
     "hero": {
-     "score": 19,
+     "score": 21,
      "band": "yellow",
      "parts": {
       "fav_strength": 8,
       "dog_weakness": 7,
-      "health": 2,
+      "health": 4,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -2405,19 +2390,15 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite interior OL out: Dominick Puni"
-     },
-     {
-      "level": "yellow",
       "text": "Line crossed key number 3"
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Brock Purdy, Deebo Samuel, Renardo Green"
+      "text": "Favorite questionable: Ji'Ayir Brown, Upton Stout"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Francis Mauigoa, Shelby Harris"
+      "text": "Underdog questionable: Abdul Carter, D.J. Reader, Deonte Banks"
      }
     ],
     "under": {
@@ -2426,7 +2407,7 @@
       1,
       13
      ],
-     "total_move": -2.0,
+     "total_move": -1.0,
      "note": ""
     },
     "call": "No track",
@@ -2466,8 +2447,8 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06SFNYG",
-    "fav_prob": 0.725,
-    "bid": 0.72,
+    "fav_prob": 0.72,
+    "bid": 0.71,
     "ask": 0.73
    }
   },
@@ -2491,10 +2472,10 @@
    "open_spread": 1.5,
    "total": 40.5,
    "total_open": 46.5,
-   "fav_ml": -365.0,
+   "fav_ml": -309.0,
    "favorite": "home",
-   "spread": -7.0,
-   "movement": 8.5,
+   "spread": -6.5,
+   "movement": 8.0,
    "total_move": -6.0,
    "fav_home": true,
    "home": {
@@ -2566,7 +2547,9 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [],
+    "key_questionable": [
+     "Calijah Kancey"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
@@ -2578,13 +2561,8 @@
       "status": "Questionable"
      },
      {
-      "name": "Kenny Gainwell",
-      "pos": "RB",
-      "status": "Questionable"
-     },
-     {
-      "name": "SirVocea Dennis",
-      "pos": "LB",
+      "name": "Calijah Kancey",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
@@ -2593,9 +2571,14 @@
       "status": "Injured Reserve"
      },
      {
-      "name": "Josh Hayes",
-      "pos": "CB",
+      "name": "Kenny Gainwell",
+      "pos": "RB",
       "status": "Injured Reserve"
+     },
+     {
+      "name": "SirVocea Dennis",
+      "pos": "LB",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -2677,7 +2660,7 @@
     "key_questionable": [
      "Akheem Mesidor",
      "Daiyan Henley",
-     "Tarheeb Still"
+     "Tuli Tuipulotu"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -2685,8 +2668,8 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Tarheeb Still",
-      "pos": "CB",
+      "name": "Tuli Tuipulotu",
+      "pos": "LB",
       "status": "Questionable"
      },
      {
@@ -2700,13 +2683,13 @@
       "status": "Questionable"
      },
      {
-      "name": "Keaton Mitchell",
-      "pos": "RB",
+      "name": "Daiyan Henley",
+      "pos": "LB",
       "status": "Questionable"
      },
      {
-      "name": "Daiyan Henley",
-      "pos": "LB",
+      "name": "Derius Davis",
+      "pos": "WR",
       "status": "Questionable"
      }
     ],
@@ -2810,15 +2793,19 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Line moved +8.5 toward the favorite (4+): downgrade"
+      "text": "Line moved +8 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
-      "text": "Line crossed key number 3, 7"
+      "text": "Line crossed key number 3"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Akheem Mesidor, Daiyan Henley, Tarheeb Still"
+      "text": "Favorite questionable: Calijah Kancey"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Akheem Mesidor, Daiyan Henley, Tuli Tuipulotu"
      }
     ],
     "under": {
@@ -2839,7 +2826,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 29,
       "dog_rank": 30,
-      "in_range": true,
+      "in_range": false,
       "met": false
      },
      {
@@ -2849,7 +2836,7 @@
       "dog_metric": "off_sr",
       "fav_rank": 29,
       "dog_rank": 15,
-      "in_range": true,
+      "in_range": false,
       "met": false
      },
      {
@@ -2859,7 +2846,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 16,
       "dog_rank": 30,
-      "in_range": true,
+      "in_range": false,
       "met": false
      }
     ]
@@ -2867,9 +2854,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06LACTB",
-    "fav_prob": 0.755,
-    "bid": 0.75,
-    "ask": 0.76
+    "fav_prob": 0.735,
+    "bid": 0.73,
+    "ask": 0.74
    }
   },
   {
@@ -2892,10 +2879,10 @@
    "open_spread": -1.5,
    "total": 44.5,
    "total_open": 46.5,
-   "fav_ml": -224.0,
+   "fav_ml": -210.0,
    "favorite": "away",
-   "spread": -4.5,
-   "movement": 3.0,
+   "spread": -3.5,
+   "movement": 2.0,
    "total_move": -2.0,
    "fav_home": false,
    "home": {
@@ -2969,7 +2956,9 @@
     "key_out": [],
     "key_questionable": [
      "Alontae Taylor",
-     "Cordale Flott"
+     "Carnell Tate",
+     "Dan Moore",
+     "John Franklin-Myers"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -2977,19 +2966,9 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Terrell Burgess",
-      "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Cor'Dale Flott",
-      "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Chandler Zavala",
+      "name": "Jackson Slater",
       "pos": "G",
-      "status": "Questionable"
+      "status": "Injured Reserve"
      },
      {
       "name": "Alontae Taylor",
@@ -2997,9 +2976,19 @@
       "status": "Questionable"
      },
      {
-      "name": "Fernando Carmona",
-      "pos": "G",
-      "status": "Injured Reserve"
+      "name": "John Franklin-Myers",
+      "pos": "DE",
+      "status": "Questionable"
+     },
+     {
+      "name": "Carnell Tate",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Dan Moore Jr.",
+      "pos": "OT",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -3077,11 +3066,8 @@
      "rank": 19
     },
     "injuries_known": true,
-    "key_out": [
-     "Antonio Williams"
-    ],
+    "key_out": [],
     "key_questionable": [
-     "Amik Robertson",
      "Treylon Burks"
     ],
     "key_long_term": [],
@@ -3090,13 +3076,18 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Luke McCaffrey",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
       "name": "Treylon Burks",
       "pos": "WR",
       "status": "Questionable"
      },
      {
-      "name": "Amik Robertson",
-      "pos": "CB",
+      "name": "Austin Ekeler",
+      "pos": "RB",
       "status": "Questionable"
      },
      {
@@ -3105,14 +3096,9 @@
       "status": "Injured Reserve"
      },
      {
-      "name": "Luke McCaffrey",
-      "pos": "WR",
+      "name": "Andrew Wylie",
+      "pos": "G",
       "status": "Questionable"
-     },
-     {
-      "name": "Antonio Williams",
-      "pos": "WR",
-      "status": "Doubtful"
      }
     ],
     "power": {
@@ -3126,9 +3112,9 @@
    "dog": "TEN",
    "scoring": {
     "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -3137,7 +3123,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 19 of 40"
+      "detail": "Score 20 of 40"
      },
      {
       "rule": "B",
@@ -3148,8 +3134,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "WSH key starter out: Antonio Williams"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -3186,20 +3172,18 @@
     ],
     "qualifiers": [],
     "fails": [
-     "WSH key starter out: Antonio Williams",
-     "Would be on the watch list otherwise (score 19)"
+     "Watch list: score 20 (qualifies at 28)"
     ],
     "failed": [
-     "WSH key starter out: Antonio Williams",
-     "Would be on the watch list otherwise (score 19)"
+     "Watch list: score 20 (qualifies at 28)"
     ],
     "hero": {
-     "score": 19,
+     "score": 20,
      "band": "yellow",
      "parts": {
       "fav_strength": 2,
       "dog_weakness": 12,
-      "health": 3,
+      "health": 4,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -3221,11 +3205,11 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Amik Robertson, Treylon Burks"
+      "text": "Favorite questionable: Treylon Burks"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Alontae Taylor, Cordale Flott"
+      "text": "Underdog questionable: Alontae Taylor, Carnell Tate, Dan Moore, John Franklin-Myers"
      }
     ],
     "under": {
@@ -3237,7 +3221,7 @@
      "total_move": -2.0,
      "note": ""
     },
-    "call": "No track",
+    "call": "Watch list",
     "matchups": [
      {
       "key": "def_def",
@@ -3274,9 +3258,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06WASTEN",
-    "fav_prob": 0.685,
-    "bid": 0.68,
-    "ask": 0.69
+    "fav_prob": 0.675,
+    "bid": 0.67,
+    "ask": 0.68
    }
   },
   {
@@ -3299,7 +3283,7 @@
    "open_spread": -8.5,
    "total": 38.5,
    "total_open": 43.5,
-   "fav_ml": -204.0,
+   "fav_ml": -205.0,
    "favorite": "away",
    "spread": -4.5,
    "movement": -4.0,
@@ -3382,19 +3366,9 @@
     "qb_reset": "J.Johnson, 50 dropbacks this season",
     "injury_list": [
      {
-      "name": "Jon Gaines II",
-      "pos": "G",
-      "status": "Questionable"
-     },
-     {
-      "name": "Cody Simon",
-      "pos": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Zaven Collins",
-      "pos": "LB",
-      "status": "Questionable"
+      "name": "Zachary Carter",
+      "pos": "DT",
+      "status": "Injured Reserve"
      },
      {
       "name": "Harrison Wallace III",
@@ -3402,8 +3376,18 @@
       "status": "Questionable"
      },
      {
-      "name": "Bam Knight",
+      "name": "Eku Leota",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jeremiyah Love",
       "pos": "RB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Carson Beck",
+      "pos": "QB",
       "status": "Doubtful"
      }
     ],
@@ -3484,8 +3468,7 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Dallas Goedert",
-     "DeVonta Smith"
+     "Cooper DeJean"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -3498,23 +3481,23 @@
       "status": "Questionable"
      },
      {
-      "name": "Arnold Ebiketie",
-      "pos": "LB",
+      "name": "Cooper DeJean",
+      "pos": "CB",
       "status": "Questionable"
      },
      {
-      "name": "DeVonta Smith",
-      "pos": "WR",
+      "name": "Marcus Epps",
+      "pos": "S",
       "status": "Questionable"
      },
      {
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "status": "Questionable"
+      "name": "Tank Bigsby",
+      "pos": "RB",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Gabe Hall",
-      "pos": "DT",
+      "name": "Will Shipley",
+      "pos": "RB",
       "status": "Questionable"
      }
     ],
@@ -3626,7 +3609,7 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Dallas Goedert, DeVonta Smith"
+      "text": "Favorite questionable: Cooper DeJean"
      }
     ],
     "under": {
@@ -3675,9 +3658,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06PHIARI",
-    "fav_prob": 0.665,
-    "bid": 0.66,
-    "ask": 0.67
+    "fav_prob": 0.675,
+    "bid": 0.67,
+    "ask": 0.68
    }
   },
   {
@@ -3700,7 +3683,7 @@
    "open_spread": -9.5,
    "total": 36.5,
    "total_open": 42.5,
-   "fav_ml": -1520.0,
+   "fav_ml": -1340.0,
    "favorite": "home",
    "spread": -16.5,
    "movement": 7.0,
@@ -3782,9 +3765,9 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Taylor Rapp",
-      "pos": "S",
-      "status": "Questionable"
+      "name": "RJ Harvey",
+      "pos": "RB",
+      "status": "Injured Reserve"
      },
      {
       "name": "Sai'vion Jones",
@@ -3883,37 +3866,39 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [],
-    "key_long_term": [
-     "Malik Washington"
+    "key_questionable": [
+     "Austin Jackson",
+     "Chris Johnson",
+     "Jason Marshall"
     ],
+    "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Ronnie Harrison Jr.",
-      "pos": "LB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Malik Washington",
-      "pos": "WR",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Jared Wayne",
-      "pos": "WR",
+      "name": "Austin Jackson",
+      "pos": "OT",
       "status": "Questionable"
      },
      {
-      "name": "Bradley Pinion",
-      "pos": "P",
+      "name": "Jason Marshall Jr.",
+      "pos": "CB",
       "status": "Questionable"
      },
      {
       "name": "JuJu Brents",
       "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Chris Johnson",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Willie Gay Jr.",
+      "pos": "LB",
       "status": "Questionable"
      }
     ],
@@ -4024,6 +4009,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 10"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Austin Jackson, Chris Johnson, Jason Marshall"
      }
     ],
     "under": {
@@ -4095,13 +4084,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -3.5,
-   "total": 43.5,
+   "total": 44.5,
    "total_open": 42.5,
-   "fav_ml": -269.0,
+   "fav_ml": -323.0,
    "favorite": "home",
-   "spread": -6.5,
-   "movement": 3.0,
-   "total_move": 1.0,
+   "spread": -7.0,
+   "movement": 3.5,
+   "total_move": 2.0,
    "fav_home": true,
    "home": {
     "code": "MIN",
@@ -4174,8 +4163,8 @@
     "key_out": [],
     "key_questionable": [
      "Blake Cashman",
-     "Christian Darrisaw",
      "Isaiah Rodgers",
+     "Jalen Redmond",
      "Jordan Addison"
     ],
     "key_long_term": [],
@@ -4183,6 +4172,21 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Myles Price",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jordan Addison",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jalen Redmond",
+      "pos": "DT",
+      "status": "Questionable"
+     },
      {
       "name": "Isaiah Rodgers",
       "pos": "CB",
@@ -4192,21 +4196,6 @@
       "name": "Blake Cashman",
       "pos": "LB",
       "status": "Questionable"
-     },
-     {
-      "name": "Christian Darrisaw",
-      "pos": "OT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Jordan Addison",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Bo Richter",
-      "pos": "LB",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4286,7 +4275,8 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Bobby Okereke",
+     "Darren Waller",
+     "Monroe Freeling",
      "Patrick Jones II"
     ],
     "key_long_term": [],
@@ -4295,29 +4285,29 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Darren Waller",
+      "pos": "TE",
+      "status": "Questionable"
+     },
+     {
+      "name": "Monroe Freeling",
+      "pos": "OT",
+      "status": "Questionable"
+     },
+     {
+      "name": "Xavier Legette",
+      "pos": "WR",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Jaycee Horn",
       "pos": "CB",
       "status": "Injured Reserve"
      },
      {
-      "name": "Jonathon Brooks",
-      "pos": "RB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Bobby Okereke",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
       "name": "Patrick Jones II",
       "pos": "LB",
       "status": "Questionable"
-     },
-     {
-      "name": "Brady Christensen",
-      "pos": "G",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4420,11 +4410,15 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Blake Cashman, Christian Darrisaw, Isaiah Rodgers, Jordan Addison"
+      "text": "Line crossed key number 7"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Bobby Okereke, Patrick Jones II"
+      "text": "Favorite questionable: Blake Cashman, Isaiah Rodgers, Jalen Redmond, Jordan Addison"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Darren Waller, Monroe Freeling, Patrick Jones II"
      }
     ],
     "under": {
@@ -4433,7 +4427,7 @@
       29,
       10
      ],
-     "total_move": 1.0,
+     "total_move": 2.0,
      "note": ""
     },
     "call": "No track",
@@ -4445,7 +4439,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 19,
       "dog_rank": 20,
-      "in_range": false,
+      "in_range": true,
       "met": false
      },
      {
@@ -4455,7 +4449,7 @@
       "dog_metric": "off_sr",
       "fav_rank": 19,
       "dog_rank": 24,
-      "in_range": false,
+      "in_range": true,
       "met": false
      },
      {
@@ -4465,7 +4459,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 12,
       "dog_rank": 20,
-      "in_range": false,
+      "in_range": true,
       "met": false
      }
     ]
@@ -4473,9 +4467,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06CARMIN",
-    "fav_prob": 0.715,
-    "bid": 0.71,
-    "ask": 0.72
+    "fav_prob": 0.735,
+    "bid": 0.73,
+    "ask": 0.74
    }
   },
   {
@@ -4498,7 +4492,7 @@
    "open_spread": 1.5,
    "total": 42.5,
    "total_open": 48.5,
-   "fav_ml": -573.0,
+   "fav_ml": -514.0,
    "favorite": "away",
    "spread": -9.5,
    "movement": 11.0,
@@ -4572,10 +4566,9 @@
      "rank": null
     },
     "injuries_known": true,
-    "key_out": [
-     "Drake Maye"
-    ],
+    "key_out": [],
     "key_questionable": [
+     "Christian Elliss",
      "Mack Hollins"
     ],
     "key_long_term": [],
@@ -4585,29 +4578,29 @@
     "qb_reset": "T.DeVito, 61 dropbacks this season",
     "injury_list": [
      {
-      "name": "Walter Rouse",
-      "pos": "OL",
-      "status": "Questionable"
-     },
-     {
       "name": "Carlton Davis III",
       "pos": "CB",
       "status": "Questionable"
      },
      {
-      "name": "Drake Maye",
-      "pos": "QB",
-      "status": "Out"
+      "name": "Christian Elliss",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Christian Barmore",
+      "pos": "DT",
+      "status": "Questionable"
+     },
+     {
+      "name": "Romeo Doubs",
+      "pos": "WR",
+      "status": "Injured Reserve"
      },
      {
       "name": "Mack Hollins",
       "pos": "WR",
       "status": "Questionable"
-     },
-     {
-      "name": "A.J. Brown",
-      "pos": "WR",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4695,14 +4688,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Christian Benford",
-      "pos": "CB",
+      "name": "T.J. Sanders",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
-      "name": "Ar'maj Reed-Adams",
-      "pos": "G",
-      "status": "Injured Reserve"
+      "name": "Christian Benford",
+      "pos": "CB",
+      "status": "Questionable"
      },
      {
       "name": "Joshua Palmer",
@@ -4710,14 +4703,14 @@
       "status": "Injured Reserve"
      },
      {
+      "name": "Ar'maj Reed-Adams",
+      "pos": "G",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Dorian Strong",
       "pos": "CB",
       "status": "Out"
-     },
-     {
-      "name": "Zane Durant",
-      "pos": "DT",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4838,7 +4831,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Mack Hollins"
+      "text": "Underdog questionable: Christian Elliss, Mack Hollins"
      }
     ],
     "under": {
@@ -4910,13 +4903,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -1.5,
-   "total": 39.5,
+   "total": 38.5,
    "total_open": 41.5,
-   "fav_ml": -136.0,
+   "fav_ml": -135.0,
    "favorite": "away",
    "spread": -2.5,
    "movement": 1.0,
-   "total_move": -2.0,
+   "total_move": -3.0,
    "fav_home": false,
    "home": {
     "code": "PIT",
@@ -4987,38 +4980,36 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "Alex Highsmith"
-    ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Derrick Harmon",
-      "pos": "DT",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Alex Highsmith",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Cole Holcomb",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
       "name": "Brandin Echols",
       "pos": "CB",
       "status": "Questionable"
      },
      {
+      "name": "DeShon Elliott",
+      "pos": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Derrick Harmon",
+      "pos": "DT",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Jack Sawyer",
       "pos": "LB",
       "status": "Questionable"
+     },
+     {
+      "name": "Gennings Dunker",
+      "pos": "G",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -5098,20 +5089,26 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Danielle Hunter",
-     "Kayshon Boutte",
-     "Keylan Rutledge"
+     "Will Anderson"
     ],
-    "key_long_term": [
-     "Azeez Al-Shaair"
-    ],
+    "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Keylan Rutledge",
-      "pos": "G",
+      "name": "Nikko Remigio",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Will Anderson Jr.",
+      "pos": "DE",
+      "status": "Questionable"
+     },
+     {
+      "name": "David Montgomery",
+      "pos": "RB",
       "status": "Questionable"
      },
      {
@@ -5120,18 +5117,8 @@
       "status": "Questionable"
      },
      {
-      "name": "Kayshon Boutte",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Azeez Al-Shaair",
+      "name": "Jake Hummel",
       "pos": "LB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Danielle Hunter",
-      "pos": "DE",
       "status": "Questionable"
      }
     ],
@@ -5169,7 +5156,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": true,
-      "detail": "Clear (on injured reserve, not counted: Azeez Al-Shaair)"
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -5237,11 +5224,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Danielle Hunter, Kayshon Boutte, Keylan Rutledge"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Alex Highsmith"
+      "text": "Favorite questionable: Will Anderson"
      }
     ],
     "under": {
@@ -5250,7 +5233,7 @@
       9,
       20
      ],
-     "total_move": -2.0,
+     "total_move": -3.0,
      "note": ""
     },
     "call": "Watch list",
@@ -5315,7 +5298,7 @@
    "open_spread": -4.5,
    "total": 51.5,
    "total_open": 48.5,
-   "fav_ml": -300.0,
+   "fav_ml": -290.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 2.0,
@@ -5506,7 +5489,8 @@
      "T.J. Bass"
     ],
     "key_questionable": [
-     "Tyler Booker"
+     "Jake Ferguson",
+     "Quinnen Williams"
     ],
     "key_long_term": [],
     "interior_ol_out": [
@@ -5516,6 +5500,21 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "T.J. Bass",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Quinnen Williams",
+      "pos": "DT",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jake Ferguson",
+      "pos": "TE",
+      "status": "Questionable"
+     },
+     {
       "name": "P.J. Locke",
       "pos": "S",
       "status": "Questionable"
@@ -5524,21 +5523,6 @@
       "name": "Jonathan Mingo",
       "pos": "WR",
       "status": "Questionable"
-     },
-     {
-      "name": "Tyler Booker",
-      "pos": "G",
-      "status": "Questionable"
-     },
-     {
-      "name": "T.J. Bass",
-      "pos": "G",
-      "status": "Doubtful"
-     },
-     {
-      "name": "Malachi Lawrence",
-      "pos": "LB",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -5652,7 +5636,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Tyler Booker"
+      "text": "Underdog questionable: Jake Ferguson, Quinnen Williams"
      }
     ],
     "under": {
@@ -5701,9 +5685,9 @@
    "fav_defense_top10": true,
    "kalshi": {
     "event": "KXNFLGAME-26DEC07DALSEA",
-    "fav_prob": 0.735,
-    "bid": 0.73,
-    "ask": 0.74
+    "fav_prob": 0.725,
+    "bid": 0.72,
+    "ask": 0.73
    }
   }
  ],
@@ -5738,9 +5722,9 @@
   "upcoming": 14,
   "tracked": 0,
   "qualified": 0,
-  "watch": 8,
+  "watch": 9,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Wed Dec 2, 7:00 AM PT"
+  "built_label": "Wed Dec 2, 9:00 PM PT"
  }
 }
