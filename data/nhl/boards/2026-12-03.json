@@ -3,8 +3,8 @@
  "date_label": "Thursday, December 3",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-03T10:00:52-08:00",
- "built_label": "Thu Dec 3, 10:00 AM PT",
+ "built_at": "2026-12-03T11:01:02-08:00",
+ "built_label": "Thu Dec 3, 11:01 AM PT",
  "metrics_through": "2026-12-02",
  "metrics_through_label": "Dec 2",
  "max": 40,
@@ -902,16 +902,16 @@
    "venue": "Climate Pledge Arena",
    "favorite": "away",
    "line": {
-    "details": "DAL -205",
+    "details": "DAL -230",
     "provider": "DraftKings",
     "ml_home": null,
-    "ml_away": -205,
+    "ml_away": -230,
     "puck_line": 1.5,
     "total": 5.5,
-    "fav_price": 0.6721
+    "fav_price": 0.697
    },
    "spread": {
-    "details": "DAL -205",
+    "details": "DAL -230",
     "provider": "DraftKings",
     "puck_line": 1.5
    },
@@ -1057,12 +1057,12 @@
      "nhl_com": null
     },
     "goalie": {
-     "name": "Joey Daccord",
-     "last": "Daccord",
-     "espn_id": "3942073",
+     "name": "Nikke Kokko",
+     "last": "Kokko",
+     "espn_id": "5080225",
      "confirmed": false
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "J. Daccord",
     "goalies": [
      {
@@ -1330,7 +1330,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-205"
+    "spread_text": "-230"
    },
    "scoring": {
     "scored": true,
@@ -1357,7 +1357,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": true,
-      "detail": "Score 25 of 40"
+      "detail": "Score 26 of 40"
      },
      {
       "rule": "Goalie",
@@ -1375,9 +1375,11 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (DAL #6, SEA #24)"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: SEA starting its backup goalie (Nikke Kokko)"
+    ],
     "flags": [],
-    "score": 25,
+    "score": 26,
     "max": 40,
     "band": "green",
     "parts": [
@@ -1396,7 +1398,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 4,
       "max": 4
      },
      {
@@ -1680,9 +1682,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC03DALSEA",
-    "fav_prob": 0.655,
-    "bid": 0.65,
-    "ask": 0.66
+    "fav_prob": 0.665,
+    "bid": 0.66,
+    "ask": 0.67
    },
    "readout": {
     "matchup": "DAL @ SEA",
@@ -4378,7 +4380,7 @@
      "name": "Juuse Saros",
      "last": "Saros",
      "espn_id": "3042109",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "J. Saros",
@@ -4590,13 +4592,6 @@
     ],
     "injuries": [
      {
-      "name": "Tyler Bertuzzi",
-      "last": "Bertuzzi",
-      "status": "Day-To-Day",
-      "date": "2026-12-02T20:19Z",
-      "comment": "Bertuzzi (illness) is questionable for Thursday's game against Nashville, per Scott Powers of The Athletic."
-     },
-     {
       "name": "Patrick Kane",
       "last": "Kane",
       "status": "Injured Reserve",
@@ -4657,7 +4652,7 @@
       "rule": "Goalie",
       "name": "NSH's regular goalie starts",
       "pass": true,
-      "detail": "Juuse Saros (probable)"
+      "detail": "Juuse Saros (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -4970,13 +4965,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (NSH #16, CHI #29). Juuse Saros in goal for NSH (probable). NSH 1-1-1 in its last 3, CHI 3-0-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (NSH #16, CHI #29). Juuse Saros in goal for NSH (confirmed). NSH 1-1-1 in its last 3, CHI 3-0-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC03CHINSH",
-    "fav_prob": 0.645,
-    "bid": 0.64,
-    "ask": 0.65
+    "fav_prob": 0.635,
+    "bid": 0.63,
+    "ask": 0.64
    }
   },
   {
@@ -5387,8 +5382,8 @@
       "name": "Zach Benson",
       "last": "Benson",
       "status": "Day-To-Day",
-      "date": "2026-12-02T14:12Z",
-      "comment": "day-to-day"
+      "date": "2026-12-03T18:07Z",
+      "comment": "Benson (upper body) is considered a game-time decision for Thursday's matchup against Calgary, Mike Harrington of The Buffalo News reports."
      },
      {
       "name": "Noah Ostlund",
@@ -5942,7 +5937,7 @@
      "name": "Devon Levi",
      "last": "Levi",
      "espn_id": "4894487",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "D. Levi",
@@ -6159,7 +6154,7 @@
      "name": "Logan Thompson",
      "last": "Thompson",
      "espn_id": "4272888",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "L. Thompson",
@@ -6250,7 +6245,7 @@
       "rule": "Goalie",
       "name": "EDM's regular goalie starts",
       "pass": true,
-      "detail": "Devon Levi (probable)"
+      "detail": "Devon Levi (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -6563,7 +6558,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (EDM #10, WSH #14). Devon Levi in goal for EDM (probable). EDM 2-1-0 in its last 3, WSH 2-1-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (EDM #10, WSH #14). Devon Levi in goal for EDM (confirmed). EDM 2-1-0 in its last 3, WSH 2-1-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC03WSHEDM",
@@ -9747,7 +9742,7 @@
   "in_range": 1,
   "qualified": 0,
   "watch": 1,
-  "built_label": "Thu Dec 3, 10:00 AM PT"
+  "built_label": "Thu Dec 3, 11:01 AM PT"
  },
  "power_table": [
   {
