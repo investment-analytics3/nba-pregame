@@ -164,16 +164,16 @@
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 19,
-   "band": "yellow",
+   "score": 17,
+   "band": "red",
    "flag": "No",
    "fav_team": {
     "record": "16-7-6",
     "form": "1-1-1",
     "pr": 9,
     "rest": "No",
-    "goalie": "Carter Hart",
-    "goalie_role": "Starter"
+    "goalie": "Adin Hill",
+    "goalie_role": "Backup"
    },
    "opp_team": {
     "record": "16-11-3",
@@ -312,7 +312,7 @@
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 26,
+   "score": 24,
    "band": "green",
    "flag": "No",
    "fav_team": {
@@ -320,8 +320,8 @@
     "form": "2-1-0",
     "pr": 6,
     "rest": "No",
-    "goalie": "Jake Oettinger",
-    "goalie_role": "Starter"
+    "goalie": "Casey DeSmith",
+    "goalie_role": "Backup"
    },
    "opp_team": {
     "record": "12-11-2",
@@ -895,27 +895,19 @@
    "period_label": "2026-12-03",
    "date": "2026-12-03",
    "start_utc": "2026-12-04T00:30:00+00:00",
-   "favorite": "PHI",
-   "opponent": "NYI",
-   "fav_site": "home",
-   "fav_side": "home",
-   "line": "-112",
-   "line_num": 0.5283,
+   "favorite": "NYI",
+   "opponent": "PHI",
+   "fav_site": "away",
+   "fav_side": "away",
+   "line": "-108",
+   "line_num": 0.5192,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 14,
-   "band": "red",
+   "score": 18,
+   "band": "yellow",
    "flag": "No",
    "fav_team": {
-    "record": "10-14-6",
-    "form": "1-2-0",
-    "pr": 30,
-    "rest": "No",
-    "goalie": "Joseph Woll",
-    "goalie_role": "Backup"
-   },
-   "opp_team": {
     "record": "13-9-5",
     "form": "1-2-0",
     "pr": 17,
@@ -923,63 +915,15 @@
     "goalie": "Ilya Sorokin",
     "goalie_role": "Starter"
    },
-   "fav_metrics": {
-    "season": {
-     "xgf60": {
-      "v": "2.11",
-      "r": 29,
-      "c": "red"
-     },
-     "xga60": {
-      "v": "2.66",
-      "r": 25,
-      "c": "red"
-     },
-     "xgf": {
-      "v": "44.2%",
-      "r": 30,
-      "c": "red"
-     },
-     "gsax": {
-      "v": "-0.27",
-      "r": 25,
-      "c": "red"
-     },
-     "st": {
-      "v": "97.6",
-      "r": 20,
-      "c": "yellow"
-     }
-    },
-    "last5": {
-     "xgf60": {
-      "v": "2.32",
-      "r": 19,
-      "c": "yellow"
-     },
-     "xga60": {
-      "v": "2.22",
-      "r": 10,
-      "c": "green"
-     },
-     "xgf": {
-      "v": "51.1%",
-      "r": 15,
-      "c": "yellow"
-     },
-     "gsax": {
-      "v": "-0.81",
-      "r": 26,
-      "c": "red"
-     },
-     "st": {
-      "v": "96.9",
-      "r": 21,
-      "c": "yellow"
-     }
-    }
+   "opp_team": {
+    "record": "10-14-6",
+    "form": "1-2-0",
+    "pr": 30,
+    "rest": "No",
+    "goalie": "Joseph Woll",
+    "goalie_role": "Backup"
    },
-   "opp_metrics": {
+   "fav_metrics": {
     "season": {
      "xgf60": {
       "v": "2.58",
@@ -989,7 +933,7 @@
      "xga60": {
       "v": "2.66",
       "r": 24,
-      "c": "green"
+      "c": "red"
      },
      "xgf": {
       "v": "49.3%",
@@ -999,7 +943,7 @@
      "gsax": {
       "v": "+0.42",
       "r": 1,
-      "c": "deep-red"
+      "c": "green"
      },
      "st": {
       "v": "102.6",
@@ -1016,12 +960,12 @@
      "xga60": {
       "v": "2.82",
       "r": 30,
-      "c": "green"
+      "c": "red"
      },
      "xgf": {
       "v": "45.3%",
       "r": 24,
-      "c": "green"
+      "c": "red"
      },
      "gsax": {
       "v": "+0.13",
@@ -1031,6 +975,62 @@
      "st": {
       "v": "101.1",
       "r": 17,
+      "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
+    "season": {
+     "xgf60": {
+      "v": "2.11",
+      "r": 29,
+      "c": "green"
+     },
+     "xga60": {
+      "v": "2.66",
+      "r": 25,
+      "c": "green"
+     },
+     "xgf": {
+      "v": "44.2%",
+      "r": 30,
+      "c": "green"
+     },
+     "gsax": {
+      "v": "-0.27",
+      "r": 25,
+      "c": "green"
+     },
+     "st": {
+      "v": "97.6",
+      "r": 20,
+      "c": "yellow"
+     }
+    },
+    "last5": {
+     "xgf60": {
+      "v": "2.32",
+      "r": 19,
+      "c": "yellow"
+     },
+     "xga60": {
+      "v": "2.22",
+      "r": 10,
+      "c": "red"
+     },
+     "xgf": {
+      "v": "51.1%",
+      "r": 15,
+      "c": "yellow"
+     },
+     "gsax": {
+      "v": "-0.81",
+      "r": 26,
+      "c": "green"
+     },
+     "st": {
+      "v": "96.9",
+      "r": 21,
       "c": "yellow"
      }
     }
