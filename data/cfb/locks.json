@@ -6322,6 +6322,370 @@
      }
     ],
     "updated": "2026-12-04T06:05-08:00"
+   },
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ "401869546": {
+  "at": "2026-12-04T15:00:45-08:00",
+  "week": 14,
+  "game": {
+   "id": "401869546",
+   "kick_utc": "2026-12-05T00:00:00+00:00",
+   "kick_pt": "Fri 4:00 PM PT",
+   "day_et": "2026-12-04",
+   "state": "pre",
+   "detail": "12/4 - 7:00 PM EST",
+   "neutral": false,
+   "venue": "Allen E. Paulson Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -3.5,
+   "open_spread": -3.5,
+   "line_source": "DraftKings",
+   "total": 50.5,
+   "fav_ml": -170.0,
+   "movement": 0.0,
+   "home": {
+    "code": 290,
+    "abbr": "GASO",
+    "name": "GA Southern",
+    "display": "Georgia Southern Eagles",
+    "season": {
+     "off_epa": 0.1042,
+     "off_sr": 0.4576,
+     "def_epa": -0.1068,
+     "def_sr": 0.4014,
+     "games": 12,
+     "ranks": {
+      "off_epa": 40,
+      "off_sr": 40,
+      "def_epa": 13,
+      "def_sr": 34
+     }
+    },
+    "last3": {
+     "off_epa": 0.1663,
+     "off_sr": 0.48,
+     "def_epa": -0.3018,
+     "def_sr": 0.3373,
+     "games": 3,
+     "ranks": {
+      "off_epa": 24,
+      "off_sr": 27,
+      "def_epa": 2,
+      "def_sr": 3
+     }
+    },
+    "net": 0.211,
+    "net_rank": 13,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Max Johnson",
+     "dropbacks": 384,
+     "epa_db": 0.176,
+     "rank": 34
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 32,
+     "fpi": 56,
+     "own_net": 13
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.653
+   },
+   "away": {
+    "code": 2348,
+    "abbr": "LT",
+    "name": "Louisiana Tech",
+    "display": "Louisiana Tech Bulldogs",
+    "season": {
+     "off_epa": 0.0678,
+     "off_sr": 0.4304,
+     "def_epa": -0.111,
+     "def_sr": 0.3806,
+     "games": 12,
+     "ranks": {
+      "off_epa": 65,
+      "off_sr": 91,
+      "def_epa": 8,
+      "def_sr": 9
+     }
+    },
+    "last3": {
+     "off_epa": 0.0541,
+     "off_sr": 0.4688,
+     "def_epa": -0.0613,
+     "def_sr": 0.4072,
+     "games": 3,
+     "ranks": {
+      "off_epa": 65,
+      "off_sr": 36,
+      "def_epa": 35,
+      "def_sr": 46
+     }
+    },
+    "net": 0.1788,
+    "net_rank": 18,
+    "record": "9-3",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Blake Baker",
+     "dropbacks": 253,
+     "epa_db": 0.194,
+     "rank": 30
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 43,
+     "fpi": 71,
+     "own_net": 18
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.347
+   },
+   "fav": 290,
+   "dog": 2348,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2713 GASO last-3 top 25 in 3 of 4 \u00b7 \u2717 LT last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 GASO season top half (1-69) in all four \u00b7 \u2717 LT season top 25: Def EPA allowed #8, Def success allowed #9"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "LT: consensus #43, ESPN FPI #71"
+     }
+    ],
+    "fails": [
+     "Watch list: score 19 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 6,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 1,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for GASO yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC04LTGASO",
+    "fav_prob": 0.615,
+    "bid": 0.61,
+    "ask": 0.62
+   },
+   "locked_at": "2026-12-04T15:00:45-08:00",
+   "readout": {
+    "matchup": "LT @ GASO",
+    "fav": "GASO",
+    "dog": "LT",
+    "summary": "Sun Belt title game in Statesboro, a rematch of last week's 41-3 Georgia Southern win (12 sacks, four takeaways). Most analysts back Georgia Southern (8-4, six straight wins) at -2.5 to -3.5 (DraftKings -142 to -148); PFN's model gives it 66% and Dimers 58.4%. Their reasons: a pass rush with 42 sacks against a Tech line that allowed 36, havoc on 18.4% of snaps (12th), 4th in late-down defense, and Max Johnson's 20 TD / 3 INT. The dissent is real: SI's straight-up picks take Louisiana Tech +120 (14th in defensive success rate) and BetMGM takes Tech +3, arguing it showed little in a game that didn't matter. ESPN expects a low-scoring game (Under 51.5). Sports Betting Dime passed. No injuries reported; Georgia Southern is on the defense hold check.",
+    "picks": [
+     {
+      "source": "SI Betting (Ryan Gilbert)",
+      "side": "fav",
+      "bet": "Georgia Southern -2.5 (-110)",
+      "price": "GASO -142",
+      "note": "41-3 win two weeks ago; six straight wins"
+     },
+     {
+      "source": "Covers (Chris Hatfield)",
+      "side": "fav",
+      "bet": "Georgia Southern -2.5",
+      "note": "havoc rate 12th vs Tech 102nd; 4th in late-down defense"
+     },
+     {
+      "source": "ESPN (Pamela Maldonado)",
+      "side": "fav",
+      "bet": "Under 51.5 (total pick; leans Georgia Southern defense)",
+      "price": "GASO -148",
+      "note": "Tech 128th in rushing success; GASO 42 sacks"
+     },
+     {
+      "source": "Pro Football Network (model)",
+      "side": "fav",
+      "bet": "Georgia Southern to win",
+      "price": "GASO 66%",
+      "note": "12 sacks, four turnovers in first meeting"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Over 51.5 (top bet)",
+      "price": "GASO 58.4%",
+      "note": "model edge 2.0% on the total"
+     },
+     {
+      "source": "VSiN",
+      "side": "fav",
+      "bet": "Georgia Southern -3",
+      "note": "better defense and kicking; Tech turnover luck may not repeat"
+     },
+     {
+      "source": "Predictem (Joe Jensen)",
+      "side": "fav",
+      "bet": "Georgia Southern -2.5",
+      "note": "pass rush vs a line that allowed 36 sacks"
+     },
+     {
+      "source": "Doc's Sports (Guy Bruhn)",
+      "side": "fav",
+      "bet": "Georgia Southern -3.5",
+      "note": "defense allows 17.0 ppg (13th)"
+     },
+     {
+      "source": "Sports Chat Place",
+      "side": "fav",
+      "bet": "Georgia Southern -3.5",
+      "price": "GASO -162",
+      "note": "six straight wins; 27 points allowed in last three"
+     },
+     {
+      "source": "SI Betting (Iain MacMillan, straight-up picks)",
+      "side": "dog",
+      "bet": "Louisiana Tech ML +120",
+      "note": "coin flip; Tech defense 14th in success rate, 11th in EPA"
+     },
+     {
+      "source": "BetMGM (Chase Kiddy)",
+      "side": "dog",
+      "bet": "Louisiana Tech +3 (spread pick)",
+      "note": "most consistent Sun Belt team; first meeting meant little"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Predictem",
+      "fav": 27,
+      "dog": 20
+     }
+    ],
+    "injuries": {
+     "fav": [],
+     "dog": [],
+     "note": "None reported in any preview read (Nov 29 - Dec 4); no availability report found."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/louisiana-tech-vs-georgia-southern-prediction-odds-key-players-for-college-football-sun-belt-championship-game-2026"
+     },
+     {
+      "site": "SI Betting (straight-up picks)",
+      "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-conference-championship-week-georgia-will-win-sec"
+     },
+     {
+      "site": "Covers (Friday top picks)",
+      "url": "https://www.covers.com/ncaaf/conference-championship-top-picks-friday-dec-4-2026"
+     },
+     {
+      "site": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50646841/cfp-conference-championship-games-odds-picks-bets-2026"
+     },
+     {
+      "site": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/cfb/conference-championship-predictions-2026/"
+     },
+     {
+      "site": "Dimers (Friday best bets)",
+      "url": "https://www.dimers.com/cfb/news/college-football-best-bets-12-04-2026-ac"
+     },
+     {
+      "site": "BetMGM",
+      "url": "https://sports.betmgm.com/en/blog/college-football/college-football-predictions-conference-championships-week-14-best-bets-2026-bm06/"
+     },
+     {
+      "site": "Sports Betting Dime (Friday picks, passed)",
+      "url": "https://www.sportsbettingdime.com/news/college-football/friday-picks-today-conference-championship-predictions-dec-4/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/louisiana-tech-vs-georgia-southern-sun-belt-championship-game-prediction-and-preview/"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/?p=217117"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/louisiana-tech-bulldogs-vs-georgia-southern-eagles-prediction-12-4-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Sports Chat Place",
+      "url": "https://sportschatplace.com/college-football-picks/louisiana-tech-vs-georgia-southern-prediction/"
+     }
+    ],
+    "updated": "2026-12-04T06:05-08:00"
    }
   }
  }
