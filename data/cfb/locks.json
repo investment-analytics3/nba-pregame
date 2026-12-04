@@ -5963,5 +5963,366 @@
     "away": 13
    }
   }
+ },
+ "401869535": {
+  "at": "2026-12-04T14:00:44-08:00",
+  "week": 14,
+  "game": {
+   "id": "401869535",
+   "kick_utc": "2026-12-04T23:00:00+00:00",
+   "kick_pt": "Fri 3:00 PM PT",
+   "day_et": "2026-12-04",
+   "state": "pre",
+   "detail": "12/4 - 6:00 PM EST",
+   "neutral": false,
+   "venue": "Williams Stadium (VA)",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -11.5,
+   "open_spread": -12.5,
+   "line_source": "DraftKings",
+   "total": 50.5,
+   "fav_ml": -500.0,
+   "movement": -1.0,
+   "home": {
+    "code": 2335,
+    "abbr": "LIB",
+    "name": "Liberty",
+    "display": "Liberty Flames",
+    "season": {
+     "off_epa": 0.1927,
+     "off_sr": 0.5151,
+     "def_epa": -0.0739,
+     "def_sr": 0.3829,
+     "games": 12,
+     "ranks": {
+      "off_epa": 13,
+      "off_sr": 5,
+      "def_epa": 23,
+      "def_sr": 13
+     }
+    },
+    "last3": {
+     "off_epa": 0.3036,
+     "off_sr": 0.5412,
+     "def_epa": 0.0361,
+     "def_sr": 0.3866,
+     "games": 3,
+     "ranks": {
+      "off_epa": 2,
+      "off_sr": 5,
+      "def_epa": 67,
+      "def_sr": 30
+     }
+    },
+    "net": 0.2667,
+    "net_rank": 5,
+    "record": "11-1",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Deshawn Purdie",
+     "dropbacks": 261,
+     "epa_db": 0.267,
+     "rank": 18
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 22,
+     "fpi": 48,
+     "own_net": 5,
+     "ap": 22
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.813
+   },
+   "away": {
+    "code": 55,
+    "abbr": "JXST",
+    "name": "Jax State",
+    "display": "Jacksonville State Gamecocks",
+    "season": {
+     "off_epa": 0.0953,
+     "off_sr": 0.4696,
+     "def_epa": 0.0266,
+     "def_sr": 0.4449,
+     "games": 12,
+     "ranks": {
+      "off_epa": 42,
+      "off_sr": 31,
+      "def_epa": 67,
+      "def_sr": 90
+     }
+    },
+    "last3": {
+     "off_epa": -0.0031,
+     "off_sr": 0.4244,
+     "def_epa": -0.0131,
+     "def_sr": 0.4495,
+     "games": 3,
+     "ranks": {
+      "off_epa": 81,
+      "off_sr": 82,
+      "def_epa": 49,
+      "def_sr": 83
+     }
+    },
+    "net": 0.0687,
+    "net_rank": 49,
+    "record": "9-3",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Caden Creel",
+     "dropbacks": 337,
+     "epa_db": 0.191,
+     "rank": 31
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 69,
+     "fpi": 93,
+     "own_net": 49
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.187
+   },
+   "fav": 2335,
+   "dog": 55,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 24 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 LIB last-3 top 25 in 2 of 4 \u00b7 \u2717 JXST last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 LIB season top half (1-69) in all four \u00b7 \u2713 JXST season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "JXST: consensus #69, ESPN FPI #93"
+     }
+    ],
+    "fails": [
+     "Watch list: score 24 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 24,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 9,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 1,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for LIB yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC04JVSTLIB",
+    "fav_prob": 0.815,
+    "bid": 0.81,
+    "ask": 0.82
+   },
+   "locked_at": "2026-12-04T14:00:44-08:00",
+   "readout": {
+    "matchup": "JXST @ LIB",
+    "fav": "LIB",
+    "dog": "JXST",
+    "summary": "Conference USA title game in Lynchburg. Most analysts expect No. 22 Liberty (11-1, 11 straight wins, nine covers in that run) to win, and the market agrees: DraftKings has Liberty -12.5 (-550), and the numberFire and Dimers models make it 85-86%. ESPN and SI lay the points, citing Liberty's top-ranked rushing success rate against a Jax State run defense in the bottom 20, a quarterback-heavy Jax State ground game (Caden Creel), and Deshawn Purdie's two straight 300-yard games. The contrarian case comes from VSiN, Covers and BetMGM, who take Jacksonville State +13.5: rain, a slow game, and Jax State's wins in the last two meetings. Predictem projects 30-17 and Dimers 33-18. No injuries are reported for either team.",
+    "picks": [
+     {
+      "source": "SI Betting (Ryan Gilbert)",
+      "side": "fav",
+      "bet": "Liberty -12.5 (-110)",
+      "price": "LIB -550",
+      "note": "11 straight wins, nine covers; Purdie 300+ yards in two straight"
+     },
+     {
+      "source": "ESPN (Pamela Maldonado)",
+      "side": "fav",
+      "bet": "Liberty -13.5",
+      "price": "LIB -550",
+      "note": "No. 1 rushing success rate vs a bottom-20 run defense"
+     },
+     {
+      "source": "FanDuel Research (numberFire model)",
+      "side": "fav",
+      "bet": "Liberty to win (model)",
+      "price": "LIB 85% (-549)",
+      "note": "6-2 ATS as a 13.5-point favorite or more"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Liberty -12.5 (top bet); also Over 51.5",
+      "price": "LIB 85.8%",
+      "note": "model edge 4.1% on the spread"
+     },
+     {
+      "source": "Sports Betting Dime (Chris Amberley)",
+      "side": "fav",
+      "bet": "Liberty -13.5",
+      "price": "48c to cover",
+      "note": "35.4 ppg, 2,748 rushing yards, 92.3% red-zone scoring"
+     },
+     {
+      "source": "Pick Dawgz (Nick Lagouretos)",
+      "side": "fav",
+      "bet": "Liberty -13.5",
+      "price": "LIB -550",
+      "note": "11 straight wins; 7 of 8 league wins by 16+"
+     },
+     {
+      "source": "Predictem (Joe Jensen)",
+      "side": "fav",
+      "bet": "Under 51.5 (-102)",
+      "note": "two run-heavy offenses, rain; Liberty run D strong"
+     },
+     {
+      "source": "VSiN",
+      "side": "dog",
+      "bet": "Jacksonville State +13.5 (spread pick)",
+      "note": "slow, rainy, low-scoring game; both teams fumble often"
+     },
+     {
+      "source": "Covers (Nick Galaida)",
+      "side": "dog",
+      "bet": "Jacksonville State +13.5 (spread pick); leans Under 51.5",
+      "note": "Liberty schedule soft; defense 26th in adjusted EPA; rain"
+     },
+     {
+      "source": "BetMGM (Chase Kiddy)",
+      "side": "dog",
+      "bet": "Jacksonville State +13.5 (spread pick)",
+      "note": "Liberty better team, but JSU schemes well vs Chadwell"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Predictem",
+      "fav": 30,
+      "dog": 17
+     },
+     {
+      "source": "Dimers (model)",
+      "fav": 33,
+      "dog": 18
+     }
+    ],
+    "injuries": {
+     "fav": [],
+     "dog": [],
+     "note": "None reported in any preview read (Nov 28 - Dec 4); no availability report found; ESPN posts no college injury list."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/jacksonville-state-vs-liberty-prediction-odds-key-players-for-college-football-conference-usa-championship-game-2026"
+     },
+     {
+      "site": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50646841/cfp-conference-championship-games-odds-picks-bets-2026"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://www.fanduel.com/research/liberty-vs-jacksonville-state-cusa-championship-college-football-odds-picks-best-bets-12-4-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_14_lib_jvst"
+     },
+     {
+      "site": "Dimers (Friday best bets)",
+      "url": "https://www.dimers.com/cfb/news/college-football-best-bets-12-04-2026-ac"
+     },
+     {
+      "site": "Sports Betting Dime (Friday picks)",
+      "url": "https://www.sportsbettingdime.com/news/college-football/friday-picks-today-conference-championship-predictions-dec-4/"
+     },
+     {
+      "site": "Covers (Friday top picks)",
+      "url": "https://www.covers.com/ncaaf/conference-championship-top-picks-friday-dec-4-2026"
+     },
+     {
+      "site": "BetMGM",
+      "url": "https://sports.betmgm.com/en/blog/college-football/college-football-predictions-conference-championships-week-14-best-bets-2026-bm06/"
+     },
+     {
+      "site": "Pick Dawgz",
+      "url": "https://pickdawgz.com/college-football-picks/jacksonville-state-vs-liberty-prediction-12-4-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/?p=217086"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/jacksonville-state-vs-liberty-cusa-championship-game-prediction-and-preview/"
+     },
+     {
+      "site": "Sports Betting Dime (opening odds)",
+      "url": "https://www.sportsbettingdime.com/?p=866391"
+     }
+    ],
+    "updated": "2026-12-04T06:05-08:00"
+   }
+  }
  }
 }
