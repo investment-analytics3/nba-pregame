@@ -8008,7 +8008,7 @@
    "kick_pt": "Sat 9:00 AM PT",
    "day_et": "2026-12-05",
    "state": "in",
-   "detail": "10:17 - 4th",
+   "detail": "1:52 - 4th",
    "neutral": true,
    "venue": "Bank of America Stadium",
    "favorite": "home",
@@ -8454,7 +8454,7 @@
    "kick_pt": "Sat 9:00 AM PT",
    "day_et": "2026-12-05",
    "state": "in",
-   "detail": "1:45 - 3rd",
+   "detail": "11:37 - 4th",
    "neutral": true,
    "venue": "Ford Field",
    "favorite": "away",
@@ -8800,8 +8800,514 @@
     "updated": "2026-12-05T05:58-08:00"
    },
    "score": {
-    "home": 7,
+    "home": 14,
     "away": 10
+   }
+  }
+ },
+ "401869545": {
+  "at": "2026-12-05T12:00:40-08:00",
+  "week": 14,
+  "game": {
+   "id": "401869545",
+   "kick_utc": "2026-12-05T21:00:00+00:00",
+   "kick_pt": "Sat 1:00 PM PT",
+   "day_et": "2026-12-05",
+   "state": "pre",
+   "detail": "12/5 - 4:00 PM EST",
+   "neutral": true,
+   "venue": "Mercedes-Benz Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -8.5,
+   "open_spread": -9.5,
+   "line_source": "DraftKings",
+   "total": 44.5,
+   "fav_ml": -345.0,
+   "movement": -1.0,
+   "home": {
+    "code": 61,
+    "abbr": "UGA",
+    "name": "Georgia",
+    "display": "Georgia Bulldogs",
+    "season": {
+     "off_epa": 0.2323,
+     "off_sr": 0.5289,
+     "def_epa": -0.0587,
+     "def_sr": 0.395,
+     "games": 12,
+     "ranks": {
+      "off_epa": 5,
+      "off_sr": 1,
+      "def_epa": 27,
+      "def_sr": 25
+     }
+    },
+    "last3": {
+     "off_epa": 0.3449,
+     "off_sr": 0.5616,
+     "def_epa": -0.0638,
+     "def_sr": 0.3841,
+     "games": 3,
+     "ranks": {
+      "off_epa": 1,
+      "off_sr": 1,
+      "def_epa": 31,
+      "def_sr": 27
+     }
+    },
+    "net": 0.2911,
+    "net_rank": 3,
+    "record": "11-1",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Gunner Stockton",
+     "dropbacks": 281,
+     "epa_db": 0.346,
+     "rank": 6
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 1,
+     "fpi": 1,
+     "own_net": 3,
+     "ap": 1,
+     "cfp": 1
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.666
+   },
+   "away": {
+    "code": 251,
+    "abbr": "TEX",
+    "name": "Texas",
+    "display": "Texas Longhorns",
+    "season": {
+     "off_epa": -0.007,
+     "off_sr": 0.4335,
+     "def_epa": -0.1538,
+     "def_sr": 0.3693,
+     "games": 12,
+     "ranks": {
+      "off_epa": 105,
+      "off_sr": 85,
+      "def_epa": 4,
+      "def_sr": 6
+     }
+    },
+    "last3": {
+     "off_epa": -0.0121,
+     "off_sr": 0.4421,
+     "def_epa": -0.1738,
+     "def_sr": 0.3682,
+     "games": 3,
+     "ranks": {
+      "off_epa": 86,
+      "off_sr": 63,
+      "def_epa": 9,
+      "def_sr": 15
+     }
+    },
+    "net": 0.1468,
+    "net_rank": 25,
+    "record": "10-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Arch Manning",
+     "dropbacks": 387,
+     "epa_db": -0.016,
+     "rank": 101
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 13,
+     "fpi": 3,
+     "own_net": 25,
+     "ap": 5,
+     "cfp": 3
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.334
+   },
+   "fav": 61,
+   "dog": 251,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UGA last-3 top 25 in 2 of 4 \u00b7 \u2717 TEX last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 UGA season top half (1-69) in all four \u00b7 \u2717 TEX season top 25: Def EPA allowed #4, Def success allowed #6"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3"
+     }
+    ],
+    "fails": [
+     "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3",
+     "Would be on the watch list otherwise (score 19)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 9,
+      "dog_weakness": 4,
+      "health": 4,
+      "home": 0,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for UGA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC05TEXUGA",
+    "fav_prob": 0.745,
+    "bid": 0.74,
+    "ask": 0.75
+   },
+   "locked_at": "2026-12-05T12:00:40-08:00",
+   "readout": {
+    "matchup": "TEX @ UGA",
+    "fav": "UGA",
+    "dog": "TEX",
+    "summary": "No track: Texas ranked (AP #5, CFP #3, FPI #3). SEC title game in Atlanta: Georgia (11-1, five straight wins since its loss to Auburn) opened as a 9.5-point favorite, but lines have come in to 7.5-8.5 (FanDuel -7.5, Novig -8.5; Georgia about 74-76% to win). Every preview read picks Georgia, citing its edge in net EPA, success rate and yards per play, its pass rush against a weak Texas line, and a Texas run game ranked 109th; SI and Covers now lay 7.5, CBS's John Talty 9.5. Texas (10-2) has a top defense, so several like the under 44.5; projected scores run 24-10 to 27-17 (Dimers 26-18). Friday night's SEC report kept Georgia RB Nate Frazier and Texas edge Colin Simmons (10.5 sacks) questionable; C Drew Bobo was questionable Friday, and the 90-minute pregame report is still to come.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan)",
+      "side": "fav",
+      "bet": "Georgia -9.5 (-112)",
+      "price": "UGA -350",
+      "note": "better net EPA, success rate, yards/play; Texas offense one-dimensional"
+     },
+     {
+      "source": "Sports Betting Dime",
+      "side": "fav",
+      "bet": "Georgia -9.5 (-115); Under 44.5 (-112)",
+      "note": "Georgia out-gains Texas 464.8 to 353.1 yards a game"
+     },
+     {
+      "source": "Sharp Football Analysis (Ryan McCrystal)",
+      "side": "fav",
+      "bet": "Georgia -8 (best bet)",
+      "note": "Georgia blitz vs Texas line 87th in pressure allowed"
+     },
+     {
+      "source": "VSiN (Zachary Cohen)",
+      "side": "fav",
+      "bet": "Under 44 (-110); leans Georgia, wary of laying 7+",
+      "note": "two elite defenses; Stockton PFF 92.0 vs Manning 74.6"
+     },
+     {
+      "source": "Sports Chat Place",
+      "side": "fav",
+      "bet": "Georgia -9.5",
+      "note": "five straight wins, four over ranked teams; expects low scoring"
+     },
+     {
+      "source": "Bleacher Report (Joe Tansey)",
+      "side": "fav",
+      "bet": "Georgia to win (score prediction)",
+      "note": "Texas offense not consistent enough to keep pace"
+     },
+     {
+      "source": "Athens Banner-Herald via Yahoo Sports (Marc Weiszer)",
+      "side": "fav",
+      "bet": "Georgia to win (score prediction)",
+      "note": "Texas hasn't scored 20 vs Georgia since joining the SEC"
+     },
+     {
+      "source": "Covers (ATS picks)",
+      "side": "fav",
+      "bet": "Georgia -9.5",
+      "note": "Texas offense 93rd in EPA/play; expects Georgia by 20+"
+     },
+     {
+      "source": "SI Betting (straight-up picks)",
+      "side": "fav",
+      "bet": "Georgia to win",
+      "price": "UGA -375",
+      "note": "2nd in net adjusted EPA/play; Texas too one-dimensional"
+     },
+     {
+      "source": "SI Betting best bets (Iain MacMillan)",
+      "side": "fav",
+      "bet": "Georgia -7.5 (-120)",
+      "price": "FanDuel",
+      "note": "2nd net adj. EPA/play, 1st net yards/play; also Manning Under 196.5 pass yds"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "fav",
+      "bet": "Georgia -7.5; Under 44.5",
+      "price": "UGA 74% implied",
+      "note": "Georgia top 3 in offensive success rate vs Texas 70th; covered five straight"
+     },
+     {
+      "source": "CBS Sports (John Talty)",
+      "side": "fav",
+      "bet": "Georgia -9.5",
+      "note": "CBS experts: six of nine take Georgia against the spread"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Georgia to win (projection, no bet)",
+      "price": "UGA 76c (Novig); 74.7% Dimers",
+      "note": "model projection; its pick is Over 43.5"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Bleacher Report",
+      "fav": 24,
+      "dog": 10
+     },
+     {
+      "source": "Athens Banner-Herald (Yahoo Sports)",
+      "fav": 27,
+      "dog": 17
+     },
+     {
+      "source": "Dimers",
+      "fav": 26,
+      "dog": 18
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Nate Frazier",
+       "status": "Questionable",
+       "note": "RB, ankle; hurt vs Georgia Tech, Dwight Phillips Jr./Bo Walker if out (still questionable on Friday night's SEC report, BVM Sports Dec 4 9:32 PM ET)"
+      },
+      {
+       "player": "Drew Bobo",
+       "status": "Questionable",
+       "note": "C, back; missed last three games, Cortez Smith starts if out (questionable on Friday's report, Heavy/Yahoo Dec 4; not in Friday-night coverage)"
+      },
+      {
+       "player": "Landon Roldan",
+       "status": "Questionable",
+       "note": "WR, ankle (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Amaris Williams",
+       "status": "Out",
+       "note": "OLB, torn ACL (SEC report; Yahoo Dec 4)"
+      },
+      {
+       "player": "Kyron Jones",
+       "status": "Out",
+       "note": "S (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "AJ Kruah",
+       "status": "Out",
+       "note": "LB (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Dante Dowdell",
+       "status": "Out",
+       "note": "RB, upper body (Yahoo, Dec 4)"
+      },
+      {
+       "player": "Gabe Harris",
+       "status": "Not listed",
+       "note": "edge; arrested this week, expected to play (Yahoo, Dec 4)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Colin Simmons",
+       "status": "Questionable",
+       "note": "Edge, ankle; 10.5 sacks; still questionable on Friday night's SEC report, 'trending in the right direction' (BVM Sports, Heavy/Yahoo Dec 4)"
+      },
+      {
+       "player": "Brandon Baker",
+       "status": "Questionable",
+       "note": "OG, ankle (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Andre Cojoe",
+       "status": "Questionable",
+       "note": "OT, ankle (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Zina Umeozulu",
+       "status": "Probable",
+       "note": "Edge; upgraded to probable on Friday night's SEC report (BVM Sports, Dec 4 9:32 PM ET)"
+      },
+      {
+       "player": "Trevor Goosby",
+       "status": "Out",
+       "note": "OT, knee (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Hollywood Smothers",
+       "status": "Out",
+       "note": "RB, knee (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Kobe Black",
+       "status": "Out",
+       "note": "S, knee (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Nick Townsend",
+       "status": "Out",
+       "note": "TE, knee (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Hero Kanu",
+       "status": "Out",
+       "note": "DL, arm (SEC report; unchanged Dec 4, Yahoo)"
+      }
+     ],
+     "note": "Friday night's SEC report (BVM Sports, Dec 4 9:32 PM ET): Frazier and Simmons still questionable, Umeozulu up to probable; other statuses as of Friday (Yahoo, Dec 4). The 90-minute pregame report (about 2:30 PM ET) was not out at this run."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/texas-vs-georgia-prediction-odds-and-key-players-for-college-football-sec-championship-game-2026"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/?p=867237"
+     },
+     {
+      "site": "Sharp Football Analysis",
+      "url": "https://www.sharpfootballanalysis.com/betting/texas-vs-georgia-odds-prediction-pick-sec-championship-game-2026/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/texas-vs-georgia-sec-championship-game-prediction-and-preview/"
+     },
+     {
+      "site": "Sports Chat Place",
+      "url": "https://sportschatplace.com/?p=7565601"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25538835-sec-championship-game-2026-early-preview-predictions-texas-vs-georgia"
+     },
+     {
+      "site": "Yahoo Sports (Athens Banner-Herald preview)",
+      "url": "https://sports.yahoo.com/college-football/articles/georgia-vs-texas-sec-championship-090140471.html"
+     },
+     {
+      "site": "Yahoo Sports (SEC availability report)",
+      "url": "https://sports.yahoo.com/college-football/articles/sec-availability-report-latest-nate-011526243.html"
+     },
+     {
+      "site": "DawgNation",
+      "url": "https://dawgnation.com/football/georgia-football-injury-report-sec-updates-status-nate-frazier-drew-bobo/WSIPB4TFG5BZDEGRJWO6S4KV24"
+     },
+     {
+      "site": "SportsLine (moneyline)",
+      "url": "https://www.sportsline.com/cfb/news/texas-vs-georgia-prediction-line-odds-expert-releases-his-spread-pick-for-sec-championship-game-matchup/"
+     },
+     {
+      "site": "Covers (ATS picks)",
+      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-conference-championship-week-2026"
+     },
+     {
+      "site": "SI Betting (straight-up picks)",
+      "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-conference-championship-week-georgia-will-win-sec"
+     },
+     {
+      "site": "Yahoo Sports (Friday availability)",
+      "url": "https://sports.yahoo.com/college-football/articles/seven-sec-players-status-doubt-180906942.html"
+     },
+     {
+      "site": "SI Betting (best bets)",
+      "url": "https://www.si.com/betting/texas-vs-georgia-predictions-best-bets-and-picks-for-sec-championship-game-01m90zenx09s"
+     },
+     {
+      "site": "Covers (game preview)",
+      "url": "https://www.covers.com/ncaaf/texas-vs-georgia-prediction-picks-dec-5-2026"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/news/texas-vs-georgia-prediction-12-05-2026-ac"
+     },
+     {
+      "site": "BVM Sports (Friday night report)",
+      "url": "https://bvmsports.com/2026/12/04/georgia-texas-sec-title-game-frazier-simmons-questionable/"
+     },
+     {
+      "site": "Yahoo Sports / Heavy (Friday report)",
+      "url": "https://sports.yahoo.com/college-football/articles/georgia-dealt-concerning-news-sec-181222760.html"
+     }
+    ],
+    "updated": "2026-12-05T05:58-08:00"
    }
   }
  }
