@@ -699,7 +699,715 @@
     "bid": 0.83,
     "ask": 0.84
    },
-   "locked_at": "2026-12-05T08:00:50-08:00"
+   "locked_at": "2026-12-05T08:00:50-08:00",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ "401909754": {
+  "at": "2026-12-05T08:45:40-08:00",
+  "day": "2026-12-05",
+  "game": {
+   "id": "401909754",
+   "tip_utc": "2026-12-05T17:00:00+00:00",
+   "tip_pt": "9:00 AM PT",
+   "day_et": "2026-12-05",
+   "state": "pre",
+   "detail": "12/5 - 12:00 PM EST",
+   "neutral": false,
+   "venue": "Foster Pavilion",
+   "favorite": "home",
+   "spread": {
+    "spread": 10.5,
+    "details": "BAY -10.5",
+    "provider": "Draft Kings",
+    "ml_home": -520,
+    "ml_away": 390
+   },
+   "home": {
+    "id": "239",
+    "abbr": "BAY",
+    "name": "Baylor",
+    "display": "Baylor Bears",
+    "mascot": "Bears",
+    "record": "5-3",
+    "l3_record": "1-2",
+    "games": 8,
+    "season": {
+     "efg": 50.67,
+     "opp_efg": 48.4,
+     "off": 116.15,
+     "def": 93.2,
+     "net": 22.95,
+     "poss_per_game": 71.4,
+     "ranks": {
+      "efg": 194,
+      "off": 70,
+      "opp_efg": 103,
+      "def": 29,
+      "net": 37
+     }
+    },
+    "last3": {
+     "efg": 41.97,
+     "opp_efg": 51.52,
+     "off": 98.6,
+     "def": 109.39,
+     "net": -10.79,
+     "poss_per_game": 68.0,
+     "ranks": {
+      "efg": 340,
+      "off": 285,
+      "opp_efg": 195,
+      "def": 210,
+      "net": 268
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 401920542,
+      "date": "2026-11-27",
+      "site": "home",
+      "opp_id": 2628,
+      "opp": "TCU",
+      "d1_opp": true,
+      "pts": 69,
+      "opp_pts": 88,
+      "metrics": {
+       "efg": 46.43,
+       "opp_efg": 62.5,
+       "off": 101.3,
+       "def": 129.2,
+       "net": -27.9
+      },
+      "opp_power_rank": 37
+     },
+     {
+      "game_id": 401920540,
+      "date": "2026-11-26",
+      "site": "away",
+      "opp_id": 2250,
+      "opp": "GONZ",
+      "d1_opp": true,
+      "pts": 64,
+      "opp_pts": 72,
+      "metrics": {
+       "efg": 38.51,
+       "opp_efg": 51.75,
+       "off": 90.99,
+       "def": 102.36,
+       "net": -11.37
+      },
+      "opp_power_rank": 30
+     },
+     {
+      "game_id": 401906762,
+      "date": "2026-11-24",
+      "site": "away",
+      "opp_id": 333,
+      "opp": "ALA",
+      "d1_opp": true,
+      "pts": 68,
+      "opp_pts": 63,
+      "metrics": {
+       "efg": 42.06,
+       "opp_efg": 40.91,
+       "off": 103.98,
+       "def": 96.33,
+       "net": 7.65
+      },
+      "opp_power_rank": 64
+     }
+    ],
+    "is_fav": true,
+    "spread_text": "-10.5",
+    "b2b": false,
+    "power": {
+     "rank": 29,
+     "bpi": 31,
+     "own_net": 37
+    },
+    "key_players": [
+     "Kayden Mingo",
+     "Isaac Williams IV",
+     "Brett Decker Jr.",
+     "Dylan Mingo",
+     "Isaac Celiscar",
+     "Elijah Williams",
+     "Juslin Bodo Bodo"
+    ],
+    "top_scorers": [
+     {
+      "name": "Kayden Mingo",
+      "ppg": 16.2
+     },
+     {
+      "name": "Brett Decker Jr.",
+      "ppg": 12.9
+     }
+    ],
+    "injuries": [],
+    "injuries_known": false,
+    "key_out": [],
+    "key_questionable": []
+   },
+   "away": {
+    "id": "235",
+    "abbr": "MEM",
+    "name": "Memphis",
+    "display": "Memphis Tigers",
+    "mascot": "Tigers",
+    "record": "7-2",
+    "l3_record": "2-1",
+    "games": 9,
+    "season": {
+     "efg": 55.95,
+     "opp_efg": 50.28,
+     "off": 114.45,
+     "def": 106.1,
+     "net": 8.35,
+     "poss_per_game": 73.2,
+     "ranks": {
+      "efg": 45,
+      "off": 91,
+      "opp_efg": 158,
+      "def": 162,
+      "net": 112
+     }
+    },
+    "last3": {
+     "efg": 54.62,
+     "opp_efg": 46.94,
+     "off": 103.51,
+     "def": 94.49,
+     "net": 9.02,
+     "poss_per_game": 77.6,
+     "ranks": {
+      "efg": 97,
+      "off": 237,
+      "opp_efg": 73,
+      "def": 33,
+      "net": 97
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 401918989,
+      "date": "2026-12-02",
+      "site": "home",
+      "opp_id": 2296,
+      "opp": "JKST",
+      "d1_opp": true,
+      "pts": 83,
+      "opp_pts": 57,
+      "metrics": {
+       "efg": 63.46,
+       "opp_efg": 37.12,
+       "off": 110.59,
+       "def": 75.95,
+       "net": 34.64
+      },
+      "opp_power_rank": 348
+     },
+     {
+      "game_id": 401911189,
+      "date": "2026-11-29",
+      "site": "away",
+      "opp_id": 2168,
+      "opp": "DAY",
+      "d1_opp": true,
+      "pts": 70,
+      "opp_pts": 78,
+      "metrics": {
+       "efg": 44.44,
+       "opp_efg": 50.0,
+       "off": 89.23,
+       "def": 99.43,
+       "net": -10.2
+      },
+      "opp_power_rank": 102
+     },
+     {
+      "game_id": 401929288,
+      "date": "2026-11-27",
+      "site": "away",
+      "opp_id": 154,
+      "opp": "WAKE",
+      "d1_opp": true,
+      "pts": 88,
+      "opp_pts": 85,
+      "metrics": {
+       "efg": 57.76,
+       "opp_efg": 55.26,
+       "off": 110.94,
+       "def": 107.15,
+       "net": 3.78
+      },
+      "opp_power_rank": 85
+     }
+    ],
+    "is_fav": false,
+    "spread_text": "+10.5",
+    "b2b": false,
+    "power": {
+     "rank": 93,
+     "bpi": 63,
+     "own_net": 112
+    },
+    "key_players": [
+     "Jayden Reid",
+     "Tylik Weeks",
+     "Rihards Vavers",
+     "Luke Almodovar",
+     "Nemanja Popovic",
+     "Maxim Logue"
+    ],
+    "top_scorers": [
+     {
+      "name": "Jayden Reid",
+      "ppg": 22.0
+     },
+     {
+      "name": "Luke Almodovar",
+      "ppg": 15.0
+     }
+    ],
+    "injuries": [],
+    "injuries_known": false,
+    "key_out": [],
+    "key_questionable": []
+   },
+   "scoring": {
+    "scored": true,
+    "fav": "BAY",
+    "dog": "MEM",
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "qualifiers": [],
+    "would_qualify": false,
+    "early": true,
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Analysis Score 28+",
+      "pass": false,
+      "detail": "Score 11 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 BAY last-3 top 50 in 0 of 4 \u00b7 \u2717 MEM last-3 bottom 50 (316+) in 0 of 4 \u00b7 \u2717 BAY season outside 1-182: eFG% #194 \u00b7 \u2717 MEM season top 50: eFG% #45"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury list from ESPN (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25 or ESPN BPI top 50",
+      "pass": true,
+      "detail": "MEM: consensus #93, BPI #63, our net #112"
+     },
+     {
+      "rule": "Early",
+      "name": "qualifiers held on the Watch list until Dec 15",
+      "pass": true,
+      "detail": "Not a qualifier yet"
+     }
+    ],
+    "fails": [
+     "Score 11 (watch list from 18, qualifies at 28)"
+    ],
+    "warnings": [
+     "No injury list for BAY: check news before betting"
+    ],
+    "score": 11,
+    "max": 40,
+    "band": "red",
+    "parts": [
+     {
+      "key": "fav_metrics",
+      "label": "Favorite metrics",
+      "points": 1,
+      "max": 16
+     },
+     {
+      "key": "dog_metrics",
+      "label": "Underdog metrics",
+      "points": 6,
+      "max": 16
+     },
+     {
+      "key": "net",
+      "label": "Net rating",
+      "points": 1,
+      "max": 2
+     },
+     {
+      "key": "form",
+      "label": "Last-3 form",
+      "points": 0,
+      "max": 2
+     },
+     {
+      "key": "power",
+      "label": "Power rank",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "home",
+      "label": "Home court",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "health",
+      "label": "Health",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "points": 1,
+      "max": 1
+     }
+    ],
+    "pills": [
+     {
+      "team": "BAY",
+      "role": "fav",
+      "window": "season",
+      "cells": [
+       {
+        "metric": "efg",
+        "rank": 194,
+        "color": "red"
+       },
+       {
+        "metric": "off",
+        "rank": 70,
+        "color": "yellow"
+       },
+       {
+        "metric": "opp_efg",
+        "rank": 103,
+        "color": "yellow"
+       },
+       {
+        "metric": "def",
+        "rank": 29,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "team": "BAY",
+      "role": "fav",
+      "window": "last3",
+      "cells": [
+       {
+        "metric": "efg",
+        "rank": 340,
+        "color": "red"
+       },
+       {
+        "metric": "off",
+        "rank": 285,
+        "color": "red"
+       },
+       {
+        "metric": "opp_efg",
+        "rank": 195,
+        "color": "red"
+       },
+       {
+        "metric": "def",
+        "rank": 210,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "team": "MEM",
+      "role": "dog",
+      "window": "season",
+      "cells": [
+       {
+        "metric": "opp_efg",
+        "rank": 158,
+        "color": "green"
+       },
+       {
+        "metric": "def",
+        "rank": 162,
+        "color": "green"
+       },
+       {
+        "metric": "efg",
+        "rank": 45,
+        "color": "red"
+       },
+       {
+        "metric": "off",
+        "rank": 91,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "team": "MEM",
+      "role": "dog",
+      "window": "last3",
+      "cells": [
+       {
+        "metric": "opp_efg",
+        "rank": 73,
+        "color": "yellow"
+       },
+       {
+        "metric": "def",
+        "rank": 33,
+        "color": "red"
+       },
+       {
+        "metric": "efg",
+        "rank": 97,
+        "color": "yellow"
+       },
+       {
+        "metric": "off",
+        "rank": 237,
+        "color": "green"
+       }
+      ]
+     }
+    ],
+    "grid": [
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off",
+      "dog_metric": "def",
+      "cells": [
+       {
+        "team": "BAY",
+        "role": "fav",
+        "window": "season",
+        "metric": "off",
+        "rank": 70,
+        "color": "yellow"
+       },
+       {
+        "team": "BAY",
+        "role": "fav",
+        "window": "last3",
+        "metric": "off",
+        "rank": 285,
+        "color": "red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "season",
+        "metric": "def",
+        "rank": 162,
+        "color": "green"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "last3",
+        "metric": "def",
+        "rank": 33,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "key": "shoot",
+      "label": "Shooting vs shot defense",
+      "fav_metric": "efg",
+      "dog_metric": "opp_efg",
+      "cells": [
+       {
+        "team": "BAY",
+        "role": "fav",
+        "window": "season",
+        "metric": "efg",
+        "rank": 194,
+        "color": "red"
+       },
+       {
+        "team": "BAY",
+        "role": "fav",
+        "window": "last3",
+        "metric": "efg",
+        "rank": 340,
+        "color": "red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "season",
+        "metric": "opp_efg",
+        "rank": 158,
+        "color": "green"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "last3",
+        "metric": "opp_efg",
+        "rank": 73,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def",
+      "dog_metric": "off",
+      "cells": [
+       {
+        "team": "BAY",
+        "role": "fav",
+        "window": "season",
+        "metric": "def",
+        "rank": 29,
+        "color": "green"
+       },
+       {
+        "team": "BAY",
+        "role": "fav",
+        "window": "last3",
+        "metric": "def",
+        "rank": 210,
+        "color": "red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "season",
+        "metric": "off",
+        "rank": 91,
+        "color": "yellow"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "last3",
+        "metric": "off",
+        "rank": 237,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "key": "shotd",
+      "label": "Shot defense vs shooting",
+      "fav_metric": "opp_efg",
+      "dog_metric": "efg",
+      "cells": [
+       {
+        "team": "BAY",
+        "role": "fav",
+        "window": "season",
+        "metric": "opp_efg",
+        "rank": 103,
+        "color": "yellow"
+       },
+       {
+        "team": "BAY",
+        "role": "fav",
+        "window": "last3",
+        "metric": "opp_efg",
+        "rank": 195,
+        "color": "red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "season",
+        "metric": "efg",
+        "rank": 45,
+        "color": "red"
+       },
+       {
+        "team": "MEM",
+        "role": "dog",
+        "window": "last3",
+        "metric": "efg",
+        "rank": 97,
+        "color": "yellow"
+       }
+      ]
+     }
+    ],
+    "matchups": [
+     {
+      "key": "off_off",
+      "label": "Offense vs offense",
+      "fav_metric": "off",
+      "dog_metric": "off",
+      "fav_rank": 285,
+      "dog_rank": 237,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "def",
+      "dog_metric": "def",
+      "fav_rank": 210,
+      "dog_rank": 33,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def",
+      "dog_metric": "off",
+      "fav_rank": 210,
+      "dog_rank": 237,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off",
+      "dog_metric": "def",
+      "fav_rank": 285,
+      "dog_rank": 33,
+      "counts": false,
+      "met": false
+     }
+    ]
+   },
+   "summary": "No track: score 11 (watch list from 18, qualifies at 28). BAY 1-2 in its last 3, MEM 2-1.",
+   "lean": "No lean",
+   "kalshi": {
+    "event": "KXNCAAMBGAME-26DEC05MEMBAY",
+    "fav_prob": 0.815,
+    "bid": 0.81,
+    "ask": 0.82
+   },
+   "locked_at": "2026-12-05T08:45:40-08:00"
   }
  }
 }
