@@ -5973,7 +5973,7 @@
    "kick_pt": "Fri 3:00 PM PT",
    "day_et": "2026-12-04",
    "state": "in",
-   "detail": "12:52 - 2nd",
+   "detail": "8:25 - 2nd",
    "neutral": false,
    "venue": "Williams Stadium (VA)",
    "favorite": "home",
@@ -6690,6 +6690,935 @@
    "score": {
     "home": 0,
     "away": 0
+   }
+  }
+ },
+ "401869533": {
+  "at": "2026-12-04T16:00:49-08:00",
+  "week": 14,
+  "game": {
+   "id": "401869533",
+   "kick_utc": "2026-12-05T01:00:00+00:00",
+   "kick_pt": "Fri 5:00 PM PT",
+   "day_et": "2026-12-04",
+   "state": "pre",
+   "detail": "12/4 - 8:00 PM EST",
+   "neutral": true,
+   "venue": "AT&T Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -1.5,
+   "open_spread": -2.5,
+   "line_source": "DraftKings",
+   "total": 62.5,
+   "fav_ml": -115.0,
+   "movement": -1.0,
+   "home": {
+    "code": 254,
+    "abbr": "UTAH",
+    "name": "Utah",
+    "display": "Utah Utes",
+    "season": {
+     "off_epa": 0.1823,
+     "off_sr": 0.4956,
+     "def_epa": -0.015,
+     "def_sr": 0.3964,
+     "games": 12,
+     "ranks": {
+      "off_epa": 17,
+      "off_sr": 14,
+      "def_epa": 43,
+      "def_sr": 27
+     }
+    },
+    "last3": {
+     "off_epa": 0.2192,
+     "off_sr": 0.4712,
+     "def_epa": 0.0916,
+     "def_sr": 0.4211,
+     "games": 3,
+     "ranks": {
+      "off_epa": 14,
+      "off_sr": 34,
+      "def_epa": 93,
+      "def_sr": 61
+     }
+    },
+    "net": 0.1972,
+    "net_rank": 15,
+    "record": "12-0",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Devon Dampier",
+     "dropbacks": 347,
+     "epa_db": 0.256,
+     "rank": 20
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 10,
+     "fpi": 10,
+     "own_net": 15,
+     "ap": 2,
+     "cfp": 2
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.538
+   },
+   "away": {
+    "code": 2641,
+    "abbr": "TTU",
+    "name": "Texas Tech",
+    "display": "Texas Tech Red Raiders",
+    "season": {
+     "off_epa": 0.0864,
+     "off_sr": 0.4439,
+     "def_epa": -0.025,
+     "def_sr": 0.3998,
+     "games": 12,
+     "ranks": {
+      "off_epa": 50,
+      "off_sr": 66,
+      "def_epa": 37,
+      "def_sr": 30
+     }
+    },
+    "last3": {
+     "off_epa": 0.0126,
+     "off_sr": 0.4157,
+     "def_epa": -0.0814,
+     "def_sr": 0.3811,
+     "games": 3,
+     "ranks": {
+      "off_epa": 79,
+      "off_sr": 91,
+      "def_epa": 27,
+      "def_sr": 25
+     }
+    },
+    "net": 0.1114,
+    "net_rank": 36,
+    "record": "11-1",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 8,
+    "qb": {
+     "regular": "Will Hammond",
+     "dropbacks": 214,
+     "epa_db": 0.073,
+     "rank": 69
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 19,
+     "fpi": 14,
+     "own_net": 36,
+     "ap": 8,
+     "cfp": 9
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.462
+   },
+   "fav": 254,
+   "dog": 2641,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 16 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UTAH last-3 top 25 in 1 of 4 \u00b7 \u2717 TTU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 UTAH season top half (1-69) in all four \u00b7 \u2713 TTU season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "TTU ranked: AP Top 25 #8, CFP #9, ESPN FPI #14"
+     }
+    ],
+    "fails": [
+     "TTU ranked: AP Top 25 #8, CFP #9, ESPN FPI #14"
+    ],
+    "hero": {
+     "score": 16,
+     "band": "red",
+     "parts": {
+      "fav_strength": 3,
+      "dog_weakness": 7,
+      "health": 4,
+      "home": 0,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "TTU ranked: AP Top 25 #8, CFP #9, ESPN FPI #14 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for UTAH yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC04UTAHTTU",
+    "fav_prob": 0.525,
+    "bid": 0.52,
+    "ask": 0.53
+   },
+   "locked_at": "2026-12-04T16:00:49-08:00",
+   "readout": {
+    "matchup": "TTU @ UTAH",
+    "fav": "UTAH",
+    "dog": "TTU",
+    "summary": "No track: Texas Tech ranked (AP #8, CFP #9, FPI #14). Big 12 title game at AT&T Stadium (neutral): unbeaten Utah (12-0) is a 2.5-point favorite (-137 to -145; numberFire 62.8%, Dimers 57%). Most analysts pick Utah: SI, ESPN, Covers' Rob Paul, Sports Betting Dime, Predictem, ClutchPoints, College Football News, PFN and all five AtoZ writers, citing net adjusted EPA (5th vs 25th), red-zone touchdowns (72% vs 53%) and Devon Dampier's 40 total touchdowns. Predicted scores cluster around Utah by 3-4 (30-27, 31-27, 31-28). Covers' Colby Marchio, BetMGM and Doc's Sports take Texas Tech +2.5 to +3: Tech is 5-0 under Thomas Castellanos and BetMGM sees value against 90% of tickets on Utah. Utah DT Karson Kaufusi is doubtful; Texas Tech lists WR Jalen Jones and S Miquel Dingle Jr. out.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan, best bets Dec 4)",
+      "side": "fav",
+      "bet": "Utah -2.5 (-120); Dampier 250+ passing yards (+112)",
+      "note": "Utah 5th vs 25th in net adjusted EPA/play"
+     },
+     {
+      "source": "SI Betting",
+      "side": "fav",
+      "bet": "Utah -2.5 (-115)",
+      "price": "UTAH -145",
+      "note": "better net EPA, success rate; Tech secondary vs Dampier"
+     },
+     {
+      "source": "ESPN (Pamela Maldonado)",
+      "side": "fav",
+      "bet": "Utah -2.5",
+      "price": "UTAH -142",
+      "note": "red-zone TDs 72% vs 53%; Dampier 17 straight wins"
+     },
+     {
+      "source": "FanDuel Research (numberFire model)",
+      "side": "fav",
+      "bet": "Utah to win (model)",
+      "price": "UTAH 62.8% (-137)",
+      "note": "Utah 9-2 ATS as a 2.5-point favorite or more"
+     },
+     {
+      "source": "Yahoo Sports (ClutchPoints, Garrett Kerman)",
+      "side": "fav",
+      "bet": "Utah",
+      "note": "Utah 52.6% third downs; Castellanos 41.7% under pressure"
+     },
+     {
+      "source": "College Football News (Pete Fiutak, on Yahoo)",
+      "side": "fav",
+      "bet": "Utah (ATS confidence 1.5 of 5)",
+      "note": "close game; Utah scores on its final two drives"
+     },
+     {
+      "source": "AtoZ Sports (5 writers, on Yahoo)",
+      "side": "fav",
+      "bet": "Utah (5 of 5 writers)",
+      "note": "all five predict a Utah win"
+     },
+     {
+      "source": "Pro Football Network (Cam Mellor)",
+      "side": "fav",
+      "bet": "Utah",
+      "note": "well-rounded defense led by Rabbit Evans"
+     },
+     {
+      "source": "Sports Betting Dime (Chris Amberley)",
+      "side": "fav",
+      "bet": "Utah -2.5",
+      "price": "50.5c to cover",
+      "note": "third downs 53.0% vs 38.2%"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Utah to win (model); no best bet listed",
+      "price": "UTAH 57.0%",
+      "note": "win probability only"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "fav",
+      "bet": "Utah -2.5; Over 61.5",
+      "price": "Utah 56% implied",
+      "note": "Dampier vs a weak Tech pass defense"
+     },
+     {
+      "source": "Predictem (Joe Jensen)",
+      "side": "fav",
+      "bet": "Utah -2.5 (-115)",
+      "note": "healthy Dampier; Utah third downs 52.6% vs 38.2%"
+     },
+     {
+      "source": "Sports Betting Dime (Ryan Potts)",
+      "side": "fav",
+      "bet": "Utah -2.5 (-115); Over 61.5",
+      "price": "UTAH -145 (about 56.6%)",
+      "note": "both offenses 38+ ppg; Utah defense allows 19.3"
+     },
+     {
+      "source": "Covers (Colby Marchio)",
+      "side": "dog",
+      "bet": "Texas Tech +2.5 (play to even on the ML); leans Over 60.5",
+      "note": "Tech cashed the ML in 10 of its last 12"
+     },
+     {
+      "source": "BetMGM (Chase Kiddy)",
+      "side": "dog",
+      "bet": "Texas Tech +2.5 (spread pick)",
+      "note": "90%+ of tickets on Utah, line hasn't moved; value on Tech"
+     },
+     {
+      "source": "Doc's Sports (Josh Schonwald)",
+      "side": "dog",
+      "bet": "Texas Tech +3.0 (spread pick)",
+      "note": "no reason given beyond season stats"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Yahoo Sports (ClutchPoints)",
+      "fav": 31,
+      "dog": 27
+     },
+     {
+      "source": "College Football News",
+      "fav": 30,
+      "dog": 27
+     },
+     {
+      "source": "Pro Football Network",
+      "fav": 31,
+      "dog": 28
+     },
+     {
+      "source": "AtoZ Sports (Ryan Roberts)",
+      "fav": 28,
+      "dog": 24
+     },
+     {
+      "source": "AtoZ Sports (Rob Gregson)",
+      "fav": 40,
+      "dog": 30
+     },
+     {
+      "source": "AtoZ Sports (Tyler Forness)",
+      "fav": 45,
+      "dog": 20
+     },
+     {
+      "source": "AtoZ Sports (Craig Smith)",
+      "fav": 43,
+      "dog": 39
+     },
+     {
+      "source": "AtoZ Sports (Justin Churchill)",
+      "fav": 27,
+      "dog": 23
+     },
+     {
+      "source": "Predictem",
+      "fav": 34,
+      "dog": 28
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Karson Kaufusi",
+       "status": "Doubtful",
+       "note": "DT, 10 starts; re-aggravated ankle vs West Virginia (Big 12 availability report, KSL, updated Dec 2)"
+      },
+      {
+       "player": "Wayshawn Parker",
+       "status": "Expected to play",
+       "note": "RB, shin; coach expects him full go, not on the report (Salt Lake Tribune, Dec 1)"
+      },
+      {
+       "player": "Logan Castor",
+       "status": "Questionable",
+       "note": "long snapper (availability report, KSL)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Brendan Sorsby",
+       "status": "Out",
+       "note": "QB, ruled permanently ineligible (gambling), not an injury; Thomas Castellanos starts (Predictem, Dec 1)"
+      },
+      {
+       "player": "Jalen Jones",
+       "status": "Out",
+       "note": "WR (availability report, KSL)"
+      },
+      {
+       "player": "Miquel Dingle Jr.",
+       "status": "Out",
+       "note": "S (availability report, KSL)"
+      },
+      {
+       "player": "Quinten Joyner",
+       "status": "Questionable",
+       "note": "RB, ankle (availability report, KSL; ClutchPoints)"
+      },
+      {
+       "player": "LaDamion Guyton",
+       "status": "Questionable",
+       "note": "edge (availability report, KSL)"
+      },
+      {
+       "player": "Peyton Morgan",
+       "status": "Questionable",
+       "note": "S (availability report, KSL)"
+      },
+      {
+       "player": "Marcus Ramon-Edwards",
+       "status": "Questionable",
+       "note": "S (availability report, KSL)"
+      },
+      {
+       "player": "Wesley Smith",
+       "status": "Questionable",
+       "note": "LB (availability report, KSL)"
+      },
+      {
+       "player": "Austin Romaine",
+       "status": "Probable",
+       "note": "LB (availability report, KSL)"
+      }
+     ],
+     "note": "Statuses from the first Big 12 availability report as reported by KSL (Dec 1, updated Dec 2); Tech OL Cash Cleveland and Connor Carty also probable. A second report exists (On3 headline) but the page could not be opened, so later changes are unknown."
+    },
+    "sources": [
+     {
+      "site": "SI Betting (best bets, Dec 4)",
+      "url": "https://www.si.com/betting/texas-tech-vs-utah-predictions-best-bets-and-picks-for-big-12-championship-game-01m8wdkxfnxt"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/texas-tech-vs-utah-prediction-odds-and-key-players-for-college-football-big-12-championship-game-01m8pf52my1x"
+     },
+     {
+      "site": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50646841/cfp-conference-championship-games-odds-picks-bets-2026"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://www.fanduel.com/research/utah-vs-texas-tech-big-12-championship-college-football-odds-picks-best-bets-12-4-2026"
+     },
+     {
+      "site": "Yahoo Sports (ClutchPoints)",
+      "url": "https://sports.yahoo.com/betting/articles/texas-tech-vs-utah-prediction-220410710.html"
+     },
+     {
+      "site": "College Football News (Yahoo)",
+      "url": "https://sports.yahoo.com/college-football/articles/utah-vs-texas-tech-prediction-084605684.html"
+     },
+     {
+      "site": "AtoZ Sports (Yahoo)",
+      "url": "https://sports.yahoo.com/college-football/articles/final-score-predictions-texas-tech-162640957.html"
+     },
+     {
+      "site": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/cfb/conference-championship-predictions-2026/"
+     },
+     {
+      "site": "Sports Betting Dime (Friday picks)",
+      "url": "https://www.sportsbettingdime.com/news/college-football/friday-picks-today-conference-championship-predictions-dec-4/"
+     },
+     {
+      "site": "Dimers (Friday best bets)",
+      "url": "https://www.dimers.com/cfb/news/college-football-best-bets-12-04-2026-ac"
+     },
+     {
+      "site": "Covers (Friday top picks)",
+      "url": "https://www.covers.com/ncaaf/conference-championship-top-picks-friday-dec-4-2026"
+     },
+     {
+      "site": "BetMGM",
+      "url": "https://sports.betmgm.com/en/blog/college-football/college-football-predictions-conference-championships-week-14-best-bets-2026-bm06/"
+     },
+     {
+      "site": "KSL (availability report)",
+      "url": "https://sports.ksl.com/ncaa/utah-tech-availability-report/579325"
+     },
+     {
+      "site": "Salt Lake Tribune",
+      "url": "https://www.sltrib.com/sports/utah-utes/2026/12/01/wayshawn-parker-injury-update/"
+     },
+     {
+      "site": "Covers (Rob Paul)",
+      "url": "https://www.covers.com/ncaaf/texas-tech-vs-utah-prediction-picks-odds-early-leans-big-12-championship-2026"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/?p=217081"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/?p=866995"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/texas-tech-red-raiders-vs-utah-utes-prediction-12-4-2026-college-football-picks-best-bets-odds.html"
+     }
+    ],
+    "updated": "2026-12-04T06:05-08:00"
+   }
+  }
+ },
+ "401869542": {
+  "at": "2026-12-04T16:00:49-08:00",
+  "week": 14,
+  "game": {
+   "id": "401869542",
+   "kick_utc": "2026-12-05T01:00:00+00:00",
+   "kick_pt": "Fri 5:00 PM PT",
+   "day_et": "2026-12-04",
+   "state": "pre",
+   "detail": "12/4 - 8:00 PM EST",
+   "neutral": false,
+   "venue": "Albertsons Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -16.5,
+   "open_spread": -15.5,
+   "line_source": "DraftKings",
+   "total": 55.5,
+   "fav_ml": -800.0,
+   "movement": 1.0,
+   "home": {
+    "code": 68,
+    "abbr": "BOIS",
+    "name": "Boise St",
+    "display": "Boise State Broncos",
+    "season": {
+     "off_epa": 0.2563,
+     "off_sr": 0.5098,
+     "def_epa": 0.1318,
+     "def_sr": 0.4305,
+     "games": 12,
+     "ranks": {
+      "off_epa": 3,
+      "off_sr": 6,
+      "def_epa": 118,
+      "def_sr": 69
+     }
+    },
+    "last3": {
+     "off_epa": 0.2871,
+     "off_sr": 0.5,
+     "def_epa": 0.1944,
+     "def_sr": 0.5023,
+     "games": 3,
+     "ranks": {
+      "off_epa": 5,
+      "off_sr": 17,
+      "def_epa": 130,
+      "def_sr": 128
+     }
+    },
+    "net": 0.1246,
+    "net_rank": 32,
+    "record": "10-2",
+    "last2_results": [
+     "L",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "W"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Maddux Madsen",
+     "dropbacks": 323,
+     "epa_db": 0.324,
+     "rank": 7
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 30,
+     "fpi": 35,
+     "own_net": 32,
+     "ap": 23
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.909
+   },
+   "away": {
+    "code": 21,
+    "abbr": "SDSU",
+    "name": "San Diego St",
+    "display": "San Diego State Aztecs",
+    "season": {
+     "off_epa": -0.011,
+     "off_sr": 0.3952,
+     "def_epa": 0.0597,
+     "def_sr": 0.4859,
+     "games": 12,
+     "ranks": {
+      "off_epa": 106,
+      "off_sr": 128,
+      "def_epa": 89,
+      "def_sr": 132
+     }
+    },
+    "last3": {
+     "off_epa": 0.0281,
+     "off_sr": 0.404,
+     "def_epa": -0.0854,
+     "def_sr": 0.4112,
+     "games": 3,
+     "ranks": {
+      "off_epa": 75,
+      "off_sr": 100,
+      "def_epa": 26,
+      "def_sr": 50
+     }
+    },
+    "net": -0.0707,
+    "net_rank": 108,
+    "record": "6-6",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "Stone Saunders",
+     "dropbacks": 164,
+     "epa_db": -0.037,
+     "rank": 108
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 104,
+     "fpi": 96,
+     "own_net": 108
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.091
+   },
+   "fav": 68,
+   "dog": 21,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 23 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 BOIS last-3 top 25 in 2 of 4 \u00b7 \u2717 SDSU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 BOIS season outside 1-69: Def EPA allowed #118 \u00b7 \u2713 SDSU season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "SDSU: consensus #104, ESPN FPI #96"
+     }
+    ],
+    "fails": [
+     "Watch list: score 23 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 23,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 7,
+      "dog_weakness": 10,
+      "health": 4,
+      "home": 1,
+      "rest": 0,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for BOIS yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC04SDSUBSU",
+    "fav_prob": 0.865,
+    "bid": 0.86,
+    "ask": 0.87
+   },
+   "locked_at": "2026-12-04T16:00:49-08:00",
+   "readout": {
+    "matchup": "SDSU @ BOIS",
+    "fav": "BOIS",
+    "dog": "SDSU",
+    "summary": "Pac-12 title game in Boise, a rematch of San Diego State's 22-20 upset on Nov 21, when Boise State turned it over three times. Boise State (10-2) is a 16.5- to 17.5-point favorite (-750 to -800; Dimers' model 90.9%), and nearly every analyst expects it to win. SI, ESPN, CBS's model, Dimers and Sports Betting Dime lay the points, citing an offense 2nd in EPA per play, 22 touchdowns in 27 home red-zone trips and Dylan Riley's 1,468 rushing yards against an SDSU defense 130th in success rate. College Football News projects 45-24. Covers and BetMGM take SDSU +17 or more: Boise's defense ranks 113th in EPA since Week 8 and Boise has not covered its last five home games. SDSU RB Javion Kinnard was upgraded to probable.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan)",
+      "side": "fav",
+      "bet": "Boise State -17 (-108)",
+      "price": "BOIS -750",
+      "note": "offense 2nd in EPA/play; SDSU D 130th in success rate"
+     },
+     {
+      "source": "ESPN (Pamela Maldonado)",
+      "side": "fav",
+      "bet": "Boise State -16.5",
+      "price": "BOIS -750",
+      "note": "22 of 27 home red-zone trips TDs; 82% short-yardage runs"
+     },
+     {
+      "source": "CBS Sports (SportsLine model)",
+      "side": "fav",
+      "bet": "Boise State -16.5",
+      "note": "covers in over 50% of sims; SDSU 1-5 ATS away"
+     },
+     {
+      "source": "College Football News (Pete Fiutak, on Yahoo)",
+      "side": "fav",
+      "bet": "Boise State (ATS confidence 4 of 5)",
+      "note": "Riley and Gaines run game; SDSU 1-6 allowing 135+ rush yards"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Boise State -17.5 (top bet)",
+      "price": "BOIS 90.9%",
+      "note": "model edge 3.8% on the spread"
+     },
+     {
+      "source": "Sports Betting Dime (Chris Amberley)",
+      "side": "fav",
+      "bet": "Boise State -16.5",
+      "price": "54c to cover",
+      "note": "38.2 ppg; 45 scores in 50 red-zone trips"
+     },
+     {
+      "source": "Bleacher Report (David Kenyon, via Boise State On SI)",
+      "side": "fav",
+      "bet": "Boise State",
+      "note": "wins if it protects the ball"
+     },
+     {
+      "source": "CBS Sports (Robby Kalland, via Boise State On SI)",
+      "side": "fav",
+      "bet": "San Diego State +16.5 (spread pick; expects Boise to win)",
+      "note": "Boise defense too weak to cover a big number"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "fav",
+      "bet": "Boise State -17",
+      "note": "offense vs SDSU defense ranked 85th in yards/play; weakest opinion"
+     },
+     {
+      "source": "Sports Betting Dime (Ryan Potts)",
+      "side": "fav",
+      "bet": "Boise State -16.5; Over 57.5",
+      "price": "BOIS 87% (Polymarket)",
+      "note": "38.8 ppg, 217 rush ypg"
+     },
+     {
+      "source": "Predictem (Joe Jensen)",
+      "side": "fav",
+      "bet": "Under 57.5",
+      "note": "rematch held Boise to 20; rain; no side opinion"
+     },
+     {
+      "source": "Sports Chat Place",
+      "side": "fav",
+      "bet": "Boise State -16.5",
+      "note": "31+ in all 10 wins; turnovers decided first meeting"
+     },
+     {
+      "source": "Covers (JD Yonke)",
+      "side": "dog",
+      "bet": "San Diego State +17.5 (spread pick); leans Under 58.5",
+      "note": "Boise D 113th in EPA since Week 8; 0-5 ATS last five home"
+     },
+     {
+      "source": "BetMGM (Chase Kiddy)",
+      "side": "dog",
+      "bet": "San Diego State +17 (spread pick); Under 57.5",
+      "note": "Boise covered once since Halloween; banged-up roster"
+     }
+    ],
+    "scores": [
+     {
+      "source": "College Football News",
+      "fav": 45,
+      "dog": 24
+     },
+     {
+      "source": "Bleacher Report",
+      "fav": 36,
+      "dog": 24
+     },
+     {
+      "source": "Predictem",
+      "fav": 31,
+      "dog": 17
+     }
+    ],
+    "injuries": {
+     "fav": [],
+     "dog": [
+      {
+       "player": "Javion \"Chop\" Kinnard",
+       "status": "Probable",
+       "note": "RB, hurt vs Washington State; upgraded, expected to play per the Pac-12 availability report (RotoWire, Dec 2)"
+      }
+     ],
+     "note": "No Boise State players named in any preview; BetMGM (Dec 3) calls Boise's roster 'increasingly banged-up' without names. Kinnard status from RotoWire's summary of the Pac-12 availability report; the report itself was not opened."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/san-diego-state-vs-boise-state-prediction-odds-and-key-players-for-college-football-pac-12-championship-game-2026"
+     },
+     {
+      "site": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50646841/cfp-conference-championship-games-odds-picks-bets-2026"
+     },
+     {
+      "site": "CBS Sports (model)",
+      "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-predictions-bets-championship-week-2026/"
+     },
+     {
+      "site": "College Football News (Yahoo)",
+      "url": "https://sports.yahoo.com/college-football/articles/boise-state-vs-san-diego-094058999.html"
+     },
+     {
+      "site": "Boise State On SI (Yahoo): expert picks roundup",
+      "url": "https://sports.yahoo.com/betting/articles/boise-state-vs-san-diego-190003047.html"
+     },
+     {
+      "site": "Dimers (Friday best bets)",
+      "url": "https://www.dimers.com/cfb/news/college-football-best-bets-12-04-2026-ac"
+     },
+     {
+      "site": "Sports Betting Dime (Friday picks)",
+      "url": "https://www.sportsbettingdime.com/news/college-football/friday-picks-today-conference-championship-predictions-dec-4/"
+     },
+     {
+      "site": "Covers (Friday top picks)",
+      "url": "https://www.covers.com/ncaaf/conference-championship-top-picks-friday-dec-4-2026"
+     },
+     {
+      "site": "BetMGM",
+      "url": "https://sports.betmgm.com/en/blog/college-football/college-football-predictions-conference-championships-week-14-best-bets-2026-bm06/"
+     },
+     {
+      "site": "RotoWire (Kinnard)",
+      "url": "https://www.rotowire.com/cfootball/headlines/javion-kinnard-injury-sports-probable-tag-for-week-14-242608"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/san-diego-state-vs-boise-state-pac-12-championship-game-prediction-and-preview/"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/?p=867235"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/?p=217121"
+     },
+     {
+      "site": "Sports Chat Place",
+      "url": "https://sportschatplace.com/college-football-picks/boise-state-vs-san-diego-state-prediction-football-picks-today-12-4-26/?noamp=mobile"
+     }
+    ],
+    "updated": "2026-12-04T06:05-08:00"
    }
   }
  }
