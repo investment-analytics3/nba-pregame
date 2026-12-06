@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-05T23:00:39-08:00",
- "built_label": "Sat Dec 5, 11:00 PM PT",
+ "built_at": "2026-12-06T05:46:21-08:00",
+ "built_label": "Sun Dec 6, 5:46 AM PT",
  "games": [
   {
    "id": "401873098",
@@ -24,7 +24,7 @@
    "open_spread": -3.5,
    "total": 53.5,
    "total_open": 47.5,
-   "fav_ml": -314.0,
+   "fav_ml": -295.0,
    "favorite": "away",
    "spread": -6.5,
    "movement": 3.0,
@@ -100,7 +100,8 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Matthew Bergeron"
+     "Matthew Bergeron",
+     "Michael Penix"
     ],
     "key_long_term": [
      "Divine Deablo"
@@ -109,6 +110,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "status": "Questionable"
+     },
      {
       "name": "Divine Deablo",
       "pos": "LB",
@@ -128,15 +134,10 @@
       "name": "Billy Bowman Jr.",
       "pos": "CB",
       "status": "Out"
-     },
-     {
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "status": "Questionable"
      }
     ],
     "power": {
-     "consensus": 27,
+     "consensus": 28,
      "fpi": 26,
      "nfl_com": 28
     },
@@ -285,7 +286,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "ATL: consensus #27, ESPN FPI #26, NFL.com #28"
+      "detail": "ATL: consensus #28, ESPN FPI #26, NFL.com #28"
      }
     ],
     "context": [
@@ -352,7 +353,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Matthew Bergeron"
+      "text": "Underdog questionable: Matthew Bergeron, Michael Penix"
      }
     ],
     "under": {
@@ -401,9 +402,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06DETATL",
-    "fav_prob": 0.745,
-    "bid": 0.74,
-    "ask": 0.75
+    "fav_prob": 0.735,
+    "bid": 0.73,
+    "ask": 0.74
    },
    "votes": {
     "fav": 10,
@@ -447,7 +448,7 @@
     "matchup": "DET @ ATL",
     "fav": "DET",
     "dog": "ATL",
-    "summary": "Analysts lean heavily to Detroit (8-3) bouncing back from its Thanksgiving loss to Chicago, with extra rest, against Atlanta (3-8), which has lost four straight, three of them by 14+ points. The Falcons' passing game is the main worry: Michael Penix Jr. has one TD pass and nine interceptions during the skid, and he is now questionable with a back injury (no MRI result made public by Saturday evening). If he can't go, Andy Dalton starts. ESPN notes Detroit's offense ranks 2nd in success rate and Atlanta's defense 29th, and FPI gives the Lions 80%. Nearly every straight-up pick is Detroit, mostly by 6-14 points. The dissent is on the spread: Covers' AI model and Pete Prisco (CBS) take Atlanta. Detroit is missing LB Malcolm Rodriguez and CB Ennis Rakestraw Jr. (Out), and S Brian Branch is questionable.",
+    "summary": "Analysts lean heavily to Detroit (8-3) bouncing back from its Thanksgiving loss to Chicago, with extra rest, against Atlanta (3-8), which has lost four straight, three of them by 14+ points. The Falcons' passing game is the main worry: Michael Penix Jr. has one TD pass and nine interceptions during the skid, and he was questionable with a back injury after missing Friday's practice, but NFL Network reported Sunday morning that he is expected to start (no MRI result made public; Andy Dalton is the backup). ESPN notes Detroit's offense ranks 2nd in success rate and Atlanta's defense 29th, and FPI gives the Lions 80%. Nearly every straight-up pick is Detroit, mostly by 6-14 points. The dissent is on the spread: Covers' AI model and Pete Prisco (CBS) take Atlanta. Detroit is missing LB Malcolm Rodriguez (IR) and CB Ennis Rakestraw Jr. (Out), and S Brian Branch is questionable.",
     "picks": [
      {
       "source": "SI Betting (Ryan Gilbert)",
@@ -518,6 +519,12 @@
       "side": "fav",
       "bet": "Over 51 (-110); Lions team total Over 30.5 (-115)",
       "note": "ATL defense weak vs run and in red zone"
+     },
+     {
+      "source": "Pickswise (Ricky Dimon)",
+      "side": "fav",
+      "bet": "Lions -4.5 (-110, playable to -7); Under 52.5",
+      "note": "Extra rest; Penix 1 TD, 9 INT in last four; ATL lost four straight"
      }
     ],
     "scores": [
@@ -633,13 +640,18 @@
        "player": "Jack Campbell (LB)",
        "status": "IR",
        "note": "per SI Betting Dec 1"
+      },
+      {
+       "player": "Chuck Clark (S)",
+       "status": "Expected to play",
+       "note": "hamstring; full practice all week (detroitlions.com, Dec 6)"
       }
      ],
      "dog": [
       {
        "player": "Michael Penix Jr. (QB)",
-       "status": "Questionable",
-       "note": "back; MRI result not public as of Saturday evening Dec 5; status confirmed ~90 min before kickoff; Andy Dalton starts if he can't play"
+       "status": "Questionable (expected to start)",
+       "note": "back; missed Friday practice; expected to start per NFL Network report Sunday Dec 6 (The Big Lead); MRI result not public; Andy Dalton is the backup"
       },
       {
        "player": "Jahan Dotson (WR)",
@@ -677,7 +689,7 @@
        "note": "groin/shin (Dec 4 final report)"
       }
      ],
-     "note": "Lions: detroitlions.com Friday game designations (Dec 4); Chuck Clark practiced fully, no status. Campbell IR per SI Betting (Dec 1). Falcons: SI Falcons On SI final report (Dec 4) and Yahoo/Sporting News on Penix (MRI result not known at writing). Saturday Dec 5: Rodriguez and Deablo moved to IR (NFLTradeRumors transactions); ESPN player page still lists Penix questionable with no MRI result."
+     "note": "Lions: detroitlions.com Friday game designations (Dec 4); Chuck Clark practiced fully, no status. Campbell IR per SI Betting (Dec 1). Falcons: SI Falcons On SI final report (Dec 4) and Yahoo/Sporting News on Penix (MRI result not known at writing). Saturday Dec 5: Rodriguez and Deablo moved to IR (NFLTradeRumors transactions); ESPN player page still lists Penix questionable with no MRI result. Sunday Dec 6: Penix expected to start (The Big Lead citing Ian Rapoport; the X post itself could not be opened); Lions' Wonnum trending toward playing, Moore a possible game-time decision (detroitlions.com). The Big Lead lists Deablo as doubtful; kept as IR per the Dec 5 transaction."
     },
     "sources": [
      {
@@ -751,9 +763,25 @@
      {
       "site": "ESPN (Penix player page)",
       "url": "https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr"
+     },
+     {
+      "site": "The Big Lead (Penix expected to start, Dec 6)",
+      "url": "https://www.thebiglead.com/michael-penix-jr-status-reveals-falcons-qb-plan-vs-lions-back-injury/"
+     },
+     {
+      "site": "Detroit Lions (5 things to watch, Dec 6)",
+      "url": "https://www.detroitlions.com/news/5-things-to-watch-lions-at-falcons-gibbs-wonnum-goff"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/nfl/games/atlanta-falcons-detroit-lions-nfl-2026-12-06-1300/picks/"
+     },
+     {
+      "site": "Athlon Sports (Lions QB uncertainty, Dec 4)",
+      "url": "https://athlonsports.com/nfl/detroit-lions/detroit-lions-atlanta-falcons-quarterback-michael-penix-jr-injury-andy-dalton"
      }
     ],
-    "updated": "2026-12-05T19:58-08:00"
+    "updated": "2026-12-06T06:15-08:00"
    }
   },
   {
@@ -774,13 +802,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -2.5,
-   "total": 43.5,
+   "total": 42.5,
    "total_open": 47.5,
-   "fav_ml": -169.0,
+   "fav_ml": -171.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": 0.5,
-   "total_move": -4.0,
+   "total_move": -5.0,
    "fav_home": true,
    "home": {
     "code": "CHI",
@@ -1000,7 +1028,7 @@
     ],
     "power": {
      "consensus": 4,
-     "fpi": 3,
+     "fpi": 4,
      "nfl_com": 6
     },
     "fpi_win": 0.511
@@ -1038,7 +1066,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": false,
-      "detail": "JAX top 10 in power ranking: consensus #4, ESPN FPI #3, NFL.com #6"
+      "detail": "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6"
      }
     ],
     "context": [
@@ -1072,11 +1100,11 @@
      "def_epa"
     ],
     "fails": [
-     "JAX top 10 in power ranking: consensus #4, ESPN FPI #3, NFL.com #6",
+     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6",
      "CHI key starter out: Colston Loveland"
     ],
     "failed": [
-     "JAX top 10 in power ranking: consensus #4, ESPN FPI #3, NFL.com #6",
+     "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6",
      "CHI key starter out: Colston Loveland"
     ],
     "hero": {
@@ -1103,7 +1131,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "JAX top 10 in power ranking: consensus #4, ESPN FPI #3, NFL.com #6 (no track)"
+      "text": "JAX top 10 in power ranking: consensus #4, ESPN FPI #4, NFL.com #6 (no track)"
      },
      {
       "level": "yellow",
@@ -1120,7 +1148,7 @@
       11,
       7
      ],
-     "total_move": -4.0,
+     "total_move": -5.0,
      "note": ""
     },
     "call": "No track",
@@ -1227,13 +1255,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -4.5,
-   "total": 40.5,
+   "total": 39.5,
    "total_open": 45.5,
-   "fav_ml": -361.0,
+   "fav_ml": -371.0,
    "favorite": "away",
    "spread": -7.0,
    "movement": 2.5,
-   "total_move": -5.0,
+   "total_move": -6.0,
    "fav_home": false,
    "home": {
     "code": "CLE",
@@ -1431,14 +1459,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Demetrius Knight Jr.",
-      "pos": "LB",
-      "status": "Out"
-     },
-     {
       "name": "Tee Higgins",
       "pos": "WR",
       "status": "Questionable"
+     },
+     {
+      "name": "Demetrius Knight Jr.",
+      "pos": "LB",
+      "status": "Out"
      },
      {
       "name": "Joe Burrow",
@@ -1582,7 +1610,7 @@
       2,
       23
      ],
-     "total_move": -5.0,
+     "total_move": -6.0,
      "note": ""
     },
     "call": "No track",
@@ -1691,10 +1719,10 @@
    "open_spread": -4.5,
    "total": 43.5,
    "total_open": 45.5,
-   "fav_ml": -268.0,
+   "fav_ml": -296.0,
    "favorite": "away",
-   "spread": -5.5,
-   "movement": 1.0,
+   "spread": -6.0,
+   "movement": 1.5,
    "total_move": -2.0,
    "fav_home": false,
    "home": {
@@ -1883,14 +1911,23 @@
     "key_out": [],
     "key_questionable": [
      "Christian Watson",
-     "Keisean Nixon",
-     "Lukas Van Ness"
+     "Matthew Golden"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Matthew Golden",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Jonathan Ford",
       "pos": "DT",
@@ -1904,16 +1941,6 @@
      {
       "name": "Kevin Zeitler",
       "pos": "G",
-      "status": "Questionable"
-     },
-     {
-      "name": "Lukas Van Ness",
-      "pos": "DE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Keisean Nixon",
-      "pos": "CB",
       "status": "Questionable"
      }
     ],
@@ -2021,7 +2048,7 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Christian Watson, Keisean Nixon, Lukas Van Ness"
+      "text": "Favorite questionable: Christian Watson, Matthew Golden"
      },
      {
       "level": "yellow",
@@ -2137,10 +2164,10 @@
    "open_spread": -3.0,
    "total": 47.5,
    "total_open": 47.5,
-   "fav_ml": -370.0,
+   "fav_ml": -364.0,
    "favorite": "away",
-   "spread": -7.5,
-   "movement": 4.5,
+   "spread": -7.0,
+   "movement": 4.0,
    "total_move": 0.0,
    "fav_home": false,
    "home": {
@@ -2213,14 +2240,19 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Deonte Banks",
-     "Francis Mauigoa"
+     "Francis Mauigoa",
+     "Malik Nabers"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Korie Black",
       "pos": "CB",
@@ -2240,11 +2272,6 @@
       "name": "Tavierre Thomas",
       "pos": "S",
       "status": "Out"
-     },
-     {
-      "name": "Deonte Banks",
-      "pos": "CB",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -2252,7 +2279,7 @@
      "fpi": 19,
      "nfl_com": 9
     },
-    "fpi_win": 0.254
+    "fpi_win": 0.161
    },
    "away": {
     "code": "SF",
@@ -2360,11 +2387,11 @@
      }
     ],
     "power": {
-     "consensus": 3,
-     "fpi": 5,
+     "consensus": 1,
+     "fpi": 1,
      "nfl_com": 1
     },
-    "fpi_win": 0.744
+    "fpi_win": 0.837
    },
    "fav": "SF",
    "dog": "NYG",
@@ -2470,7 +2497,7 @@
      },
      {
       "level": "yellow",
-      "text": "Line moved +4.5 toward the favorite (4+): downgrade"
+      "text": "Line moved +4 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
@@ -2482,7 +2509,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Deonte Banks, Francis Mauigoa"
+      "text": "Underdog questionable: Francis Mauigoa, Malik Nabers"
      }
     ],
     "under": {
@@ -2600,7 +2627,7 @@
    "open_spread": 1.5,
    "total": 41.5,
    "total_open": 46.5,
-   "fav_ml": -290.0,
+   "fav_ml": -285.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 7.5,
@@ -2712,7 +2739,7 @@
      "fpi": 15,
      "nfl_com": 20
     },
-    "fpi_win": 0.756
+    "fpi_win": 0.716
    },
    "away": {
     "code": "LAC",
@@ -2823,11 +2850,11 @@
      }
     ],
     "power": {
-     "consensus": 29,
-     "fpi": 25,
+     "consensus": 27,
+     "fpi": 22,
      "nfl_com": 32
     },
-    "fpi_win": 0.242
+    "fpi_win": 0.282
    },
    "fav": "TB",
    "dog": "LAC",
@@ -2862,7 +2889,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "LAC: consensus #29, ESPN FPI #25, NFL.com #32"
+      "detail": "LAC: consensus #27, ESPN FPI #22, NFL.com #32"
      }
     ],
     "context": [
@@ -3085,6 +3112,12 @@
       "side": "dog",
       "bet": "LAC +6.5 (spread pick; expects TB to win close)",
       "note": "LAC offense improved with Omarion Hampton's bigger role"
+     },
+     {
+      "source": "Pickswise (Ricky Dimon)",
+      "side": "fav",
+      "bet": "TB -6 (-105); Under 40.5 (Under is the main play)",
+      "note": "Written before Herbert was cleared; Chargers haven't topped 24 points"
      }
     ],
     "scores": [
@@ -3140,8 +3173,8 @@
      "dog": [
       {
        "player": "Justin Herbert (QB)",
-       "status": "Cleared",
-       "note": "concussion; cleared protocol Dec 5, expected to start (NBC Sports/PFT)"
+       "status": "Cleared, starting",
+       "note": "concussion; cleared protocol, will start (ESPN sources, Dec 5); full practice Thu-Fri"
       },
       {
        "player": "Kimani Vidal (RB)",
@@ -3194,7 +3227,7 @@
        "note": "shoulder (Dec 4 final report)"
       }
      ],
-     "note": "Friday Dec 4 final reports from Chargers.com and Buccaneers.com; Herbert detail from NBC Sports/ProFootballTalk (Dec 4). Per ESPN, DJ Uiagalelei starts if Herbert is not cleared. Saturday Dec 5: Herbert cleared (NBC Sports/PFT); McMillan activated and Thompson to IR (NFLTradeRumors)."
+     "note": "Friday Dec 4 final reports from Chargers.com and Buccaneers.com; Herbert detail from NBC Sports/ProFootballTalk (Dec 4). Per ESPN, DJ Uiagalelei starts if Herbert is not cleared. Saturday Dec 5: Herbert cleared (NBC Sports/PFT); McMillan activated and Thompson to IR (NFLTradeRumors). ESPN (Dec 5) confirmed Herbert will start."
     },
     "sources": [
      {
@@ -3256,9 +3289,17 @@
      {
       "site": "NFLTradeRumors (Dec 5 transactions)",
       "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
+     },
+     {
+      "site": "ESPN (Herbert to start, Dec 5)",
+      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/nfl/games/tampa-bay-buccaneers-los-angeles-chargers-nfl-2026-12-06-1300/picks/"
      }
     ],
-    "updated": "2026-12-05T19:58-08:00"
+    "updated": "2026-12-06T06:15-08:00"
    }
   },
   {
@@ -3281,7 +3322,7 @@
    "open_spread": -1.5,
    "total": 42.5,
    "total_open": 46.5,
-   "fav_ml": -199.0,
+   "fav_ml": -212.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 2.0,
@@ -3393,7 +3434,7 @@
      }
     ],
     "power": {
-     "consensus": 28,
+     "consensus": 29,
      "fpi": 28,
      "nfl_com": 26
     },
@@ -3545,7 +3586,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "TEN: consensus #28, ESPN FPI #28, NFL.com #26"
+      "detail": "TEN: consensus #29, ESPN FPI #28, NFL.com #26"
      }
     ],
     "context": [
@@ -3719,13 +3760,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -8.5,
-   "total": 37.5,
+   "total": 38.5,
    "total_open": 43.5,
-   "fav_ml": -204.0,
+   "fav_ml": -208.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": -5.0,
-   "total_move": -6.0,
+   "total_move": -5.0,
    "fav_home": false,
    "home": {
     "code": "ARI",
@@ -3830,11 +3871,11 @@
      }
     ],
     "power": {
-     "consensus": 32,
-     "fpi": 31,
+     "consensus": 31,
+     "fpi": 30,
      "nfl_com": 31
     },
-    "fpi_win": 0.382
+    "fpi_win": 0.403
    },
    "away": {
     "code": "PHI",
@@ -3904,15 +3945,20 @@
      "rank": 33
     },
     "injuries_known": true,
-    "key_out": [
-     "Dallas Goedert"
+    "key_out": [],
+    "key_questionable": [
+     "DeVonta Smith"
     ],
-    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Tank Bigsby",
       "pos": "RB",
@@ -3932,27 +3978,22 @@
       "name": "Jalen Hurts",
       "pos": "QB",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "status": "Out"
      }
     ],
     "power": {
      "consensus": 22,
-     "fpi": 23,
+     "fpi": 24,
      "nfl_com": 23
     },
-    "fpi_win": 0.615
+    "fpi_win": 0.593
    },
    "fav": "PHI",
    "dog": "ARI",
    "scoring": {
     "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -3961,7 +4002,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 20 of 40"
+      "detail": "Score 21 of 40"
      },
      {
       "rule": "B",
@@ -3972,14 +4013,14 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "PHI key starter out: Dallas Goedert"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "ARI: consensus #32, ESPN FPI #31, NFL.com #31"
+      "detail": "ARI: consensus #31, ESPN FPI #30, NFL.com #31"
      }
     ],
     "context": [
@@ -4010,20 +4051,18 @@
     ],
     "qualifiers": [],
     "fails": [
-     "PHI key starter out: Dallas Goedert",
-     "Would be on the watch list otherwise (score 20)"
+     "Watch list: score 21 (qualifies at 28)"
     ],
     "failed": [
-     "PHI key starter out: Dallas Goedert",
-     "Would be on the watch list otherwise (score 20)"
+     "Watch list: score 21 (qualifies at 28)"
     ],
     "hero": {
-     "score": 20,
+     "score": 21,
      "band": "yellow",
      "parts": {
       "fav_strength": 2,
       "dog_weakness": 13,
-      "health": 3,
+      "health": 4,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -4046,6 +4085,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 7"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: DeVonta Smith"
      }
     ],
     "under": {
@@ -4054,10 +4097,10 @@
       28,
       26
      ],
-     "total_move": -6.0,
+     "total_move": -5.0,
      "note": ""
     },
-    "call": "No track",
+    "call": "Watch list",
     "matchups": [
      {
       "key": "def_def",
@@ -4157,10 +4200,10 @@
    "open_spread": -9.5,
    "total": 36.5,
    "total_open": 42.5,
-   "fav_ml": -1780.0,
+   "fav_ml": -2100.0,
    "favorite": "home",
-   "spread": -16.5,
-   "movement": 7.0,
+   "spread": -17.5,
+   "movement": 8.0,
    "total_move": -6.0,
    "fav_home": true,
    "home": {
@@ -4375,7 +4418,7 @@
      }
     ],
     "power": {
-     "consensus": 31,
+     "consensus": 32,
      "fpi": 32,
      "nfl_com": 29
     },
@@ -4414,7 +4457,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "MIA: consensus #31, ESPN FPI #32, NFL.com #29"
+      "detail": "MIA: consensus #32, ESPN FPI #32, NFL.com #29"
      }
     ],
     "context": [
@@ -4476,7 +4519,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Line moved +7 toward the favorite (4+): downgrade"
+      "text": "Line moved +8 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
@@ -4663,6 +4706,12 @@
       "side": "fav",
       "bet": "DEN (score pick)",
       "note": "Denver pulls away, possible defensive score"
+     },
+     {
+      "source": "Pickswise (Luke Lindholm)",
+      "side": "dog",
+      "bet": "MIA +16.5 (spread pick, playable to +14.5); Under 36.5",
+      "note": "Denver hasn't won by more than 17 all season; Nix struggled"
      }
     ],
     "scores": [
@@ -4730,6 +4779,11 @@
     "injuries": {
      "fav": [
       {
+       "player": "Caleb Lohner (TE)",
+       "status": "Out",
+       "note": "foot (final report, Sun-Sentinel via Yahoo, Dec 5)"
+      },
+      {
        "player": "RJ Harvey (RB)",
        "status": "Active",
        "note": "knee; activated from injured reserve Dec 5"
@@ -4777,32 +4831,37 @@
        "note": "per ESPN list cited Dec 1"
       },
       {
+       "player": "Jared Wayne (WR)",
+       "status": "Out",
+       "note": "quadriceps (final report, Sun-Sentinel via Yahoo, Dec 5)"
+      },
+      {
+       "player": "Bradley Pinion (P)",
+       "status": "Out",
+       "note": "right groin (final report, Dec 5)"
+      },
+      {
        "player": "Aaron Brewer (C)",
        "status": "Questionable",
-       "note": "shoulder (NBC, Dec 4 before final report)"
+       "note": "shoulder (final report, Dec 5)"
+      },
+      {
+       "player": "JuJu Brents (CB)",
+       "status": "Questionable",
+       "note": "shoulder/neck (final report, Dec 5)"
       },
       {
        "player": "Willie Gay Jr. (LB)",
        "status": "Questionable",
-       "note": "neck (NBC, Dec 4 before final report)"
+       "note": "neck (final report, Dec 5)"
       },
       {
-       "player": "Jared Wayne (WR)",
+       "player": "Zayne Anderson (S)",
        "status": "Questionable",
-       "note": "quad (NBC, Dec 4 before final report)"
-      },
-      {
-       "player": "Greg Dulcich (TE)",
-       "status": "Questionable",
-       "note": "knee (NBC, Dec 4 before final report)"
-      },
-      {
-       "player": "Juju Brents (CB)",
-       "status": "Questionable",
-       "note": "shoulder (NBC, Dec 4 before final report)"
+       "note": "neck (final report, Dec 5)"
       }
      ],
-     "note": "Final Friday Dolphins report not found in full; Jackson ruled out (Athlon via Yahoo, Dec 4); other Miami questionables from NBC Sports (Dec 4 morning). Broncos from denverbroncos.com preview (Dec 4) and SI Betting (Dec 1). NBC also lists MIA questionable: LB Jacob Rodriguez (hand), CB Jason Marshall Jr. (shoulder), S Dante Trader Jr. (groin), CB Chris Johnson (toe), S Zayne Anderson (neck), CB Jaylin Simpson (knee). Saturday Dec 5: Harvey activated (NFLTradeRumors); Miami signed K Daniel Carlson from the practice squad (NFL.com)."
+     "note": "Final Friday Dolphins report not found in full; Jackson ruled out (Athlon via Yahoo, Dec 4); other Miami questionables from NBC Sports (Dec 4 morning). Broncos from denverbroncos.com preview (Dec 4) and SI Betting (Dec 1). NBC also lists MIA questionable: LB Jacob Rodriguez (hand), CB Jason Marshall Jr. (shoulder), S Dante Trader Jr. (groin), CB Chris Johnson (toe), S Zayne Anderson (neck), CB Jaylin Simpson (knee). Saturday Dec 5: Harvey activated (NFLTradeRumors); Miami signed K Daniel Carlson from the practice squad (NFL.com). Game-day refresh: Miami's final report now from the South Florida Sun-Sentinel (via Yahoo, Dec 5): Jackson, Pinion and Wayne Out; Brewer, Brents, Gay and Anderson Questionable (TE Dulcich and the other NBC questionables are not on it). That article also lists Harvey as questionable and on IR; the Dec 5 activation is kept."
     },
     "sources": [
      {
@@ -4876,9 +4935,17 @@
      {
       "site": "NFLTradeRumors (Dec 5 transactions)",
       "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
+     },
+     {
+      "site": "Yahoo Sports (Sun-Sentinel fast facts and injury report, Dec 5)",
+      "url": "https://sports.yahoo.com/nfl/articles/game-time-fast-facts-odds-120000285.html"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/nfl/games/denver-broncos-miami-dolphins-nfl-2026-12-06-1605/picks/"
      }
     ],
-    "updated": "2026-12-05T19:58-08:00"
+    "updated": "2026-12-06T06:15-08:00"
    }
   },
   {
@@ -4901,7 +4968,7 @@
    "open_spread": -3.5,
    "total": 44.5,
    "total_open": 42.5,
-   "fav_ml": -329.0,
+   "fav_ml": -330.0,
    "favorite": "home",
    "spread": -7.0,
    "movement": 3.5,
@@ -4989,6 +5056,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Jordan Addison",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
       "name": "Christian Darrisaw",
       "pos": "OT",
       "status": "Questionable"
@@ -5005,11 +5077,6 @@
      },
      {
       "name": "Myles Price",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Jordan Addison",
       "pos": "WR",
       "status": "Questionable"
      }
@@ -5352,7 +5419,7 @@
    "open_spread": 1.5,
    "total": 44.5,
    "total_open": 48.5,
-   "fav_ml": -449.0,
+   "fav_ml": -459.0,
    "favorite": "away",
    "spread": -8.5,
    "movement": 10.0,
@@ -5465,7 +5532,7 @@
     ],
     "power": {
      "consensus": 20,
-     "fpi": 22,
+     "fpi": 23,
      "nfl_com": 21
     },
     "fpi_win": 0.173
@@ -5574,8 +5641,8 @@
      }
     ],
     "power": {
-     "consensus": 1,
-     "fpi": 1,
+     "consensus": 2,
+     "fpi": 2,
      "nfl_com": 2
     },
     "fpi_win": 0.826
@@ -5613,7 +5680,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "NE: consensus #20, ESPN FPI #22, NFL.com #21"
+      "detail": "NE: consensus #20, ESPN FPI #23, NFL.com #21"
      }
     ],
     "context": [
@@ -5859,6 +5926,12 @@
       "side": "fav",
       "bet": "Bills 28-17 (straight-up pick)",
       "note": "Turnovers are New England's best upset path"
+     },
+     {
+      "source": "Pickswise (Sam Avellone)",
+      "side": "fav",
+      "bet": "BUF -9.5 (-105, value pick; cited -8.5); Over 44.5",
+      "note": "Bills defense No. 1 in EPA allowed since Week 7; revenge spot"
      }
     ],
     "scores": [
@@ -6049,9 +6122,17 @@
      {
       "site": "Patriots.com roster analysis (Dec 5)",
       "url": "https://www.patriots.com/news/roster-analysis-patriots-activate-wr-romeo-doubs-from-injured-reserve-for-sunday-s-game-vs-the-bills"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/nfl/games/new-england-patriots-buffalo-bills-nfl-2026-12-06-1625/picks/"
+     },
+     {
+      "site": "ESPN (Doubs activated, Dec 5)",
+      "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says"
      }
     ],
-    "updated": "2026-12-05T19:58-08:00"
+    "updated": "2026-12-06T06:15-08:00"
    }
   },
   {
@@ -6074,10 +6155,10 @@
    "open_spread": -1.5,
    "total": 36.5,
    "total_open": 41.5,
-   "fav_ml": -131.0,
+   "fav_ml": -137.0,
    "favorite": "away",
-   "spread": -1.5,
-   "movement": 0.0,
+   "spread": -2.5,
+   "movement": 1.0,
    "total_move": -5.0,
    "fav_home": false,
    "home": {
@@ -6269,14 +6350,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Jake Hummel",
-      "pos": "LB",
-      "status": "Injured Reserve"
-     },
-     {
       "name": "Marvin Harrison Jr.",
       "pos": "WR",
       "status": "Questionable"
+     },
+     {
+      "name": "Jake Hummel",
+      "pos": "LB",
+      "status": "Injured Reserve"
      },
      {
       "name": "Jake Hansen",
@@ -6516,7 +6597,7 @@
    "open_spread": -4.5,
    "total": 51.5,
    "total_open": 48.5,
-   "fav_ml": -329.0,
+   "fav_ml": -335.0,
    "favorite": "home",
    "spread": -7.0,
    "movement": 2.5,
@@ -7080,7 +7161,7 @@
     ],
     "power": {
      "consensus": 8,
-     "fpi": 4,
+     "fpi": 5,
      "nfl_com": 11
     }
    },
@@ -7186,8 +7267,8 @@
      }
     ],
     "power": {
-     "consensus": 2,
-     "fpi": 2,
+     "consensus": 3,
+     "fpi": 3,
      "nfl_com": 3
     }
    },
@@ -7224,7 +7305,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": false,
-      "detail": "LAR top 10 in power ranking: consensus #8, ESPN FPI #4"
+      "detail": "LAR top 10 in power ranking: consensus #8, ESPN FPI #5"
      }
     ],
     "context": [
@@ -7258,10 +7339,10 @@
      "def_epa"
     ],
     "fails": [
-     "LAR top 10 in power ranking: consensus #8, ESPN FPI #4"
+     "LAR top 10 in power ranking: consensus #8, ESPN FPI #5"
     ],
     "failed": [
-     "LAR top 10 in power ranking: consensus #8, ESPN FPI #4"
+     "LAR top 10 in power ranking: consensus #8, ESPN FPI #5"
     ],
     "hero": {
      "score": 15,
@@ -7287,7 +7368,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "LAR top 10 in power ranking: consensus #8, ESPN FPI #4 (no track)"
+      "text": "LAR top 10 in power ranking: consensus #8, ESPN FPI #5 (no track)"
      },
      {
       "level": "yellow",
@@ -7414,9 +7495,9 @@
   "upcoming": 13,
   "tracked": 0,
   "qualified": 0,
-  "watch": 4,
+  "watch": 5,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sat Dec 5, 11:00 PM PT"
+  "built_label": "Sun Dec 6, 5:46 AM PT"
  }
 }
