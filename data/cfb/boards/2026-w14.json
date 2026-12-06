@@ -1,1460 +1,9 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-05T16:00:41-08:00",
- "built_label": "Sat Dec 5, 4:00 PM PT",
+ "built_at": "2026-12-05T21:30:53-08:00",
+ "built_label": "Sat Dec 5, 9:30 PM PT",
  "games": [
-  {
-   "id": "401869545",
-   "kick_utc": "2026-12-05T21:00:00+00:00",
-   "kick_pt": "Sat 1:00 PM PT",
-   "day_et": "2026-12-05",
-   "state": "in",
-   "detail": "12:21 - 4th",
-   "neutral": true,
-   "venue": "Mercedes-Benz Stadium",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -8.5,
-   "open_spread": -9.5,
-   "line_source": "DraftKings",
-   "total": 44.5,
-   "fav_ml": -345.0,
-   "movement": -1.0,
-   "home": {
-    "code": 61,
-    "abbr": "UGA",
-    "name": "Georgia",
-    "display": "Georgia Bulldogs",
-    "season": {
-     "off_epa": 0.2323,
-     "off_sr": 0.5289,
-     "def_epa": -0.0587,
-     "def_sr": 0.395,
-     "games": 12,
-     "ranks": {
-      "off_epa": 5,
-      "off_sr": 1,
-      "def_epa": 27,
-      "def_sr": 25
-     }
-    },
-    "last3": {
-     "off_epa": 0.3449,
-     "off_sr": 0.5616,
-     "def_epa": -0.0638,
-     "def_sr": 0.3841,
-     "games": 3,
-     "ranks": {
-      "off_epa": 1,
-      "off_sr": 1,
-      "def_epa": 31,
-      "def_sr": 27
-     }
-    },
-    "net": 0.2911,
-    "net_rank": 3,
-    "record": "11-1",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 7,
-    "qb": {
-     "regular": "Gunner Stockton",
-     "dropbacks": 281,
-     "epa_db": 0.346,
-     "rank": 6
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 1,
-     "fpi": 1,
-     "own_net": 3,
-     "ap": 1,
-     "cfp": 1
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.666
-   },
-   "away": {
-    "code": 251,
-    "abbr": "TEX",
-    "name": "Texas",
-    "display": "Texas Longhorns",
-    "season": {
-     "off_epa": -0.007,
-     "off_sr": 0.4335,
-     "def_epa": -0.1538,
-     "def_sr": 0.3693,
-     "games": 12,
-     "ranks": {
-      "off_epa": 105,
-      "off_sr": 85,
-      "def_epa": 4,
-      "def_sr": 6
-     }
-    },
-    "last3": {
-     "off_epa": -0.0121,
-     "off_sr": 0.4421,
-     "def_epa": -0.1738,
-     "def_sr": 0.3682,
-     "games": 3,
-     "ranks": {
-      "off_epa": 86,
-      "off_sr": 63,
-      "def_epa": 9,
-      "def_sr": 15
-     }
-    },
-    "net": 0.1468,
-    "net_rank": 25,
-    "record": "10-2",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 7,
-    "qb": {
-     "regular": "Arch Manning",
-     "dropbacks": 387,
-     "epa_db": -0.016,
-     "rank": 101
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 13,
-     "fpi": 3,
-     "own_net": 25,
-     "ap": 5,
-     "cfp": 3
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.334
-   },
-   "fav": 61,
-   "dog": 251,
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 19 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 UGA last-3 top 25 in 2 of 4 \u00b7 \u2717 TEX last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 UGA season top half (1-69) in all four \u00b7 \u2717 TEX season top 25: Def EPA allowed #4, Def success allowed #6"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": false,
-      "detail": "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3"
-     }
-    ],
-    "fails": [
-     "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3",
-     "Would be on the watch list otherwise (score 19)"
-    ],
-    "hero": {
-     "score": 19,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 9,
-      "dog_weakness": 4,
-      "health": 4,
-      "home": 0,
-      "rest": 0,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "No track",
-    "flags": [
-     {
-      "level": "red",
-      "text": "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3 (no track)"
-     },
-     {
-      "level": "yellow",
-      "text": "No injury report for UGA yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC05TEXUGA",
-    "fav_prob": 0.745,
-    "bid": 0.74,
-    "ask": 0.75
-   },
-   "locked_at": "2026-12-05T12:00:40-08:00",
-   "readout": {
-    "matchup": "TEX @ UGA",
-    "fav": "UGA",
-    "dog": "TEX",
-    "summary": "No track: Texas ranked (AP #5, CFP #3, FPI #3). SEC title game in Atlanta: Georgia (11-1, five straight wins since its loss to Auburn) opened as a 9.5-point favorite, but lines have come in to 7.5-8.5 (FanDuel -7.5, Novig -8.5; Georgia about 74-76% to win). Every preview read picks Georgia, citing its edge in net EPA, success rate and yards per play, its pass rush against a weak Texas line, and a Texas run game ranked 109th; SI and Covers now lay 7.5, CBS's John Talty 9.5. Texas (10-2) has a top defense, so several like the under 44.5; projected scores run 24-10 to 27-17 (Dimers 26-18). Friday night's SEC report kept Georgia RB Nate Frazier and Texas edge Colin Simmons (10.5 sacks) questionable; C Drew Bobo was questionable Friday, and the 90-minute pregame report is still to come.",
-    "picks": [
-     {
-      "source": "SI Betting (Iain MacMillan)",
-      "side": "fav",
-      "bet": "Georgia -9.5 (-112)",
-      "price": "UGA -350",
-      "note": "better net EPA, success rate, yards/play; Texas offense one-dimensional"
-     },
-     {
-      "source": "Sports Betting Dime",
-      "side": "fav",
-      "bet": "Georgia -9.5 (-115); Under 44.5 (-112)",
-      "note": "Georgia out-gains Texas 464.8 to 353.1 yards a game"
-     },
-     {
-      "source": "Sharp Football Analysis (Ryan McCrystal)",
-      "side": "fav",
-      "bet": "Georgia -8 (best bet)",
-      "note": "Georgia blitz vs Texas line 87th in pressure allowed"
-     },
-     {
-      "source": "VSiN (Zachary Cohen)",
-      "side": "fav",
-      "bet": "Under 44 (-110); leans Georgia, wary of laying 7+",
-      "note": "two elite defenses; Stockton PFF 92.0 vs Manning 74.6"
-     },
-     {
-      "source": "Sports Chat Place",
-      "side": "fav",
-      "bet": "Georgia -9.5",
-      "note": "five straight wins, four over ranked teams; expects low scoring"
-     },
-     {
-      "source": "Bleacher Report (Joe Tansey)",
-      "side": "fav",
-      "bet": "Georgia to win (score prediction)",
-      "note": "Texas offense not consistent enough to keep pace"
-     },
-     {
-      "source": "Athens Banner-Herald via Yahoo Sports (Marc Weiszer)",
-      "side": "fav",
-      "bet": "Georgia to win (score prediction)",
-      "note": "Texas hasn't scored 20 vs Georgia since joining the SEC"
-     },
-     {
-      "source": "Covers (ATS picks)",
-      "side": "fav",
-      "bet": "Georgia -9.5",
-      "note": "Texas offense 93rd in EPA/play; expects Georgia by 20+"
-     },
-     {
-      "source": "SI Betting (straight-up picks)",
-      "side": "fav",
-      "bet": "Georgia to win",
-      "price": "UGA -375",
-      "note": "2nd in net adjusted EPA/play; Texas too one-dimensional"
-     },
-     {
-      "source": "SI Betting best bets (Iain MacMillan)",
-      "side": "fav",
-      "bet": "Georgia -7.5 (-120)",
-      "price": "FanDuel",
-      "note": "2nd net adj. EPA/play, 1st net yards/play; also Manning Under 196.5 pass yds"
-     },
-     {
-      "source": "Covers (Rob Paul)",
-      "side": "fav",
-      "bet": "Georgia -7.5; Under 44.5",
-      "price": "UGA 74% implied",
-      "note": "Georgia top 3 in offensive success rate vs Texas 70th; covered five straight"
-     },
-     {
-      "source": "CBS Sports (John Talty)",
-      "side": "fav",
-      "bet": "Georgia -9.5",
-      "note": "CBS experts: six of nine take Georgia against the spread"
-     },
-     {
-      "source": "Dimers",
-      "side": "fav",
-      "bet": "Georgia to win (projection, no bet)",
-      "price": "UGA 76c (Novig); 74.7% Dimers",
-      "note": "model projection; its pick is Over 43.5"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Bleacher Report",
-      "fav": 24,
-      "dog": 10
-     },
-     {
-      "source": "Athens Banner-Herald (Yahoo Sports)",
-      "fav": 27,
-      "dog": 17
-     },
-     {
-      "source": "Dimers",
-      "fav": 26,
-      "dog": 18
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Nate Frazier",
-       "status": "Questionable",
-       "note": "RB, ankle; hurt vs Georgia Tech, Dwight Phillips Jr./Bo Walker if out (still questionable on Friday night's SEC report, BVM Sports Dec 4 9:32 PM ET)"
-      },
-      {
-       "player": "Drew Bobo",
-       "status": "Questionable",
-       "note": "C, back; missed last three games, Cortez Smith starts if out (questionable on Friday's report, Heavy/Yahoo Dec 4; not in Friday-night coverage)"
-      },
-      {
-       "player": "Landon Roldan",
-       "status": "Questionable",
-       "note": "WR, ankle (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "Amaris Williams",
-       "status": "Out",
-       "note": "OLB, torn ACL (SEC report; Yahoo Dec 4)"
-      },
-      {
-       "player": "Kyron Jones",
-       "status": "Out",
-       "note": "S (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "AJ Kruah",
-       "status": "Out",
-       "note": "LB (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "Dante Dowdell",
-       "status": "Out",
-       "note": "RB, upper body (Yahoo, Dec 4)"
-      },
-      {
-       "player": "Gabe Harris",
-       "status": "Not listed",
-       "note": "edge; arrested this week, expected to play (Yahoo, Dec 4)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Colin Simmons",
-       "status": "Questionable",
-       "note": "Edge, ankle; 10.5 sacks; still questionable on Friday night's SEC report, 'trending in the right direction' (BVM Sports, Heavy/Yahoo Dec 4)"
-      },
-      {
-       "player": "Brandon Baker",
-       "status": "Questionable",
-       "note": "OG, ankle (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "Andre Cojoe",
-       "status": "Questionable",
-       "note": "OT, ankle (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "Zina Umeozulu",
-       "status": "Probable",
-       "note": "Edge; upgraded to probable on Friday night's SEC report (BVM Sports, Dec 4 9:32 PM ET)"
-      },
-      {
-       "player": "Trevor Goosby",
-       "status": "Out",
-       "note": "OT, knee (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "Hollywood Smothers",
-       "status": "Out",
-       "note": "RB, knee (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "Kobe Black",
-       "status": "Out",
-       "note": "S, knee (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "Nick Townsend",
-       "status": "Out",
-       "note": "TE, knee (SEC report; unchanged Dec 4, Yahoo)"
-      },
-      {
-       "player": "Hero Kanu",
-       "status": "Out",
-       "note": "DL, arm (SEC report; unchanged Dec 4, Yahoo)"
-      }
-     ],
-     "note": "Friday night's SEC report (BVM Sports, Dec 4 9:32 PM ET): Frazier and Simmons still questionable, Umeozulu up to probable; other statuses as of Friday (Yahoo, Dec 4). The 90-minute pregame report (about 2:30 PM ET) was not out at this run."
-    },
-    "sources": [
-     {
-      "site": "SI Betting",
-      "url": "https://www.si.com/betting/texas-vs-georgia-prediction-odds-and-key-players-for-college-football-sec-championship-game-2026"
-     },
-     {
-      "site": "Sports Betting Dime",
-      "url": "https://www.sportsbettingdime.com/?p=867237"
-     },
-     {
-      "site": "Sharp Football Analysis",
-      "url": "https://www.sharpfootballanalysis.com/betting/texas-vs-georgia-odds-prediction-pick-sec-championship-game-2026/"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/texas-vs-georgia-sec-championship-game-prediction-and-preview/"
-     },
-     {
-      "site": "Sports Chat Place",
-      "url": "https://sportschatplace.com/?p=7565601"
-     },
-     {
-      "site": "Bleacher Report",
-      "url": "https://bleacherreport.com/articles/25538835-sec-championship-game-2026-early-preview-predictions-texas-vs-georgia"
-     },
-     {
-      "site": "Yahoo Sports (Athens Banner-Herald preview)",
-      "url": "https://sports.yahoo.com/college-football/articles/georgia-vs-texas-sec-championship-090140471.html"
-     },
-     {
-      "site": "Yahoo Sports (SEC availability report)",
-      "url": "https://sports.yahoo.com/college-football/articles/sec-availability-report-latest-nate-011526243.html"
-     },
-     {
-      "site": "DawgNation",
-      "url": "https://dawgnation.com/football/georgia-football-injury-report-sec-updates-status-nate-frazier-drew-bobo/WSIPB4TFG5BZDEGRJWO6S4KV24"
-     },
-     {
-      "site": "SportsLine (moneyline)",
-      "url": "https://www.sportsline.com/cfb/news/texas-vs-georgia-prediction-line-odds-expert-releases-his-spread-pick-for-sec-championship-game-matchup/"
-     },
-     {
-      "site": "Covers (ATS picks)",
-      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-conference-championship-week-2026"
-     },
-     {
-      "site": "SI Betting (straight-up picks)",
-      "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-conference-championship-week-georgia-will-win-sec"
-     },
-     {
-      "site": "Yahoo Sports (Friday availability)",
-      "url": "https://sports.yahoo.com/college-football/articles/seven-sec-players-status-doubt-180906942.html"
-     },
-     {
-      "site": "SI Betting (best bets)",
-      "url": "https://www.si.com/betting/texas-vs-georgia-predictions-best-bets-and-picks-for-sec-championship-game-01m90zenx09s"
-     },
-     {
-      "site": "Covers (game preview)",
-      "url": "https://www.covers.com/ncaaf/texas-vs-georgia-prediction-picks-dec-5-2026"
-     },
-     {
-      "site": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/cfb/news/texas-vs-georgia-prediction-12-05-2026-ac"
-     },
-     {
-      "site": "BVM Sports (Friday night report)",
-      "url": "https://bvmsports.com/2026/12/04/georgia-texas-sec-title-game-frazier-simmons-questionable/"
-     },
-     {
-      "site": "Yahoo Sports / Heavy (Friday report)",
-      "url": "https://sports.yahoo.com/college-football/articles/georgia-dealt-concerning-news-sec-181222760.html"
-     }
-    ],
-    "updated": "2026-12-05T05:58-08:00"
-   },
-   "score": {
-    "home": 24,
-    "away": 10
-   }
-  },
-  {
-   "id": "401869534",
-   "kick_utc": "2026-12-06T01:00:00+00:00",
-   "kick_pt": "Sat 5:00 PM PT",
-   "day_et": "2026-12-05",
-   "state": "pre",
-   "detail": "12/5 - 8:00 PM EST",
-   "neutral": true,
-   "venue": "Lucas Oil Stadium",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -14.0,
-   "open_spread": 11.5,
-   "line_source": "DraftKings",
-   "total": 40.5,
-   "fav_ml": -650.0,
-   "movement": 25.5,
-   "home": {
-    "code": 84,
-    "abbr": "IU",
-    "name": "Indiana",
-    "display": "Indiana Hoosiers",
-    "season": {
-     "off_epa": 0.1755,
-     "off_sr": 0.4513,
-     "def_epa": -0.0778,
-     "def_sr": 0.3861,
-     "games": 12,
-     "ranks": {
-      "off_epa": 19,
-      "off_sr": 51,
-      "def_epa": 21,
-      "def_sr": 14
-     }
-    },
-    "last3": {
-     "off_epa": 0.1704,
-     "off_sr": 0.4205,
-     "def_epa": 0.0355,
-     "def_sr": 0.4593,
-     "games": 3,
-     "ranks": {
-      "off_epa": 23,
-      "off_sr": 85,
-      "def_epa": 66,
-      "def_sr": 97
-     }
-    },
-    "net": 0.2533,
-    "net_rank": 6,
-    "record": "10-2",
-    "last2_results": [
-     "L",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "L",
-     "W"
-    ],
-    "rest": 7,
-    "qb": {
-     "regular": "Josh Hoover",
-     "dropbacks": 254,
-     "epa_db": 0.27,
-     "rank": 17
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 6,
-     "fpi": 7,
-     "own_net": 6,
-     "ap": 10,
-     "cfp": 11
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.833
-   },
-   "away": {
-    "code": 26,
-    "abbr": "UCLA",
-    "name": "UCLA",
-    "display": "UCLA Bruins",
-    "season": {
-     "off_epa": 0.0298,
-     "off_sr": 0.4306,
-     "def_epa": -0.1741,
-     "def_sr": 0.3513,
-     "games": 12,
-     "ranks": {
-      "off_epa": 87,
-      "off_sr": 90,
-      "def_epa": 3,
-      "def_sr": 2
-     }
-    },
-    "last3": {
-     "off_epa": -0.1202,
-     "off_sr": 0.3854,
-     "def_epa": -0.0302,
-     "def_sr": 0.3805,
-     "games": 3,
-     "ranks": {
-      "off_epa": 118,
-      "off_sr": 113,
-      "def_epa": 43,
-      "def_sr": 24
-     }
-    },
-    "net": 0.204,
-    "net_rank": 14,
-    "record": "10-2",
-    "last2_results": [
-     "L",
-     "L"
-    ],
-    "last3_results": [
-     "W",
-     "L",
-     "L"
-    ],
-    "rest": 7,
-    "qb": {
-     "regular": "Ty Dieffenbach",
-     "dropbacks": 210,
-     "epa_db": 0.129,
-     "rank": 49
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 17,
-     "fpi": 33,
-     "own_net": 14,
-     "ap": 15,
-     "cfp": 14
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.167
-   },
-   "fav": 84,
-   "dog": 26,
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 15 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 IU last-3 top 25 in 1 of 4 \u00b7 \u2717 UCLA last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2713 IU season top half (1-69) in all four \u00b7 \u2717 UCLA season top 25: Def EPA allowed #3, Def success allowed #2"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": false,
-      "detail": "UCLA ranked: AP Top 25 #15, CFP #14"
-     }
-    ],
-    "fails": [
-     "UCLA ranked: AP Top 25 #15, CFP #14"
-    ],
-    "hero": {
-     "score": 15,
-     "band": "red",
-     "parts": {
-      "fav_strength": 4,
-      "dog_weakness": 6,
-      "health": 4,
-      "home": 0,
-      "rest": 0,
-      "form": 1
-     },
-     "max": 40
-    },
-    "call": "No track",
-    "flags": [
-     {
-      "level": "red",
-      "text": "UCLA ranked: AP Top 25 #15, CFP #14 (no track)"
-     },
-     {
-      "level": "yellow",
-      "text": "No injury report for IU yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC05INDUCLA",
-    "fav_prob": 0.845,
-    "bid": 0.84,
-    "ask": 0.85
-   },
-   "locked_at": "2026-12-05T16:00:41-08:00",
-   "readout": {
-    "matchup": "UCLA @ IU",
-    "fav": "IU",
-    "dog": "UCLA",
-    "summary": "No track: UCLA ranked (AP #15, CFP #14). Big Ten title game in Indianapolis between two 10-2 teams: Indiana is a 13.5- to 14-point favorite (moneyline -650, about 83-87%). All nine CBS experts pick Indiana to win, but most previews take UCLA on the spread: SI, Covers, Sports Betting Dime, Pick Dawgz, Yahoo's Corbie Craig and CBS's Austin Nivison cite a UCLA defense ranked 2nd in EPA allowed and Indiana's 3-9 ATS record; Doc's and a CBS viewing guide lay 13.5. Several like the under 38.5; projected scores run 17-14 to 24-13 Indiana. UCLA lost its last two, and QB Ty Dieffenbach is playing through a hip injury. Indiana lists starting OL Bray Lynch and Joe Brunner out; CB A.J. Harris and UCLA LB Jalen Woods were doubtful on Thursday's report, with no later update found.",
-    "picks": [
-     {
-      "source": "SI Betting (Iain MacMillan)",
-      "side": "dog",
-      "bet": "UCLA +14 (-108) (spread pick)",
-      "price": "IU -650",
-      "note": "UCLA defense 2nd in EPA allowed; USC blowout an outlier"
-     },
-     {
-      "source": "Covers (Rob Paul)",
-      "side": "dog",
-      "bet": "UCLA +14.5; Under 38.5 (spread pick)",
-      "price": "IU 83% implied",
-      "note": "Indiana 0-4 ATS vs top-30 SP+ defenses"
-     },
-     {
-      "source": "Pick Dawgz (John Ryan)",
-      "side": "dog",
-      "bet": "UCLA +14 (spread pick)",
-      "price": "IU -650 / UCLA +470",
-      "note": "trend-based: big postseason underdogs cover"
-     },
-     {
-      "source": "Sports Betting Dime (Blair Johnson)",
-      "side": "fav",
-      "bet": "UCLA +14 (-112); Under 38.5 (-112)",
-      "price": "IU 84c (Polymarket)",
-      "note": "projects Indiana 24-13: Indiana wins, UCLA covers"
-     },
-     {
-      "source": "Predictem (Joe Jensen)",
-      "side": "fav",
-      "bet": "Under 38.5 (-115)",
-      "note": "two strong defenses; Dieffenbach on one good hip"
-     },
-     {
-      "source": "VSiN (Adam Burke)",
-      "side": "fav",
-      "bet": "Under 38.5",
-      "note": "hard to lay 14; UCLA offense limited; no side pick"
-     },
-     {
-      "source": "Doc's Sports (Josh Schonwald)",
-      "side": "fav",
-      "bet": "Indiana -13.5",
-      "note": "no reason given beyond season stats"
-     },
-     {
-      "source": "Bleacher Report (Joe Tansey)",
-      "side": "fav",
-      "bet": "Indiana to win (score prediction)",
-      "note": "Charlie Becker the difference; neither team easily reaches 20"
-     },
-     {
-      "source": "CBS Sports (Austin Nivison)",
-      "side": "dog",
-      "bet": "UCLA +14 (spread pick)",
-      "note": "CBS experts: all nine pick Indiana straight up, 5-4 UCLA against the spread"
-     },
-     {
-      "source": "Yahoo Sports (Corbie Craig)",
-      "side": "dog",
-      "bet": "UCLA +14 (-105) (spread pick)",
-      "note": "Dieffenbach expected to start; total under 40 means UCLA needn't score much"
-     },
-     {
-      "source": "CBS Sports (viewing guide)",
-      "side": "fav",
-      "bet": "Indiana -13.5",
-      "note": "Indiana 'much further along as a program'"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Sports Betting Dime",
-      "fav": 24,
-      "dog": 13
-     },
-     {
-      "source": "Predictem",
-      "fav": 23,
-      "dog": 10
-     },
-     {
-      "source": "Bleacher Report",
-      "fav": 17,
-      "dog": 14
-     },
-     {
-      "source": "SP+ (via Inside the Hall)",
-      "fav": 24,
-      "dog": 19
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Bray Lynch",
-       "status": "Out",
-       "note": "OL, starter (Big Ten reports Dec 2 + Thu Dec 3)"
-      },
-      {
-       "player": "Joe Brunner",
-       "status": "Out",
-       "note": "OL, starter; season-ending knee injury (Big Ten reports Dec 2 + Thu Dec 3)"
-      },
-      {
-       "player": "A.J. Harris",
-       "status": "Doubtful",
-       "note": "CB, starter; missed last game, still doubtful on Thursday report (247Sports, Inside the Hall Dec 4)"
-      },
-      {
-       "player": "Kellan Wyatt",
-       "status": "Questionable",
-       "note": "DE, trending toward a return (Big Ten reports Dec 2 + Thu Dec 3)"
-      },
-      {
-       "player": "Drew Clausen",
-       "status": "Out",
-       "note": "long snapper, starter (Big Ten reports Dec 2 + Thu Dec 3)"
-      },
-      {
-       "player": "Josh Hoover",
-       "status": "Not listed",
-       "note": "QB, throwing shoulder; coach says close to 100% (AP, Dec 1)"
-      },
-      {
-       "player": "Khobie Martin",
-       "status": "Available",
-       "note": "RB, missed Purdue game (Big Ten reports Dec 2 + Thu Dec 3)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Jalen Woods",
-       "status": "Doubtful",
-       "note": "LB, starter, second-leading tackler (Big Ten reports Dec 2 + Thu Dec 3)"
-      },
-      {
-       "player": "Hall Schmidt",
-       "status": "Out",
-       "note": "RT, starter; third straight game missed (Big Ten reports Dec 2 + Thu Dec 3)"
-      },
-      {
-       "player": "Ashton Sanders",
-       "status": "Out",
-       "note": "DL, reserve (Big Ten reports Dec 2 + Thu Dec 3)"
-      },
-      {
-       "player": "Ty Dieffenbach",
-       "status": "Not listed",
-       "note": "QB, hip/leg; played through it vs USC (AP Dec 1, Predictem Dec 2)"
-      },
-      {
-       "player": "Nico Iamaleava",
-       "status": "Out",
-       "note": "QB, torn ACL, out for season (Covers, Dec 1)"
-      },
-      {
-       "player": "Mikey Matthews",
-       "status": "Out",
-       "note": "WR (Big Ten report Thu Dec 3; 247Sports)"
-      },
-      {
-       "player": "Ryan McCulloch",
-       "status": "Out",
-       "note": "OLB (Big Ten report Thu Dec 3; 247Sports)"
-      },
-      {
-       "player": "Shane Rosenthal",
-       "status": "Out",
-       "note": "WR (Big Ten report Thu Dec 3; 247Sports)"
-      },
-      {
-       "player": "Jonah Smith",
-       "status": "Out",
-       "note": "WR (Big Ten report Thu Dec 3; 247Sports)"
-      },
-      {
-       "player": "Jalen Saint Paul",
-       "status": "Out",
-       "note": "WR (Big Ten report Thu Dec 3; 247Sports)"
-      }
-     ],
-     "note": "Thursday's Big Ten availability report (second of three) via 247Sports and Inside the Hall (Dec 4), and UCLA Wire on Yahoo (Dec 4): Harris and Woods doubtful. Friday's report and the game-day report were not found at this run (FishDuck, Dec 4: 'neither doubtful tag is final yet')."
-    },
-    "sources": [
-     {
-      "site": "SI Betting",
-      "url": "https://www.si.com/betting/indiana-vs-ucla-prediction-odds-and-key-players-for-college-football-big-ten-championship-game-2026"
-     },
-     {
-      "site": "Covers",
-      "url": "https://www.covers.com/ncaaf/indiana-vs-ucla-prediction-picks-odds-early-leans-big-ten-championship-2026"
-     },
-     {
-      "site": "Sports Betting Dime",
-      "url": "https://www.sportsbettingdime.com/?p=867234"
-     },
-     {
-      "site": "Predictem",
-      "url": "https://www.predictem.com/college-football/ucla-vs-indiana-prediction-big-ten-championship-odds-pick/"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/ucla-vs-indiana-big-ten-championship-game-prediction-and-preview/"
-     },
-     {
-      "site": "Pick Dawgz",
-      "url": "https://pickdawgz.com/college-football-picks/ucla-vs-indiana-prediction-12-5-2026-todays-college-football-picks/"
-     },
-     {
-      "site": "Doc's Sports",
-      "url": "https://www.docsports.com/free-picks/football/2026/indiana-hoosiers-vs-ucla-bruins-prediction-12-5-2026-college-football-picks-best-bets-odds.html"
-     },
-     {
-      "site": "Bleacher Report",
-      "url": "https://bleacherreport.com/articles/25538829-big-ten-championship-game-2026-early-preview-predictions-indiana-vs-ucla"
-     },
-     {
-      "site": "The Daily Hoosier (availability report)",
-      "url": "https://www.thedailyhoosier.com/some-good-news-some-bad-for-iu-football-in-first-big-ten-championship-availability-report/"
-     },
-     {
-      "site": "247Sports (UCLA injury report)",
-      "url": "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/"
-     },
-     {
-      "site": "TSN / AP (QB injuries)",
-      "url": "https://www.tsn.ca/ncaa/football/article/no-10-indiana-no-15-ucla-relying-on-quarterbacks-fighting-through-late-season-injuries/"
-     },
-     {
-      "site": "News USA Today (aggregator, Thursday report)",
-      "url": "https://news-usa.today/indiana-cb-a-j-harris-ucla-lb-jalen-woods-remain-doubtful-for-big-ten-championship-game/"
-     },
-     {
-      "site": "247Sports (Thursday availability)",
-      "url": "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/"
-     },
-     {
-      "site": "Inside the Hall",
-      "url": "https://www.insidethehall.com/2026/12/04/game-preview-iu-football-aims-to-secure-cfp-bid-in-big-ten-championship-bout-with-ucla/"
-     },
-     {
-      "site": "Yahoo Sports (UCLA Wire)",
-      "url": "https://sports.yahoo.com/college-football/articles/eight-players-ruled-ucla-footballs-142123088.html"
-     },
-     {
-      "site": "Covers (ATS picks)",
-      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-conference-championship-week-2026"
-     },
-     {
-      "site": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/indiana-ucla-prediction-pick-odds-spread-where-to-watch-live-big-ten-championship-game-2026/"
-     },
-     {
-      "site": "CBS Sports (where to watch)",
-      "url": "https://www.cbssports.com/college-football/news/indiana-ucla-where-to-watch-tv-channel-streaming-kickoff-time-big-ten-championship-game-2026/"
-     },
-     {
-      "site": "Yahoo Sports (Corbie Craig best bets)",
-      "url": "https://sports.yahoo.com/college-football/betting/article/college-football-championship-weekend-picks-odds-best-bets-for-miami-wake-forest-indiana-ucla-165404408.html"
-     },
-     {
-      "site": "SI Betting (best bets)",
-      "url": "https://www.si.com/betting/indiana-vs-ucla-predictions-best-bets-and-picks-for-big-ten-championship-game-01m90ygd0crz"
-     },
-     {
-      "site": "FishDuck",
-      "url": "https://fishduck.com/2026/12/indiana-without-two-line-starters-ucla-without-iamaleava-for-final-big-ten-title-game/"
-     }
-    ],
-    "updated": "2026-12-05T05:58-08:00"
-   }
-  },
-  {
-   "id": "401869532",
-   "kick_utc": "2026-12-06T01:00:00+00:00",
-   "kick_pt": "Sat 5:00 PM PT",
-   "day_et": "2026-12-05",
-   "state": "pre",
-   "detail": "12/5 - 8:00 PM EST",
-   "neutral": false,
-   "venue": "Alamodome",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -4.5,
-   "open_spread": -7.5,
-   "line_source": "DraftKings",
-   "total": 58.5,
-   "fav_ml": -192.0,
-   "movement": -3.0,
-   "home": {
-    "code": 2636,
-    "abbr": "UTSA",
-    "name": "UTSA",
-    "display": "UTSA Roadrunners",
-    "season": {
-     "off_epa": 0.1189,
-     "off_sr": 0.4555,
-     "def_epa": 0.0387,
-     "def_sr": 0.4249,
-     "games": 12,
-     "ranks": {
-      "off_epa": 35,
-      "off_sr": 44,
-      "def_epa": 74,
-      "def_sr": 60
-     }
-    },
-    "last3": {
-     "off_epa": -0.0729,
-     "off_sr": 0.3858,
-     "def_epa": -0.1067,
-     "def_sr": 0.3651,
-     "games": 3,
-     "ranks": {
-      "off_epa": 103,
-      "off_sr": 112,
-      "def_epa": 20,
-      "def_sr": 12
-     }
-    },
-    "net": 0.0801,
-    "net_rank": 44,
-    "record": "10-2",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 8,
-    "qb": {
-     "regular": "Owen McCown",
-     "dropbacks": 372,
-     "epa_db": 0.076,
-     "rank": 68
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 58,
-     "fpi": 76,
-     "own_net": 44
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.481
-   },
-   "away": {
-    "code": 249,
-    "abbr": "UNT",
-    "name": "North Texas",
-    "display": "North Texas Mean Green",
-    "season": {
-     "off_epa": 0.2008,
-     "off_sr": 0.4936,
-     "def_epa": 0.0674,
-     "def_sr": 0.4301,
-     "games": 12,
-     "ranks": {
-      "off_epa": 12,
-      "off_sr": 17,
-      "def_epa": 95,
-      "def_sr": 67
-     }
-    },
-    "last3": {
-     "off_epa": -0.0673,
-     "off_sr": 0.4389,
-     "def_epa": -0.0552,
-     "def_sr": 0.3938,
-     "games": 3,
-     "ranks": {
-      "off_epa": 100,
-      "off_sr": 69,
-      "def_epa": 39,
-      "def_sr": 36
-     }
-    },
-    "net": 0.1334,
-    "net_rank": 29,
-    "record": "8-4",
-    "last2_results": [
-     "L",
-     "W"
-    ],
-    "last3_results": [
-     "L",
-     "L",
-     "W"
-    ],
-    "rest": 7,
-    "qb": {
-     "regular": "Tayven Jackson",
-     "dropbacks": 325,
-     "epa_db": 0.4,
-     "rank": 3
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 43,
-     "fpi": 61,
-     "own_net": 29
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.519
-   },
-   "fav": 2636,
-   "dog": 249,
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 15 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 UTSA last-3 top 25 in 2 of 4 \u00b7 \u2717 UNT last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 UTSA season outside 1-69: Def EPA allowed #74 \u00b7 \u2717 UNT season top 25: Off EPA/play #12, Off success #17"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "UNT: consensus #43, ESPN FPI #61"
-     }
-    ],
-    "fails": [
-     "Score 15 (watch list from 18, qualifies at 28)"
-    ],
-    "hero": {
-     "score": 15,
-     "band": "red",
-     "parts": {
-      "fav_strength": 2,
-      "dog_weakness": 6,
-      "health": 4,
-      "home": 1,
-      "rest": 0,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "No track",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for UTSA yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC05UNTUTSA",
-    "fav_prob": 0.635,
-    "bid": 0.63,
-    "ask": 0.64
-   },
-   "locked_at": "2026-12-05T16:00:41-08:00",
-   "readout": {
-    "matchup": "UNT @ UTSA",
-    "fav": "UTSA",
-    "dog": "UNT",
-    "summary": "No track: score 15 (Watch list starts at 18). American title game at the Alamodome, a rematch of UTSA's 35-16 win on Nov 14, when UNT QB Tayven Jackson broke his collarbone. UTSA (10-2, 6-0 at home) is favored by 4.5 to 7.5 (Dimers -6.5, -186; Dimers 66.3%, numberFire 59.8%); coach Jeff Traylor has taken the Baylor job but coaches this game. Previews split: SI, VSiN, FanDuel's Austan Kas, Pick Dawgz and the Denton Record-Chronicle (33-31) back North Texas for its net EPA and run game against a weak UTSA rush defense; Yahoo/SB Nation, College Football News, Doc's, Covers and Dimers (31-26) favor UTSA. Jackson has not been cleared and is a game-time decision (ESPN's Pete Thamel via RotoWire); WR James Tyre is expected to start.",
-    "picks": [
-     {
-      "source": "SI Betting (Iain MacMillan)",
-      "side": "dog",
-      "bet": "North Texas +7.5 (-115)",
-      "price": "UTSA -295 / UNT +240 (BetMGM)",
-      "note": "UNT 34th net adj. EPA vs UTSA 53rd; can run"
-     },
-     {
-      "source": "VSiN (Adam Burke)",
-      "side": "dog",
-      "bet": "North Texas +6.5",
-      "note": "spread nearer a field goal without Jackson, less with him"
-     },
-     {
-      "source": "FanDuel Research (Austan Kas)",
-      "side": "dog",
-      "bet": "North Texas +6.5 (-108); McCown Under 214.5 pass yds",
-      "note": "SP+ gap 1.9 points; UNT 21st adj. EPA/play"
-     },
-     {
-      "source": "Pick Dawgz (Nick Lagouretos)",
-      "side": "dog",
-      "bet": "North Texas +7.5",
-      "price": "UTSA -205 / UNT +170",
-      "note": "UTSA's last two wins by 2 and 6"
-     },
-     {
-      "source": "Denton Record-Chronicle (Brett Vito)",
-      "side": "dog",
-      "bet": "North Texas to win (score prediction)",
-      "note": "UNT 'due' despite 1-7 Alamodome record"
-     },
-     {
-      "source": "Yahoo Sports / SB Nation (Steve Helwick)",
-      "side": "fav",
-      "bet": "UTSA to win (score prediction)",
-      "note": "29-1 at Alamodome; depleted UNT QB room vs pass D"
-     },
-     {
-      "source": "Covers (Chris Vasile)",
-      "side": "fav",
-      "bet": "UTSA ML",
-      "price": "UTSA 72% (Kalshi)",
-      "note": "better quarterback at home"
-     },
-     {
-      "source": "Doc's Sports (Tony Sink)",
-      "side": "fav",
-      "bet": "UTSA -8",
-      "note": "UNT allows 29.1 ppg (108th)"
-     },
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "UTSA to win (projection, no bet)",
-      "price": "UTSA -240; 59.8% numberFire",
-      "note": "model projection"
-     },
-     {
-      "source": "Yahoo Sports / College Football News (Pete Fiutak)",
-      "side": "fav",
-      "bet": "UTSA -4.5",
-      "note": "UNT's thin QB room; UTSA's short passing game at the Alamodome"
-     },
-     {
-      "source": "SI Betting (straight-up picks)",
-      "side": "dog",
-      "bet": "North Texas to win",
-      "price": "UNT +225",
-      "note": "net EPA and success rate; runs on UTSA's weak rush defense"
-     },
-     {
-      "source": "Dimers",
-      "side": "fav",
-      "bet": "UTSA to win (projection, no bet)",
-      "price": "UTSA -186; 66.3% Dimers",
-      "note": "model projection"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Yahoo Sports / SB Nation",
-      "fav": 28,
-      "dog": 17
-     },
-     {
-      "source": "Denton Record-Chronicle",
-      "fav": 31,
-      "dog": 33
-     },
-     {
-      "source": "Yahoo Sports / College Football News",
-      "fav": 37,
-      "dog": 20
-     },
-     {
-      "source": "Dimers",
-      "fav": 31,
-      "dog": 26
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "A'Marion Peterson",
-       "status": "Unknown",
-       "note": "hurt Nov 21 vs UAB, missed the last game (Yahoo, Dec 4)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Tayven Jackson",
-       "status": "Game-time decision",
-       "note": "QB, broken collarbone Nov 14 (surgery); not yet cleared, expected to dress and warm up, decision up to kickoff and not expected to play the full game if cleared (Pete Thamel via RotoWire, Dec 4; Denton RC Dec 4)"
-      },
-      {
-       "player": "James Tyre",
-       "status": "Expected to start",
-       "note": "WR filling in at QB; 9 of 10, 122 yards vs UAB; expected to start again (RotoWire Dec 4, Yahoo Dec 4)"
-      },
-      {
-       "player": "Jahiem White",
-       "status": "Limited",
-       "note": "RB, 1,400+ yards; limited in practice, eight carries last game (VSiN Dec 2, Yahoo Dec 4)"
-      },
-      {
-       "player": "Chris Jimerson Jr.",
-       "status": "Torn ACL",
-       "note": "backup QB (Yahoo Dec 4)"
-      },
-      {
-       "player": "Chaston Ditta",
-       "status": "Sidelined",
-       "note": "backup QB, injured (Yahoo Dec 4)"
-      },
-      {
-       "player": "Brec Long",
-       "status": "Out",
-       "note": "TE (Denton RC Dec 3)"
-      },
-      {
-       "player": "Corri Milliner",
-       "status": "Out",
-       "note": "WR (Denton RC Dec 3)"
-      }
-     ],
-     "note": "From previews and reports read (Dec 2-5); no official college injury report found. UTSA coach Jeff Traylor was announced as Baylor's coach Nov 29 but coaches this game (UTSA Athletics, Dec 4); UTSA lists no current injuries there."
-    },
-    "sources": [
-     {
-      "site": "Yahoo Sports / SB Nation",
-      "url": "https://sports.yahoo.com/college-football/articles/2026-american-championship-game-preview-100000968.html"
-     },
-     {
-      "site": "FanDuel Research (Austan Kas)",
-      "url": "https://www.fanduel.com/research/utsa-north-texas-prediction-picks-american-championship"
-     },
-     {
-      "site": "FanDuel Research (numberFire)",
-      "url": "https://www.fanduel.com/research/utsa-vs-north-texas-aac-championship-college-football-odds-picks-best-bets-12-5-2026"
-     },
-     {
-      "site": "SI Betting",
-      "url": "https://www.si.com/betting/north-texas-vs-utsa-prediction-odds-and-key-players-for-college-football-american-conference-championship-game-2026"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/north-texas-vs-utsa-american-championship-game-prediction-and-preview/"
-     },
-     {
-      "site": "Pick Dawgz",
-      "url": "https://pickdawgz.com/college-football-picks/north-texas-vs-utsa-prediction-12-5-2026-todays-college-football-picks/"
-     },
-     {
-      "site": "Denton Record-Chronicle",
-      "url": "https://dentonrc.com/sports/colleges/mean_green/prediction-unt-will-break-alamodome-curse-knock-off-utsa-in-american-title-game/article_4aa3a260-16c2-4a16-b7e7-a4b5a4c4eb31.html"
-     },
-     {
-      "site": "Covers (moneyline picks)",
-      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-championship-week-2026"
-     },
-     {
-      "site": "Doc's Sports",
-      "url": "https://www.docsports.com/free-picks/football/2026/north-texas-mean-green-vs-utsa-roadrunners-prediction-12-5-2026-college-football-picks-best-bets-odds.html"
-     },
-     {
-      "site": "VegasInsider",
-      "url": "https://www.vegasinsider.com/college-football/north-texas-vs-utsa-prediction-odds-december-5-2026/"
-     },
-     {
-      "site": "Yahoo Sports / College Football News",
-      "url": "https://sports.yahoo.com/college-football/articles/north-texas-utsa-prediction-american-233417921.html"
-     },
-     {
-      "site": "CBS Sports (SportsLine model)",
-      "url": "https://www.cbssports.com/betting/news/utsa-north-texas-prediction-odds-2026-american-conference-championship-game-picks/"
-     },
-     {
-      "site": "Yahoo Sports / Dallas Morning News",
-      "url": "https://sports.yahoo.com/college-football/articles/inside-north-texas-improbable-quarterback-120000035.html"
-     },
-     {
-      "site": "SI Betting (straight-up picks)",
-      "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-conference-championship-week-georgia-will-win-sec"
-     },
-     {
-      "site": "RotoWire (Thamel report)",
-      "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-could-be-game-time-call-saturday-242644"
-     },
-     {
-      "site": "Denton Record-Chronicle (gameday)",
-      "url": "https://dentonrc.com/sports/colleges/mean_green/north-texas-gameday-unt-aiming-to-fulfill-neal-brown-s-projection-win-american-title/article_7748ba3e-fc58-4f2d-b46f-07246d9f7d5c.html"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/cfb/predictions/2026_14_utsa_unt"
-     },
-     {
-      "site": "UTSA Athletics",
-      "url": "https://goutsa.com/news/2026/12/04/utsa-to-face-north-texas-in-llh-healthcare-american-football-championship"
-     }
-    ],
-    "updated": "2026-12-05T05:58-08:00"
-   }
-  },
   {
    "id": "401869535",
    "kick_utc": "2026-12-04T23:00:00+00:00",
@@ -4267,6 +2816,1465 @@
     "home": 16,
     "away": 17
    }
+  },
+  {
+   "id": "401869545",
+   "kick_utc": "2026-12-05T21:00:00+00:00",
+   "kick_pt": "Sat 1:00 PM PT",
+   "day_et": "2026-12-05",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Mercedes-Benz Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -8.5,
+   "open_spread": -9.5,
+   "line_source": "DraftKings",
+   "total": 44.5,
+   "fav_ml": -345.0,
+   "movement": -1.0,
+   "home": {
+    "code": 61,
+    "abbr": "UGA",
+    "name": "Georgia",
+    "display": "Georgia Bulldogs",
+    "season": {
+     "off_epa": 0.2323,
+     "off_sr": 0.5289,
+     "def_epa": -0.0587,
+     "def_sr": 0.395,
+     "games": 12,
+     "ranks": {
+      "off_epa": 5,
+      "off_sr": 1,
+      "def_epa": 27,
+      "def_sr": 25
+     }
+    },
+    "last3": {
+     "off_epa": 0.3449,
+     "off_sr": 0.5616,
+     "def_epa": -0.0638,
+     "def_sr": 0.3841,
+     "games": 3,
+     "ranks": {
+      "off_epa": 1,
+      "off_sr": 1,
+      "def_epa": 31,
+      "def_sr": 27
+     }
+    },
+    "net": 0.2911,
+    "net_rank": 3,
+    "record": "11-1",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Gunner Stockton",
+     "dropbacks": 281,
+     "epa_db": 0.346,
+     "rank": 6
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 1,
+     "fpi": 1,
+     "own_net": 3,
+     "ap": 1,
+     "cfp": 1
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.666
+   },
+   "away": {
+    "code": 251,
+    "abbr": "TEX",
+    "name": "Texas",
+    "display": "Texas Longhorns",
+    "season": {
+     "off_epa": -0.007,
+     "off_sr": 0.4335,
+     "def_epa": -0.1538,
+     "def_sr": 0.3693,
+     "games": 12,
+     "ranks": {
+      "off_epa": 105,
+      "off_sr": 85,
+      "def_epa": 4,
+      "def_sr": 6
+     }
+    },
+    "last3": {
+     "off_epa": -0.0121,
+     "off_sr": 0.4421,
+     "def_epa": -0.1738,
+     "def_sr": 0.3682,
+     "games": 3,
+     "ranks": {
+      "off_epa": 86,
+      "off_sr": 63,
+      "def_epa": 9,
+      "def_sr": 15
+     }
+    },
+    "net": 0.1468,
+    "net_rank": 25,
+    "record": "10-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Arch Manning",
+     "dropbacks": 387,
+     "epa_db": -0.016,
+     "rank": 101
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 13,
+     "fpi": 3,
+     "own_net": 25,
+     "ap": 5,
+     "cfp": 3
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.334
+   },
+   "fav": 61,
+   "dog": 251,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UGA last-3 top 25 in 2 of 4 \u00b7 \u2717 TEX last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 UGA season top half (1-69) in all four \u00b7 \u2717 TEX season top 25: Def EPA allowed #4, Def success allowed #6"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3"
+     }
+    ],
+    "fails": [
+     "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3",
+     "Would be on the watch list otherwise (score 19)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 9,
+      "dog_weakness": 4,
+      "health": 4,
+      "home": 0,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "TEX ranked: AP Top 25 #5, CFP #3, ESPN FPI #3 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for UGA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC05TEXUGA",
+    "fav_prob": 0.745,
+    "bid": 0.74,
+    "ask": 0.75
+   },
+   "locked_at": "2026-12-05T12:00:40-08:00",
+   "readout": {
+    "matchup": "TEX @ UGA",
+    "fav": "UGA",
+    "dog": "TEX",
+    "summary": "No track: Texas ranked (AP #5, CFP #3, FPI #3). SEC title game in Atlanta: Georgia (11-1, five straight wins since its loss to Auburn) opened as a 9.5-point favorite, but lines have come in to 7.5-8.5 (FanDuel -7.5, Novig -8.5; Georgia about 74-76% to win). Every preview read picks Georgia, citing its edge in net EPA, success rate and yards per play, its pass rush against a weak Texas line, and a Texas run game ranked 109th; SI and Covers now lay 7.5, CBS's John Talty 9.5. Texas (10-2) has a top defense, so several like the under 44.5; projected scores run 24-10 to 27-17 (Dimers 26-18). Friday night's SEC report kept Georgia RB Nate Frazier and Texas edge Colin Simmons (10.5 sacks) questionable; C Drew Bobo was questionable Friday, and the 90-minute pregame report is still to come.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan)",
+      "side": "fav",
+      "bet": "Georgia -9.5 (-112)",
+      "price": "UGA -350",
+      "note": "better net EPA, success rate, yards/play; Texas offense one-dimensional"
+     },
+     {
+      "source": "Sports Betting Dime",
+      "side": "fav",
+      "bet": "Georgia -9.5 (-115); Under 44.5 (-112)",
+      "note": "Georgia out-gains Texas 464.8 to 353.1 yards a game"
+     },
+     {
+      "source": "Sharp Football Analysis (Ryan McCrystal)",
+      "side": "fav",
+      "bet": "Georgia -8 (best bet)",
+      "note": "Georgia blitz vs Texas line 87th in pressure allowed"
+     },
+     {
+      "source": "VSiN (Zachary Cohen)",
+      "side": "fav",
+      "bet": "Under 44 (-110); leans Georgia, wary of laying 7+",
+      "note": "two elite defenses; Stockton PFF 92.0 vs Manning 74.6"
+     },
+     {
+      "source": "Sports Chat Place",
+      "side": "fav",
+      "bet": "Georgia -9.5",
+      "note": "five straight wins, four over ranked teams; expects low scoring"
+     },
+     {
+      "source": "Bleacher Report (Joe Tansey)",
+      "side": "fav",
+      "bet": "Georgia to win (score prediction)",
+      "note": "Texas offense not consistent enough to keep pace"
+     },
+     {
+      "source": "Athens Banner-Herald via Yahoo Sports (Marc Weiszer)",
+      "side": "fav",
+      "bet": "Georgia to win (score prediction)",
+      "note": "Texas hasn't scored 20 vs Georgia since joining the SEC"
+     },
+     {
+      "source": "Covers (ATS picks)",
+      "side": "fav",
+      "bet": "Georgia -9.5",
+      "note": "Texas offense 93rd in EPA/play; expects Georgia by 20+"
+     },
+     {
+      "source": "SI Betting (straight-up picks)",
+      "side": "fav",
+      "bet": "Georgia to win",
+      "price": "UGA -375",
+      "note": "2nd in net adjusted EPA/play; Texas too one-dimensional"
+     },
+     {
+      "source": "SI Betting best bets (Iain MacMillan)",
+      "side": "fav",
+      "bet": "Georgia -7.5 (-120)",
+      "price": "FanDuel",
+      "note": "2nd net adj. EPA/play, 1st net yards/play; also Manning Under 196.5 pass yds"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "fav",
+      "bet": "Georgia -7.5; Under 44.5",
+      "price": "UGA 74% implied",
+      "note": "Georgia top 3 in offensive success rate vs Texas 70th; covered five straight"
+     },
+     {
+      "source": "CBS Sports (John Talty)",
+      "side": "fav",
+      "bet": "Georgia -9.5",
+      "note": "CBS experts: six of nine take Georgia against the spread"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Georgia to win (projection, no bet)",
+      "price": "UGA 76c (Novig); 74.7% Dimers",
+      "note": "model projection; its pick is Over 43.5"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Bleacher Report",
+      "fav": 24,
+      "dog": 10
+     },
+     {
+      "source": "Athens Banner-Herald (Yahoo Sports)",
+      "fav": 27,
+      "dog": 17
+     },
+     {
+      "source": "Dimers",
+      "fav": 26,
+      "dog": 18
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Nate Frazier",
+       "status": "Questionable",
+       "note": "RB, ankle; hurt vs Georgia Tech, Dwight Phillips Jr./Bo Walker if out (still questionable on Friday night's SEC report, BVM Sports Dec 4 9:32 PM ET)"
+      },
+      {
+       "player": "Drew Bobo",
+       "status": "Questionable",
+       "note": "C, back; missed last three games, Cortez Smith starts if out (questionable on Friday's report, Heavy/Yahoo Dec 4; not in Friday-night coverage)"
+      },
+      {
+       "player": "Landon Roldan",
+       "status": "Questionable",
+       "note": "WR, ankle (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Amaris Williams",
+       "status": "Out",
+       "note": "OLB, torn ACL (SEC report; Yahoo Dec 4)"
+      },
+      {
+       "player": "Kyron Jones",
+       "status": "Out",
+       "note": "S (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "AJ Kruah",
+       "status": "Out",
+       "note": "LB (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Dante Dowdell",
+       "status": "Out",
+       "note": "RB, upper body (Yahoo, Dec 4)"
+      },
+      {
+       "player": "Gabe Harris",
+       "status": "Not listed",
+       "note": "edge; arrested this week, expected to play (Yahoo, Dec 4)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Colin Simmons",
+       "status": "Questionable",
+       "note": "Edge, ankle; 10.5 sacks; still questionable on Friday night's SEC report, 'trending in the right direction' (BVM Sports, Heavy/Yahoo Dec 4)"
+      },
+      {
+       "player": "Brandon Baker",
+       "status": "Questionable",
+       "note": "OG, ankle (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Andre Cojoe",
+       "status": "Questionable",
+       "note": "OT, ankle (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Zina Umeozulu",
+       "status": "Probable",
+       "note": "Edge; upgraded to probable on Friday night's SEC report (BVM Sports, Dec 4 9:32 PM ET)"
+      },
+      {
+       "player": "Trevor Goosby",
+       "status": "Out",
+       "note": "OT, knee (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Hollywood Smothers",
+       "status": "Out",
+       "note": "RB, knee (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Kobe Black",
+       "status": "Out",
+       "note": "S, knee (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Nick Townsend",
+       "status": "Out",
+       "note": "TE, knee (SEC report; unchanged Dec 4, Yahoo)"
+      },
+      {
+       "player": "Hero Kanu",
+       "status": "Out",
+       "note": "DL, arm (SEC report; unchanged Dec 4, Yahoo)"
+      }
+     ],
+     "note": "Friday night's SEC report (BVM Sports, Dec 4 9:32 PM ET): Frazier and Simmons still questionable, Umeozulu up to probable; other statuses as of Friday (Yahoo, Dec 4). The 90-minute pregame report (about 2:30 PM ET) was not out at this run."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/texas-vs-georgia-prediction-odds-and-key-players-for-college-football-sec-championship-game-2026"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/?p=867237"
+     },
+     {
+      "site": "Sharp Football Analysis",
+      "url": "https://www.sharpfootballanalysis.com/betting/texas-vs-georgia-odds-prediction-pick-sec-championship-game-2026/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/texas-vs-georgia-sec-championship-game-prediction-and-preview/"
+     },
+     {
+      "site": "Sports Chat Place",
+      "url": "https://sportschatplace.com/?p=7565601"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25538835-sec-championship-game-2026-early-preview-predictions-texas-vs-georgia"
+     },
+     {
+      "site": "Yahoo Sports (Athens Banner-Herald preview)",
+      "url": "https://sports.yahoo.com/college-football/articles/georgia-vs-texas-sec-championship-090140471.html"
+     },
+     {
+      "site": "Yahoo Sports (SEC availability report)",
+      "url": "https://sports.yahoo.com/college-football/articles/sec-availability-report-latest-nate-011526243.html"
+     },
+     {
+      "site": "DawgNation",
+      "url": "https://dawgnation.com/football/georgia-football-injury-report-sec-updates-status-nate-frazier-drew-bobo/WSIPB4TFG5BZDEGRJWO6S4KV24"
+     },
+     {
+      "site": "SportsLine (moneyline)",
+      "url": "https://www.sportsline.com/cfb/news/texas-vs-georgia-prediction-line-odds-expert-releases-his-spread-pick-for-sec-championship-game-matchup/"
+     },
+     {
+      "site": "Covers (ATS picks)",
+      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-conference-championship-week-2026"
+     },
+     {
+      "site": "SI Betting (straight-up picks)",
+      "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-conference-championship-week-georgia-will-win-sec"
+     },
+     {
+      "site": "Yahoo Sports (Friday availability)",
+      "url": "https://sports.yahoo.com/college-football/articles/seven-sec-players-status-doubt-180906942.html"
+     },
+     {
+      "site": "SI Betting (best bets)",
+      "url": "https://www.si.com/betting/texas-vs-georgia-predictions-best-bets-and-picks-for-sec-championship-game-01m90zenx09s"
+     },
+     {
+      "site": "Covers (game preview)",
+      "url": "https://www.covers.com/ncaaf/texas-vs-georgia-prediction-picks-dec-5-2026"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/news/texas-vs-georgia-prediction-12-05-2026-ac"
+     },
+     {
+      "site": "BVM Sports (Friday night report)",
+      "url": "https://bvmsports.com/2026/12/04/georgia-texas-sec-title-game-frazier-simmons-questionable/"
+     },
+     {
+      "site": "Yahoo Sports / Heavy (Friday report)",
+      "url": "https://sports.yahoo.com/college-football/articles/georgia-dealt-concerning-news-sec-181222760.html"
+     }
+    ],
+    "updated": "2026-12-05T05:58-08:00"
+   },
+   "score": {
+    "home": 34,
+    "away": 17
+   }
+  },
+  {
+   "id": "401869534",
+   "kick_utc": "2026-12-06T01:00:00+00:00",
+   "kick_pt": "Sat 5:00 PM PT",
+   "day_et": "2026-12-05",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Lucas Oil Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -14.0,
+   "open_spread": 11.5,
+   "line_source": "DraftKings",
+   "total": 40.5,
+   "fav_ml": -650.0,
+   "movement": 25.5,
+   "home": {
+    "code": 84,
+    "abbr": "IU",
+    "name": "Indiana",
+    "display": "Indiana Hoosiers",
+    "season": {
+     "off_epa": 0.1755,
+     "off_sr": 0.4513,
+     "def_epa": -0.0778,
+     "def_sr": 0.3861,
+     "games": 12,
+     "ranks": {
+      "off_epa": 19,
+      "off_sr": 51,
+      "def_epa": 21,
+      "def_sr": 14
+     }
+    },
+    "last3": {
+     "off_epa": 0.1704,
+     "off_sr": 0.4205,
+     "def_epa": 0.0355,
+     "def_sr": 0.4593,
+     "games": 3,
+     "ranks": {
+      "off_epa": 23,
+      "off_sr": 85,
+      "def_epa": 66,
+      "def_sr": 97
+     }
+    },
+    "net": 0.2533,
+    "net_rank": 6,
+    "record": "10-2",
+    "last2_results": [
+     "L",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "W"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Josh Hoover",
+     "dropbacks": 254,
+     "epa_db": 0.27,
+     "rank": 17
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 6,
+     "fpi": 7,
+     "own_net": 6,
+     "ap": 10,
+     "cfp": 11
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.833
+   },
+   "away": {
+    "code": 26,
+    "abbr": "UCLA",
+    "name": "UCLA",
+    "display": "UCLA Bruins",
+    "season": {
+     "off_epa": 0.0298,
+     "off_sr": 0.4306,
+     "def_epa": -0.1741,
+     "def_sr": 0.3513,
+     "games": 12,
+     "ranks": {
+      "off_epa": 87,
+      "off_sr": 90,
+      "def_epa": 3,
+      "def_sr": 2
+     }
+    },
+    "last3": {
+     "off_epa": -0.1202,
+     "off_sr": 0.3854,
+     "def_epa": -0.0302,
+     "def_sr": 0.3805,
+     "games": 3,
+     "ranks": {
+      "off_epa": 118,
+      "off_sr": 113,
+      "def_epa": 43,
+      "def_sr": 24
+     }
+    },
+    "net": 0.204,
+    "net_rank": 14,
+    "record": "10-2",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "L"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Ty Dieffenbach",
+     "dropbacks": 210,
+     "epa_db": 0.129,
+     "rank": 49
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 17,
+     "fpi": 33,
+     "own_net": 14,
+     "ap": 15,
+     "cfp": 14
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.167
+   },
+   "fav": 84,
+   "dog": 26,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 15 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 IU last-3 top 25 in 1 of 4 \u00b7 \u2717 UCLA last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2713 IU season top half (1-69) in all four \u00b7 \u2717 UCLA season top 25: Def EPA allowed #3, Def success allowed #2"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "UCLA ranked: AP Top 25 #15, CFP #14"
+     }
+    ],
+    "fails": [
+     "UCLA ranked: AP Top 25 #15, CFP #14"
+    ],
+    "hero": {
+     "score": 15,
+     "band": "red",
+     "parts": {
+      "fav_strength": 4,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 0,
+      "rest": 0,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "UCLA ranked: AP Top 25 #15, CFP #14 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for IU yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC05INDUCLA",
+    "fav_prob": 0.845,
+    "bid": 0.84,
+    "ask": 0.85
+   },
+   "locked_at": "2026-12-05T16:00:41-08:00",
+   "readout": {
+    "matchup": "UCLA @ IU",
+    "fav": "IU",
+    "dog": "UCLA",
+    "summary": "No track: UCLA ranked (AP #15, CFP #14). Big Ten title game in Indianapolis between two 10-2 teams: Indiana is a 13.5- to 14-point favorite (moneyline -650, about 83-87%). All nine CBS experts pick Indiana to win, but most previews take UCLA on the spread: SI, Covers, Sports Betting Dime, Pick Dawgz, Yahoo's Corbie Craig and CBS's Austin Nivison cite a UCLA defense ranked 2nd in EPA allowed and Indiana's 3-9 ATS record; Doc's and a CBS viewing guide lay 13.5. Several like the under 38.5; projected scores run 17-14 to 24-13 Indiana. UCLA lost its last two, and QB Ty Dieffenbach is playing through a hip injury. Indiana lists starting OL Bray Lynch and Joe Brunner out; CB A.J. Harris and UCLA LB Jalen Woods were doubtful on Thursday's report, with no later update found.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan)",
+      "side": "dog",
+      "bet": "UCLA +14 (-108) (spread pick)",
+      "price": "IU -650",
+      "note": "UCLA defense 2nd in EPA allowed; USC blowout an outlier"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "dog",
+      "bet": "UCLA +14.5; Under 38.5 (spread pick)",
+      "price": "IU 83% implied",
+      "note": "Indiana 0-4 ATS vs top-30 SP+ defenses"
+     },
+     {
+      "source": "Pick Dawgz (John Ryan)",
+      "side": "dog",
+      "bet": "UCLA +14 (spread pick)",
+      "price": "IU -650 / UCLA +470",
+      "note": "trend-based: big postseason underdogs cover"
+     },
+     {
+      "source": "Sports Betting Dime (Blair Johnson)",
+      "side": "fav",
+      "bet": "UCLA +14 (-112); Under 38.5 (-112)",
+      "price": "IU 84c (Polymarket)",
+      "note": "projects Indiana 24-13: Indiana wins, UCLA covers"
+     },
+     {
+      "source": "Predictem (Joe Jensen)",
+      "side": "fav",
+      "bet": "Under 38.5 (-115)",
+      "note": "two strong defenses; Dieffenbach on one good hip"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "fav",
+      "bet": "Under 38.5",
+      "note": "hard to lay 14; UCLA offense limited; no side pick"
+     },
+     {
+      "source": "Doc's Sports (Josh Schonwald)",
+      "side": "fav",
+      "bet": "Indiana -13.5",
+      "note": "no reason given beyond season stats"
+     },
+     {
+      "source": "Bleacher Report (Joe Tansey)",
+      "side": "fav",
+      "bet": "Indiana to win (score prediction)",
+      "note": "Charlie Becker the difference; neither team easily reaches 20"
+     },
+     {
+      "source": "CBS Sports (Austin Nivison)",
+      "side": "dog",
+      "bet": "UCLA +14 (spread pick)",
+      "note": "CBS experts: all nine pick Indiana straight up, 5-4 UCLA against the spread"
+     },
+     {
+      "source": "Yahoo Sports (Corbie Craig)",
+      "side": "dog",
+      "bet": "UCLA +14 (-105) (spread pick)",
+      "note": "Dieffenbach expected to start; total under 40 means UCLA needn't score much"
+     },
+     {
+      "source": "CBS Sports (viewing guide)",
+      "side": "fav",
+      "bet": "Indiana -13.5",
+      "note": "Indiana 'much further along as a program'"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Sports Betting Dime",
+      "fav": 24,
+      "dog": 13
+     },
+     {
+      "source": "Predictem",
+      "fav": 23,
+      "dog": 10
+     },
+     {
+      "source": "Bleacher Report",
+      "fav": 17,
+      "dog": 14
+     },
+     {
+      "source": "SP+ (via Inside the Hall)",
+      "fav": 24,
+      "dog": 19
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Bray Lynch",
+       "status": "Out",
+       "note": "OL, starter (Big Ten reports Dec 2 + Thu Dec 3)"
+      },
+      {
+       "player": "Joe Brunner",
+       "status": "Out",
+       "note": "OL, starter; season-ending knee injury (Big Ten reports Dec 2 + Thu Dec 3)"
+      },
+      {
+       "player": "A.J. Harris",
+       "status": "Doubtful",
+       "note": "CB, starter; missed last game, still doubtful on Thursday report (247Sports, Inside the Hall Dec 4)"
+      },
+      {
+       "player": "Kellan Wyatt",
+       "status": "Questionable",
+       "note": "DE, trending toward a return (Big Ten reports Dec 2 + Thu Dec 3)"
+      },
+      {
+       "player": "Drew Clausen",
+       "status": "Out",
+       "note": "long snapper, starter (Big Ten reports Dec 2 + Thu Dec 3)"
+      },
+      {
+       "player": "Josh Hoover",
+       "status": "Not listed",
+       "note": "QB, throwing shoulder; coach says close to 100% (AP, Dec 1)"
+      },
+      {
+       "player": "Khobie Martin",
+       "status": "Available",
+       "note": "RB, missed Purdue game (Big Ten reports Dec 2 + Thu Dec 3)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Jalen Woods",
+       "status": "Doubtful",
+       "note": "LB, starter, second-leading tackler (Big Ten reports Dec 2 + Thu Dec 3)"
+      },
+      {
+       "player": "Hall Schmidt",
+       "status": "Out",
+       "note": "RT, starter; third straight game missed (Big Ten reports Dec 2 + Thu Dec 3)"
+      },
+      {
+       "player": "Ashton Sanders",
+       "status": "Out",
+       "note": "DL, reserve (Big Ten reports Dec 2 + Thu Dec 3)"
+      },
+      {
+       "player": "Ty Dieffenbach",
+       "status": "Not listed",
+       "note": "QB, hip/leg; played through it vs USC (AP Dec 1, Predictem Dec 2)"
+      },
+      {
+       "player": "Nico Iamaleava",
+       "status": "Out",
+       "note": "QB, torn ACL, out for season (Covers, Dec 1)"
+      },
+      {
+       "player": "Mikey Matthews",
+       "status": "Out",
+       "note": "WR (Big Ten report Thu Dec 3; 247Sports)"
+      },
+      {
+       "player": "Ryan McCulloch",
+       "status": "Out",
+       "note": "OLB (Big Ten report Thu Dec 3; 247Sports)"
+      },
+      {
+       "player": "Shane Rosenthal",
+       "status": "Out",
+       "note": "WR (Big Ten report Thu Dec 3; 247Sports)"
+      },
+      {
+       "player": "Jonah Smith",
+       "status": "Out",
+       "note": "WR (Big Ten report Thu Dec 3; 247Sports)"
+      },
+      {
+       "player": "Jalen Saint Paul",
+       "status": "Out",
+       "note": "WR (Big Ten report Thu Dec 3; 247Sports)"
+      }
+     ],
+     "note": "Thursday's Big Ten availability report (second of three) via 247Sports and Inside the Hall (Dec 4), and UCLA Wire on Yahoo (Dec 4): Harris and Woods doubtful. Friday's report and the game-day report were not found at this run (FishDuck, Dec 4: 'neither doubtful tag is final yet')."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/indiana-vs-ucla-prediction-odds-and-key-players-for-college-football-big-ten-championship-game-2026"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/indiana-vs-ucla-prediction-picks-odds-early-leans-big-ten-championship-2026"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/?p=867234"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/college-football/ucla-vs-indiana-prediction-big-ten-championship-odds-pick/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/ucla-vs-indiana-big-ten-championship-game-prediction-and-preview/"
+     },
+     {
+      "site": "Pick Dawgz",
+      "url": "https://pickdawgz.com/college-football-picks/ucla-vs-indiana-prediction-12-5-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/indiana-hoosiers-vs-ucla-bruins-prediction-12-5-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25538829-big-ten-championship-game-2026-early-preview-predictions-indiana-vs-ucla"
+     },
+     {
+      "site": "The Daily Hoosier (availability report)",
+      "url": "https://www.thedailyhoosier.com/some-good-news-some-bad-for-iu-football-in-first-big-ten-championship-availability-report/"
+     },
+     {
+      "site": "247Sports (UCLA injury report)",
+      "url": "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/"
+     },
+     {
+      "site": "TSN / AP (QB injuries)",
+      "url": "https://www.tsn.ca/ncaa/football/article/no-10-indiana-no-15-ucla-relying-on-quarterbacks-fighting-through-late-season-injuries/"
+     },
+     {
+      "site": "News USA Today (aggregator, Thursday report)",
+      "url": "https://news-usa.today/indiana-cb-a-j-harris-ucla-lb-jalen-woods-remain-doubtful-for-big-ten-championship-game/"
+     },
+     {
+      "site": "247Sports (Thursday availability)",
+      "url": "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/"
+     },
+     {
+      "site": "Inside the Hall",
+      "url": "https://www.insidethehall.com/2026/12/04/game-preview-iu-football-aims-to-secure-cfp-bid-in-big-ten-championship-bout-with-ucla/"
+     },
+     {
+      "site": "Yahoo Sports (UCLA Wire)",
+      "url": "https://sports.yahoo.com/college-football/articles/eight-players-ruled-ucla-footballs-142123088.html"
+     },
+     {
+      "site": "Covers (ATS picks)",
+      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-conference-championship-week-2026"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/indiana-ucla-prediction-pick-odds-spread-where-to-watch-live-big-ten-championship-game-2026/"
+     },
+     {
+      "site": "CBS Sports (where to watch)",
+      "url": "https://www.cbssports.com/college-football/news/indiana-ucla-where-to-watch-tv-channel-streaming-kickoff-time-big-ten-championship-game-2026/"
+     },
+     {
+      "site": "Yahoo Sports (Corbie Craig best bets)",
+      "url": "https://sports.yahoo.com/college-football/betting/article/college-football-championship-weekend-picks-odds-best-bets-for-miami-wake-forest-indiana-ucla-165404408.html"
+     },
+     {
+      "site": "SI Betting (best bets)",
+      "url": "https://www.si.com/betting/indiana-vs-ucla-predictions-best-bets-and-picks-for-big-ten-championship-game-01m90ygd0crz"
+     },
+     {
+      "site": "FishDuck",
+      "url": "https://fishduck.com/2026/12/indiana-without-two-line-starters-ucla-without-iamaleava-for-final-big-ten-title-game/"
+     }
+    ],
+    "updated": "2026-12-05T05:58-08:00"
+   },
+   "score": {
+    "home": 31,
+    "away": 21
+   }
+  },
+  {
+   "id": "401869532",
+   "kick_utc": "2026-12-06T01:00:00+00:00",
+   "kick_pt": "Sat 5:00 PM PT",
+   "day_et": "2026-12-05",
+   "state": "post",
+   "detail": "Final/OT",
+   "neutral": false,
+   "venue": "Alamodome",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -4.5,
+   "open_spread": -7.5,
+   "line_source": "DraftKings",
+   "total": 58.5,
+   "fav_ml": -192.0,
+   "movement": -3.0,
+   "home": {
+    "code": 2636,
+    "abbr": "UTSA",
+    "name": "UTSA",
+    "display": "UTSA Roadrunners",
+    "season": {
+     "off_epa": 0.1189,
+     "off_sr": 0.4555,
+     "def_epa": 0.0387,
+     "def_sr": 0.4249,
+     "games": 12,
+     "ranks": {
+      "off_epa": 35,
+      "off_sr": 44,
+      "def_epa": 74,
+      "def_sr": 60
+     }
+    },
+    "last3": {
+     "off_epa": -0.0729,
+     "off_sr": 0.3858,
+     "def_epa": -0.1067,
+     "def_sr": 0.3651,
+     "games": 3,
+     "ranks": {
+      "off_epa": 103,
+      "off_sr": 112,
+      "def_epa": 20,
+      "def_sr": 12
+     }
+    },
+    "net": 0.0801,
+    "net_rank": 44,
+    "record": "10-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 8,
+    "qb": {
+     "regular": "Owen McCown",
+     "dropbacks": 372,
+     "epa_db": 0.076,
+     "rank": 68
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 58,
+     "fpi": 76,
+     "own_net": 44
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.481
+   },
+   "away": {
+    "code": 249,
+    "abbr": "UNT",
+    "name": "North Texas",
+    "display": "North Texas Mean Green",
+    "season": {
+     "off_epa": 0.2008,
+     "off_sr": 0.4936,
+     "def_epa": 0.0674,
+     "def_sr": 0.4301,
+     "games": 12,
+     "ranks": {
+      "off_epa": 12,
+      "off_sr": 17,
+      "def_epa": 95,
+      "def_sr": 67
+     }
+    },
+    "last3": {
+     "off_epa": -0.0673,
+     "off_sr": 0.4389,
+     "def_epa": -0.0552,
+     "def_sr": 0.3938,
+     "games": 3,
+     "ranks": {
+      "off_epa": 100,
+      "off_sr": 69,
+      "def_epa": 39,
+      "def_sr": 36
+     }
+    },
+    "net": 0.1334,
+    "net_rank": 29,
+    "record": "8-4",
+    "last2_results": [
+     "L",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "W"
+    ],
+    "rest": 7,
+    "qb": {
+     "regular": "Tayven Jackson",
+     "dropbacks": 325,
+     "epa_db": 0.4,
+     "rank": 3
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 43,
+     "fpi": 61,
+     "own_net": 29
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.519
+   },
+   "fav": 2636,
+   "dog": 249,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 15 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UTSA last-3 top 25 in 2 of 4 \u00b7 \u2717 UNT last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 UTSA season outside 1-69: Def EPA allowed #74 \u00b7 \u2717 UNT season top 25: Off EPA/play #12, Off success #17"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "UNT: consensus #43, ESPN FPI #61"
+     }
+    ],
+    "fails": [
+     "Score 15 (watch list from 18, qualifies at 28)"
+    ],
+    "hero": {
+     "score": 15,
+     "band": "red",
+     "parts": {
+      "fav_strength": 2,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 1,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for UTSA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC05UNTUTSA",
+    "fav_prob": 0.635,
+    "bid": 0.63,
+    "ask": 0.64
+   },
+   "locked_at": "2026-12-05T16:00:41-08:00",
+   "readout": {
+    "matchup": "UNT @ UTSA",
+    "fav": "UTSA",
+    "dog": "UNT",
+    "summary": "No track: score 15 (Watch list starts at 18). American title game at the Alamodome, a rematch of UTSA's 35-16 win on Nov 14, when UNT QB Tayven Jackson broke his collarbone. UTSA (10-2, 6-0 at home) is favored by 4.5 to 7.5 (Dimers -6.5, -186; Dimers 66.3%, numberFire 59.8%); coach Jeff Traylor has taken the Baylor job but coaches this game. Previews split: SI, VSiN, FanDuel's Austan Kas, Pick Dawgz and the Denton Record-Chronicle (33-31) back North Texas for its net EPA and run game against a weak UTSA rush defense; Yahoo/SB Nation, College Football News, Doc's, Covers and Dimers (31-26) favor UTSA. Jackson has not been cleared and is a game-time decision (ESPN's Pete Thamel via RotoWire); WR James Tyre is expected to start.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan)",
+      "side": "dog",
+      "bet": "North Texas +7.5 (-115)",
+      "price": "UTSA -295 / UNT +240 (BetMGM)",
+      "note": "UNT 34th net adj. EPA vs UTSA 53rd; can run"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "dog",
+      "bet": "North Texas +6.5",
+      "note": "spread nearer a field goal without Jackson, less with him"
+     },
+     {
+      "source": "FanDuel Research (Austan Kas)",
+      "side": "dog",
+      "bet": "North Texas +6.5 (-108); McCown Under 214.5 pass yds",
+      "note": "SP+ gap 1.9 points; UNT 21st adj. EPA/play"
+     },
+     {
+      "source": "Pick Dawgz (Nick Lagouretos)",
+      "side": "dog",
+      "bet": "North Texas +7.5",
+      "price": "UTSA -205 / UNT +170",
+      "note": "UTSA's last two wins by 2 and 6"
+     },
+     {
+      "source": "Denton Record-Chronicle (Brett Vito)",
+      "side": "dog",
+      "bet": "North Texas to win (score prediction)",
+      "note": "UNT 'due' despite 1-7 Alamodome record"
+     },
+     {
+      "source": "Yahoo Sports / SB Nation (Steve Helwick)",
+      "side": "fav",
+      "bet": "UTSA to win (score prediction)",
+      "note": "29-1 at Alamodome; depleted UNT QB room vs pass D"
+     },
+     {
+      "source": "Covers (Chris Vasile)",
+      "side": "fav",
+      "bet": "UTSA ML",
+      "price": "UTSA 72% (Kalshi)",
+      "note": "better quarterback at home"
+     },
+     {
+      "source": "Doc's Sports (Tony Sink)",
+      "side": "fav",
+      "bet": "UTSA -8",
+      "note": "UNT allows 29.1 ppg (108th)"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "UTSA to win (projection, no bet)",
+      "price": "UTSA -240; 59.8% numberFire",
+      "note": "model projection"
+     },
+     {
+      "source": "Yahoo Sports / College Football News (Pete Fiutak)",
+      "side": "fav",
+      "bet": "UTSA -4.5",
+      "note": "UNT's thin QB room; UTSA's short passing game at the Alamodome"
+     },
+     {
+      "source": "SI Betting (straight-up picks)",
+      "side": "dog",
+      "bet": "North Texas to win",
+      "price": "UNT +225",
+      "note": "net EPA and success rate; runs on UTSA's weak rush defense"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "UTSA to win (projection, no bet)",
+      "price": "UTSA -186; 66.3% Dimers",
+      "note": "model projection"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Yahoo Sports / SB Nation",
+      "fav": 28,
+      "dog": 17
+     },
+     {
+      "source": "Denton Record-Chronicle",
+      "fav": 31,
+      "dog": 33
+     },
+     {
+      "source": "Yahoo Sports / College Football News",
+      "fav": 37,
+      "dog": 20
+     },
+     {
+      "source": "Dimers",
+      "fav": 31,
+      "dog": 26
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "A'Marion Peterson",
+       "status": "Unknown",
+       "note": "hurt Nov 21 vs UAB, missed the last game (Yahoo, Dec 4)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Tayven Jackson",
+       "status": "Game-time decision",
+       "note": "QB, broken collarbone Nov 14 (surgery); not yet cleared, expected to dress and warm up, decision up to kickoff and not expected to play the full game if cleared (Pete Thamel via RotoWire, Dec 4; Denton RC Dec 4)"
+      },
+      {
+       "player": "James Tyre",
+       "status": "Expected to start",
+       "note": "WR filling in at QB; 9 of 10, 122 yards vs UAB; expected to start again (RotoWire Dec 4, Yahoo Dec 4)"
+      },
+      {
+       "player": "Jahiem White",
+       "status": "Limited",
+       "note": "RB, 1,400+ yards; limited in practice, eight carries last game (VSiN Dec 2, Yahoo Dec 4)"
+      },
+      {
+       "player": "Chris Jimerson Jr.",
+       "status": "Torn ACL",
+       "note": "backup QB (Yahoo Dec 4)"
+      },
+      {
+       "player": "Chaston Ditta",
+       "status": "Sidelined",
+       "note": "backup QB, injured (Yahoo Dec 4)"
+      },
+      {
+       "player": "Brec Long",
+       "status": "Out",
+       "note": "TE (Denton RC Dec 3)"
+      },
+      {
+       "player": "Corri Milliner",
+       "status": "Out",
+       "note": "WR (Denton RC Dec 3)"
+      }
+     ],
+     "note": "From previews and reports read (Dec 2-5); no official college injury report found. UTSA coach Jeff Traylor was announced as Baylor's coach Nov 29 but coaches this game (UTSA Athletics, Dec 4); UTSA lists no current injuries there."
+    },
+    "sources": [
+     {
+      "site": "Yahoo Sports / SB Nation",
+      "url": "https://sports.yahoo.com/college-football/articles/2026-american-championship-game-preview-100000968.html"
+     },
+     {
+      "site": "FanDuel Research (Austan Kas)",
+      "url": "https://www.fanduel.com/research/utsa-north-texas-prediction-picks-american-championship"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://www.fanduel.com/research/utsa-vs-north-texas-aac-championship-college-football-odds-picks-best-bets-12-5-2026"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/north-texas-vs-utsa-prediction-odds-and-key-players-for-college-football-american-conference-championship-game-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/north-texas-vs-utsa-american-championship-game-prediction-and-preview/"
+     },
+     {
+      "site": "Pick Dawgz",
+      "url": "https://pickdawgz.com/college-football-picks/north-texas-vs-utsa-prediction-12-5-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "Denton Record-Chronicle",
+      "url": "https://dentonrc.com/sports/colleges/mean_green/prediction-unt-will-break-alamodome-curse-knock-off-utsa-in-american-title-game/article_4aa3a260-16c2-4a16-b7e7-a4b5a4c4eb31.html"
+     },
+     {
+      "site": "Covers (moneyline picks)",
+      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-championship-week-2026"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/north-texas-mean-green-vs-utsa-roadrunners-prediction-12-5-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "VegasInsider",
+      "url": "https://www.vegasinsider.com/college-football/north-texas-vs-utsa-prediction-odds-december-5-2026/"
+     },
+     {
+      "site": "Yahoo Sports / College Football News",
+      "url": "https://sports.yahoo.com/college-football/articles/north-texas-utsa-prediction-american-233417921.html"
+     },
+     {
+      "site": "CBS Sports (SportsLine model)",
+      "url": "https://www.cbssports.com/betting/news/utsa-north-texas-prediction-odds-2026-american-conference-championship-game-picks/"
+     },
+     {
+      "site": "Yahoo Sports / Dallas Morning News",
+      "url": "https://sports.yahoo.com/college-football/articles/inside-north-texas-improbable-quarterback-120000035.html"
+     },
+     {
+      "site": "SI Betting (straight-up picks)",
+      "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-conference-championship-week-georgia-will-win-sec"
+     },
+     {
+      "site": "RotoWire (Thamel report)",
+      "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-could-be-game-time-call-saturday-242644"
+     },
+     {
+      "site": "Denton Record-Chronicle (gameday)",
+      "url": "https://dentonrc.com/sports/colleges/mean_green/north-texas-gameday-unt-aiming-to-fulfill-neal-brown-s-projection-win-american-title/article_7748ba3e-fc58-4f2d-b46f-07246d9f7d5c.html"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_14_utsa_unt"
+     },
+     {
+      "site": "UTSA Athletics",
+      "url": "https://goutsa.com/news/2026/12/04/utsa-to-face-north-texas-in-llh-healthcare-american-football-championship"
+     }
+    ],
+    "updated": "2026-12-05T05:58-08:00"
+   },
+   "score": {
+    "home": 39,
+    "away": 38
+   }
   }
  ],
  "notes": [],
@@ -4286,10 +4294,10 @@
   "week": 14,
   "games": 10,
   "range_short": "FBS games, any spread",
-  "upcoming": 2,
+  "upcoming": 0,
   "qualified": 0,
   "watch": 0,
   "other_fbs_games": 0,
-  "built_label": "Sat Dec 5, 4:00 PM PT"
+  "built_label": "Sat Dec 5, 9:30 PM PT"
  }
 }
