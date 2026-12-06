@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-06T10:15:48-08:00",
- "built_label": "Sun Dec 6, 10:15 AM PT",
+ "built_at": "2026-12-06T11:15:37-08:00",
+ "built_label": "Sun Dec 6, 11:15 AM PT",
  "games": [
   {
    "id": "401873098",
@@ -11,14 +11,14 @@
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "9:13 - 1st",
+   "detail": "6:34 - 2nd",
    "neutral": false,
    "venue": "Mercedes-Benz Stadium",
    "home_code": "ATL",
    "away_code": "DET",
    "score": {
-    "home": 0,
-    "away": 6
+    "home": 2,
+    "away": 7
    },
    "line_source": "DraftKings",
    "open_spread": -3.5,
@@ -99,14 +99,33 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Jahan Dotson"
+     "Michael Penix",
+     "Michael Penix Jr."
     ],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
+    "qb_out": [
+     "Michael Penix Jr."
+    ],
+    "qb_active": false,
+    "qb_reset": "Michael Penix Jr. out",
     "injury_list": [
+     {
+      "name": "Beaux Collins",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Sydney Brown",
+      "pos": "S",
+      "status": "Questionable"
+     },
+     {
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "status": "Out"
+     },
      {
       "name": "Jack Strand",
       "pos": "QB",
@@ -115,21 +134,6 @@
      {
       "name": "Cameron Williams",
       "pos": "OL",
-      "status": "Out"
-     },
-     {
-      "name": "Robert Longerbeam",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Darren Hall",
-      "pos": "S",
       "status": "Out"
      }
     ],
@@ -208,12 +212,19 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [],
+    "key_questionable": [
+     "Penei Sewell"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Penei Sewell",
+      "pos": "OT",
+      "status": "Questionable"
+     },
      {
       "name": "Derrick Moore",
       "pos": "DE",
@@ -233,11 +244,6 @@
       "name": "Keith Abney II",
       "pos": "CB",
       "status": "Out"
-     },
-     {
-      "name": "Malcolm Rodriguez",
-      "pos": "LB",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -339,7 +345,16 @@
      "adjusted_gap": 0.066,
      "adjusted_recent_gap": 0.112
     },
-    "flags": [],
+    "flags": [
+     {
+      "level": "red",
+      "text": "Underdog QB change (Michael Penix Jr. out): call capped at Lean"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Penei Sewell"
+     }
+    ],
     "under": {
      "passes": false,
      "ranks": [
@@ -769,14 +784,14 @@
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "10:15 - 1st",
+   "detail": "4:43 - 2nd",
    "neutral": false,
    "venue": "Soldier Field",
    "home_code": "CHI",
    "away_code": "JAX",
    "score": {
     "home": 0,
-    "away": 0
+    "away": 9
    },
    "line_source": "DraftKings",
    "open_spread": -2.5,
@@ -1209,13 +1224,13 @@
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "9:33 - 1st",
+   "detail": "5:19 - 2nd",
    "neutral": false,
    "venue": "Huntington Bank Field",
    "home_code": "CLE",
    "away_code": "CIN",
    "score": {
-    "home": 7,
+    "home": 14,
     "away": 7
    },
    "line_source": "DraftKings",
@@ -1641,14 +1656,14 @@
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "10:58 - 1st",
+   "detail": "2:00 - 2nd",
    "neutral": false,
    "venue": "Caesars Superdome",
    "home_code": "NO",
    "away_code": "GB",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 7,
+    "away": 10
    },
    "line_source": "DraftKings",
    "open_spread": -4.5,
@@ -1729,18 +1744,24 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Quincy Riley",
-     "Tyler Shough"
+     "Quincy Riley"
     ],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [
-     "Tyler Shough"
-    ],
-    "qb_active": false,
-    "qb_reset": "Tyler Shough out",
+    "qb_out": [],
+    "qb_active": true,
     "injury_list": [
+     {
+      "name": "CJ Donaldson",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Barion Brown",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Quincy Riley",
       "pos": "CB",
@@ -1754,16 +1775,6 @@
      {
       "name": "Nathan Shepherd",
       "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Tyler Shough",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Easton Kilty",
-      "pos": "OT",
       "status": "Out"
      }
     ],
@@ -1970,12 +1981,7 @@
      "adjusted_gap": 0.05,
      "adjusted_recent_gap": 0.06
     },
-    "flags": [
-     {
-      "level": "red",
-      "text": "Underdog QB change (Tyler Shough out): call capped at Lean"
-     }
-    ],
+    "flags": [],
     "under": {
      "passes": false,
      "ranks": [
@@ -2066,14 +2072,14 @@
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "10:54 - 1st",
+   "detail": "2:06 - 2nd",
    "neutral": false,
    "venue": "MetLife Stadium",
    "home_code": "NYG",
    "away_code": "SF",
    "score": {
-    "home": 3,
-    "away": 0
+    "home": 16,
+    "away": 13
    },
    "line_source": "DraftKings",
    "open_spread": -3.0,
@@ -2268,7 +2274,9 @@
      "Deebo Samuel",
      "Dominick Puni"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Malik Mustapha"
+    ],
     "key_long_term": [],
     "interior_ol_out": [
      "Dominick Puni"
@@ -2276,6 +2284,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Malik Mustapha",
+      "pos": "S",
+      "status": "Questionable"
+     },
      {
       "name": "Dominick Puni",
       "pos": "G",
@@ -2294,11 +2307,6 @@
      {
       "name": "Khalid Kareem",
       "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Ephesians Prysock",
-      "pos": "CB",
       "status": "Out"
      }
     ],
@@ -2421,6 +2429,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3, 7"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Malik Mustapha"
      }
     ],
     "under": {
@@ -2519,24 +2531,24 @@
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "8:10 - 1st",
+   "detail": "1:16 - 2nd",
    "neutral": false,
    "venue": "Raymond James Stadium",
    "home_code": "TB",
    "away_code": "LAC",
    "score": {
-    "home": 3,
-    "away": 0
+    "home": 6,
+    "away": 3
    },
-   "line_source": "nflverse",
-   "open_spread": null,
+   "line_source": "DraftKings",
+   "open_spread": 1.5,
    "total": 41.5,
-   "total_open": null,
-   "fav_ml": null,
+   "total_open": 46.5,
+   "fav_ml": -298.0,
    "favorite": "home",
    "spread": -6.0,
-   "movement": null,
-   "total_move": null,
+   "movement": 7.5,
+   "total_move": -5.0,
    "fav_home": true,
    "home": {
     "code": "TB",
@@ -2846,14 +2858,23 @@
      "adjusted_gap": 0.092,
      "adjusted_recent_gap": 0.079
     },
-    "flags": [],
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "Line moved +7.5 toward the favorite (4+): downgrade"
+     },
+     {
+      "level": "yellow",
+      "text": "Line crossed key number 3"
+     }
+    ],
     "under": {
      "passes": false,
      "ranks": [
       25,
       32
      ],
-     "total_move": null,
+     "total_move": -5.0,
      "note": ""
     },
     "call": "Watch list",
@@ -3190,13 +3211,13 @@
    "kick_pt": "Sun 10:00 AM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "12:53 - 1st",
+   "detail": "3:16 - 2nd",
    "neutral": false,
    "venue": "Nissan Stadium",
    "home_code": "TEN",
    "away_code": "WAS",
    "score": {
-    "home": 7,
+    "home": 13,
     "away": 0
    },
    "line_source": "DraftKings",
@@ -3279,7 +3300,6 @@
     "injuries_known": true,
     "key_out": [
      "Alontae Taylor",
-     "Dan Moore",
      "John Franklin-Myers"
     ],
     "key_questionable": [],
@@ -3288,6 +3308,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Truman Jones",
+      "pos": "DE",
+      "status": "Questionable"
+     },
      {
       "name": "John Franklin-Myers",
       "pos": "DE",
@@ -3306,11 +3331,6 @@
      {
       "name": "Chandler Zavala",
       "pos": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Dan Moore Jr.",
-      "pos": "OT",
       "status": "Out"
      }
     ],
@@ -3392,12 +3412,19 @@
      "Amik Robertson",
      "Antonio Williams"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Jayden Daniels"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "status": "Questionable"
+     },
      {
       "name": "Athan Kaliakmanis",
       "pos": "QB",
@@ -3416,11 +3443,6 @@
      {
       "name": "Amik Robertson",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Tanoa Togiai",
-      "pos": "G",
       "status": "Out"
      }
     ],
@@ -3526,6 +3548,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Jayden Daniels"
      }
     ],
     "under": {
@@ -4831,10 +4857,10 @@
    "open_spread": -3.5,
    "total": 44.5,
    "total_open": 42.5,
-   "fav_ml": -316.0,
+   "fav_ml": -297.0,
    "favorite": "home",
-   "spread": -7.0,
-   "movement": 3.5,
+   "spread": -6.5,
+   "movement": 3.0,
    "total_move": 2.0,
    "fav_home": true,
    "home": {
@@ -5156,10 +5182,6 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Line crossed key number 7"
-     },
-     {
-      "level": "yellow",
       "text": "Favorite questionable: Christian Darrisaw, Jordan Addison"
      },
      {
@@ -5185,7 +5207,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 19,
       "dog_rank": 20,
-      "in_range": true,
+      "in_range": false,
       "met": false
      },
      {
@@ -5195,7 +5217,7 @@
       "dog_metric": "off_sr",
       "fav_rank": 19,
       "dog_rank": 24,
-      "in_range": true,
+      "in_range": false,
       "met": false
      },
      {
@@ -5205,7 +5227,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 12,
       "dog_rank": 20,
-      "in_range": true,
+      "in_range": false,
       "met": false
      }
     ]
@@ -5213,9 +5235,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC06CARMIN",
-    "fav_prob": 0.735,
-    "bid": 0.73,
-    "ask": 0.74
+    "fav_prob": 0.725,
+    "bid": 0.72,
+    "ask": 0.73
    },
    "votes": {
     "fav": 4,
@@ -5282,7 +5304,7 @@
    "open_spread": 1.5,
    "total": 44.5,
    "total_open": 48.5,
-   "fav_ml": -448.0,
+   "fav_ml": -449.0,
    "favorite": "away",
    "spread": -8.5,
    "movement": 10.0,
@@ -7358,6 +7380,6 @@
   "watch": 5,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sun Dec 6, 10:15 AM PT"
+  "built_label": "Sun Dec 6, 11:15 AM PT"
  }
 }
