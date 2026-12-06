@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-06T14:15:37-08:00",
- "built_label": "Sun Dec 6, 2:15 PM PT",
+ "built_at": "2026-12-06T15:15:44-08:00",
+ "built_label": "Sun Dec 6, 3:15 PM PT",
  "games": [
   {
    "id": "401873104",
@@ -11,16 +11,16 @@
    "kick_pt": "Sun 1:05 PM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "5:49 - 2nd",
+   "detail": "2:23 - 3rd",
    "neutral": false,
    "venue": "State Farm Stadium",
    "home_code": "ARI",
    "away_code": "PHI",
    "score": {
-    "home": 14,
-    "away": 28
+    "home": 26,
+    "away": 35
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -8.5,
    "total": 38.5,
    "total_open": 43.5,
@@ -435,16 +435,16 @@
    "kick_pt": "Sun 1:05 PM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "3:25 - 2nd",
+   "detail": "3:58 - 3rd",
    "neutral": false,
    "venue": "Empower Field at Mile High",
    "home_code": "DEN",
    "away_code": "MIA",
    "score": {
-    "home": 13,
+    "home": 34,
     "away": 3
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -9.5,
    "total": 36.5,
    "total_open": 42.5,
@@ -637,6 +637,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Seydou Traore",
+      "pos": "TE",
+      "status": "Questionable"
+     },
+     {
       "name": "Willie Gay Jr.",
       "pos": "LB",
       "status": "Out"
@@ -654,11 +659,6 @@
      {
       "name": "Jared Wayne",
       "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Christian Haynes",
-      "pos": "G",
       "status": "Out"
      }
     ],
@@ -1193,16 +1193,16 @@
    "kick_pt": "Sun 1:25 PM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "12:05 - 2nd",
+   "detail": "11:43 - 3rd",
    "neutral": false,
    "venue": "U.S. Bank Stadium",
    "home_code": "MIN",
    "away_code": "CAR",
    "score": {
-    "home": 17,
-    "away": 0
+    "home": 20,
+    "away": 3
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 45.5,
    "total_open": 42.5,
@@ -1616,16 +1616,16 @@
    "kick_pt": "Sun 1:25 PM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "13:11 - 2nd",
+   "detail": "12:45 - 3rd",
    "neutral": false,
    "venue": "Gillette Stadium",
    "home_code": "NE",
    "away_code": "BUF",
    "score": {
-    "home": 14,
-    "away": 7
+    "home": 20,
+    "away": 10
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 44.5,
    "total_open": 48.5,
@@ -2061,7 +2061,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 36.5,
    "total_open": 41.5,
@@ -2502,7 +2502,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 51.5,
    "total_open": 48.5,
@@ -2951,7 +2951,7 @@
     "home": 10,
     "away": 17
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 3.5,
    "total": 43.5,
    "total_open": 47.5,
@@ -3385,7 +3385,7 @@
     "home": 12,
     "away": 20
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 54.5,
    "total_open": 47.5,
@@ -3473,11 +3473,6 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Michael Penix Jr.",
-      "pos": "QB",
-      "status": "Questionable"
-     },
-     {
       "name": "Beaux Collins",
       "pos": "WR",
       "status": "Questionable"
@@ -3496,6 +3491,11 @@
       "name": "Jack Strand",
       "pos": "QB",
       "status": "Out"
+     },
+     {
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -4155,7 +4155,7 @@
     "home": 27,
     "away": 9
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -2.5,
    "total": 42.5,
    "total_open": 47.5,
@@ -4236,12 +4236,19 @@
     "key_out": [
      "Colston Loveland"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Caleb Williams"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "status": "Questionable"
+     },
      {
       "name": "Josh Blackwell",
       "pos": "CB",
@@ -4260,11 +4267,6 @@
      {
       "name": "Colston Loveland",
       "pos": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Jayden Loving",
-      "pos": "DT",
       "status": "Out"
      }
     ],
@@ -4489,6 +4491,10 @@
      },
      {
       "level": "yellow",
+      "text": "Favorite questionable: Caleb Williams"
+     },
+     {
+      "level": "yellow",
       "text": "Underdog questionable: Cole Van Lanen"
      }
     ],
@@ -4597,7 +4603,7 @@
     "home": 27,
     "away": 10
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -5031,7 +5037,7 @@
     "home": 20,
     "away": 33
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 44.5,
    "total_open": 45.5,
@@ -5447,7 +5453,7 @@
     "home": 23,
     "away": 33
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.0,
    "total": 47.5,
    "total_open": 47.5,
@@ -5539,7 +5545,7 @@
      {
       "name": "Colton Hood",
       "pos": "CB",
-      "status": "Out"
+      "status": "Questionable"
      },
      {
       "name": "Francis Mauigoa",
@@ -5901,7 +5907,7 @@
     "home": 20,
     "away": 12
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 41.5,
    "total_open": 46.5,
@@ -6581,7 +6587,7 @@
     "home": 27,
     "away": 20
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 41.5,
    "total_open": 46.5,
@@ -7028,6 +7034,6 @@
   "watch": 2,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sun Dec 6, 2:15 PM PT"
+  "built_label": "Sun Dec 6, 3:15 PM PT"
  }
 }
