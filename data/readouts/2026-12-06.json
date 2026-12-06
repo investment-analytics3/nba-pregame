@@ -1,106 +1,523 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-05T22:55-08:00",
+  "updated": "2026-12-06T09:58-08:00",
   "games": {
     "401937096": {
       "matchup": "PHX @ HOU",
       "fav": "HOU",
       "dog": "PHX",
-      "summary": "Every source we found expects Houston to win at home. The Rockets (17-5) have won five straight and lead the West, while Phoenix (10-11) is 2-3 over its last five. The iHeart/Fox Sports model projects Rockets 119-107 and backs Houston on the moneyline (-392) and -9.5, noting Houston won the last meeting 116-104 on Nov 25. Dimers' model gives Houston 77.5% and projects 115-106. That margin is just inside the spread, so Dimers leans slightly to Phoenix +9.5 (52.5%). Sportsgambler takes Rockets -9.5 (120-106), citing an eight-game home winning streak. For injuries, Phoenix is without Mark Williams (shoulder). Dejounte Murray's status differs between sources: iHeart lists him Out, but the official report has him Questionable. Houston's Fred VanVleet and Isaiah Crawford are listed day-to-day.",
+      "summary": "Most analysts back Houston, and the morning picks lean to the Rockets covering -9.5. SI Betting, Action Network (Matt Moore), Sports Mole and Sportsgambler all take Houston -9.5: the Rockets (17-5) have won five straight, are 12-1 at home and have the league's top offense, while Phoenix is 4-9 against teams at .500 or better. Moore's ratings make Houston an 11-15 point favorite and point to second-chance points and pick-and-roll defense. The models are tighter: Dimers gives Houston 78% and projects 115-106, so it likes Phoenix +9.5, and iHeart projects 119-107. Covers' moneyline column is the contrarian view, taking Phoenix at 23%. On the 6 AM ET official report Dejounte Murray (reconditioning) is Questionable and Mark Williams Out; Houston's Tari Eason (illness) and Isaiah Crawford (knee) are Questionable.",
       "picks": [
-        {"source": "iHeart / Fox Sports model", "side": "fav", "bet": "HOU ML -392; HOU -9.5; Over 220.5", "price": "HOU -392", "note": "Model 119-107; Houston 5 straight wins, 13-9 ATS"},
-        {"source": "Dimers", "side": "fav", "bet": "No free best bet; model lean PHX +9.5 (52.5%)", "price": "HOU 77.5% (ML -400)", "note": "Model projects a 9-point Houston win, just under the spread"},
-        {"source": "Sportsgambler", "side": "fav", "bet": "HOU -9.5 (-114, BetMGM)", "price": "HOU -400", "note": "Rockets on an 8-game home win streak, 9-1 at home"},
-        {"source": "Pickswise", "side": "fav", "bet": "HOU ML (best price -400, Novig)", "price": "HOU 62.6% (page figure)", "note": "Houston 4-1 in last five, five-game win streak"}
+        {
+          "source": "SI Betting",
+          "side": "fav",
+          "bet": "HOU -9.5 (-115); best bet Jabari Smith Jr. Over 13.5 pts",
+          "price": "HOU -440",
+          "note": "17-5, top offense, 12-1 at home; Suns 4-9 vs .500+ teams"
+        },
+        {
+          "source": "Action Network (Yahoo)",
+          "side": "fav",
+          "bet": "HOU -9.5 (-114)",
+          "price": "HOU -450",
+          "note": "Own line HOU -11.2 to -15; second-chance and pick-and-roll edges"
+        },
+        {
+          "source": "Sports Mole",
+          "side": "fav",
+          "bet": "HOU -9.5",
+          "note": "12-1 at home (+11.6); Suns 4-5 on the road"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "Best value: PHX +9.5 (49c, Polymarket)",
+          "price": "HOU 78.4%",
+          "note": "Model 115-106: Houston wins, just short of the spread"
+        },
+        {
+          "source": "Covers (moneyline picks)",
+          "side": "dog",
+          "bet": "PHX ML",
+          "price": "PHX 23% (Polymarket)",
+          "note": "Contrarian: says Jalen Green trade helps Phoenix (addition by subtraction)"
+        },
+        {
+          "source": "iHeart / Fox Sports model",
+          "side": "fav",
+          "bet": "HOU ML -392; HOU -9.5; Over 220.5",
+          "price": "HOU -392",
+          "note": "Model 119-107; five straight wins (Dec 5 preview)"
+        },
+        {
+          "source": "Sportsgambler",
+          "side": "fav",
+          "bet": "HOU -9.5 (-114, BetMGM)",
+          "price": "HOU -400",
+          "note": "Eight-game home win streak (Dec 5 preview)"
+        },
+        {
+          "source": "Pickswise",
+          "side": "fav",
+          "bet": "HOU ML (best price -400, Novig)",
+          "note": "Five-game win streak (Dec 5 preview)"
+        }
       ],
       "scores": [
-        {"source": "iHeart / Fox Sports model", "fav": 119, "dog": 107},
-        {"source": "Dimers", "fav": 115, "dog": 106},
-        {"source": "Sportsgambler", "fav": 120, "dog": 106}
+        {
+          "source": "Dimers",
+          "fav": 115,
+          "dog": 106
+        },
+        {
+          "source": "iHeart / Fox Sports model",
+          "fav": 119,
+          "dog": 107
+        },
+        {
+          "source": "Sportsgambler",
+          "fav": 120,
+          "dog": 106
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Fred VanVleet", "status": "Day-to-day", "note": "knee (iHeart, Dec 5)"},
-          {"player": "Isaiah Crawford", "status": "Day-to-day", "note": "left knee (iHeart, Dec 5; Pickswise lists him too)"},
-          {"player": "Tari Eason", "status": "Listed", "note": "illness (Pickswise injury table, Dec 5)"}
+          {
+            "player": "Tari Eason",
+            "status": "Questionable",
+            "note": "illness (official report, Dec 6 6 AM ET; SI Betting)"
+          },
+          {
+            "player": "Isaiah Crawford",
+            "status": "Questionable",
+            "note": "left knee hyperextension (official report, Dec 6)"
+          },
+          {
+            "player": "Julian Phillips",
+            "status": "Out",
+            "note": "G League two-way (official report, Dec 6)"
+          },
+          {
+            "player": "Quadir Copeland",
+            "status": "Out",
+            "note": "G League two-way (official report, Dec 6)"
+          }
         ],
         "dog": [
-          {"player": "Mark Williams", "status": "Out", "note": "left shoulder (iHeart + Pickswise, Dec 5; Pickswise return est. Feb 2)"},
-          {"player": "Dejounte Murray", "status": "Out", "note": "iHeart (Dec 5) says Out (ankle); the official NBA report on the board (Dec 6 12:30 AM ET) has him Questionable (reconditioning)"}
+          {
+            "player": "Dejounte Murray",
+            "status": "Questionable",
+            "note": "return-to-competition reconditioning (official report, Dec 6 6 AM ET; SI Betting)"
+          },
+          {
+            "player": "Mark Williams",
+            "status": "Out",
+            "note": "left shoulder surgery (official report, Dec 6)"
+          }
         ],
-        "note": "Night-before statuses; the morning run will refresh them."
+        "note": "Official NBA report, Dec 6 6:00 AM ET. Fred VanVleet is not on it (iHeart's Dec 5 page listed him day-to-day); Action Network calls Houston's report clean apart from these."
       },
       "sources": [
-        {"site": "iHeart / Fox Sports (model)", "url": "https://foxsports1450.iheart.com/content/2026-12-05-suns-vs-rockets-predictions-odds-stats-dec-6/"},
-        {"site": "Dimers", "url": "https://www.dimers.com/nba/predictions/2026_48_hou_phx"},
-        {"site": "Sportsgambler", "url": "https://www.sportsgambler.com/betting-tips/basketball/phoenix-suns-vs-houston-rockets-prediction-odds-6838437/"},
-        {"site": "Pickswise", "url": "https://www.pickswise.com/nba/games/houston-rockets-phoenix-suns-nba-2026-12-06-1530/"}
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/suns-vs-rockets-prediction-odds-and-best-nba-prop-bets-for-sunday-dec-6-2026"
+        },
+        {
+          "site": "Action Network (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/betting/articles/suns-vs-rockets-prediction-pick-121648526.html"
+        },
+        {
+          "site": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview-index/best-bets-and-predictions-for-every-game--sunday-6-december_610621.html"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/phoenix-suns-vs-houston-rockets-prediction-12-06-2026-ac"
+        },
+        {
+          "site": "Covers (moneyline picks)",
+          "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-6-2026"
+        },
+        {
+          "site": "iHeart / Fox Sports (model)",
+          "url": "https://foxsports1450.iheart.com/content/2026-12-05-suns-vs-rockets-predictions-odds-stats-dec-6/"
+        },
+        {
+          "site": "Sportsgambler",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/phoenix-suns-vs-houston-rockets-prediction-odds-6838437/"
+        },
+        {
+          "site": "Pickswise",
+          "url": "https://www.pickswise.com/nba/games/houston-rockets-phoenix-suns-nba-2026-12-06-1530/"
+        },
+        {
+          "site": "NBA official injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_00AM.pdf"
+        }
       ]
     },
     "401937102": {
       "matchup": "SAC @ DEN",
       "fav": "DEN",
       "dog": "SAC",
-      "summary": "Both sources expect Denver to win easily, but neither likes laying the big number. numberFire (FanDuel Research) gives the Nuggets an 87% chance at -769 / -14.5. The iHeart/Fox Sports model projects Nuggets 120-107 and takes Denver on the moneyline (-794), but it also takes the Kings +14.5 and the Under 228.5. The worry for Denver is form: the Nuggets (11-9) have lost three straight and are only 8-12 ATS, including 3-5 ATS at home. Sacramento (2-19) has lost several in a row (FanDuel says five, iHeart says three), and is 2-19 as a moneyline underdog. The Kings are without Zach LaVine (knee) and Ben Simmons (Achilles, out for the season). Denver's only listed injury is Spencer Jones (thumb).",
+      "summary": "Everyone expects Denver to win, but almost nobody wants to lay the 14.5. Dimers gives the Nuggets 85% (121-109) and Predictem projects 117-105, numberFire 87% and Covers' moneyline column backs Denver as a get-right game against a Kings team (2-19) that just fired its coach. On the spread, Dimers and PickDawgz take Sacramento +13.5/+14.5, pointing to Denver's three-game skid and 8-12 ATS record; SI Betting passes on the side. The analysts split on the total: SI and Sports Mole like the Over (two weak defenses), Covers and Predictem the Under (both offenses slumping, Denver under in 13 of 20). Zach LaVine (knee) is Out on the official report, Ben Simmons is out for the season, and Denver's only injury is Spencer Jones (thumb).",
       "picks": [
-        {"source": "numberFire (FanDuel Research)", "side": "fav", "bet": "Nuggets to win (no separate best bet)", "price": "DEN 87% (ML -769)", "note": "Projected winner; Kings 2-19 and on a losing streak"},
-        {"source": "iHeart / Fox Sports model", "side": "fav", "bet": "DEN ML -794; SAC +14.5; Under 228.5", "price": "DEN -794", "note": "Model 120-107: Denver wins but doesn't cover; Nuggets 8-12 ATS"}
+        {
+          "source": "SI Betting",
+          "side": "fav",
+          "bet": "Over 230.5 (-108); best bet Jamal Murray Over 24.5 pts; passes on the spread",
+          "price": "DEN -940",
+          "note": "Both defenses poor (SAC 29th, DEN 22nd); side = favorite by price only"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "Best value: SAC +13.5 (-104, FanDuel)",
+          "price": "DEN 84.8%",
+          "note": "Model 121-109: Denver wins but doesn't cover"
+        },
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "Under 229.5 (-115); passes on the spread",
+          "note": "Projects 117-105; Denver under in 13 of 20, Kings score 106 a game"
+        },
+        {
+          "source": "Covers (game preview)",
+          "side": "fav",
+          "bet": "Under 229.5; SGP with Jokic Over 23.5 pts + Over 11.5 reb",
+          "price": "DEN 88% (implied)",
+          "note": "Both offenses slumping; side = favorite by price only"
+        },
+        {
+          "source": "Covers (moneyline picks)",
+          "side": "fav",
+          "bet": "DEN ML",
+          "price": "DEN 87% (Polymarket)",
+          "note": "Get-right game; Denver won 8 of the last 9 meetings"
+        },
+        {
+          "source": "PickDawgz",
+          "side": "dog",
+          "bet": "SAC +14.5 (-118)",
+          "price": "SAC +650",
+          "note": "Spread pick: Nuggets lost 4 of 5; 'Kings or pass'"
+        },
+        {
+          "source": "Sports Mole",
+          "side": "fav",
+          "bet": "Over 228.5",
+          "note": "Denver home games average 236.9 points; side = favorite by price only"
+        },
+        {
+          "source": "numberFire (FanDuel Research)",
+          "side": "fav",
+          "bet": "Nuggets to win",
+          "price": "DEN 87% (ML -769)",
+          "note": "Projected winner (Dec 6 preview)"
+        },
+        {
+          "source": "iHeart / Fox Sports model",
+          "side": "fav",
+          "bet": "DEN ML -794; SAC +14.5; Under 228.5",
+          "price": "DEN -794",
+          "note": "Model 120-107 (Dec 5 preview)"
+        }
       ],
       "scores": [
-        {"source": "iHeart / Fox Sports model", "fav": 120, "dog": 107}
+        {
+          "source": "Dimers",
+          "fav": 121,
+          "dog": 109
+        },
+        {
+          "source": "Predictem",
+          "fav": 117,
+          "dog": 105
+        },
+        {
+          "source": "iHeart / Fox Sports model",
+          "fav": 120,
+          "dog": 107
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Spencer Jones", "status": "Day-to-day", "note": "thumb (iHeart, Dec 5)"}
+          {
+            "player": "Spencer Jones",
+            "status": "Out",
+            "note": "left thumb sprain (official report, Dec 6 6 AM ET; SI Betting)"
+          },
+          {
+            "player": "DaRon Holmes II",
+            "status": "Out",
+            "note": "G League assignment (official report, Dec 6)"
+          },
+          {
+            "player": "Cam Whitmore",
+            "status": "Out",
+            "note": "G League two-way (official report, Dec 6)"
+          },
+          {
+            "player": "Bryce Hopkins",
+            "status": "Out",
+            "note": "G League two-way (official report, Dec 6)"
+          }
         ],
         "dog": [
-          {"player": "Zach LaVine", "status": "Out", "note": "knee (iHeart, Dec 5)"},
-          {"player": "Ben Simmons", "status": "Out for season", "note": "Achilles (iHeart, Dec 5)"}
+          {
+            "player": "Zach LaVine",
+            "status": "Out",
+            "note": "right knee patellofemoral pain (official report, Dec 6; SI, Covers, Predictem)"
+          },
+          {
+            "player": "Ben Simmons",
+            "status": "Out",
+            "note": "right Achilles surgery, out for season (official report, Dec 6)"
+          },
+          {
+            "player": "Alex Karaban",
+            "status": "Out",
+            "note": "G League assignment (official report, Dec 6)"
+          },
+          {
+            "player": "Jonathan Mogbo",
+            "status": "Out",
+            "note": "G League two-way (official report, Dec 6)"
+          },
+          {
+            "player": "Sean Pedulla",
+            "status": "Out",
+            "note": "G League two-way (official report, Dec 6)"
+          }
         ],
-        "note": "numberFire names no injuries. Night-before statuses; the morning run will refresh them."
+        "note": "Official NBA report, Dec 6 6:00 AM ET. PickDawgz (2:38 AM ET) still had LaVine Questionable; the official report has him Out."
       },
       "sources": [
-        {"site": "FanDuel Research (numberFire)", "url": "https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026"},
-        {"site": "iHeart / Fox Sports (model)", "url": "https://foxsportsam1280.iheart.com/content/2026-12-05-kings-vs-nuggets-predictions-odds-stats-dec-6/"}
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/kings-vs-nuggets-prediction-odds-and-best-nba-prop-bets-for-sunday-dec-6-2026"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/sacramento-kings-vs-denver-nuggets-prediction-12-06-2026-ac"
+        },
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/kings-at-nuggets-picks-sunday-night-nba-odds-analysis/"
+        },
+        {
+          "site": "Covers (game preview)",
+          "url": "https://www.covers.com/nba/kings-vs-nuggets-prediction-picks-dec-6-2026"
+        },
+        {
+          "site": "Covers (moneyline picks)",
+          "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-6-2026"
+        },
+        {
+          "site": "PickDawgz",
+          "url": "https://pickdawgz.com/nba-picks/kings-vs-nuggets-prediction-12-6-2026-nba-picks-today/"
+        },
+        {
+          "site": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview-index/best-bets-and-predictions-for-every-game--sunday-6-december_610621.html"
+        },
+        {
+          "site": "FanDuel Research (numberFire)",
+          "url": "https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026"
+        },
+        {
+          "site": "iHeart / Fox Sports (model)",
+          "url": "https://foxsportsam1280.iheart.com/content/2026-12-05-kings-vs-nuggets-predictions-odds-stats-dec-6/"
+        },
+        {
+          "site": "NBA official injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_00AM.pdf"
+        }
       ]
     },
     "401937100": {
       "matchup": "LAC @ MIN",
       "fav": "MIN",
       "dog": "LAC",
-      "summary": "No track: Anthony Edwards and LaMelo Ball out. Minnesota (17-6) is still a clear favorite and is going for a fourth straight win. The iHeart/Fox Sports model projects Timberwolves 120-104 and takes Minnesota on the moneyline (-288), -7.5 and the Over 221.5. It notes Minnesota is 17-6 ATS and beat the Clippers 124-122 on Dec 2. Pickswise also backs Minnesota on the moneyline, with a best price of -292. Ball (left ankle) misses his fifth straight game, according to ClutchPoints. Edwards (knee arthroscopy), Jaylen Clark (hamstring) and Donte DiVincenzo (Achilles) are also out, and Rudy Gobert is day-to-day (foot). The Clippers (5-16) are without Bradley Beal and Jordan Miller. Brandon Ingram, Darius Garland and Rui Hachimura are listed day-to-day.",
+      "summary": "No track: Anthony Edwards and LaMelo Ball out. Even so, nearly every analyst backs Minnesota to win and cover. SI Betting, Action Network (Matt Moore), Predictem and Sports Mole all take the Wolves -7.5/-8.5: Minnesota (17-6) is 17-6 ATS and first in defensive rating, while the Clippers (5-16) are 1-10 on the road. Minnesota already beat LA without its stars on Wednesday, rallying from 73-50 down at halftime to win 124-122 behind Bones Hyland's 32. Moore's own line is Minnesota -11.5 and Predictem projects 116-105. Dimers is tighter (75%, 112-105) and likes the Clippers +8.5, and Covers' moneyline column takes LA, arguing it's hard to beat the same team twice. On the official report Edwards, Ball, DiVincenzo and Clark are Out; Rudy Gobert is not listed. LA is without Bradley Beal, Jordan Miller and Yanic Konan Niederhauser.",
       "picks": [
-        {"source": "iHeart / Fox Sports model", "side": "fav", "bet": "MIN ML -288; MIN -7.5; Over 221.5", "price": "MIN -288", "note": "Model 120-104; Wolves 17-6 ATS, 12-3 as favorites"},
-        {"source": "Pickswise", "side": "fav", "bet": "MIN ML (best price -292, Novig)", "price": "MIN 57.4% (page figure)", "note": "Best moneyline pick; no written reasoning"}
+        {
+          "source": "SI Betting",
+          "side": "fav",
+          "bet": "MIN -8.5 (-112); best bet Jaden McDaniels Over 6.5 reb",
+          "price": "MIN -358",
+          "note": "17-6 ATS, No. 1 defense; Clippers 1-10 on the road"
+        },
+        {
+          "source": "Action Network (Yahoo)",
+          "side": "fav",
+          "bet": "MIN -7.5 (-111)",
+          "price": "MIN -290",
+          "note": "Own line MIN -11.5; paint, fast-break and turnover edges"
+        },
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "MIN -7.5 (-110)",
+          "note": "Projects 116-105; defense 10+ pts/100 better than LA's"
+        },
+        {
+          "source": "Sports Mole",
+          "side": "fav",
+          "bet": "MIN -7.5",
+          "note": "Home +10.4 vs Clippers -10.9 on the road"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "Best value: LAC +8.5 (50c, Polymarket)",
+          "price": "MIN 74.6%",
+          "note": "Model 112-105: Minnesota wins, LA covers"
+        },
+        {
+          "source": "Covers (moneyline picks)",
+          "side": "dog",
+          "bet": "LAC ML",
+          "price": "LAC 27% (Polymarket)",
+          "note": "Contrarian: hard to beat the same team twice in a row"
+        },
+        {
+          "source": "iHeart / Fox Sports model",
+          "side": "fav",
+          "bet": "MIN ML -288; MIN -7.5; Over 221.5",
+          "price": "MIN -288",
+          "note": "Model 120-104 (Dec 5 preview)"
+        },
+        {
+          "source": "Pickswise",
+          "side": "fav",
+          "bet": "MIN ML (best price -292, Novig)",
+          "note": "Best moneyline pick (Dec 5 preview)"
+        }
       ],
       "scores": [
-        {"source": "iHeart / Fox Sports model", "fav": 120, "dog": 104}
+        {
+          "source": "Predictem",
+          "fav": 116,
+          "dog": 105
+        },
+        {
+          "source": "Dimers",
+          "fav": 112,
+          "dog": 105
+        },
+        {
+          "source": "iHeart / Fox Sports model",
+          "fav": 120,
+          "dog": 104
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Anthony Edwards", "status": "Out", "note": "right knee arthroscopy (ClutchPoints + iHeart, Dec 5-6; Pickswise return est. Dec 20)"},
-          {"player": "LaMelo Ball", "status": "Out", "note": "left ankle sprain, fifth straight game missed (ClutchPoints, Dec 5; iHeart lists day-to-day)"},
-          {"player": "Rudy Gobert", "status": "Day-to-day", "note": "foot (iHeart, Dec 5-6)"},
-          {"player": "Jaylen Clark", "status": "Out", "note": "right hamstring (ClutchPoints, Dec 5)"},
-          {"player": "Donte DiVincenzo", "status": "Out", "note": "right Achilles (iHeart, Dec 5-6)"}
+          {
+            "player": "Anthony Edwards",
+            "status": "Out",
+            "note": "right knee arthroscopy (official report, Dec 6 6 AM ET)"
+          },
+          {
+            "player": "LaMelo Ball",
+            "status": "Out",
+            "note": "left ankle sprain (official report, Dec 6; SI Betting)"
+          },
+          {
+            "player": "Donte DiVincenzo",
+            "status": "Out",
+            "note": "right Achilles surgery (official report, Dec 6)"
+          },
+          {
+            "player": "Jaylen Clark",
+            "status": "Out",
+            "note": "right hamstring strain (official report, Dec 6)"
+          },
+          {
+            "player": "Rudy Gobert",
+            "status": "Not listed",
+            "note": "foot; missed Dec 2 meeting, off the Dec 6 official report (Predictem); iHeart Dec 6 still says day-to-day"
+          }
         ],
         "dog": [
-          {"player": "Bradley Beal", "status": "Out", "note": "knee (iHeart, Dec 6)"},
-          {"player": "Jordan Miller", "status": "Out", "note": "shoulder (iHeart, Dec 6)"},
-          {"player": "Brandon Ingram", "status": "Day-to-day", "note": "Achilles (iHeart, Dec 6)"},
-          {"player": "Darius Garland", "status": "Day-to-day", "note": "groin (iHeart, Dec 6)"},
-          {"player": "Rui Hachimura", "status": "Day-to-day", "note": "hamstring (iHeart, Dec 6)"},
-          {"player": "Yanic Konan Niederhauser", "status": "Day-to-day", "note": "toe (iHeart, Dec 6)"}
+          {
+            "player": "Bradley Beal",
+            "status": "Out",
+            "note": "right knee injury management (official report, Dec 6)"
+          },
+          {
+            "player": "Jordan Miller",
+            "status": "Out",
+            "note": "left rotator cuff surgery (official report, Dec 6)"
+          },
+          {
+            "player": "Yanic Konan Niederhauser",
+            "status": "Out",
+            "note": "right toe injury management (official report, Dec 6)"
+          },
+          {
+            "player": "Cam Christie",
+            "status": "Out",
+            "note": "G League two-way (official report, Dec 6)"
+          },
+          {
+            "player": "Nick Martinelli",
+            "status": "Out",
+            "note": "G League two-way (official report, Dec 6)"
+          },
+          {
+            "player": "Darius Garland",
+            "status": "Not listed",
+            "note": "groin; played 20 min Dec 2 (Predictem); iHeart Dec 6 day-to-day"
+          }
         ],
-        "note": "Night-before statuses; the morning run will refresh them."
+        "note": "Official NBA report, Dec 6 6:00 AM ET. Brandon Ingram and Rui Hachimura are off it (Predictem); iHeart's page still lists them day-to-day."
       },
       "sources": [
-        {"site": "iHeart / Fox Sports (model)", "url": "https://sportssd.iheart.com/content/2026-12-05-clippers-vs-timberwolves-predictions-odds-stats-dec-6/"},
-        {"site": "iHeart injury report", "url": "https://kxno.iheart.com/content/2026-12-06-clippers-vs-timberwolves-injury-report-dec-6/"},
-        {"site": "ClutchPoints", "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-remains-out-ankle-injury-clippers"},
-        {"site": "Pickswise", "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-los-angeles-clippers-nba-2026-12-06-1900/"}
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/clippers-vs-timberwolves-prediction-odds-and-best-nba-prop-bets-for-sunday-dec-6-2026"
+        },
+        {
+          "site": "Action Network (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/betting/articles/clippers-vs-timberwolves-prediction-pick-124813784.html"
+        },
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/clippers-vs-timberwolves-pick-nba-sunday-night-best-bet/"
+        },
+        {
+          "site": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview-index/best-bets-and-predictions-for-every-game--sunday-6-december_610621.html"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/los-angeles-clippers-vs-minnesota-timberwolves-prediction-12-06-2026-ac"
+        },
+        {
+          "site": "Covers (moneyline picks)",
+          "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-6-2026"
+        },
+        {
+          "site": "iHeart / Fox Sports (model)",
+          "url": "https://sportssd.iheart.com/content/2026-12-05-clippers-vs-timberwolves-predictions-odds-stats-dec-6/"
+        },
+        {
+          "site": "iHeart injury report",
+          "url": "https://kxno.iheart.com/content/2026-12-06-clippers-vs-timberwolves-injury-report-dec-6/"
+        },
+        {
+          "site": "Pickswise",
+          "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-los-angeles-clippers-nba-2026-12-06-1900/"
+        },
+        {
+          "site": "NBA official injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_00AM.pdf"
+        }
       ]
     }
   },
-  "notes": "Evening run, night-before pass (Dec 5, 10:55 PM PT): the morning run will refresh this file. Covered: two Watch list games (PHX @ HOU score 20, SAC @ DEN score 18) and one No-track game over 20 (LAC @ MIN score 23, injury gate). Not covered: WSH @ NY (16), LAL @ OKC (15), MIL @ UTAH (11), ORL @ CLE (6). The preferred sources (Yahoo/NBC, SI Betting, Action Network, Sports Betting Dime) had no 2026 previews for these games yet. FanDuel Research had one only for SAC @ DEN. SAC @ DEN and LAC @ MIN have fewer than three pick sources. Sources skipped: results dated 2025 (same matchups and dates a year earlier), Beatline Sports (its PHX @ HOU preview had wrong rosters and records), and Legz (odds only, placeholder injuries). Squawka, SportyTrader, RealGM, Bangthebook and Archysport pages would not load. Pickswise's printed win probabilities don't match its own moneyline prices; they are shown as the page gives them. Board lines (DraftKings): HOU -9.5, DEN -13.5, MIN -7.5; the articles quote slightly different numbers."
+  "notes": "Morning run (game-day refresh, Dec 6 ~10 AM PT) of the night-before file. Covered: Watch list PHX @ HOU (20) and SAC @ DEN (18); No track LAC @ MIN (23, injury gate). Not covered (score 20 or less, not tracked): WSH @ NY, LAL @ OKC, MIL @ UTAH, ORL @ CLE. Added this morning: SI Betting, Action Network (via Yahoo), Dimers (updated), Covers, Predictem, PickDawgz, Sports Mole. Injury statuses now come from the official NBA report (Dec 6 6:00 AM ET); iHeart's injury pages lag it. Kept from the night before: iHeart, Sportsgambler, Pickswise, numberFire. Decisions: total-only picks (SI, Covers preview, Predictem, Sports Mole on SAC @ DEN) are tallied for the price favorite and labeled so; Pickswise's printed win percentages were dropped (they contradict its own prices). Not used: OG.com (its win probabilities don't add up), FanDuel Research had no Dec 6 preview for HOU or MIN, Action Network's own site, Squawka and theplayoffs.news pages wouldn't load. Covers' claim of a Jalen Green trade is shown as its reason, not verified. Lines moved: DraftKings now HOU -9.5, DEN -14.5, MIN -8.5 (SI)."
 }
