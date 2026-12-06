@@ -3,8 +3,8 @@
  "date_label": "Sunday, December 6",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-06T09:00:56-08:00",
- "built_label": "Sun Dec 6, 9:00 AM PT",
+ "built_at": "2026-12-06T10:01:03-08:00",
+ "built_label": "Sun Dec 6, 10:01 AM PT",
  "metrics_through": "2026-12-05",
  "metrics_through_label": "Dec 5",
  "max": 40,
@@ -185,12 +185,12 @@
      "nhl_com": null
     },
     "goalie": {
-     "name": "Joey Daccord",
-     "last": "Daccord",
-     "espn_id": "3942073",
+     "name": "Nikke Kokko",
+     "last": "Kokko",
+     "espn_id": "5080225",
      "confirmed": false
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "J. Daccord",
     "goalies": [
      {
@@ -475,8 +475,8 @@
      {
       "rule": "A",
       "name": "Analysis Score 22+",
-      "pass": false,
-      "detail": "Score 21 of 40"
+      "pass": true,
+      "detail": "Score 22 of 40"
      },
      {
       "rule": "Goalie",
@@ -494,11 +494,13 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (BUF #19, SEA #25)"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: SEA starting its backup goalie (Nikke Kokko)"
+    ],
     "flags": [],
-    "score": 21,
+    "score": 22,
     "max": 40,
-    "band": "yellow",
+    "band": "green",
     "parts": [
      {
       "key": "fav_metrics",
@@ -515,7 +517,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 4,
       "max": 4
      },
      {
@@ -1164,7 +1166,7 @@
      "name": "Yaroslav Askarov",
      "last": "Askarov",
      "espn_id": "4697394",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "Y. Askarov",
@@ -1773,6 +1775,13 @@
      "S. Rinzel"
     ],
     "injuries": [
+     {
+      "name": "Ryan Greene",
+      "last": "Greene",
+      "status": "Out",
+      "date": "2026-12-06T17:02Z",
+      "comment": "Greene (illness) likely won't play against Edmonton Sunday, per Mark Lazerus of The Athletic."
+     },
      {
       "name": "Kevin Korchinski",
       "last": "Korchinski",
@@ -3138,16 +3147,16 @@
    "venue": "Enterprise Center",
    "favorite": "home",
    "line": {
-    "details": "STL -155",
+    "details": "STL -162",
     "provider": "Draft Kings",
-    "ml_home": -155,
+    "ml_home": -162,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 6.5,
-    "fav_price": 0.6078
+    "fav_price": 0.6183
    },
    "spread": {
-    "details": "STL -155",
+    "details": "STL -162",
     "provider": "Draft Kings",
     "puck_line": -1.5
    },
@@ -3333,7 +3342,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-155"
+    "spread_text": "-162"
    },
    "away": {
     "id": "27",
@@ -3890,16 +3899,16 @@
    "venue": "Bell Centre",
    "favorite": "home",
    "line": {
-    "details": "MTL -112",
+    "details": "MTL -118",
     "provider": "Draft Kings",
-    "ml_home": -112,
+    "ml_home": -118,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 5.5,
-    "fav_price": 0.5283
+    "fav_price": 0.5413
    },
    "spread": {
-    "details": "MTL -112",
+    "details": "MTL -118",
     "provider": "Draft Kings",
     "puck_line": -1.5
    },
@@ -4101,7 +4110,7 @@
     ],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-112"
+    "spread_text": "-118"
    },
    "away": {
     "id": "14",
@@ -4653,9 +4662,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC06OTTMTL",
-    "fav_prob": 0.515,
-    "bid": 0.51,
-    "ask": 0.52
+    "fav_prob": 0.535,
+    "bid": 0.53,
+    "ask": 0.54
    }
   }
  ],
@@ -4668,7 +4677,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Sun Dec 6, 9:00 AM PT"
+  "built_label": "Sun Dec 6, 10:01 AM PT"
  },
  "power_table": [
   {
