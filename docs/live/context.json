@@ -1,16 +1,202 @@
 {
- "date": "2026-12-05",
- "built_at": "2026-12-05T18:00:30-05:00",
- "games": [],
- "closers": {},
+ "date": "2026-12-06",
+ "built_at": "2026-12-06T00:30:26-05:00",
+ "games": [
+  {
+   "id": "401937096",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 52.89,
+      "r": 10
+     },
+     "def": {
+      "v": 109.78,
+      "r": 11
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 51.85,
+      "r": 7
+     },
+     "def": {
+      "v": 107.85,
+      "r": 8
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-06T20:30Z",
+   "tip_pt": "12:30 PM PT",
+   "fav": "HOU",
+   "dog": "PHX",
+   "qualifiers": [
+    "eFG%",
+    "Off Eff",
+    "Opp eFG%"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 20,
+   "band": "yellow",
+   "spread": "HOU -9.5",
+   "away": {
+    "id": "21",
+    "abbr": "PHX",
+    "name": "Suns",
+    "display": "Phoenix Suns",
+    "record": "10-11"
+   },
+   "home": {
+    "id": "10",
+    "abbr": "HOU",
+    "name": "Rockets",
+    "display": "Houston Rockets",
+    "record": "17-5"
+   }
+  },
+  {
+   "id": "401937102",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 54.92,
+      "r": 23
+     },
+     "def": {
+      "v": 113.63,
+      "r": 22
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 55.41,
+      "r": 21
+     },
+     "def": {
+      "v": 115.84,
+      "r": 25
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-07T02:00Z",
+   "tip_pt": "6:00 PM PT",
+   "fav": "DEN",
+   "dog": "SAC",
+   "qualifiers": [],
+   "tier": "watch",
+   "route": "",
+   "score": 18,
+   "band": "yellow",
+   "spread": "DEN -13.5",
+   "away": {
+    "id": "23",
+    "abbr": "SAC",
+    "name": "Kings",
+    "display": "Sacramento Kings",
+    "record": "2-19"
+   },
+   "home": {
+    "id": "7",
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "display": "Denver Nuggets",
+    "record": "11-9"
+   }
+  }
+ ],
+ "closers": {
+  "PHX": {
+   "closers": [
+    "Devin Booker",
+    "Miles Bridges"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Devin Booker": {
+     "ppm": 0.705,
+     "ppg": 24.5,
+     "gp": 21
+    },
+    "Miles Bridges": {
+     "ppm": 0.481,
+     "ppg": 14.1,
+     "gp": 21
+    }
+   }
+  },
+  "HOU": {
+   "closers": [
+    "Kevin Durant",
+    "Alperen Sengun"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Kevin Durant": {
+     "ppm": 0.632,
+     "ppg": 21.0,
+     "gp": 22
+    },
+    "Alperen Sengun": {
+     "ppm": 0.664,
+     "ppg": 22.1,
+     "gp": 20
+    }
+   }
+  },
+  "SAC": {
+   "closers": [
+    "Darius Acuff Jr.",
+    "Domantas Sabonis"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Darius Acuff Jr.": {
+     "ppm": 0.682,
+     "ppg": 25.0,
+     "gp": 21
+    },
+    "Domantas Sabonis": {
+     "ppm": 0.462,
+     "ppg": 15.0,
+     "gp": 20
+    }
+   }
+  },
+  "DEN": {
+   "closers": [
+    "Jamal Murray",
+    "Nikola Jokic"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Jamal Murray": {
+     "ppm": 0.727,
+     "ppg": 26.6,
+     "gp": 19
+    },
+    "Nikola Jokic": {
+     "ppm": 0.65,
+     "ppg": 24.1,
+     "gp": 20
+    }
+   }
+  }
+ },
  "league": {
   "opp_efg": [
    49.88,
-   50.18,
-   50.46,
-   50.75,
+   50.25,
+   50.59,
+   51.17,
    51.46,
-   51.85,
+   51.5,
    51.89,
    52.06,
    52.25,
@@ -38,13 +224,13 @@
   ],
   "def": [
    103.33,
-   103.95,
-   105.34,
+   104.06,
    105.98,
-   107.07,
+   106.03,
+   107.03,
    107.1,
    107.27,
-   108.41,
+   107.74,
    109.34,
    109.64,
    109.78,
