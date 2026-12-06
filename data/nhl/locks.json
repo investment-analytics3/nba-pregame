@@ -10455,8 +10455,8 @@
    "tip_utc": "2026-12-06T20:00:00+00:00",
    "tip_pt": "12:00 PM PT",
    "day_et": "2026-12-06",
-   "state": "in",
-   "detail": "16:47 - 3rd",
+   "state": "post",
+   "detail": "Final/OT",
    "neutral": false,
    "venue": "PPG Paints Arena",
    "favorite": "home",
@@ -11242,7 +11242,7 @@
    },
    "locked_at": "2026-12-06T11:19:56-08:00",
    "score": {
-    "home": 1,
+    "home": 3,
     "away": 2
    }
   }
@@ -11255,8 +11255,8 @@
    "tip_utc": "2026-12-06T22:00:00+00:00",
    "tip_pt": "2:00 PM PT",
    "day_et": "2026-12-06",
-   "state": "pre",
-   "detail": "12/6 - 5:00 PM EST",
+   "state": "in",
+   "detail": "End of 1st",
    "neutral": false,
    "venue": "Enterprise Center",
    "favorite": "home",
@@ -12024,7 +12024,1613 @@
     "bid": 0.56,
     "ask": 0.57
    },
-   "locked_at": "2026-12-06T13:00:46-08:00"
+   "locked_at": "2026-12-06T13:00:46-08:00",
+   "score": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ },
+ "401892873": {
+  "at": "2026-12-06T15:00:47-08:00",
+  "day": "2026-12-06",
+  "game": {
+   "id": "401892873",
+   "tip_utc": "2026-12-07T00:00:00+00:00",
+   "tip_pt": "4:00 PM PT",
+   "day_et": "2026-12-06",
+   "state": "pre",
+   "detail": "12/6 - 7:00 PM EST",
+   "neutral": false,
+   "venue": "Bell Centre",
+   "favorite": "home",
+   "line": {
+    "details": "MTL -122",
+    "provider": "Draft Kings",
+    "ml_home": -122,
+    "ml_away": null,
+    "puck_line": -1.5,
+    "total": 5.5,
+    "fav_price": 0.5495
+   },
+   "spread": {
+    "details": "MTL -122",
+    "provider": "Draft Kings",
+    "puck_line": -1.5
+   },
+   "home": {
+    "id": "10",
+    "abbr": "MTL",
+    "espn_abbr": "MTL",
+    "name": "Montreal",
+    "display": "Montreal Canadiens",
+    "record": "15-10-5",
+    "l3_record": "1-1-1",
+    "games": 30,
+    "pts_pct": 0.583,
+    "season": {
+     "xgf": 51.14,
+     "xga60": 2.531,
+     "xgf60": 2.649,
+     "cf": 51.95,
+     "gsax": 0.132,
+     "st": 92.5,
+     "pp": 12.8,
+     "pk": 79.6,
+     "ranks": {
+      "xgf": 14,
+      "xga60": 19,
+      "gsax": 9,
+      "st": 25,
+      "xgf60": 9
+     }
+    },
+    "last5": {
+     "xgf": 54.06,
+     "xga60": 2.375,
+     "xgf60": 2.795,
+     "cf": 52.82,
+     "gsax": -0.42,
+     "st": 81.3,
+     "pp": 9.1,
+     "pk": 72.2,
+     "ranks": {
+      "xgf": 9,
+      "xga60": 15,
+      "gsax": 23,
+      "st": 25,
+      "xgf60": 5
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 2026020465,
+      "date": "2026-12-05",
+      "site": "home",
+      "opp": "FLA",
+      "pts": 4,
+      "opp_pts": 2,
+      "extra": false,
+      "opp_power_rank": 15
+     },
+     {
+      "game_id": 2026020445,
+      "date": "2026-12-02",
+      "site": "home",
+      "opp": "TBL",
+      "pts": 1,
+      "opp_pts": 2,
+      "extra": false,
+      "opp_power_rank": 5
+     },
+     {
+      "game_id": 2026020435,
+      "date": "2026-11-30",
+      "site": "away",
+      "opp": "UTA",
+      "pts": 0,
+      "opp_pts": 1,
+      "extra": true,
+      "opp_power_rank": 10
+     }
+    ],
+    "trend_games": [
+     {
+      "date": "2026-11-25",
+      "opp": "COL",
+      "metrics": {
+       "xgf": 41.85,
+       "xga60": 3.831,
+       "xgf60": 2.757,
+       "gsax": -2.074,
+       "st": 60.0
+      }
+     },
+     {
+      "date": "2026-11-28",
+      "opp": "VGK",
+      "metrics": {
+       "xgf": 43.72,
+       "xga60": 1.712,
+       "xgf60": 1.33,
+       "gsax": -2.553,
+       "st": 40.0
+      }
+     },
+     {
+      "date": "2026-11-30",
+      "opp": "UTA",
+      "metrics": {
+       "xgf": 57.09,
+       "xga60": 1.919,
+       "xgf60": 2.553,
+       "gsax": 1.636,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-12-02",
+      "opp": "TBL",
+      "metrics": {
+       "xgf": 44.17,
+       "xga60": 2.737,
+       "xgf60": 2.165,
+       "gsax": 0.602,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "FLA",
+      "metrics": {
+       "xgf": 74.82,
+       "xga60": 1.732,
+       "xgf60": 5.144,
+       "gsax": 0.291,
+       "st": 133.3
+      }
+     }
+    ],
+    "is_fav": true,
+    "b2b": true,
+    "power": {
+     "rank": 12,
+     "own": 12,
+     "avg": 11.0,
+     "nhl_com": 10
+    },
+    "goalie": {
+     "name": "Jakub Dobes",
+     "last": "Dobes",
+     "espn_id": "4697686",
+     "confirmed": true
+    },
+    "goalie_status": "backup",
+    "regular_goalie_name": "J. Fowler",
+    "goalies": [
+     {
+      "id": "8484170",
+      "name": "J. Fowler",
+      "starts": 19
+     },
+     {
+      "id": "8482487",
+      "name": "J. Dobes",
+      "starts": 11
+     }
+    ],
+    "key_skaters": [
+     "L. Hutson",
+     "K. Guhle",
+     "N. Dobson",
+     "A. Carrier",
+     "N. Suzuki",
+     "C. Caufield"
+    ],
+    "injuries": [
+     {
+      "name": "Kaiden Guhle",
+      "last": "Guhle",
+      "status": "Out",
+      "date": "2026-12-06T16:21Z",
+      "comment": "out"
+     },
+     {
+      "name": "Zack Bolduc",
+      "last": "Bolduc",
+      "status": "Day-To-Day",
+      "date": "2026-12-06T13:46Z",
+      "comment": "day-to-day"
+     },
+     {
+      "name": "Mike Matheson",
+      "last": "Matheson",
+      "status": "Injured Reserve",
+      "date": "2026-11-24T14:59Z",
+      "comment": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports."
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [
+     "Kaiden Guhle"
+    ],
+    "key_questionable": [],
+    "key_long_term": [],
+    "spread_text": "-122"
+   },
+   "away": {
+    "id": "14",
+    "abbr": "OTT",
+    "espn_abbr": "OTT",
+    "name": "Ottawa",
+    "display": "Ottawa Senators",
+    "record": "19-9-3",
+    "l3_record": "2-1-0",
+    "games": 31,
+    "pts_pct": 0.661,
+    "season": {
+     "xgf": 54.86,
+     "xga60": 2.149,
+     "xgf60": 2.611,
+     "cf": 50.21,
+     "gsax": -0.014,
+     "st": 90.8,
+     "pp": 11.9,
+     "pk": 78.9,
+     "ranks": {
+      "xgf": 5,
+      "xga60": 1,
+      "gsax": 13,
+      "st": 27,
+      "xgf60": 11
+     }
+    },
+    "last5": {
+     "xgf": 51.68,
+     "xga60": 2.246,
+     "xgf60": 2.403,
+     "cf": 47.67,
+     "gsax": 0.28,
+     "st": 100.0,
+     "pp": 0.0,
+     "pk": 100.0,
+     "ranks": {
+      "xgf": 14,
+      "xga60": 11,
+      "gsax": 12,
+      "st": 17,
+      "xgf60": 17
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 2026020469,
+      "date": "2026-12-05",
+      "site": "home",
+      "opp": "TBL",
+      "pts": 4,
+      "opp_pts": 0,
+      "extra": false,
+      "opp_power_rank": 5
+     },
+     {
+      "game_id": 2026020449,
+      "date": "2026-12-03",
+      "site": "home",
+      "opp": "NJD",
+      "pts": 1,
+      "opp_pts": 5,
+      "extra": false,
+      "opp_power_rank": 3
+     },
+     {
+      "game_id": 2026020430,
+      "date": "2026-11-30",
+      "site": "away",
+      "opp": "NSH",
+      "pts": 3,
+      "opp_pts": 2,
+      "extra": false,
+      "opp_power_rank": 16
+     }
+    ],
+    "trend_games": [
+     {
+      "date": "2026-11-27",
+      "opp": "TBL",
+      "metrics": {
+       "xgf": 52.01,
+       "xga60": 2.18,
+       "xgf60": 2.363,
+       "gsax": 0.048,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-11-28",
+      "opp": "CAR",
+      "metrics": {
+       "xgf": 36.45,
+       "xga60": 4.325,
+       "xgf60": 2.48,
+       "gsax": 1.663,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-11-30",
+      "opp": "NSH",
+      "metrics": {
+       "xgf": 59.18,
+       "xga60": 1.516,
+       "xgf60": 2.197,
+       "gsax": -0.196,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-12-03",
+      "opp": "NJD",
+      "metrics": {
+       "xgf": 58.92,
+       "xga60": 1.734,
+       "xgf60": 2.488,
+       "gsax": -1.862,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "TBL",
+      "metrics": {
+       "xgf": 57.81,
+       "xga60": 1.803,
+       "xgf60": 2.472,
+       "gsax": 1.747,
+       "st": 100.0
+      }
+     }
+    ],
+    "is_fav": false,
+    "b2b": true,
+    "power": {
+     "rank": 4,
+     "own": 5,
+     "avg": 5.5,
+     "nhl_com": 6
+    },
+    "goalie": {
+     "name": "Samuel Ersson",
+     "last": "Ersson",
+     "espn_id": "4587815",
+     "confirmed": true
+    },
+    "goalie_status": "backup",
+    "regular_goalie_name": "L. Ullmark",
+    "goalies": [
+     {
+      "id": "8476999",
+      "name": "L. Ullmark",
+      "starts": 18
+     },
+     {
+      "id": "8481035",
+      "name": "S. Ersson",
+      "starts": 9
+     },
+     {
+      "id": "8477992",
+      "name": "J. Johansson",
+      "starts": 4
+     }
+    ],
+    "key_skaters": [
+     "J. Sanderson",
+     "T. Chabot",
+     "T. St\u00fctzle",
+     "J. Spence",
+     "S. Pinto",
+     "A. Zub"
+    ],
+    "injuries": [
+     {
+      "name": "Warren Foegele",
+      "last": "Foegele",
+      "status": "Out",
+      "date": "2026-12-06T22:16Z",
+      "comment": "Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday."
+     },
+     {
+      "name": "William Eklund",
+      "last": "Eklund",
+      "status": "Injured Reserve",
+      "date": "2026-12-02T17:56Z",
+      "comment": "Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,\" Andrew Wilimek of the Senators' official site reports."
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [],
+    "key_long_term": [],
+    "spread_text": ""
+   },
+   "scoring": {
+    "scored": true,
+    "fav": "MTL",
+    "dog": "OTT",
+    "in_range": false,
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "qualifiers": [],
+    "would_qualify": false,
+    "rules": [
+     {
+      "rule": "Range",
+      "name": "Top-7 team vs bottom-7 team (consensus power rank)",
+      "pass": false,
+      "detail": "MTL #12 vs OTT #4"
+     },
+     {
+      "rule": "A",
+      "name": "Analysis Score 22+",
+      "pass": false,
+      "detail": "Score 11 of 40"
+     },
+     {
+      "rule": "Goalie",
+      "name": "MTL's regular goalie starts",
+      "pass": false,
+      "detail": "Jakub Dobes listed instead of J. Fowler: capped at the Watch list"
+     },
+     {
+      "rule": "Matchup",
+      "name": "MTL top 7 vs OTT bottom 7 in a matchup (last 5)",
+      "pass": false,
+      "detail": "None: offense vs offense, defense vs defense or defense vs offense (xGF/60, xGA/60): capped at the Watch list"
+     }
+    ],
+    "fails": [
+     "Not a top-7 vs bottom-7 matchup (MTL #12, OTT #4)"
+    ],
+    "warnings": [
+     "Info: OTT starting its backup goalie (Samuel Ersson)",
+     "MTL key skater out: Kaiden Guhle",
+     "MTL played yesterday (back-to-back)"
+    ],
+    "flags": [
+     "MTL backup goalie starting (Jakub Dobes)"
+    ],
+    "score": 11,
+    "max": 40,
+    "band": "red",
+    "parts": [
+     {
+      "key": "fav_metrics",
+      "label": "Favorite metrics",
+      "points": 2,
+      "max": 16
+     },
+     {
+      "key": "dog_metrics",
+      "label": "Underdog metrics",
+      "points": 7,
+      "max": 16
+     },
+     {
+      "key": "goalies",
+      "label": "Goalies + health",
+      "points": 1,
+      "max": 4
+     },
+     {
+      "key": "home",
+      "label": "Home ice",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "form",
+      "label": "Last-3 form",
+      "points": 0,
+      "max": 2
+     }
+    ],
+    "grid": [
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xga60",
+      "scored": false,
+      "cells": [
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 5,
+        "color": "green"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 1,
+        "color": "deep-red"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 11,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "xga60",
+      "dog_metric": "xgf60",
+      "scored": false,
+      "cells": [
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 19,
+        "color": "yellow"
+       },
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 15,
+        "color": "yellow"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 11,
+        "color": "yellow"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 17,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "share",
+      "label": "Shot share",
+      "fav_metric": "xgf",
+      "dog_metric": "xgf",
+      "scored": true,
+      "cells": [
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 14,
+        "color": "yellow"
+       },
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 5,
+        "color": "deep-red"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 14,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "goalie",
+      "label": "Goaltending",
+      "fav_metric": "gsax",
+      "dog_metric": "gsax",
+      "scored": true,
+      "cells": [
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 23,
+        "color": "red"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 13,
+        "color": "yellow"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 12,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "st",
+      "label": "Special teams",
+      "fav_metric": "st",
+      "dog_metric": "st",
+      "scored": true,
+      "cells": [
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "season",
+        "metric": "st",
+        "rank": 25,
+        "color": "red"
+       },
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "last5",
+        "metric": "st",
+        "rank": 25,
+        "color": "red"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "season",
+        "metric": "st",
+        "rank": 27,
+        "color": "green"
+       },
+       {
+        "team": "OTT",
+        "role": "dog",
+        "window": "last5",
+        "metric": "st",
+        "rank": 17,
+        "color": "yellow"
+       }
+      ]
+     }
+    ],
+    "matchups": [
+     {
+      "key": "off_off",
+      "label": "Offense vs offense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xgf60",
+      "fav_rank": 5,
+      "dog_rank": 17,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "xga60",
+      "dog_metric": "xga60",
+      "fav_rank": 15,
+      "dog_rank": 11,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "xga60",
+      "dog_metric": "xgf60",
+      "fav_rank": 15,
+      "dog_rank": 17,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xga60",
+      "fav_rank": 5,
+      "dog_rank": 11,
+      "counts": false,
+      "met": false
+     }
+    ],
+    "labels": {
+     "xgf60": "xGF/60 5v5",
+     "xgf": "xGF% 5v5",
+     "xga60": "xGA/60 5v5",
+     "gsax": "GSAx/gm",
+     "st": "PP%+PK%",
+     "pts": "Points %"
+    }
+   },
+   "summary": "Not a top-7 vs bottom-7 matchup (MTL #12, OTT #4). MTL start their backup goalie, Jakub Dobes (regular: J. Fowler). MTL 1-1-1 in its last 3, OTT 2-1-0; MTL and OTT played yesterday.",
+   "lean": "No lean",
+   "kalshi": {
+    "event": "KXNHLGAME-26DEC06OTTMTL",
+    "fav_prob": 0.535,
+    "bid": 0.53,
+    "ask": 0.54
+   },
+   "locked_at": "2026-12-06T15:00:47-08:00"
+  }
+ },
+ "401892874": {
+  "at": "2026-12-06T15:00:47-08:00",
+  "day": "2026-12-06",
+  "game": {
+   "id": "401892874",
+   "tip_utc": "2026-12-07T00:00:00+00:00",
+   "tip_pt": "4:00 PM PT",
+   "day_et": "2026-12-06",
+   "state": "pre",
+   "detail": "12/6 - 7:00 PM EST",
+   "neutral": false,
+   "venue": "United Center",
+   "favorite": "away",
+   "line": {
+    "details": "EDM -218",
+    "provider": "Draft Kings",
+    "ml_home": null,
+    "ml_away": -218,
+    "puck_line": 1.5,
+    "total": 5.5,
+    "fav_price": 0.6855
+   },
+   "spread": {
+    "details": "EDM -218",
+    "provider": "Draft Kings",
+    "puck_line": 1.5
+   },
+   "home": {
+    "id": "4",
+    "abbr": "CHI",
+    "espn_abbr": "CHI",
+    "name": "Chicago",
+    "display": "Chicago Blackhawks",
+    "record": "12-16-2",
+    "l3_record": "1-2-0",
+    "games": 30,
+    "pts_pct": 0.433,
+    "season": {
+     "xgf": 41.74,
+     "xga60": 2.856,
+     "xgf60": 2.047,
+     "cf": 46.59,
+     "gsax": -0.229,
+     "st": 106.4,
+     "pp": 23.8,
+     "pk": 82.6,
+     "ranks": {
+      "xgf": 31,
+      "xga60": 31,
+      "gsax": 22,
+      "st": 10,
+      "xgf60": 31
+     }
+    },
+    "last5": {
+     "xgf": 39.03,
+     "xga60": 2.777,
+     "xgf60": 1.777,
+     "cf": 48.36,
+     "gsax": 0.358,
+     "st": 128.2,
+     "pp": 40.0,
+     "pk": 88.2,
+     "ranks": {
+      "xgf": 32,
+      "xga60": 26,
+      "gsax": 10,
+      "st": 5,
+      "xgf60": 31
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 2026020461,
+      "date": "2026-12-04",
+      "site": "away",
+      "opp": "STL",
+      "pts": 0,
+      "opp_pts": 3,
+      "extra": false,
+      "opp_power_rank": 17
+     },
+     {
+      "game_id": 2026020454,
+      "date": "2026-12-03",
+      "site": "away",
+      "opp": "NSH",
+      "pts": 0,
+      "opp_pts": 6,
+      "extra": false,
+      "opp_power_rank": 16
+     },
+     {
+      "game_id": 2026020434,
+      "date": "2026-11-30",
+      "site": "away",
+      "opp": "WPG",
+      "pts": 3,
+      "opp_pts": 2,
+      "extra": false,
+      "opp_power_rank": 22
+     }
+    ],
+    "trend_games": [
+     {
+      "date": "2026-11-27",
+      "opp": "NYR",
+      "metrics": {
+       "xgf": 35.98,
+       "xga60": 2.386,
+       "xgf60": 1.341,
+       "gsax": 1.615,
+       "st": 166.7
+      }
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "MIN",
+      "metrics": {
+       "xgf": 45.23,
+       "xga60": 2.22,
+       "xgf60": 1.833,
+       "gsax": 0.177,
+       "st": 150.0
+      }
+     },
+     {
+      "date": "2026-11-30",
+      "opp": "WPG",
+      "metrics": {
+       "xgf": 29.55,
+       "xga60": 3.032,
+       "xgf60": 1.272,
+       "gsax": 0.908,
+       "st": 133.3
+      }
+     },
+     {
+      "date": "2026-12-03",
+      "opp": "NSH",
+      "metrics": {
+       "xgf": 32.64,
+       "xga60": 2.95,
+       "xgf60": 1.429,
+       "gsax": -2.375,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-12-04",
+      "opp": "STL",
+      "metrics": {
+       "xgf": 46.86,
+       "xga60": 3.271,
+       "xgf60": 2.884,
+       "gsax": 1.465,
+       "st": 50.0
+      }
+     }
+    ],
+    "is_fav": false,
+    "b2b": false,
+    "power": {
+     "rank": 30,
+     "own": 30,
+     "avg": 30.0,
+     "nhl_com": null
+    },
+    "goalie": {
+     "name": "Spencer Knight",
+     "last": "Knight",
+     "espn_id": "4565234",
+     "confirmed": false
+    },
+    "goalie_status": "regular",
+    "regular_goalie_name": "S. Knight",
+    "goalies": [
+     {
+      "id": "8481519",
+      "name": "S. Knight",
+      "starts": 23
+     },
+     {
+      "id": "8482821",
+      "name": "A. Soderblom",
+      "starts": 4
+     },
+     {
+      "id": "8482123",
+      "name": "D. Commesso",
+      "starts": 3
+     }
+    ],
+    "key_skaters": [
+     "A. Vlasic",
+     "C. Bedard",
+     "I. Cole",
+     "W. Kaiser",
+     "A. Levshunov",
+     "S. Rinzel"
+    ],
+    "injuries": [
+     {
+      "name": "Ryan Greene",
+      "last": "Greene",
+      "status": "Out",
+      "date": "2026-12-06T17:02Z",
+      "comment": "Greene (illness) likely won't play against Edmonton Sunday, per Mark Lazerus of The Athletic."
+     },
+     {
+      "name": "Kevin Korchinski",
+      "last": "Korchinski",
+      "status": "Out",
+      "date": "2026-12-05T04:05Z",
+      "comment": "Korchinski (undisclosed) will miss some time with the injury he sustained Friday against the Blues, Ben Pope of the Chicago Sun-Times reports."
+     },
+     {
+      "name": "Patrick Kane",
+      "last": "Kane",
+      "status": "Injured Reserve",
+      "date": "2026-11-27T18:55Z",
+      "comment": "Kane (foot) was placed on injured reserve Friday, per the NHL media site."
+     },
+     {
+      "name": "Connor Bedard",
+      "last": "Bedard",
+      "status": "Injured Reserve",
+      "date": "2026-11-24T02:56Z",
+      "comment": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced."
+     },
+     {
+      "name": "Bowen Byram",
+      "last": "Byram",
+      "status": "Injured Reserve",
+      "date": "2026-11-21T19:21Z",
+      "comment": "Byram (upper body) didn't accompany his teammates on Chicago's three-game road trip, per Mark Lazerus of The Athletic on Saturday."
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [],
+    "key_long_term": [
+     "Connor Bedard"
+    ],
+    "spread_text": ""
+   },
+   "away": {
+    "id": "6",
+    "abbr": "EDM",
+    "espn_abbr": "EDM",
+    "name": "Edmonton",
+    "display": "Edmonton Oilers",
+    "record": "20-7-4",
+    "l3_record": "3-0-0",
+    "games": 31,
+    "pts_pct": 0.71,
+    "season": {
+     "xgf": 47.62,
+     "xga60": 2.318,
+     "xgf60": 2.107,
+     "cf": 48.57,
+     "gsax": 0.017,
+     "st": 107.0,
+     "pp": 27.5,
+     "pk": 79.6,
+     "ranks": {
+      "xgf": 22,
+      "xga60": 11,
+      "gsax": 11,
+      "st": 7,
+      "xgf60": 30
+     }
+    },
+    "last5": {
+     "xgf": 52.83,
+     "xga60": 2.182,
+     "xgf60": 2.443,
+     "cf": 51.51,
+     "gsax": -0.033,
+     "st": 99.0,
+     "pp": 13.3,
+     "pk": 85.7,
+     "ranks": {
+      "xgf": 12,
+      "xga60": 8,
+      "gsax": 16,
+      "st": 18,
+      "xgf60": 16
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 2026020456,
+      "date": "2026-12-03",
+      "site": "home",
+      "opp": "WSH",
+      "pts": 4,
+      "opp_pts": 2,
+      "extra": false,
+      "opp_power_rank": 13
+     },
+     {
+      "game_id": 2026020441,
+      "date": "2026-12-01",
+      "site": "home",
+      "opp": "BUF",
+      "pts": 3,
+      "opp_pts": 2,
+      "extra": true,
+      "opp_power_rank": 19
+     },
+     {
+      "game_id": 2026020427,
+      "date": "2026-11-28",
+      "site": "away",
+      "opp": "SEA",
+      "pts": 3,
+      "opp_pts": 2,
+      "extra": true,
+      "opp_power_rank": 25
+     }
+    ],
+    "trend_games": [
+     {
+      "date": "2026-11-24",
+      "opp": "VGK",
+      "metrics": {
+       "xgf": 49.46,
+       "xga60": 2.424,
+       "xgf60": 2.372,
+       "gsax": -1.412,
+       "st": 50.0
+      }
+     },
+     {
+      "date": "2026-11-27",
+      "opp": "SEA",
+      "metrics": {
+       "xgf": 42.77,
+       "xga60": 1.758,
+       "xgf60": 1.314,
+       "gsax": -1.132,
+       "st": 112.5
+      }
+     },
+     {
+      "date": "2026-11-28",
+      "opp": "SEA",
+      "metrics": {
+       "xgf": 63.43,
+       "xga60": 2.0,
+       "xgf60": 3.468,
+       "gsax": 0.179,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-12-01",
+      "opp": "BUF",
+      "metrics": {
+       "xgf": 53.79,
+       "xga60": 1.809,
+       "xgf60": 2.105,
+       "gsax": 0.705,
+       "st": 150.0
+      }
+     },
+     {
+      "date": "2026-12-03",
+      "opp": "WSH",
+      "metrics": {
+       "xgf": 49.05,
+       "xga60": 2.844,
+       "xgf60": 2.738,
+       "gsax": 1.497,
+       "st": 66.7
+      }
+     }
+    ],
+    "is_fav": true,
+    "b2b": false,
+    "power": {
+     "rank": 8,
+     "own": 11,
+     "avg": 7.0,
+     "nhl_com": 3
+    },
+    "goalie": {
+     "name": "Devon Levi",
+     "last": "Levi",
+     "espn_id": "4894487",
+     "confirmed": true
+    },
+    "goalie_status": "regular",
+    "regular_goalie_name": "D. Levi",
+    "goalies": [
+     {
+      "id": "8482221",
+      "name": "D. Levi",
+      "starts": 17
+     },
+     {
+      "id": "8477465",
+      "name": "T. Jarry",
+      "starts": 12
+     },
+     {
+      "id": "8477035",
+      "name": "M. Tomkins",
+      "starts": 2
+     }
+    ],
+    "key_skaters": [
+     "E. Bouchard",
+     "C. McDavid",
+     "R. Shea",
+     "L. Draisaitl",
+     "C. Murphy",
+     "M. Ekholm"
+    ],
+    "injuries": [
+     {
+      "name": "Mattias Janmark",
+      "last": "Janmark",
+      "status": "Injured Reserve",
+      "date": "2026-12-06T20:47Z",
+      "comment": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint."
+     },
+     {
+      "name": "Zach Hyman",
+      "last": "Hyman",
+      "status": "Injured Reserve",
+      "date": "2026-12-05T16:23Z",
+      "comment": "ir"
+     },
+     {
+      "name": "Filip Hallander",
+      "last": "Hallander",
+      "status": "Injured Reserve",
+      "date": "2026-11-28T22:36Z",
+      "comment": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
+     },
+     {
+      "name": "Alec Regula",
+      "last": "Regula",
+      "status": "Injured Reserve",
+      "date": "2026-10-01T14:11Z",
+      "comment": "Regula (undisclosed) was designated for long-term injured reserve Thursday."
+     },
+     {
+      "name": "Frederik Andersen",
+      "last": "Andersen",
+      "status": "Injured Reserve",
+      "date": "2026-09-29T17:53Z",
+      "comment": "Andersen (knee) isn't expected back until \"maybe\" December, head coach Mike Babcock told NHL.com on Tuesday."
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [],
+    "key_long_term": [],
+    "spread_text": "-218"
+   },
+   "scoring": {
+    "scored": true,
+    "fav": "EDM",
+    "dog": "CHI",
+    "in_range": false,
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "qualifiers": [],
+    "would_qualify": false,
+    "rules": [
+     {
+      "rule": "Range",
+      "name": "Top-7 team vs bottom-7 team (consensus power rank)",
+      "pass": false,
+      "detail": "EDM #8 vs CHI #30"
+     },
+     {
+      "rule": "A",
+      "name": "Analysis Score 22+",
+      "pass": false,
+      "detail": "Score 17 of 40"
+     },
+     {
+      "rule": "Goalie",
+      "name": "EDM's regular goalie starts",
+      "pass": true,
+      "detail": "Devon Levi (confirmed)"
+     },
+     {
+      "rule": "Matchup",
+      "name": "EDM top 7 vs CHI bottom 7 in a matchup (last 5)",
+      "pass": false,
+      "detail": "None: offense vs offense, defense vs defense or defense vs offense (xGF/60, xGA/60): capped at the Watch list"
+     }
+    ],
+    "fails": [
+     "Not a top-7 vs bottom-7 matchup (EDM #8, CHI #30)"
+    ],
+    "warnings": [],
+    "flags": [],
+    "score": 17,
+    "max": 40,
+    "band": "red",
+    "parts": [
+     {
+      "key": "fav_metrics",
+      "label": "Favorite metrics",
+      "points": 2,
+      "max": 16
+     },
+     {
+      "key": "dog_metrics",
+      "label": "Underdog metrics",
+      "points": 9,
+      "max": 16
+     },
+     {
+      "key": "goalies",
+      "label": "Goalies + health",
+      "points": 3,
+      "max": 4
+     },
+     {
+      "key": "home",
+      "label": "Home ice",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "form",
+      "label": "Last-3 form",
+      "points": 2,
+      "max": 2
+     }
+    ],
+    "grid": [
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xga60",
+      "scored": false,
+      "cells": [
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 30,
+        "color": "red"
+       },
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 16,
+        "color": "yellow"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 31,
+        "color": "green"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 26,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "xga60",
+      "dog_metric": "xgf60",
+      "scored": false,
+      "cells": [
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 11,
+        "color": "yellow"
+       },
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 8,
+        "color": "green"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 31,
+        "color": "green"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 31,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "key": "share",
+      "label": "Shot share",
+      "fav_metric": "xgf",
+      "dog_metric": "xgf",
+      "scored": true,
+      "cells": [
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 22,
+        "color": "yellow"
+       },
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 12,
+        "color": "yellow"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 31,
+        "color": "green"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 32,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "key": "goalie",
+      "label": "Goaltending",
+      "fav_metric": "gsax",
+      "dog_metric": "gsax",
+      "scored": true,
+      "cells": [
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 11,
+        "color": "yellow"
+       },
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 16,
+        "color": "yellow"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 22,
+        "color": "yellow"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 10,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "key": "st",
+      "label": "Special teams",
+      "fav_metric": "st",
+      "dog_metric": "st",
+      "scored": true,
+      "cells": [
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "season",
+        "metric": "st",
+        "rank": 7,
+        "color": "green"
+       },
+       {
+        "team": "EDM",
+        "role": "fav",
+        "window": "last5",
+        "metric": "st",
+        "rank": 18,
+        "color": "yellow"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "season",
+        "metric": "st",
+        "rank": 10,
+        "color": "red"
+       },
+       {
+        "team": "CHI",
+        "role": "dog",
+        "window": "last5",
+        "metric": "st",
+        "rank": 5,
+        "color": "deep-red"
+       }
+      ]
+     }
+    ],
+    "matchups": [
+     {
+      "key": "off_off",
+      "label": "Offense vs offense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xgf60",
+      "fav_rank": 16,
+      "dog_rank": 31,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "xga60",
+      "dog_metric": "xga60",
+      "fav_rank": 8,
+      "dog_rank": 26,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "xga60",
+      "dog_metric": "xgf60",
+      "fav_rank": 8,
+      "dog_rank": 31,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xga60",
+      "fav_rank": 16,
+      "dog_rank": 26,
+      "counts": false,
+      "met": false
+     }
+    ],
+    "labels": {
+     "xgf60": "xGF/60 5v5",
+     "xgf": "xGF% 5v5",
+     "xga60": "xGA/60 5v5",
+     "gsax": "GSAx/gm",
+     "st": "PP%+PK%",
+     "pts": "Points %"
+    }
+   },
+   "summary": "Not a top-7 vs bottom-7 matchup (EDM #8, CHI #30). Devon Levi in goal for EDM (confirmed). Biggest edge over the last 5: xGF% 5v5 (EDM #12, CHI #32). EDM 3-0-0 in its last 3, CHI 1-2-0.",
+   "lean": "No lean",
+   "kalshi": {
+    "event": "KXNHLGAME-26DEC06EDMCHI",
+    "fav_prob": 0.665,
+    "bid": 0.66,
+    "ask": 0.67
+   },
+   "locked_at": "2026-12-06T15:00:47-08:00"
   }
  }
 }
