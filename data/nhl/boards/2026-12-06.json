@@ -3,8 +3,8 @@
  "date_label": "Sunday, December 6",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-06T12:45:37-08:00",
- "built_label": "Sun Dec 6, 12:45 PM PT",
+ "built_at": "2026-12-06T13:00:46-08:00",
+ "built_label": "Sun Dec 6, 1:00 PM PT",
  "metrics_through": "2026-12-05",
  "metrics_through_label": "Dec 5",
  "max": 40,
@@ -969,7 +969,7 @@
    "tip_pt": "12:00 PM PT",
    "day_et": "2026-12-06",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "20:00 - 2nd",
    "neutral": false,
    "venue": "PPG Paints Arena",
    "favorite": "home",
@@ -2178,6 +2178,13 @@
     ],
     "injuries": [
      {
+      "name": "Mattias Janmark",
+      "last": "Janmark",
+      "status": "Injured Reserve",
+      "date": "2026-12-06T20:47Z",
+      "comment": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint."
+     },
+     {
       "name": "Zach Hyman",
       "last": "Hyman",
       "status": "Injured Reserve",
@@ -2204,13 +2211,6 @@
       "status": "Injured Reserve",
       "date": "2026-09-29T17:53Z",
       "comment": "Andersen (knee) isn't expected back until \"maybe\" December, head coach Mike Babcock told NHL.com on Tuesday."
-     },
-     {
-      "name": "Mattias Janmark",
-      "last": "Janmark",
-      "status": "Injured Reserve",
-      "date": "2026-09-29T17:52Z",
-      "comment": "Janmark (undisclosed) does not have a timetable for his return from injury."
      }
     ],
     "injuries_known": true,
@@ -3344,16 +3344,16 @@
    "venue": "Enterprise Center",
    "favorite": "home",
    "line": {
-    "details": "STL -162",
+    "details": "STL -148",
     "provider": "DraftKings",
-    "ml_home": -162,
+    "ml_home": -148,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 6.5,
-    "fav_price": 0.6183
+    "fav_price": 0.5968
    },
    "spread": {
-    "details": "STL -162",
+    "details": "STL -148",
     "provider": "DraftKings",
     "puck_line": -1.5
    },
@@ -3499,12 +3499,12 @@
      "nhl_com": 15
     },
     "goalie": {
-     "name": "Joel Hofer",
-     "last": "Hofer",
-     "espn_id": "4587909",
-     "confirmed": false
+     "name": "Jordan Binnington",
+     "last": "Binnington",
+     "espn_id": "2590874",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "J. Hofer",
     "goalies": [
      {
@@ -3560,7 +3560,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-162"
+    "spread_text": "-148"
    },
    "away": {
     "id": "27",
@@ -3776,13 +3776,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 16 of 40"
+      "detail": "Score 14 of 40"
      },
      {
       "rule": "Goalie",
       "name": "STL's regular goalie starts",
-      "pass": true,
-      "detail": "Joel Hofer (probable)"
+      "pass": false,
+      "detail": "Jordan Binnington listed instead of J. Hofer: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -3797,8 +3797,10 @@
     "warnings": [
      "Info: NSH starting its backup goalie (Justus Annunen)"
     ],
-    "flags": [],
-    "score": 16,
+    "flags": [
+     "STL backup goalie starting (Jordan Binnington)"
+    ],
+    "score": 14,
     "max": 40,
     "band": "red",
     "parts": [
@@ -3817,7 +3819,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 4,
+      "points": 2,
       "max": 4
      },
      {
@@ -4097,14 +4099,15 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (STL #17, NSH #16). Joel Hofer in goal for STL (probable). STL 1-2-0 in its last 3, NSH 1-2-0; NSH played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (STL #17, NSH #16). STL start their backup goalie, Jordan Binnington (regular: J. Hofer). STL 1-2-0 in its last 3, NSH 1-2-0; NSH played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC06NSHSTL",
-    "fav_prob": 0.595,
-    "bid": 0.59,
-    "ask": 0.6
-   }
+    "fav_prob": 0.565,
+    "bid": 0.56,
+    "ask": 0.57
+   },
+   "locked_at": "2026-12-06T13:00:46-08:00"
   },
   {
    "id": "401892873",
@@ -4902,7 +4905,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Sun Dec 6, 12:45 PM PT"
+  "built_label": "Sun Dec 6, 1:00 PM PT"
  },
  "power_table": [
   {
