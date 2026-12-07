@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-07T10:00:43-08:00",
- "built_label": "Mon Dec 7, 10:00 AM PT",
+ "built_at": "2026-12-07T11:00:52-08:00",
+ "built_label": "Mon Dec 7, 11:00 AM PT",
  "games": [
   {
    "id": "401873108",
@@ -24,10 +24,10 @@
    "open_spread": -4.5,
    "total": 51.5,
    "total_open": 48.5,
-   "fav_ml": -276.0,
+   "fav_ml": -281.0,
    "favorite": "home",
-   "spread": -6.5,
-   "movement": 2.0,
+   "spread": -6.0,
+   "movement": 1.5,
    "total_move": 3.0,
    "fav_home": true,
    "home": {
@@ -543,19 +543,22 @@
      "rank": 11
     },
     "injuries_known": true,
-    "key_out": [
-     "Coleman Shelton"
+    "key_out": [],
+    "key_questionable": [
+     "Kyren Williams"
     ],
-    "key_questionable": [],
     "key_long_term": [
      "Davante Adams"
     ],
-    "interior_ol_out": [
-     "Coleman Shelton"
-    ],
+    "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Kyren Williams",
+      "pos": "RB",
+      "status": "Questionable"
+     },
      {
       "name": "Myles Garrett",
       "pos": "DE",
@@ -574,11 +577,6 @@
      {
       "name": "Ethan Evans",
       "pos": "P",
-      "status": "Out"
-     },
-     {
-      "name": "Coleman Shelton",
-      "pos": "C",
       "status": "Out"
      }
     ],
@@ -669,6 +667,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Tyquan Thornton",
+      "pos": "WR",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Peter Woods",
       "pos": "DT",
       "status": "Out"
@@ -686,11 +689,6 @@
      {
       "name": "Omarr Norman-Lott",
       "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Joshua Ezeudu",
-      "pos": "G",
       "status": "Out"
      }
     ],
@@ -807,6 +805,10 @@
      {
       "level": "yellow",
       "text": "Line moved +5 toward the favorite (4+): downgrade"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Kyren Williams"
      }
     ],
     "under": {
@@ -1112,6 +1114,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
       "name": "Derrick Moore",
       "pos": "DE",
       "status": "Out"
@@ -1120,11 +1127,6 @@
       "name": "Ennis Rakestraw Jr.",
       "pos": "CB",
       "status": "Out"
-     },
-     {
-      "name": "Jahmyr Gibbs",
-      "pos": "RB",
-      "status": "Questionable"
      },
      {
       "name": "Penei Sewell",
@@ -7361,6 +7363,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 7, 10:00 AM PT"
+  "built_label": "Mon Dec 7, 11:00 AM PT"
  }
 }
