@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-07T12:01:01-08:00",
- "built_label": "Mon Dec 7, 12:01 PM PT",
+ "built_at": "2026-12-07T13:00:46-08:00",
+ "built_label": "Mon Dec 7, 1:00 PM PT",
  "games": [
   {
    "id": "401873108",
@@ -20,11 +20,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 51.5,
    "total_open": 48.5,
-   "fav_ml": -280.0,
+   "fav_ml": -282.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 1.5,
@@ -211,40 +211,40 @@
      "rank": 7
     },
     "injuries_known": true,
-    "key_out": [
-     "Jake Ferguson"
-    ],
+    "key_out": [],
     "key_questionable": [
      "Tyler Booker"
     ],
-    "key_long_term": [],
+    "key_long_term": [
+     "T.J. Bass"
+    ],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Malachi Lawrence",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
+      "name": "LT Overton",
+      "pos": "DT",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "T.J. Bass",
+      "pos": "G",
+      "status": "Injured Reserve"
+     },
      {
       "name": "Tyler Booker",
       "pos": "G",
       "status": "Questionable"
      },
      {
-      "name": "LT Overton",
-      "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Malachi Lawrence",
-      "pos": "LB",
-      "status": "Injured Reserve"
-     },
-     {
       "name": "Jonathan Mingo",
       "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Jake Ferguson",
-      "pos": "TE",
       "status": "Out"
      }
     ],
@@ -465,7 +465,7 @@
     "home": 10,
     "away": 17
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 3.5,
    "total": 43.5,
    "total_open": 47.5,
@@ -910,7 +910,7 @@
     "home": 12,
     "away": 20
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 54.5,
    "total_open": 47.5,
@@ -1688,7 +1688,7 @@
     "home": 27,
     "away": 9
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -2.5,
    "total": 42.5,
    "total_open": 47.5,
@@ -2140,7 +2140,7 @@
     "home": 27,
     "away": 10
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -2343,13 +2343,13 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Demetrius Knight Jr.",
-      "pos": "LB",
+      "name": "Tee Higgins",
+      "pos": "WR",
       "status": "Out"
      },
      {
-      "name": "Tee Higgins",
-      "pos": "WR",
+      "name": "Demetrius Knight Jr.",
+      "pos": "LB",
       "status": "Out"
      },
      {
@@ -2584,7 +2584,7 @@
     "home": 20,
     "away": 33
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 44.5,
    "total_open": 45.5,
@@ -3009,7 +3009,7 @@
     "home": 23,
     "away": 33
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.0,
    "total": 47.5,
    "total_open": 47.5,
@@ -3463,7 +3463,7 @@
     "home": 20,
     "away": 12
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 41.5,
    "total_open": 46.5,
@@ -4139,7 +4139,7 @@
     "home": 27,
     "away": 20
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 41.5,
    "total_open": 46.5,
@@ -4341,6 +4341,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "status": "Questionable"
+     },
+     {
       "name": "Antonio Williams",
       "pos": "WR",
       "status": "Out"
@@ -4354,11 +4359,6 @@
       "name": "Amik Robertson",
       "pos": "CB",
       "status": "Out"
-     },
-     {
-      "name": "Jayden Daniels",
-      "pos": "QB",
-      "status": "Questionable"
      },
      {
       "name": "Ale Kaho",
@@ -4567,7 +4567,7 @@
     "home": 39,
     "away": 38
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -8.5,
    "total": 38.5,
    "total_open": 43.5,
@@ -4756,12 +4756,19 @@
     "key_out": [
      "Dallas Goedert"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Riq Woolen"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Riq Woolen",
+      "pos": "CB",
+      "status": "Questionable"
+     },
      {
       "name": "Marcus Epps",
       "pos": "S",
@@ -4781,11 +4788,6 @@
       "name": "Jeremiah Trotter Jr.",
       "pos": "LB",
       "status": "Questionable"
-     },
-     {
-      "name": "Tank Bigsby",
-      "pos": "RB",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4894,6 +4896,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 7"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Riq Woolen"
      }
     ],
     "under": {
@@ -4995,7 +5001,7 @@
     "home": 41,
     "away": 10
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -9.5,
    "total": 36.5,
    "total_open": 42.5,
@@ -5197,6 +5203,11 @@
       "status": "Out"
      },
      {
+      "name": "Trey Moore",
+      "pos": "LB",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Ollie Gordon II",
       "pos": "RB",
       "status": "Questionable"
@@ -5209,11 +5220,6 @@
      {
       "name": "Jared Wayne",
       "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Bradley Pinion",
-      "pos": "P",
       "status": "Out"
      }
     ],
@@ -5761,7 +5767,7 @@
     "home": 30,
     "away": 17
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 45.5,
    "total_open": 42.5,
@@ -6191,7 +6197,7 @@
     "home": 26,
     "away": 24
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 44.5,
    "total_open": 48.5,
@@ -6389,6 +6395,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Greg Rousseau",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "T.J. Sanders",
       "pos": "DT",
       "status": "Out"
@@ -6407,11 +6418,6 @@
       "name": "Ar'maj Reed-Adams",
       "pos": "G",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Dorian Strong",
-      "pos": "CB",
-      "status": "Out"
      }
     ],
     "power": {
@@ -6914,7 +6920,7 @@
     "home": 13,
     "away": 10
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 36.5,
    "total_open": 41.5,
@@ -7000,6 +7006,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Rico Dowdle",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
       "name": "Jack Sawyer",
       "pos": "LB",
       "status": "Out"
@@ -7008,11 +7019,6 @@
       "name": "Brandin Echols",
       "pos": "CB",
       "status": "Out"
-     },
-     {
-      "name": "Rico Dowdle",
-      "pos": "RB",
-      "status": "Questionable"
      },
      {
       "name": "DeShon Elliott",
@@ -7369,6 +7375,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 7, 12:01 PM PT"
+  "built_label": "Mon Dec 7, 1:00 PM PT"
  }
 }
