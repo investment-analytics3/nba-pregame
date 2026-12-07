@@ -1,12 +1,12 @@
 {
  "date": "2026-12-07",
  "date_label": "Monday, December 7",
- "kind": "preview",
+ "kind": "board",
  "season": 2027,
- "built_at": "2026-12-06T19:00:55-08:00",
- "built_label": "Sun Dec 6, 7:00 PM PT",
- "metrics_through": "2026-12-05",
- "metrics_through_label": "Dec 5",
+ "built_at": "2026-12-06T21:00:48-08:00",
+ "built_label": "Sun Dec 6, 9:00 PM PT",
+ "metrics_through": "2026-12-06",
+ "metrics_through_label": "Dec 6",
  "n_d1": 365,
  "max": 40,
  "early": true,
@@ -30,8 +30,8 @@
     "spread": 12.5,
     "details": "LAM -12.5",
     "provider": "DraftKings",
-    "ml_home": -750,
-    "ml_away": 525
+    "ml_home": -900,
+    "ml_away": 600
    },
    "home": {
     "id": "2320",
@@ -50,10 +50,10 @@
      "net": 14.85,
      "poss_per_game": 72.9,
      "ranks": {
-      "efg": 45,
-      "off": 46,
-      "opp_efg": 302,
-      "def": 116,
+      "efg": 46,
+      "off": 48,
+      "opp_efg": 303,
+      "def": 117,
       "net": 74
      }
     },
@@ -65,11 +65,11 @@
      "net": 19.84,
      "poss_per_game": 68.9,
      "ranks": {
-      "efg": 36,
-      "off": 24,
+      "efg": 37,
+      "off": 27,
       "opp_efg": 206,
-      "def": 100,
-      "net": 37
+      "def": 102,
+      "net": 38
      }
     },
     "last3_games": [
@@ -125,7 +125,7 @@
        "def": 95.94,
        "net": 38.68
       },
-      "opp_power_rank": 303
+      "opp_power_rank": 305
      }
     ],
     "is_fav": true,
@@ -177,10 +177,10 @@
      "poss_per_game": 71.3,
      "ranks": {
       "efg": 244,
-      "off": 287,
-      "opp_efg": 300,
-      "def": 304,
-      "net": 309
+      "off": 285,
+      "opp_efg": 301,
+      "def": 306,
+      "net": 312
      }
     },
     "last3": {
@@ -192,9 +192,9 @@
      "poss_per_game": 68.2,
      "ranks": {
       "efg": 319,
-      "off": 348,
-      "opp_efg": 348,
-      "def": 333,
+      "off": 347,
+      "opp_efg": 346,
+      "def": 331,
       "net": 352
      }
     },
@@ -215,7 +215,7 @@
        "def": 107.65,
        "net": -10.32
       },
-      "opp_power_rank": 128
+      "opp_power_rank": 126
      },
      {
       "game_id": 401920859,
@@ -233,7 +233,7 @@
        "def": 128.28,
        "net": -42.27
       },
-      "opp_power_rank": 136
+      "opp_power_rank": 134
      },
      {
       "game_id": 401929351,
@@ -260,7 +260,7 @@
     "power": {
      "rank": 310,
      "bpi": 303,
-     "own_net": 309
+     "own_net": 312
     },
     "key_players": [
      "Mohamed Diakite",
@@ -310,7 +310,7 @@
       "rule": "B",
       "name": "Last-3 mismatch (3 of 4) with a season floor",
       "pass": false,
-      "detail": "\u2717 LAM last-3 top 50 in 2 of 4 \u00b7 \u2713 ETAM last-3 bottom 50 (316+) in 4 of 4 \u00b7 \u2717 LAM season outside 1-182: Opp eFG% #302 \u00b7 \u2713 ETAM season top 50 in none"
+      "detail": "\u2717 LAM last-3 top 50 in 2 of 4 \u00b7 \u2713 ETAM last-3 bottom 50 (316+) in 4 of 4 \u00b7 \u2717 LAM season outside 1-182: Opp eFG% #303 \u00b7 \u2713 ETAM season top 50 in none"
      },
      {
       "rule": "Injury",
@@ -322,7 +322,7 @@
       "rule": "Power",
       "name": "Underdog not in the AP Top 25 or ESPN BPI top 50",
       "pass": true,
-      "detail": "ETAM: consensus #310, BPI #303, our net #309"
+      "detail": "ETAM: consensus #310, BPI #303, our net #312"
      },
      {
       "rule": "Early",
@@ -398,22 +398,22 @@
       "cells": [
        {
         "metric": "efg",
-        "rank": 45,
-        "color": "green"
-       },
-       {
-        "metric": "off",
         "rank": 46,
         "color": "green"
        },
        {
+        "metric": "off",
+        "rank": 48,
+        "color": "green"
+       },
+       {
         "metric": "opp_efg",
-        "rank": 302,
+        "rank": 303,
         "color": "red"
        },
        {
         "metric": "def",
-        "rank": 116,
+        "rank": 117,
         "color": "yellow"
        }
       ]
@@ -425,12 +425,12 @@
       "cells": [
        {
         "metric": "efg",
-        "rank": 36,
+        "rank": 37,
         "color": "green"
        },
        {
         "metric": "off",
-        "rank": 24,
+        "rank": 27,
         "color": "green"
        },
        {
@@ -440,7 +440,7 @@
        },
        {
         "metric": "def",
-        "rank": 100,
+        "rank": 102,
         "color": "yellow"
        }
       ]
@@ -452,12 +452,12 @@
       "cells": [
        {
         "metric": "opp_efg",
-        "rank": 300,
+        "rank": 301,
         "color": "green"
        },
        {
         "metric": "def",
-        "rank": 304,
+        "rank": 306,
         "color": "green"
        },
        {
@@ -467,7 +467,7 @@
        },
        {
         "metric": "off",
-        "rank": 287,
+        "rank": 285,
         "color": "green"
        }
       ]
@@ -479,12 +479,12 @@
       "cells": [
        {
         "metric": "opp_efg",
-        "rank": 348,
+        "rank": 346,
         "color": "green"
        },
        {
         "metric": "def",
-        "rank": 333,
+        "rank": 331,
         "color": "green"
        },
        {
@@ -494,7 +494,7 @@
        },
        {
         "metric": "off",
-        "rank": 348,
+        "rank": 347,
         "color": "green"
        }
       ]
@@ -512,7 +512,7 @@
         "role": "fav",
         "window": "season",
         "metric": "off",
-        "rank": 46,
+        "rank": 48,
         "color": "green"
        },
        {
@@ -520,7 +520,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "off",
-        "rank": 24,
+        "rank": 27,
         "color": "green"
        },
        {
@@ -528,7 +528,7 @@
         "role": "dog",
         "window": "season",
         "metric": "def",
-        "rank": 304,
+        "rank": 306,
         "color": "green"
        },
        {
@@ -536,7 +536,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "def",
-        "rank": 333,
+        "rank": 331,
         "color": "green"
        }
       ]
@@ -552,7 +552,7 @@
         "role": "fav",
         "window": "season",
         "metric": "efg",
-        "rank": 45,
+        "rank": 46,
         "color": "green"
        },
        {
@@ -560,7 +560,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "efg",
-        "rank": 36,
+        "rank": 37,
         "color": "green"
        },
        {
@@ -568,7 +568,7 @@
         "role": "dog",
         "window": "season",
         "metric": "opp_efg",
-        "rank": 300,
+        "rank": 301,
         "color": "green"
        },
        {
@@ -576,7 +576,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "opp_efg",
-        "rank": 348,
+        "rank": 346,
         "color": "green"
        }
       ]
@@ -592,7 +592,7 @@
         "role": "fav",
         "window": "season",
         "metric": "def",
-        "rank": 116,
+        "rank": 117,
         "color": "yellow"
        },
        {
@@ -600,7 +600,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "def",
-        "rank": 100,
+        "rank": 102,
         "color": "yellow"
        },
        {
@@ -608,7 +608,7 @@
         "role": "dog",
         "window": "season",
         "metric": "off",
-        "rank": 287,
+        "rank": 285,
         "color": "green"
        },
        {
@@ -616,7 +616,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "off",
-        "rank": 348,
+        "rank": 347,
         "color": "green"
        }
       ]
@@ -632,7 +632,7 @@
         "role": "fav",
         "window": "season",
         "metric": "opp_efg",
-        "rank": 302,
+        "rank": 303,
         "color": "red"
        },
        {
@@ -668,8 +668,8 @@
       "label": "Offense vs offense",
       "fav_metric": "off",
       "dog_metric": "off",
-      "fav_rank": 24,
-      "dog_rank": 348,
+      "fav_rank": 27,
+      "dog_rank": 347,
       "counts": true,
       "met": true
      },
@@ -678,8 +678,8 @@
       "label": "Defense vs defense",
       "fav_metric": "def",
       "dog_metric": "def",
-      "fav_rank": 100,
-      "dog_rank": 333,
+      "fav_rank": 102,
+      "dog_rank": 331,
       "counts": true,
       "met": false
      },
@@ -688,8 +688,8 @@
       "label": "Defense vs offense",
       "fav_metric": "def",
       "dog_metric": "off",
-      "fav_rank": 100,
-      "dog_rank": 348,
+      "fav_rank": 102,
+      "dog_rank": 347,
       "counts": true,
       "met": false
      },
@@ -698,20 +698,20 @@
       "label": "Offense vs defense",
       "fav_metric": "off",
       "dog_metric": "def",
-      "fav_rank": 24,
-      "dog_rank": 333,
+      "fav_rank": 27,
+      "dog_rank": 331,
       "counts": false,
       "met": true
      }
     ]
    },
-   "summary": "Watch list: score 20 (qualifies at 28). Biggest edge over the last 3: LAM eFG% (#36) against ETAM Opp eFG% (#348). LAM 2-1 in its last 3, ETAM 1-2.",
+   "summary": "Watch list: score 20 (qualifies at 28). Biggest edge over the last 3: LAM eFG% (#37) against ETAM Opp eFG% (#346). LAM 2-1 in its last 3, ETAM 1-2.",
    "lean": "Lean: LAM (watch list)",
    "kalshi": {
     "event": "KXNCAAMBGAME-26DEC07ETAMLAM",
-    "fav_prob": 0.855,
+    "fav_prob": 0.86,
     "bid": 0.85,
-    "ask": 0.86
+    "ask": 0.87
    }
   },
   {
@@ -728,8 +728,8 @@
     "spread": 18.5,
     "details": "MCN -18.5",
     "provider": "DraftKings",
-    "ml_home": null,
-    "ml_away": null
+    "ml_home": -3200,
+    "ml_away": 1400
    },
    "home": {
     "id": "2377",
@@ -748,11 +748,11 @@
      "net": 3.0,
      "poss_per_game": 66.6,
      "ranks": {
-      "efg": 104,
-      "off": 85,
-      "opp_efg": 158,
-      "def": 258,
-      "net": 149
+      "efg": 106,
+      "off": 84,
+      "opp_efg": 153,
+      "def": 260,
+      "net": 147
      }
     },
     "last3": {
@@ -763,11 +763,11 @@
      "net": -0.51,
      "poss_per_game": 65.5,
      "ranks": {
-      "efg": 159,
-      "off": 154,
-      "opp_efg": 131,
-      "def": 220,
-      "net": 188
+      "efg": 160,
+      "off": 153,
+      "opp_efg": 127,
+      "def": 219,
+      "net": 181
      }
     },
     "last3_games": [
@@ -787,7 +787,7 @@
        "def": 107.89,
        "net": 29.97
       },
-      "opp_power_rank": 169
+      "opp_power_rank": 170
      },
      {
       "game_id": 401929596,
@@ -823,16 +823,16 @@
        "def": 83.83,
        "net": 8.55
       },
-      "opp_power_rank": 300
+      "opp_power_rank": 286
      }
     ],
     "is_fav": true,
     "spread_text": "-18.5",
     "b2b": false,
     "power": {
-     "rank": 130,
+     "rank": 127,
      "bpi": 118,
-     "own_net": 149
+     "own_net": 147
     },
     "key_players": [
      "Elijah Moore",
@@ -874,9 +874,9 @@
      "net": -23.71,
      "poss_per_game": 70.6,
      "ranks": {
-      "efg": 311,
-      "off": 342,
-      "opp_efg": 289,
+      "efg": 308,
+      "off": 344,
+      "opp_efg": 291,
       "def": 289,
       "net": 343
      }
@@ -889,11 +889,11 @@
      "net": -12.7,
      "poss_per_game": 70.9,
      "ranks": {
-      "efg": 142,
-      "off": 265,
-      "opp_efg": 229,
-      "def": 279,
-      "net": 296
+      "efg": 144,
+      "off": 272,
+      "opp_efg": 226,
+      "def": 273,
+      "net": 294
      }
     },
     "last3_games": [
@@ -913,7 +913,7 @@
        "def": 104.02,
        "net": -7.65
       },
-      "opp_power_rank": 327
+      "opp_power_rank": 325
      },
      {
       "game_id": 401911348,
@@ -931,7 +931,7 @@
        "def": 131.6,
        "net": -28.92
       },
-      "opp_power_rank": 44
+      "opp_power_rank": 45
      },
      {
       "game_id": 401929005,
@@ -949,14 +949,14 @@
        "def": 106.38,
        "net": -2.56
       },
-      "opp_power_rank": 172
+      "opp_power_rank": 173
      }
     ],
     "is_fav": false,
     "spread_text": "+18.5",
     "b2b": false,
     "power": {
-     "rank": 338,
+     "rank": 340,
      "bpi": 318,
      "own_net": 343
     },
@@ -1009,7 +1009,7 @@
       "rule": "B",
       "name": "Last-3 mismatch (3 of 4) with a season floor",
       "pass": false,
-      "detail": "\u2717 MCN last-3 top 50 in 0 of 4 \u00b7 \u2717 UIW last-3 bottom 50 (316+) in 0 of 4 \u00b7 \u2717 MCN season outside 1-182: Def Eff #258 \u00b7 \u2713 UIW season top 50 in none"
+      "detail": "\u2717 MCN last-3 top 50 in 0 of 4 \u00b7 \u2717 UIW last-3 bottom 50 (316+) in 0 of 4 \u00b7 \u2717 MCN season outside 1-182: Def Eff #260 \u00b7 \u2713 UIW season top 50 in none"
      },
      {
       "rule": "Injury",
@@ -1021,7 +1021,7 @@
       "rule": "Power",
       "name": "Underdog not in the AP Top 25 or ESPN BPI top 50",
       "pass": true,
-      "detail": "UIW: consensus #338, BPI #318, our net #343"
+      "detail": "UIW: consensus #340, BPI #318, our net #343"
      },
      {
       "rule": "Early",
@@ -1097,22 +1097,22 @@
       "cells": [
        {
         "metric": "efg",
-        "rank": 104,
+        "rank": 106,
         "color": "yellow"
        },
        {
         "metric": "off",
-        "rank": 85,
+        "rank": 84,
         "color": "yellow"
        },
        {
         "metric": "opp_efg",
-        "rank": 158,
+        "rank": 153,
         "color": "red"
        },
        {
         "metric": "def",
-        "rank": 258,
+        "rank": 260,
         "color": "red"
        }
       ]
@@ -1124,22 +1124,22 @@
       "cells": [
        {
         "metric": "efg",
-        "rank": 159,
+        "rank": 160,
         "color": "red"
        },
        {
         "metric": "off",
-        "rank": 154,
+        "rank": 153,
         "color": "red"
        },
        {
         "metric": "opp_efg",
-        "rank": 131,
+        "rank": 127,
         "color": "yellow"
        },
        {
         "metric": "def",
-        "rank": 220,
+        "rank": 219,
         "color": "red"
        }
       ]
@@ -1151,7 +1151,7 @@
       "cells": [
        {
         "metric": "opp_efg",
-        "rank": 289,
+        "rank": 291,
         "color": "green"
        },
        {
@@ -1161,12 +1161,12 @@
        },
        {
         "metric": "efg",
-        "rank": 311,
+        "rank": 308,
         "color": "green"
        },
        {
         "metric": "off",
-        "rank": 342,
+        "rank": 344,
         "color": "green"
        }
       ]
@@ -1178,22 +1178,22 @@
       "cells": [
        {
         "metric": "opp_efg",
-        "rank": 229,
+        "rank": 226,
         "color": "green"
        },
        {
         "metric": "def",
-        "rank": 279,
+        "rank": 273,
         "color": "green"
        },
        {
         "metric": "efg",
-        "rank": 142,
+        "rank": 144,
         "color": "yellow"
        },
        {
         "metric": "off",
-        "rank": 265,
+        "rank": 272,
         "color": "green"
        }
       ]
@@ -1211,7 +1211,7 @@
         "role": "fav",
         "window": "season",
         "metric": "off",
-        "rank": 85,
+        "rank": 84,
         "color": "yellow"
        },
        {
@@ -1219,7 +1219,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "off",
-        "rank": 154,
+        "rank": 153,
         "color": "red"
        },
        {
@@ -1235,7 +1235,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "def",
-        "rank": 279,
+        "rank": 273,
         "color": "green"
        }
       ]
@@ -1251,7 +1251,7 @@
         "role": "fav",
         "window": "season",
         "metric": "efg",
-        "rank": 104,
+        "rank": 106,
         "color": "yellow"
        },
        {
@@ -1259,7 +1259,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "efg",
-        "rank": 159,
+        "rank": 160,
         "color": "red"
        },
        {
@@ -1267,7 +1267,7 @@
         "role": "dog",
         "window": "season",
         "metric": "opp_efg",
-        "rank": 289,
+        "rank": 291,
         "color": "green"
        },
        {
@@ -1275,7 +1275,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "opp_efg",
-        "rank": 229,
+        "rank": 226,
         "color": "green"
        }
       ]
@@ -1291,7 +1291,7 @@
         "role": "fav",
         "window": "season",
         "metric": "def",
-        "rank": 258,
+        "rank": 260,
         "color": "red"
        },
        {
@@ -1299,7 +1299,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "def",
-        "rank": 220,
+        "rank": 219,
         "color": "red"
        },
        {
@@ -1307,7 +1307,7 @@
         "role": "dog",
         "window": "season",
         "metric": "off",
-        "rank": 342,
+        "rank": 344,
         "color": "green"
        },
        {
@@ -1315,7 +1315,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "off",
-        "rank": 265,
+        "rank": 272,
         "color": "green"
        }
       ]
@@ -1331,7 +1331,7 @@
         "role": "fav",
         "window": "season",
         "metric": "opp_efg",
-        "rank": 158,
+        "rank": 153,
         "color": "red"
        },
        {
@@ -1339,7 +1339,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "opp_efg",
-        "rank": 131,
+        "rank": 127,
         "color": "yellow"
        },
        {
@@ -1347,7 +1347,7 @@
         "role": "dog",
         "window": "season",
         "metric": "efg",
-        "rank": 311,
+        "rank": 308,
         "color": "green"
        },
        {
@@ -1355,7 +1355,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "efg",
-        "rank": 142,
+        "rank": 144,
         "color": "yellow"
        }
       ]
@@ -1367,8 +1367,8 @@
       "label": "Offense vs offense",
       "fav_metric": "off",
       "dog_metric": "off",
-      "fav_rank": 154,
-      "dog_rank": 265,
+      "fav_rank": 153,
+      "dog_rank": 272,
       "counts": true,
       "met": false
      },
@@ -1377,8 +1377,8 @@
       "label": "Defense vs defense",
       "fav_metric": "def",
       "dog_metric": "def",
-      "fav_rank": 220,
-      "dog_rank": 279,
+      "fav_rank": 219,
+      "dog_rank": 273,
       "counts": true,
       "met": false
      },
@@ -1387,8 +1387,8 @@
       "label": "Defense vs offense",
       "fav_metric": "def",
       "dog_metric": "off",
-      "fav_rank": 220,
-      "dog_rank": 265,
+      "fav_rank": 219,
+      "dog_rank": 272,
       "counts": true,
       "met": false
      },
@@ -1397,14 +1397,14 @@
       "label": "Offense vs defense",
       "fav_metric": "off",
       "dog_metric": "def",
-      "fav_rank": 154,
-      "dog_rank": 279,
+      "fav_rank": 153,
+      "dog_rank": 273,
       "counts": false,
       "met": false
      }
     ]
    },
-   "summary": "No track: score 14 (watch list from 18, qualifies at 28). Biggest edge over the last 3: MCN Off Eff (#154) against UIW Def Eff (#279). MCN 3-0 in its last 3, UIW 0-3.",
+   "summary": "No track: score 14 (watch list from 18, qualifies at 28). Biggest edge over the last 3: MCN Off Eff (#153) against UIW Def Eff (#273). MCN 3-0 in its last 3, UIW 0-3.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNCAAMBGAME-26DEC07IWMCNS",
@@ -1427,8 +1427,8 @@
     "spread": 14.5,
     "details": "FOR -14.5",
     "provider": "DraftKings",
-    "ml_home": null,
-    "ml_away": null
+    "ml_home": -1600,
+    "ml_away": 900
    },
    "home": {
     "id": "2230",
@@ -1447,11 +1447,11 @@
      "net": 7.35,
      "poss_per_game": 69.5,
      "ranks": {
-      "efg": 219,
-      "off": 206,
+      "efg": 221,
+      "off": 205,
       "opp_efg": 108,
-      "def": 63,
-      "net": 117
+      "def": 65,
+      "net": 116
      }
     },
     "last3": {
@@ -1463,10 +1463,10 @@
      "poss_per_game": 66.4,
      "ranks": {
       "efg": 340,
-      "off": 326,
-      "opp_efg": 172,
+      "off": 324,
+      "opp_efg": 166,
       "def": 60,
-      "net": 223
+      "net": 220
      }
     },
     "last3_games": [
@@ -1504,7 +1504,7 @@
        "def": 83.83,
        "net": 15.24
       },
-      "opp_power_rank": 197
+      "opp_power_rank": 193
      },
      {
       "game_id": 401911202,
@@ -1531,7 +1531,7 @@
     "power": {
      "rank": 115,
      "bpi": 123,
-     "own_net": 117
+     "own_net": 116
     },
     "key_players": [
      "Lateef Patrick Jr.",
@@ -1573,11 +1573,11 @@
      "net": -17.62,
      "poss_per_game": 68.1,
      "ranks": {
-      "efg": 281,
-      "off": 293,
-      "opp_efg": 190,
-      "def": 296,
-      "net": 310
+      "efg": 283,
+      "off": 292,
+      "opp_efg": 192,
+      "def": 298,
+      "net": 313
      }
     },
     "last3": {
@@ -1588,11 +1588,11 @@
      "net": 6.63,
      "poss_per_game": 65.4,
      "ranks": {
-      "efg": 113,
-      "off": 239,
-      "opp_efg": 21,
+      "efg": 114,
+      "off": 237,
+      "opp_efg": 19,
       "def": 53,
-      "net": 103
+      "net": 108
      }
     },
     "last3_games": [
@@ -1612,7 +1612,7 @@
        "def": 106.69,
        "net": 5.77
       },
-      "opp_power_rank": 253
+      "opp_power_rank": 254
      },
      {
       "game_id": 401911280,
@@ -1630,7 +1630,7 @@
        "def": 103.42,
        "net": 8.86
       },
-      "opp_power_rank": 265
+      "opp_power_rank": 264
      },
      {
       "game_id": 401919762,
@@ -1655,9 +1655,9 @@
     "spread_text": "+14.5",
     "b2b": false,
     "power": {
-     "rank": 307,
+     "rank": 308,
      "bpi": 300,
-     "own_net": 310
+     "own_net": 313
     },
     "key_players": [
      "Travis Torain",
@@ -1707,7 +1707,7 @@
       "rule": "B",
       "name": "Last-3 mismatch (3 of 4) with a season floor",
       "pass": false,
-      "detail": "\u2717 FOR last-3 top 50 in 0 of 4 \u00b7 \u2717 FDU last-3 bottom 50 (316+) in 0 of 4 \u00b7 \u2717 FOR season outside 1-182: eFG% #219, Off Eff #206 \u00b7 \u2713 FDU season top 50 in none"
+      "detail": "\u2717 FOR last-3 top 50 in 0 of 4 \u00b7 \u2717 FDU last-3 bottom 50 (316+) in 0 of 4 \u00b7 \u2717 FOR season outside 1-182: eFG% #221, Off Eff #205 \u00b7 \u2713 FDU season top 50 in none"
      },
      {
       "rule": "Injury",
@@ -1719,7 +1719,7 @@
       "rule": "Power",
       "name": "Underdog not in the AP Top 25 or ESPN BPI top 50",
       "pass": true,
-      "detail": "FDU: consensus #307, BPI #300, our net #310"
+      "detail": "FDU: consensus #308, BPI #300, our net #313"
      },
      {
       "rule": "Early",
@@ -1795,12 +1795,12 @@
       "cells": [
        {
         "metric": "efg",
-        "rank": 219,
+        "rank": 221,
         "color": "red"
        },
        {
         "metric": "off",
-        "rank": 206,
+        "rank": 205,
         "color": "red"
        },
        {
@@ -1810,7 +1810,7 @@
        },
        {
         "metric": "def",
-        "rank": 63,
+        "rank": 65,
         "color": "yellow"
        }
       ]
@@ -1827,12 +1827,12 @@
        },
        {
         "metric": "off",
-        "rank": 326,
+        "rank": 324,
         "color": "red"
        },
        {
         "metric": "opp_efg",
-        "rank": 172,
+        "rank": 166,
         "color": "red"
        },
        {
@@ -1849,22 +1849,22 @@
       "cells": [
        {
         "metric": "opp_efg",
-        "rank": 190,
+        "rank": 192,
         "color": "green"
        },
        {
         "metric": "def",
-        "rank": 296,
+        "rank": 298,
         "color": "green"
        },
        {
         "metric": "efg",
-        "rank": 281,
+        "rank": 283,
         "color": "green"
        },
        {
         "metric": "off",
-        "rank": 293,
+        "rank": 292,
         "color": "green"
        }
       ]
@@ -1876,8 +1876,8 @@
       "cells": [
        {
         "metric": "opp_efg",
-        "rank": 21,
-        "color": "red"
+        "rank": 19,
+        "color": "deep-red"
        },
        {
         "metric": "def",
@@ -1886,12 +1886,12 @@
        },
        {
         "metric": "efg",
-        "rank": 113,
+        "rank": 114,
         "color": "yellow"
        },
        {
         "metric": "off",
-        "rank": 239,
+        "rank": 237,
         "color": "green"
        }
       ]
@@ -1909,7 +1909,7 @@
         "role": "fav",
         "window": "season",
         "metric": "off",
-        "rank": 206,
+        "rank": 205,
         "color": "red"
        },
        {
@@ -1917,7 +1917,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "off",
-        "rank": 326,
+        "rank": 324,
         "color": "red"
        },
        {
@@ -1925,7 +1925,7 @@
         "role": "dog",
         "window": "season",
         "metric": "def",
-        "rank": 296,
+        "rank": 298,
         "color": "green"
        },
        {
@@ -1949,7 +1949,7 @@
         "role": "fav",
         "window": "season",
         "metric": "efg",
-        "rank": 219,
+        "rank": 221,
         "color": "red"
        },
        {
@@ -1965,7 +1965,7 @@
         "role": "dog",
         "window": "season",
         "metric": "opp_efg",
-        "rank": 190,
+        "rank": 192,
         "color": "green"
        },
        {
@@ -1973,8 +1973,8 @@
         "role": "dog",
         "window": "last3",
         "metric": "opp_efg",
-        "rank": 21,
-        "color": "red"
+        "rank": 19,
+        "color": "deep-red"
        }
       ]
      },
@@ -1989,7 +1989,7 @@
         "role": "fav",
         "window": "season",
         "metric": "def",
-        "rank": 63,
+        "rank": 65,
         "color": "yellow"
        },
        {
@@ -2005,7 +2005,7 @@
         "role": "dog",
         "window": "season",
         "metric": "off",
-        "rank": 293,
+        "rank": 292,
         "color": "green"
        },
        {
@@ -2013,7 +2013,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "off",
-        "rank": 239,
+        "rank": 237,
         "color": "green"
        }
       ]
@@ -2037,7 +2037,7 @@
         "role": "fav",
         "window": "last3",
         "metric": "opp_efg",
-        "rank": 172,
+        "rank": 166,
         "color": "red"
        },
        {
@@ -2045,7 +2045,7 @@
         "role": "dog",
         "window": "season",
         "metric": "efg",
-        "rank": 281,
+        "rank": 283,
         "color": "green"
        },
        {
@@ -2053,7 +2053,7 @@
         "role": "dog",
         "window": "last3",
         "metric": "efg",
-        "rank": 113,
+        "rank": 114,
         "color": "yellow"
        }
       ]
@@ -2065,8 +2065,8 @@
       "label": "Offense vs offense",
       "fav_metric": "off",
       "dog_metric": "off",
-      "fav_rank": 326,
-      "dog_rank": 239,
+      "fav_rank": 324,
+      "dog_rank": 237,
       "counts": true,
       "met": false
      },
@@ -2086,7 +2086,7 @@
       "fav_metric": "def",
       "dog_metric": "off",
       "fav_rank": 60,
-      "dog_rank": 239,
+      "dog_rank": 237,
       "counts": true,
       "met": false
      },
@@ -2095,14 +2095,14 @@
       "label": "Offense vs defense",
       "fav_metric": "off",
       "dog_metric": "def",
-      "fav_rank": 326,
+      "fav_rank": 324,
       "dog_rank": 53,
       "counts": false,
       "met": false
      }
     ]
    },
-   "summary": "No track: score 12 (watch list from 18, qualifies at 28). Biggest edge over the last 3: FOR Def Eff (#60) against FDU Off Eff (#239). FOR 3-0 in its last 3, FDU 3-0.",
+   "summary": "No track: score 12 (watch list from 18, qualifies at 28). Biggest edge over the last 3: FOR Def Eff (#60) against FDU Off Eff (#237). FOR 3-0 in its last 3, FDU 3-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNCAAMBGAME-26DEC07FDUFOR",
@@ -2118,7 +2118,7 @@
  "summary": {
   "date": "2026-12-07",
   "date_label": "Monday, December 7",
-  "kind": "preview",
+  "kind": "board",
   "games": 3,
   "qualified": 0,
   "watch": 1,
@@ -2126,6 +2126,6 @@
   "early": true,
   "cutover": "Dec 15",
   "other_games": 11,
-  "built_label": "Sun Dec 6, 7:00 PM PT"
+  "built_label": "Sun Dec 6, 9:00 PM PT"
  }
 }
