@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-07T08:00:59-08:00",
- "built_label": "Mon Dec 7, 8:00 AM PT",
+ "built_at": "2026-12-07T09:00:46-08:00",
+ "built_label": "Mon Dec 7, 9:00 AM PT",
  "games": [
   {
    "id": "401873108",
@@ -406,9 +406,9 @@
    "fav_defense_top10": true,
    "kalshi": {
     "event": "KXNFLGAME-26DEC07DALSEA",
-    "fav_prob": 0.705,
-    "bid": 0.7,
-    "ask": 0.71
+    "fav_prob": 0.695,
+    "bid": 0.69,
+    "ask": 0.7
    },
    "votes": {
     "fav": 4,
@@ -543,17 +543,26 @@
      "rank": 11
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Coleman Shelton"
+    ],
     "key_questionable": [
      "Matthew Stafford"
     ],
     "key_long_term": [
      "Davante Adams"
     ],
-    "interior_ol_out": [],
+    "interior_ol_out": [
+     "Coleman Shelton"
+    ],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Coleman Shelton",
+      "pos": "C",
+      "status": "Out"
+     },
      {
       "name": "Myles Garrett",
       "pos": "DE",
@@ -573,11 +582,6 @@
       "name": "Matthew Stafford",
       "pos": "QB",
       "status": "Questionable"
-     },
-     {
-      "name": "Ty Simpson",
-      "pos": "QB",
-      "status": "Out"
      }
     ],
     "power": {
@@ -654,36 +658,41 @@
      "rank": 6
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Jaylon Moore",
+     "Trey Smith"
+    ],
     "key_questionable": [],
     "key_long_term": [],
-    "interior_ol_out": [],
+    "interior_ol_out": [
+     "Trey Smith"
+    ],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
-     {
-      "name": "R Mason Thomas",
-      "pos": "DE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Joshua Ezeudu",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Harrison Butker",
-      "pos": "PK",
-      "status": "Out"
-     },
      {
       "name": "Peter Woods",
       "pos": "DT",
       "status": "Out"
      },
      {
-      "name": "Garrett Nussmeier",
-      "pos": "QB",
+      "name": "Trey Smith",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Jaylon Moore",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "name": "Omarr Norman-Lott",
+      "pos": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Joshua Ezeudu",
+      "pos": "G",
       "status": "Out"
      }
     ],
@@ -708,7 +717,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 15 of 40"
+      "detail": "Score 13 of 40"
      },
      {
       "rule": "B",
@@ -719,8 +728,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "KC key starter out: Jaylon Moore, Trey Smith"
      },
      {
       "rule": "Power",
@@ -760,18 +769,20 @@
      "def_epa"
     ],
     "fails": [
-     "LAR top 10 in power ranking: consensus #7, ESPN FPI #4"
+     "LAR top 10 in power ranking: consensus #7, ESPN FPI #4",
+     "KC key starter out: Jaylon Moore, Trey Smith"
     ],
     "failed": [
-     "LAR top 10 in power ranking: consensus #7, ESPN FPI #4"
+     "LAR top 10 in power ranking: consensus #7, ESPN FPI #4",
+     "KC key starter out: Jaylon Moore, Trey Smith"
     ],
     "hero": {
-     "score": 15,
+     "score": 13,
      "band": "red",
      "parts": {
       "fav_strength": 10,
       "dog_weakness": 0,
-      "health": 4,
+      "health": 2,
       "home": 0,
       "rest": 0,
       "form": 1
@@ -790,6 +801,10 @@
      {
       "level": "red",
       "text": "LAR top 10 in power ranking: consensus #7, ESPN FPI #4 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite interior OL out: Trey Smith"
      },
      {
       "level": "yellow",
@@ -977,15 +992,25 @@
      "rank": 30
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
-     "Michael Penix"
+    "key_out": [
+     "Jahan Dotson"
     ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Billy Bowman Jr.",
+      "pos": "CB",
+      "status": "Out"
+     },
      {
       "name": "Beaux Collins",
       "pos": "WR",
@@ -999,16 +1024,6 @@
      {
       "name": "Sydney Brown",
       "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Jack Strand",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Michael Penix Jr.",
-      "pos": "QB",
       "status": "Questionable"
      }
     ],
@@ -1098,6 +1113,16 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Derrick Moore",
+      "pos": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Ennis Rakestraw Jr.",
+      "pos": "CB",
+      "status": "Out"
+     },
+     {
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "status": "Questionable"
@@ -1108,19 +1133,9 @@
       "status": "Doubtful"
      },
      {
-      "name": "Derrick Moore",
-      "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Nick Whiteside",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Ennis Rakestraw Jr.",
-      "pos": "CB",
-      "status": "Out"
+      "name": "Malcolm Rodriguez",
+      "pos": "LB",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -1228,10 +1243,6 @@
      {
       "level": "yellow",
       "text": "Favorite questionable: Jahmyr Gibbs"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Michael Penix"
      }
     ],
     "under": {
@@ -1762,6 +1773,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Colston Loveland",
+      "pos": "TE",
+      "status": "Out"
+     },
+     {
       "name": "Caleb Williams",
       "pos": "QB",
       "status": "Questionable"
@@ -1772,19 +1788,14 @@
       "status": "Questionable"
      },
      {
-      "name": "Case Keenum",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
       "name": "Kyler Gordon",
       "pos": "CB",
       "status": "Out"
      },
      {
-      "name": "Colston Loveland",
+      "name": "Hayden Large",
       "pos": "TE",
-      "status": "Out"
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -1861,7 +1872,11 @@
      "rank": 4
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Bhayshul Tuten",
+     "Brenton Strange",
+     "Parker Washington"
+    ],
     "key_questionable": [
      "Cole Van Lanen"
     ],
@@ -1871,29 +1886,29 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Brenton Strange",
+      "pos": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Parker Washington",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Wyatt Milum",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
       "name": "Cole Van Lanen",
       "pos": "OT",
       "status": "Questionable"
-     },
-     {
-      "name": "Caleb Ransaw",
-      "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Jalen McLeod",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Kaevon Merriweather",
-      "pos": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Albert Regis",
-      "pos": "DT",
-      "status": "Out"
      }
     ],
     "power": {
@@ -2202,11 +2217,26 @@
      "Carson Schwesinger"
     ],
     "key_questionable": [],
-    "key_long_term": [],
+    "key_long_term": [
+     "Deshaun Watson"
+    ],
     "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
+    "qb_out": [
+     "Deshaun Watson"
+    ],
+    "qb_active": false,
+    "qb_reset": "Deshaun Watson out",
     "injury_list": [
+     {
+      "name": "Malachi Corley",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Derek Barnett",
+      "pos": "DE",
+      "status": "Out"
+     },
      {
       "name": "Carson Schwesinger",
       "pos": "LB",
@@ -2218,19 +2248,9 @@
       "status": "Questionable"
      },
      {
-      "name": "Taylen Green",
+      "name": "Deshaun Watson",
       "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Malachi Corley",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Noah Igbinoghene",
-      "pos": "CB",
-      "status": "Out"
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -2308,6 +2328,7 @@
     },
     "injuries_known": true,
     "key_out": [
+     "Demetrius Knight",
      "Tee Higgins"
     ],
     "key_questionable": [],
@@ -2317,29 +2338,29 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Demetrius Knight Jr.",
+      "pos": "LB",
+      "status": "Out"
+     },
+     {
       "name": "Tee Higgins",
       "pos": "WR",
       "status": "Out"
      },
      {
-      "name": "Connor Lew",
-      "pos": "C",
-      "status": "Out"
+      "name": "Oren Burks",
+      "pos": "LB",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Brian Parker II",
-      "pos": "OT",
-      "status": "Out"
+      "name": "Cashius Howell",
+      "pos": "DE",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Landon Robinson",
-      "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Jalen Davis",
-      "pos": "CB",
-      "status": "Out"
+      "name": "Erick All Jr.",
+      "pos": "TE",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -2375,7 +2396,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "CIN key starter out: Tee Higgins"
+      "detail": "CIN key starter out: Demetrius Knight, Tee Higgins"
      },
      {
       "rule": "Power",
@@ -2415,11 +2436,11 @@
      "off_sr"
     ],
     "fails": [
-     "CIN key starter out: Tee Higgins",
+     "CIN key starter out: Demetrius Knight, Tee Higgins",
      "Would be on the watch list otherwise (score 18)"
     ],
     "failed": [
-     "CIN key starter out: Tee Higgins",
+     "CIN key starter out: Demetrius Knight, Tee Higgins",
      "Would be on the watch list otherwise (score 18)"
     ],
     "hero": {
@@ -2444,6 +2465,10 @@
      "adjusted_recent_gap": 0.119
     },
     "flags": [
+     {
+      "level": "red",
+      "text": "Underdog QB change (Deshaun Watson out): call capped at Lean"
+     },
      {
       "level": "yellow",
       "text": "Line crossed key number 7"
@@ -2633,14 +2658,23 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Quincy Riley"
+     "Quincy Riley",
+     "Tyler Shough"
     ],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
+    "qb_out": [
+     "Tyler Shough"
+    ],
+    "qb_active": false,
+    "qb_reset": "Tyler Shough out",
     "injury_list": [
+     {
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "status": "Out"
+     },
      {
       "name": "Barion Brown",
       "pos": "WR",
@@ -2659,11 +2693,6 @@
      {
       "name": "Martin Emerson Jr.",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Nathan Shepherd",
-      "pos": "DT",
       "status": "Out"
      }
     ],
@@ -2759,19 +2788,19 @@
       "status": "Out"
      },
      {
-      "name": "MarShawn Lloyd",
-      "pos": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Jordon Riley",
+      "name": "Jonathan Ford",
       "pos": "DT",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Luke Musgrave",
+      "pos": "TE",
       "status": "Out"
      },
      {
-      "name": "Benjamin St-Juste",
-      "pos": "CB",
-      "status": "Out"
+      "name": "Josh Whyle",
+      "pos": "TE",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -2870,7 +2899,12 @@
      "adjusted_gap": 0.05,
      "adjusted_recent_gap": 0.06
     },
-    "flags": [],
+    "flags": [
+     {
+      "level": "red",
+      "text": "Underdog QB change (Tyler Shough out): call capped at Lean"
+     }
+    ],
     "under": {
      "passes": false,
      "ranks": [
@@ -3060,9 +3094,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Colton Hood",
-      "pos": "CB",
-      "status": "Questionable"
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Tavierre Thomas",
+      "pos": "S",
+      "status": "Out"
      },
      {
       "name": "Francis Mauigoa",
@@ -3075,14 +3114,9 @@
       "status": "Out"
      },
      {
-      "name": "Theo Johnson",
-      "pos": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Cam Skattebo",
-      "pos": "RB",
-      "status": "Out"
+      "name": "Colton Hood",
+      "pos": "CB",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -3173,6 +3207,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
       "name": "Malik Mustapha",
       "pos": "S",
       "status": "Out"
@@ -3188,14 +3227,9 @@
       "status": "Out"
      },
      {
-      "name": "Kurtis Rourke",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Deebo Samuel Sr.",
+      "name": "De'Zhaun Stribling",
       "pos": "WR",
-      "status": "Out"
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -3510,29 +3544,29 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Easton Stick",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
       "name": "Antoine Winfield Jr.",
       "pos": "S",
       "status": "Out"
      },
      {
-      "name": "Elijah Roberts",
-      "pos": "DE",
+      "name": "Easton Stick",
+      "pos": "QB",
       "status": "Out"
      },
      {
-      "name": "JJ Roberts",
-      "pos": "S",
-      "status": "Out"
+      "name": "Josh Hayes",
+      "pos": "CB",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Billy Schrauth",
-      "pos": "G",
-      "status": "Out"
+      "name": "Kenny Gainwell",
+      "pos": "RB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Benjamin Morrison",
+      "pos": "CB",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -3610,6 +3644,7 @@
     },
     "injuries_known": true,
     "key_out": [
+     "Daiyan Henley",
      "Logan Taylor"
     ],
     "key_questionable": [],
@@ -3621,16 +3656,6 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Bud Dupree",
-      "pos": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Jake Browning",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
       "name": "Logan Taylor",
       "pos": "G",
       "status": "Out"
@@ -3641,8 +3666,18 @@
       "status": "Out"
      },
      {
-      "name": "Jaleel McLaughlin",
-      "pos": "RB",
+      "name": "Derius Davis",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Bud Dupree",
+      "pos": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Daiyan Henley",
+      "pos": "LB",
       "status": "Out"
      }
     ],
@@ -4184,6 +4219,7 @@
     "injuries_known": true,
     "key_out": [
      "Alontae Taylor",
+     "Dan Moore",
      "John Franklin-Myers"
     ],
     "key_questionable": [],
@@ -4193,9 +4229,19 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Truman Jones",
-      "pos": "DE",
-      "status": "Questionable"
+      "name": "Chandler Zavala",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Alontae Taylor",
+      "pos": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Dan Moore Jr.",
+      "pos": "OT",
+      "status": "Out"
      },
      {
       "name": "John Franklin-Myers",
@@ -4205,16 +4251,6 @@
      {
       "name": "Terrell Burgess",
       "pos": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Alontae Taylor",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Chandler Zavala",
-      "pos": "G",
       "status": "Out"
      }
     ],
@@ -4305,22 +4341,12 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Jayden Daniels",
-      "pos": "QB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Athan Kaliakmanis",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Robert Henry Jr.",
-      "pos": "RB",
-      "status": "Out"
-     },
-     {
       "name": "Antonio Williams",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Luke McCaffrey",
       "pos": "WR",
       "status": "Out"
      },
@@ -4328,6 +4354,16 @@
       "name": "Amik Robertson",
       "pos": "CB",
       "status": "Out"
+     },
+     {
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Ale Kaho",
+      "pos": "LB",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4618,6 +4654,21 @@
     "qb_reset": "J.Johnson, 50 dropbacks this season",
     "injury_list": [
      {
+      "name": "Cody Simon",
+      "pos": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Bam Knight",
+      "pos": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Carson Beck",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
       "name": "Jon Gaines II",
       "pos": "G",
       "status": "Out"
@@ -4625,21 +4676,6 @@
      {
       "name": "Max Melton",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Eku Leota",
-      "pos": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Joey Aguilar",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Cody Simon",
-      "pos": "LB",
       "status": "Out"
      }
     ],
@@ -4717,7 +4753,9 @@
      "rank": 33
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Dallas Goedert"
+    ],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -4725,13 +4763,13 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Jeremiah Trotter Jr.",
-      "pos": "LB",
-      "status": "Questionable"
+      "name": "Marcus Epps",
+      "pos": "S",
+      "status": "Out"
      },
      {
-      "name": "Cole Payton",
-      "pos": "QB",
+      "name": "Dallas Goedert",
+      "pos": "TE",
       "status": "Out"
      },
      {
@@ -4740,14 +4778,14 @@
       "status": "Out"
      },
      {
-      "name": "Ajani Cornelius",
-      "pos": "OT",
-      "status": "Out"
+      "name": "Jeremiah Trotter Jr.",
+      "pos": "LB",
+      "status": "Questionable"
      },
      {
-      "name": "A.J. Epenesa",
-      "pos": "DE",
-      "status": "Out"
+      "name": "Tank Bigsby",
+      "pos": "RB",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4760,9 +4798,9 @@
    "dog": "ARI",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -4771,7 +4809,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 21 of 40"
+      "detail": "Score 20 of 40"
      },
      {
       "rule": "B",
@@ -4782,8 +4820,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "PHI key starter out: Dallas Goedert"
      },
      {
       "rule": "Power",
@@ -4820,18 +4858,20 @@
     ],
     "qualifiers": [],
     "fails": [
-     "Watch list: score 21 (qualifies at 28)"
+     "PHI key starter out: Dallas Goedert",
+     "Would be on the watch list otherwise (score 20)"
     ],
     "failed": [
-     "Watch list: score 21 (qualifies at 28)"
+     "PHI key starter out: Dallas Goedert",
+     "Would be on the watch list otherwise (score 20)"
     ],
     "hero": {
-     "score": 21,
+     "score": 20,
      "band": "yellow",
      "parts": {
       "fav_strength": 2,
       "dog_weakness": 13,
-      "health": 4,
+      "health": 3,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -4865,7 +4905,7 @@
      "total_move": -5.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -5041,28 +5081,28 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Sam Ehlinger",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Taylor Rapp",
-      "pos": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Lil'Jordan Humphrey",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Kage Casey",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Dallen Bentley",
+      "name": "Caleb Lohner",
       "pos": "TE",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Sai'vion Jones",
+      "pos": "DE",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Jonah Elliss",
+      "pos": "LB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Eyioma Uwazurike",
+      "pos": "DE",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Nick Gargiulo",
+      "pos": "G",
       "status": "Out"
      }
     ],
@@ -5140,7 +5180,9 @@
      "rank": 39
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Austin Jackson"
+    ],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -5148,14 +5190,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Rodney McGraw",
-      "pos": "DE",
-      "status": "Questionable"
+      "name": "Jared Wayne",
+      "pos": "WR",
+      "status": "Out"
      },
      {
-      "name": "Seydou Traore",
-      "pos": "TE",
-      "status": "Questionable"
+      "name": "Bradley Pinion",
+      "pos": "P",
+      "status": "Out"
      },
      {
       "name": "Willie Gay Jr.",
@@ -5163,13 +5205,13 @@
       "status": "Out"
      },
      {
-      "name": "JuJu Brents",
-      "pos": "CB",
+      "name": "Austin Jackson",
+      "pos": "OT",
       "status": "Out"
      },
      {
-      "name": "Bradley Pinion",
-      "pos": "P",
+      "name": "JuJu Brents",
+      "pos": "CB",
       "status": "Out"
      }
     ],
@@ -5792,6 +5834,7 @@
     },
     "injuries_known": true,
     "key_out": [
+     "Blake Cashman",
      "Isaiah Rodgers"
     ],
     "key_questionable": [
@@ -5803,6 +5846,16 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Isaiah Rodgers",
+      "pos": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Blake Cashman",
+      "pos": "LB",
+      "status": "Out"
+     },
+     {
       "name": "Andrew Van Ginkel",
       "pos": "LB",
       "status": "Questionable"
@@ -5813,19 +5866,9 @@
       "status": "Out"
      },
      {
-      "name": "Carson Wentz",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Isaiah Rodgers",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Henry Byrd",
-      "pos": "G",
-      "status": "Out"
+      "name": "Bo Richter",
+      "pos": "LB",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -5910,29 +5953,29 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Ja'Tavion Sanders",
-      "pos": "TE",
-      "status": "Out"
+      "name": "Xavier Legette",
+      "pos": "WR",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Haynes King",
-      "pos": "QB",
-      "status": "Out"
+      "name": "Jaycee Horn",
+      "pos": "CB",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Aaron Hall",
-      "pos": "DT",
-      "status": "Out"
+      "name": "Brady Christensen",
+      "pos": "G",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Sam Hecht",
-      "pos": "C",
-      "status": "Out"
+      "name": "Isaiah Simmons",
+      "pos": "S",
+      "status": "Injured Reserve"
      },
      {
-      "name": "TeRah Edwards",
-      "pos": "DT",
-      "status": "Out"
+      "name": "Akayleb Evans",
+      "pos": "CB",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -5968,7 +6011,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "MIN key starter out: Isaiah Rodgers"
+      "detail": "MIN key starter out: Blake Cashman, Isaiah Rodgers"
      },
      {
       "rule": "Power",
@@ -6005,10 +6048,10 @@
     ],
     "qualifiers": [],
     "fails": [
-     "MIN key starter out: Isaiah Rodgers"
+     "MIN key starter out: Blake Cashman, Isaiah Rodgers"
     ],
     "failed": [
-     "MIN key starter out: Isaiah Rodgers"
+     "MIN key starter out: Blake Cashman, Isaiah Rodgers"
     ],
     "hero": {
      "score": 16,
@@ -6231,29 +6274,29 @@
     "qb_reset": "T.DeVito, 61 dropbacks this season",
     "injury_list": [
      {
-      "name": "Karon Prunty",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
       "name": "Drake Maye",
       "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Marcus Bryant",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Dametrious Crownover",
-      "pos": "OT",
       "status": "Out"
      },
      {
       "name": "Carlton Davis III",
       "pos": "CB",
       "status": "Out"
+     },
+     {
+      "name": "Christian Barmore",
+      "pos": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "A.J. Brown",
+      "pos": "WR",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "TreVeyon Henderson",
+      "pos": "RB",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -6330,9 +6373,7 @@
      "rank": 13
     },
     "injuries_known": true,
-    "key_out": [
-     "Keon Coleman"
-    ],
+    "key_out": [],
     "key_questionable": [
      "Terrel Bernard"
     ],
@@ -6342,8 +6383,8 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Keon Coleman",
-      "pos": "WR",
+      "name": "T.J. Sanders",
+      "pos": "DT",
       "status": "Out"
      },
      {
@@ -6352,18 +6393,18 @@
       "status": "Questionable"
      },
      {
-      "name": "T.J. Sanders",
-      "pos": "DT",
-      "status": "Out"
+      "name": "Joshua Palmer",
+      "pos": "WR",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Jalon Kilgore",
-      "pos": "S",
-      "status": "Out"
+      "name": "Ar'maj Reed-Adams",
+      "pos": "G",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Mike Danna",
-      "pos": "DE",
+      "name": "Dorian Strong",
+      "pos": "CB",
       "status": "Out"
      }
     ],
@@ -6377,9 +6418,9 @@
    "dog": "NE",
    "scoring": {
     "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -6388,7 +6429,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 18 of 40"
+      "detail": "Score 19 of 40"
      },
      {
       "rule": "B",
@@ -6399,8 +6440,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "BUF key starter out: Keon Coleman"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -6439,20 +6480,18 @@
      "off_epa"
     ],
     "fails": [
-     "BUF key starter out: Keon Coleman",
-     "Would be on the watch list otherwise (score 18)"
+     "Watch list: score 19 (qualifies at 28)"
     ],
     "failed": [
-     "BUF key starter out: Keon Coleman",
-     "Would be on the watch list otherwise (score 18)"
+     "Watch list: score 19 (qualifies at 28)"
     ],
     "hero": {
-     "score": 18,
+     "score": 19,
      "band": "yellow",
      "parts": {
       "fav_strength": 6,
       "dog_weakness": 7,
-      "health": 3,
+      "health": 4,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -6494,7 +6533,7 @@
      "total_move": -4.0,
      "note": ""
     },
-    "call": "No track",
+    "call": "Watch list",
     "matchups": [
      {
       "key": "def_def",
@@ -6566,6 +6605,291 @@
      }
     ],
     "notes": "CBS = Sullivan (all 14 games) + Dajani/Dubin (7 games); Prisco and Breech give scores only (not counted). Bleacher Report = 7 experts (Davenport, Gagnon, Knox, Moton, Sobleski, O'Donnell, Hanford). SI = Road to 272 (MacMillan). Dajani/Dubin don't cover this game. Sat Dec 5 re-check: Bleacher Report, Covers and SI re-opened, picks unchanged; CBS and Yahoo articles could not be re-opened this run, Thursday's counts kept."
+   },
+   "readout": {
+    "matchup": "BUF @ NE",
+    "fav": "BUF",
+    "dog": "NE",
+    "summary": "Analysts almost unanimously expect Buffalo (10-1, eight straight wins) to win in Foxborough, with Drake Maye (fractured fibula) out and Tommy DeVito making his first home start for New England (6-5). The market moved from New England -1.5 before Maye's injury to Buffalo -10.5 at open, and it is Bills -8.5 at DraftKings on Saturday; the moneyline is about -490 to -570. The case for Buffalo: a defense that has allowed 47 points in its last five games, the league's top rushing attack with James Cook, and a revenge angle after the Week 4 loss. The worries: Josh Allen has thrown an interception in five straight games, and Buffalo has 18 giveaways. Spread pickers are split. SI and Covers' Jason Logan lay the points, while NBC/Rotoworld and Covers' AI take New England +9.5, and several expect a low-scoring Under in late-afternoon cold and wind. New England has also ruled out DT Christian Barmore and CB Carlton Davis, and five offensive and defensive starters are questionable.",
+    "picks": [
+     {
+      "source": "SI Betting (Ryan Gilbert)",
+      "side": "fav",
+      "bet": "BUF -9.5 (-113)",
+      "price": "BUF -488 (DraftKings)",
+      "note": "Bills covered last five wins; beat-up Patriots"
+     },
+     {
+      "source": "SI Betting ATS picks (Iain MacMillan)",
+      "side": "fav",
+      "bet": "BUF -9.5 (-113)",
+      "note": "DeVito not a capable starter; Bills defense improving"
+     },
+     {
+      "source": "NBC Sports / Rotoworld (Brian Hamilton)",
+      "side": "dog",
+      "bet": "Lean NE +9.5 (spread only; no moneyline play); Under 42.5",
+      "price": "BUF -573 / NE +428 (DraftKings)",
+      "note": "Low-scoring game expected; Bills allowed 47 points in last five"
+     },
+     {
+      "source": "Covers (Jason Logan)",
+      "side": "fav",
+      "bet": "BUF -10.5; Under 43.5",
+      "price": "BUF 81% (Kalshi)",
+      "note": "Rest edge after Thanksgiving; NE thin on firepower with DeVito"
+     },
+     {
+      "source": "Covers AI predictions",
+      "side": "fav",
+      "bet": "NE +9.5 (spread pick backs NE; projects BUF to win by 7); Over 42.5",
+      "price": "BUF 81% (market)",
+      "note": "Projects Bills 27-20, inside the number"
+     },
+     {
+      "source": "Dimers model",
+      "side": "fav",
+      "bet": "Bills to win (no bet named)",
+      "price": "BUF 81.2% (simulations)",
+      "note": "10,000 simulations favor Buffalo, 26-16"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Bills projected winner (no bet named)",
+      "price": "BUF 71.06% win probability",
+      "note": "numberFire projection at BUF -9.5"
+     },
+     {
+      "source": "CBS Sports (Shanna McCarriston-Zukswert)",
+      "side": "fav",
+      "bet": "Bills 33-21 (straight-up pick)",
+      "note": "Buffalo clearly better; skeptical of an upset without Maye"
+     },
+     {
+      "source": "Bleacher Report expert panel",
+      "side": "fav",
+      "bet": "BUF -9.5 (4-3 panel consensus)",
+      "note": "Buffalo jumps out early; dissenters cite NE's surging defense"
+     },
+     {
+      "source": "NFL.com (Bobby Kownack)",
+      "side": "fav",
+      "bet": "Bills 28-15 (straight-up pick)",
+      "note": "Won't pick DeVito to outduel Allen; Bills No. 4 run defense"
+     },
+     {
+      "source": "NBC Sports Boston (Justin Leger)",
+      "side": "fav",
+      "bet": "Bills 28-17 (straight-up pick)",
+      "note": "Turnovers are New England's best upset path"
+     },
+     {
+      "source": "Pickswise (Sam Avellone)",
+      "side": "fav",
+      "bet": "BUF -9.5 (-105, value pick; cited -8.5); Over 44.5",
+      "note": "Bills defense No. 1 in EPA allowed since Week 7; revenge spot"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Covers AI predictions",
+      "fav": 27,
+      "dog": 20
+     },
+     {
+      "source": "Dimers model",
+      "fav": 26,
+      "dog": 16
+     },
+     {
+      "source": "CBS Sports (Shanna McCarriston-Zukswert)",
+      "fav": 33,
+      "dog": 21
+     },
+     {
+      "source": "NBC Sports Boston (Justin Leger)",
+      "fav": 28,
+      "dog": 17
+     },
+     {
+      "source": "NFL.com (Bobby Kownack)",
+      "fav": 28,
+      "dog": 15
+     },
+     {
+      "source": "NFL.com (Jeremy Bergman)",
+      "fav": 29,
+      "dog": 16
+     },
+     {
+      "source": "NFL.com (Gennaro Filice)",
+      "fav": 35,
+      "dog": 13
+     },
+     {
+      "source": "ESPN (Mike Reiss, via Patriots.com roundup)",
+      "fav": 33,
+      "dog": 17
+     },
+     {
+      "source": "CBS Sports (Pete Prisco, via Patriots.com roundup)",
+      "fav": 29,
+      "dog": 20
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Christian Benford",
+       "status": "Questionable",
+       "note": "CB, groin (Dec 4 final report)"
+      },
+      {
+       "player": "T.J. Sanders",
+       "status": "Questionable",
+       "note": "DL, shoulder (Dec 4 final report)"
+      },
+      {
+       "player": "James Cook",
+       "status": "No designation",
+       "note": "RB, illness; missed Thursday, returned Friday (Dec 4)"
+      },
+      {
+       "player": "Joshua Palmer",
+       "status": "Injured reserve",
+       "note": "WR, hamstring (Dec 4)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Drake Maye",
+       "status": "Out",
+       "note": "QB, fractured fibula; Tommy DeVito starts (Dec 4 final report)"
+      },
+      {
+       "player": "Christian Barmore",
+       "status": "Out",
+       "note": "DT, knee (Dec 4 final report)"
+      },
+      {
+       "player": "Carlton Davis III",
+       "status": "Out",
+       "note": "CB, knee (Dec 4 final report)"
+      },
+      {
+       "player": "Will Campbell",
+       "status": "Questionable",
+       "note": "T, ankle (Dec 4 final report)"
+      },
+      {
+       "player": "Romeo Doubs",
+       "status": "Active",
+       "note": "WR, shoulder; activated from injured reserve Dec 5, expected to play"
+      },
+      {
+       "player": "Alijah Vera-Tucker",
+       "status": "Questionable",
+       "note": "G, hamstring (Dec 4 final report)"
+      },
+      {
+       "player": "Jared Wilson",
+       "status": "Questionable",
+       "note": "C, elbow (Dec 4 final report)"
+      },
+      {
+       "player": "Christian Elliss",
+       "status": "Questionable",
+       "note": "LB, foot (patriots.com, Dec 5)"
+      },
+      {
+       "player": "Charles Woods",
+       "status": "Questionable",
+       "note": "CB, ankle (Dec 4 final report)"
+      },
+      {
+       "player": "A.J. Brown",
+       "status": "Injured reserve",
+       "note": "WR (CBS Sports, Dec 5)"
+      }
+     ],
+     "note": "Friday Dec 4 final reports: buffalobills.com, patriots.com, NFL.com Week 13 injury report. Mack Hollins, Morgan Moses and Reggie Gilliam practiced with no game status on the Patriots' report. Earlier articles listed other questionable players (Walter Rouse, Flannigan-Fowles, Desmond Reid) who are not on the final reports. Saturday Dec 5: Doubs activated from IR (patriots.com); A.J. Brown and TreVeyon Henderson remain on IR."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/bills-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+     },
+     {
+      "site": "SI Betting (Week 13 ATS picks)",
+      "url": "https://www.si.com/betting/nfl-week-13-ats-picks-for-every-game-bet-bills-to-cover-vs-patriots-in-afc-east-clash-01m8w9fng9f3"
+     },
+     {
+      "site": "NBC Sports / Rotoworld",
+      "url": "https://www.nbcsports.com/nfl/news/bills-vs-patriots-prediction-odds-expert-picks-qb-matchup-injury-update-betting-trends-and-stats"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/nfl/bills-vs-patriots-prediction-picks-odds-early-leans-week-13-2026"
+     },
+     {
+      "site": "Covers AI predictions",
+      "url": "https://www.covers.com/nfl/ai-predictions-week-13-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nfl/news/buffalo-bills-vs-new-england-patriots-early-prediction-nfl-week-13-2026-ac"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://www.fanduel.com/research/nfl-games-sunday-week-13-odds-predictions-picks-tv-info-2026"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/patriots-vs-bills-how-to-watch-odds-spread-prediction-preview/"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks"
+     },
+     {
+      "site": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-picks-week-13-2026-nfl-season"
+     },
+     {
+      "site": "NBC Sports Boston",
+      "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/live-updates-bills-preview-keys-victory-prediction/817445/"
+     },
+     {
+      "site": "Patriots.com expert roundup",
+      "url": "https://www.patriots.com/news/expert-predictions-week-13-picks-for-bills-at-patriots"
+     },
+     {
+      "site": "Bills injury report",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-patriots-week-13"
+     },
+     {
+      "site": "Patriots injury report",
+      "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills"
+     },
+     {
+      "site": "NFL.com injury report",
+      "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
+     },
+     {
+      "site": "Patriots.com roster analysis (Dec 5)",
+      "url": "https://www.patriots.com/news/roster-analysis-patriots-activate-wr-romeo-doubs-from-injured-reserve-for-sunday-s-game-vs-the-bills"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/nfl/games/new-england-patriots-buffalo-bills-nfl-2026-12-06-1625/picks/"
+     },
+     {
+      "site": "ESPN (Doubs activated, Dec 5)",
+      "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says"
+     }
+    ],
+    "updated": "2026-12-06T06:15-08:00"
    }
   },
   {
@@ -6670,29 +6994,29 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Rico Dowdle",
-      "pos": "RB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Drew Allar",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
       "name": "Jack Sawyer",
       "pos": "LB",
       "status": "Out"
      },
      {
-      "name": "Kaden Wetjen",
-      "pos": "WR",
+      "name": "Brandin Echols",
+      "pos": "CB",
       "status": "Out"
      },
      {
-      "name": "Esezi Otomewo",
+      "name": "Rico Dowdle",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
+      "name": "DeShon Elliott",
+      "pos": "S",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Derrick Harmon",
       "pos": "DT",
-      "status": "Out"
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -6769,7 +7093,11 @@
      "rank": 8
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Danielle Hunter",
+     "Jake Hansen",
+     "Kayshon Boutte"
+    ],
     "key_questionable": [
      "Aireontae Ersery"
     ],
@@ -6779,29 +7107,29 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Aireontae Ersery",
-      "pos": "OT",
-      "status": "Questionable"
-     },
-     {
       "name": "Nikko Remigio",
       "pos": "WR",
       "status": "Out"
      },
      {
-      "name": "Braden Smith",
-      "pos": "OT",
+      "name": "Jake Hansen",
+      "pos": "LB",
       "status": "Out"
      },
      {
-      "name": "Wyatt Teller",
-      "pos": "G",
+      "name": "Danielle Hunter",
+      "pos": "DE",
       "status": "Out"
      },
      {
-      "name": "Blake Fisher",
-      "pos": "OT",
+      "name": "Kayshon Boutte",
+      "pos": "WR",
       "status": "Out"
+     },
+     {
+      "name": "Aireontae Ersery",
+      "pos": "OT",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -6814,9 +7142,9 @@
    "dog": "PIT",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -6825,7 +7153,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 19 of 40"
+      "detail": "Score 18 of 40"
      },
      {
       "rule": "B",
@@ -6836,8 +7164,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "HOU key starter out: Danielle Hunter, Jake Hansen, Kayshon Boutte"
      },
      {
       "rule": "Power",
@@ -6876,18 +7204,20 @@
      "def_sr"
     ],
     "fails": [
-     "Watch list: score 19 (qualifies at 28)"
+     "HOU key starter out: Danielle Hunter, Jake Hansen, Kayshon Boutte",
+     "Would be on the watch list otherwise (score 18)"
     ],
     "failed": [
-     "Watch list: score 19 (qualifies at 28)"
+     "HOU key starter out: Danielle Hunter, Jake Hansen, Kayshon Boutte",
+     "Would be on the watch list otherwise (score 18)"
     ],
     "hero": {
-     "score": 19,
+     "score": 18,
      "band": "yellow",
      "parts": {
       "fav_strength": 6,
       "dog_weakness": 7,
-      "health": 4,
+      "health": 3,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -6917,7 +7247,7 @@
      "total_move": -5.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -7033,6 +7363,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 7, 8:00 AM PT"
+  "built_label": "Mon Dec 7, 9:00 AM PT"
  }
 }
