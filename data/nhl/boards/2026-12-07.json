@@ -3,8 +3,8 @@
  "date_label": "Monday, December 7",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-07T07:30:44-08:00",
- "built_label": "Mon Dec 7, 7:30 AM PT",
+ "built_at": "2026-12-07T08:30:58-08:00",
+ "built_label": "Mon Dec 7, 8:30 AM PT",
  "metrics_through": "2026-12-06",
  "metrics_through_label": "Dec 6",
  "max": 40,
@@ -25,16 +25,16 @@
    "venue": "Benchmark International Arena",
    "favorite": "home",
    "line": {
-    "details": "TB -148",
+    "details": "TB -142",
     "provider": "DraftKings",
-    "ml_home": -148,
+    "ml_home": -142,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 5.5,
-    "fav_price": 0.5968
+    "fav_price": 0.5868
    },
    "spread": {
-    "details": "TB -148",
+    "details": "TB -142",
     "provider": "DraftKings",
     "puck_line": -1.5
    },
@@ -182,7 +182,7 @@
      "name": "Andrei Vasilevskiy",
      "last": "Vasilevskiy",
      "espn_id": "2976847",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "A. Vasilevskiy",
@@ -208,6 +208,13 @@
     ],
     "injuries": [
      {
+      "name": "Emil Lilleberg",
+      "last": "Lilleberg",
+      "status": "Injured Reserve",
+      "date": "2026-12-07T15:54Z",
+      "comment": "ir"
+     },
+     {
       "name": "Nikita Kucherov",
       "last": "Kucherov",
       "status": "Day-To-Day",
@@ -227,13 +234,6 @@
       "status": "Day-To-Day",
       "date": "2026-12-06T13:46Z",
       "comment": "day-to-day"
-     },
-     {
-      "name": "Emil Lilleberg",
-      "last": "Lilleberg",
-      "status": "Out",
-      "date": "2026-12-06T03:11Z",
-      "comment": "out"
      },
      {
       "name": "Victor Hedman",
@@ -279,7 +279,7 @@
     "key_long_term": [
      "Brandon Hagel"
     ],
-    "spread_text": "-148"
+    "spread_text": "-142"
    },
    "away": {
     "id": "29",
@@ -487,7 +487,7 @@
       "rule": "Goalie",
       "name": "TBL's regular goalie starts",
       "pass": true,
-      "detail": "Andrei Vasilevskiy (probable)"
+      "detail": "Andrei Vasilevskiy (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -800,13 +800,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Would qualify (score 24) but no matchup over the last 5: Watch list. Andrei Vasilevskiy in goal for TBL (probable). Biggest edge over the last 5: xGA/60 5v5 (TBL #5, CBJ #25). TBL 2-1-0 in its last 3, CBJ 3-0-0.",
+   "summary": "Would qualify (score 24) but no matchup over the last 5: Watch list. Andrei Vasilevskiy in goal for TBL (confirmed). Biggest edge over the last 5: xGA/60 5v5 (TBL #5, CBJ #25). TBL 2-1-0 in its last 3, CBJ 3-0-0.",
    "lean": "Lean: TBL (watch list)",
    "kalshi": {
     "event": "KXNHLGAME-26DEC07CBJTB",
-    "fav_prob": 0.555,
-    "bid": 0.55,
-    "ask": 0.56
+    "fav_prob": 0.545,
+    "bid": 0.54,
+    "ask": 0.55
    },
    "readout": {
     "matchup": "CBJ @ TBL",
@@ -1136,18 +1136,18 @@
     ],
     "injuries": [
      {
+      "name": "Zeev Buium",
+      "last": "Buium",
+      "status": "Injured Reserve",
+      "date": "2026-12-07T16:13Z",
+      "comment": "ir"
+     },
+     {
       "name": "Jake DeBrusk",
       "last": "DeBrusk",
       "status": "Day-To-Day",
       "date": "2026-12-06T13:46Z",
       "comment": "day-to-day"
-     },
-     {
-      "name": "Zeev Buium",
-      "last": "Buium",
-      "status": "Out",
-      "date": "2026-12-03T18:39Z",
-      "comment": "out"
      },
      {
       "name": "Filip Chytil",
@@ -1193,11 +1193,10 @@
      }
     ],
     "injuries_known": true,
-    "key_out": [
-     "Zeev Buium"
-    ],
+    "key_out": [],
     "key_questionable": [],
     "key_long_term": [
+     "Zeev Buium",
      "Elias Pettersson"
     ],
     "spread_text": ""
@@ -1896,16 +1895,16 @@
    "venue": "UBS Arena",
    "favorite": "away",
    "line": {
-    "details": "COL -155",
+    "details": "COL -148",
     "provider": "DraftKings",
     "ml_home": null,
-    "ml_away": -155,
+    "ml_away": -148,
     "puck_line": 1.5,
     "total": 6.5,
-    "fav_price": 0.6078
+    "fav_price": 0.5968
    },
    "spread": {
-    "details": "COL -155",
+    "details": "COL -148",
     "provider": "DraftKings",
     "puck_line": 1.5
    },
@@ -2053,7 +2052,7 @@
      "name": "Ilya Sorokin",
      "last": "Sorokin",
      "espn_id": "3151981",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "I. Sorokin",
@@ -2263,10 +2262,10 @@
      "avg": 3.0
     },
     "goalie": {
-     "name": "Scott Wedgewood",
-     "last": "Wedgewood",
-     "espn_id": "5622",
-     "confirmed": false
+     "name": "Ilya Nabokov",
+     "last": "Nabokov",
+     "espn_id": "5216913",
+     "confirmed": true
     },
     "goalie_status": "backup",
     "regular_goalie_name": "M. Blackwood",
@@ -2333,7 +2332,7 @@
     "key_long_term": [
      "Nathan MacKinnon"
     ],
-    "spread_text": "-155"
+    "spread_text": "-148"
    },
    "scoring": {
     "scored": true,
@@ -2366,7 +2365,7 @@
       "rule": "Goalie",
       "name": "COL's regular goalie starts",
       "pass": false,
-      "detail": "Scott Wedgewood listed instead of M. Blackwood: capped at the Watch list"
+      "detail": "Ilya Nabokov listed instead of M. Blackwood: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -2380,7 +2379,7 @@
     ],
     "warnings": [],
     "flags": [
-     "COL backup goalie starting (Scott Wedgewood)"
+     "COL backup goalie starting (Ilya Nabokov)"
     ],
     "score": 21,
     "max": 40,
@@ -2681,13 +2680,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (COL #3, NYI #18). COL start their backup goalie, Scott Wedgewood (regular: M. Blackwood). Biggest edge over the last 5: xGF% 5v5 (COL #1, NYI #31). COL 3-0-0 in its last 3, NYI 1-2-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (COL #3, NYI #18). COL start their backup goalie, Ilya Nabokov (regular: M. Blackwood). Biggest edge over the last 5: xGF% 5v5 (COL #1, NYI #31). COL 3-0-0 in its last 3, NYI 1-2-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC07COLNYI",
-    "fav_prob": 0.59,
-    "bid": 0.58,
-    "ask": 0.6
+    "fav_prob": 0.565,
+    "bid": 0.56,
+    "ask": 0.57
    }
   },
   {
@@ -2701,16 +2700,16 @@
    "venue": "Madison Square Garden",
    "favorite": "away",
    "line": {
-    "details": "NJ -155",
+    "details": "NJ -148",
     "provider": "DraftKings",
     "ml_home": null,
-    "ml_away": -155,
+    "ml_away": -148,
     "puck_line": 1.5,
     "total": 6.5,
-    "fav_price": 0.6078
+    "fav_price": 0.5968
    },
    "spread": {
-    "details": "NJ -155",
+    "details": "NJ -148",
     "provider": "DraftKings",
     "puck_line": 1.5
    },
@@ -3104,7 +3103,7 @@
      "name": "Connor Hellebuyck",
      "last": "Hellebuyck",
      "espn_id": "3020225",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "C. Hellebuyck",
@@ -3176,7 +3175,7 @@
      "Brett Pesce"
     ],
     "key_long_term": [],
-    "spread_text": "-155"
+    "spread_text": "-148"
    },
    "scoring": {
     "scored": true,
@@ -3209,7 +3208,7 @@
       "rule": "Goalie",
       "name": "NJD's regular goalie starts",
       "pass": true,
-      "detail": "Connor Hellebuyck (probable)"
+      "detail": "Connor Hellebuyck (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -3522,13 +3521,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (NJD #2, NYR #15). Connor Hellebuyck in goal for NJD (probable). Biggest edge over the last 5: PP%+PK% (NJD #2, NYR #17). NJD 3-0-0 in its last 3, NYR 1-1-1.",
+   "summary": "Not a top-7 vs bottom-7 matchup (NJD #2, NYR #15). Connor Hellebuyck in goal for NJD (confirmed). Biggest edge over the last 5: PP%+PK% (NJD #2, NYR #17). NJD 3-0-0 in its last 3, NYR 1-1-1.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC07NJNYR",
-    "fav_prob": 0.585,
-    "bid": 0.58,
-    "ask": 0.59
+    "fav_prob": 0.575,
+    "bid": 0.57,
+    "ask": 0.58
    }
   }
  ],
@@ -3543,7 +3542,7 @@
   "in_range": 1,
   "qualified": 0,
   "watch": 1,
-  "built_label": "Mon Dec 7, 7:30 AM PT"
+  "built_label": "Mon Dec 7, 8:30 AM PT"
  },
  "power_table": [
   {
