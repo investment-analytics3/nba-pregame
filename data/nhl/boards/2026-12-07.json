@@ -3,8 +3,8 @@
  "date_label": "Monday, December 7",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-07T10:00:48-08:00",
- "built_label": "Mon Dec 7, 10:00 AM PT",
+ "built_at": "2026-12-07T11:00:50-08:00",
+ "built_label": "Mon Dec 7, 11:00 AM PT",
  "metrics_through": "2026-12-06",
  "metrics_through_label": "Dec 6",
  "max": 40,
@@ -415,12 +415,12 @@
      "avg": 26.0
     },
     "goalie": {
-     "name": "Cam Talbot",
-     "last": "Talbot",
-     "espn_id": "5734",
-     "confirmed": false
+     "name": "Jet Greaves",
+     "last": "Greaves",
+     "espn_id": "4894366",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "C. Talbot",
     "goalies": [
      {
@@ -474,7 +474,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": true,
-      "detail": "Score 23 of 40"
+      "detail": "Score 24 of 40"
      },
      {
       "rule": "Goalie",
@@ -490,13 +490,14 @@
      }
     ],
     "fails": [
-     "Would qualify (score 23) but no matchup over the last 5: Watch list"
+     "Would qualify (score 24) but no matchup over the last 5: Watch list"
     ],
     "warnings": [
+     "Info: CBJ starting its backup goalie (Jet Greaves)",
      "TBL key skater out: Nikita Kucherov"
     ],
     "flags": [],
-    "score": 23,
+    "score": 24,
     "max": 40,
     "band": "green",
     "parts": [
@@ -515,7 +516,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 2,
+      "points": 3,
       "max": 4
      },
      {
@@ -795,7 +796,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Would qualify (score 23) but no matchup over the last 5: Watch list. Andrei Vasilevskiy in goal for TBL (confirmed). Biggest edge over the last 5: xGA/60 5v5 (TBL #5, CBJ #25). TBL 2-1-0 in its last 3, CBJ 3-0-0.",
+   "summary": "Would qualify (score 24) but no matchup over the last 5: Watch list. Andrei Vasilevskiy in goal for TBL (confirmed). Biggest edge over the last 5: xGA/60 5v5 (TBL #5, CBJ #25). TBL 2-1-0 in its last 3, CBJ 3-0-0.",
    "lean": "Lean: TBL (watch list)",
    "kalshi": {
     "event": "KXNHLGAME-26DEC07CBJTB",
@@ -1100,7 +1101,7 @@
      "name": "Leevi Merilainen",
      "last": "Merilainen",
      "espn_id": "4894703",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "backup",
     "regular_goalie_name": "L. Meril\u00e4inen",
@@ -1131,18 +1132,32 @@
     ],
     "injuries": [
      {
-      "name": "Zeev Buium",
-      "last": "Buium",
+      "name": "Elias Pettersson",
+      "last": "Pettersson",
       "status": "Injured Reserve",
-      "date": "2026-12-07T16:13Z",
-      "comment": "ir"
+      "date": "2026-12-07T18:50Z",
+      "comment": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday."
      },
      {
       "name": "Jake DeBrusk",
       "last": "DeBrusk",
-      "status": "Day-To-Day",
-      "date": "2026-12-06T13:46Z",
-      "comment": "day-to-day"
+      "status": "Out",
+      "date": "2026-12-07T18:44Z",
+      "comment": "DeBrusk (upper body) is day-to-day and won't play against Washington on Monday, per Canucks play-by-play announcer Brendan Batchelor."
+     },
+     {
+      "name": "Brendan Gallagher",
+      "last": "Gallagher",
+      "status": "Injured Reserve",
+      "date": "2026-12-07T18:39Z",
+      "comment": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday."
+     },
+     {
+      "name": "Zeev Buium",
+      "last": "Buium",
+      "status": "Injured Reserve",
+      "date": "2026-12-07T18:39Z",
+      "comment": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports."
      },
      {
       "name": "Filip Chytil",
@@ -1150,20 +1165,6 @@
       "status": "Injured Reserve",
       "date": "2026-12-03T18:32Z",
       "comment": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
-     },
-     {
-      "name": "Elias Pettersson",
-      "last": "Pettersson",
-      "status": "Injured Reserve",
-      "date": "2026-12-03T18:29Z",
-      "comment": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday."
-     },
-     {
-      "name": "Brendan Gallagher",
-      "last": "Gallagher",
-      "status": "Injured Reserve",
-      "date": "2026-11-21T17:13Z",
-      "comment": "Gallagher (lower body) was placed on injured reserve Saturday."
      },
      {
       "name": "Guillaume Brisebois",
@@ -1191,8 +1192,8 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [
-     "Zeev Buium",
-     "Elias Pettersson"
+     "Elias Pettersson",
+     "Zeev Buium"
     ],
     "spread_text": ""
    },
@@ -1884,8 +1885,8 @@
    "tip_utc": "2026-12-07T18:00:00+00:00",
    "tip_pt": "10:00 AM PT",
    "day_et": "2026-12-07",
-   "state": "pre",
-   "detail": "12/7 - 1:00 PM EST",
+   "state": "in",
+   "detail": "End of 1st",
    "neutral": false,
    "venue": "UBS Arena",
    "favorite": "away",
@@ -2683,7 +2684,11 @@
     "bid": 0.56,
     "ask": 0.57
    },
-   "locked_at": "2026-12-07T09:00:53-08:00"
+   "locked_at": "2026-12-07T09:00:53-08:00",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
   },
   {
    "id": "401892879",
@@ -3541,7 +3546,7 @@
   "in_range": 1,
   "qualified": 0,
   "watch": 1,
-  "built_label": "Mon Dec 7, 10:00 AM PT"
+  "built_label": "Mon Dec 7, 11:00 AM PT"
  },
  "power_table": [
   {
