@@ -30,14 +30,14 @@
   <div class="nav"><a href="./">Weather board</a><a class="on" href="results.html">Results</a><a href="../">All boards</a></div>
   <div class="eyebrow" style="margin-top:18px">Kalshi daily temperature · paper results</div>
   <h1 class="title cond">Weather results</h1>
-  <div class="small muted" style="margin-top:6px">Updated Tue Dec 8, 1:15 PM PT · <a href="results.csv">Download CSV</a></div>
+  <div class="small muted" style="margin-top:6px">Updated Tue Dec 8, 2:00 PM PT · <a href="results.csv">Download CSV</a></div>
 
   <div class="cards">
     
     <div class="panel gc main">
       <h3 class="cond">Main rule</h3>
       <div class="what">7 original high-temp cities, day before ~5 PM local</div>
-      <div class="kv"><span>Settled bets</span><b>142 <span class="muted" style="font-weight:500">+9 open</span></b></div>
+      <div class="kv"><span>Settled bets</span><b>142 <span class="muted" style="font-weight:500">+14 open</span></b></div>
       <div class="kv"><span>Record</span><b>141-1</b></div>
       <div class="kv"><span>Win rate vs avg NO price</span><b>99.3% vs 98.3c</b></div>
       <div class="kv"><span>Paper P&amp;L</span><b class="okc">+$26.11</b></div>
@@ -61,7 +61,7 @@
     <div class="panel gc ">
       <h3 class="cond">Other high-temp cities</h3>
       <div class="what">17 newer high-temp cities, day before ~5 PM local · comparison only</div>
-      <div class="kv"><span>Settled bets</span><b>388 <span class="muted" style="font-weight:500">+31 open</span></b></div>
+      <div class="kv"><span>Settled bets</span><b>388 <span class="muted" style="font-weight:500">+45 open</span></b></div>
       <div class="kv"><span>Record</span><b>379-9</b></div>
       <div class="kv"><span>Win rate vs avg NO price</span><b>97.7% vs 98.3c</b></div>
       <div class="kv"><span>Paper P&amp;L</span><b class="noc">-$53.74</b></div>
@@ -73,7 +73,7 @@
     <div class="panel gc ">
       <h3 class="cond">Low-temp markets</h3>
       <div class="what">24 low-temp cities, day before ~5 PM local · comparison only</div>
-      <div class="kv"><span>Settled bets</span><b>559 <span class="muted" style="font-weight:500">+55 open</span></b></div>
+      <div class="kv"><span>Settled bets</span><b>559 <span class="muted" style="font-weight:500">+78 open</span></b></div>
       <div class="kv"><span>Record</span><b>545-14</b></div>
       <div class="kv"><span>Win rate vs avg NO price</span><b>97.5% vs 98.3c</b></div>
       <div class="kv"><span>Paper P&amp;L</span><b class="noc">-$103.06</b></div>
@@ -108,18 +108,18 @@
     <tr><td>Los Angeles</td><td>16</td><td>1</td><td>16-0</td><td>100.0</td><td>98.3c</td>
       <td class="okc">+$6.11</td><td>+1.58</td></tr>
     
-    <tr><td>Miami</td><td>20</td><td>0</td><td>20-0</td><td>100.0</td><td>98.2c</td>
+    <tr><td>Miami</td><td>20</td><td>1</td><td>20-0</td><td>100.0</td><td>98.2c</td>
       <td class="okc">+$7.18</td><td>+1.55</td></tr>
     
-    <tr><td>New York</td><td>23</td><td>3</td><td>23-0</td><td>100.0</td><td>98.3c</td>
+    <tr><td>New York</td><td>23</td><td>6</td><td>23-0</td><td>100.0</td><td>98.3c</td>
       <td class="okc">+$8.75</td><td>+1.54</td></tr>
     
-    <tr><td>Philadelphia</td><td>20</td><td>1</td><td>20-0</td><td>100.0</td><td>98.5c</td>
+    <tr><td>Philadelphia</td><td>20</td><td>2</td><td>20-0</td><td>100.0</td><td>98.5c</td>
       <td class="okc">+$5.28</td><td>+1.23</td></tr>
     
   </table></div></div>
 
-  <div class="sec-head"><h2 class="cond">Every paper bet</h2><span class="cnt" id="cnt">1313</span><span class="rule"></span></div>
+  <div class="sec-head"><h2 class="cond">Every paper bet</h2><span class="cnt" id="cnt">1355</span><span class="rule"></span></div>
   <div class="filters">
     <select id="fg"><option value="">All groups</option><option value="main" selected>Main rule</option><option value="evening" >Main cities, evening</option><option value="other_highs" >Other high-temp cities</option><option value="lows" >Low-temp markets</option></select>
     <select id="fc"><option value="">All cities</option><option>Atlanta</option><option>Austin</option><option>Boston</option><option>Chicago</option><option>Dallas</option><option>Denver</option><option>Houston</option><option>Las Vegas</option><option>Los Angeles</option><option>Louisville</option><option>Miami</option><option>Minneapolis</option><option>New Orleans</option><option>New York</option><option>Newark</option><option>Oklahoma City</option><option>Philadelphia</option><option>Phoenix</option><option>San Antonio</option><option>San Diego</option><option>San Francisco</option><option>Seattle</option><option>Trenton</option><option>Washington</option></select>
@@ -127,6 +127,300 @@
   </div>
   <div class="scroll"><table id="led">
     <tr><th>Event date</th><th>Group</th><th>City</th><th style="text-align:left">Bracket (NO)</th><th>YES bid</th><th>NO price</th><th>Contracts</th><th>Cost</th><th>Official</th><th>Result</th><th>P&amp;L</th><th>Logged</th></tr>
+    
+    <tr data-g="lows" data-c="Atlanta" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Atlanta</td><td style="text-align:left">38° to 39°</td>
+      <td>1c</td><td>99c</td><td>1</td><td>$1.00</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Atlanta" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Atlanta</td><td style="text-align:left">40° to 41°</td>
+      <td>2c</td><td>98c</td><td>2</td><td>$1.97</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Atlanta" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Atlanta</td><td style="text-align:left">42° to 43°</td>
+      <td>2c</td><td>98c</td><td>5</td><td>$4.91</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Atlanta" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Atlanta</td><td style="text-align:left">44° to 45°</td>
+      <td>4c</td><td>96c</td><td>10</td><td>$9.63</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Boston" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Boston</td><td style="text-align:left">31° to 32°</td>
+      <td>1c</td><td>99c</td><td>2</td><td>$1.99</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Boston" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Boston</td><td style="text-align:left">39° or above</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Washington" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Washington</td><td style="text-align:left">30° to 31°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Washington" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Washington</td><td style="text-align:left">32° to 33°</td>
+      <td>4c</td><td>96c</td><td>1</td><td>$0.97</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Newark" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Newark</td><td style="text-align:left">30° to 31°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Newark" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Newark</td><td style="text-align:left">38° or above</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Miami" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Miami</td><td style="text-align:left">68° to 69°</td>
+      <td>2c</td><td>98c</td><td>25</td><td>$24.54</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Miami" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Miami</td><td style="text-align:left">74° or above</td>
+      <td>4c</td><td>96c</td><td>5</td><td>$4.82</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="New York" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>New York</td><td style="text-align:left">35° to 36°</td>
+      <td>2c</td><td>98c</td><td>25</td><td>$24.54</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="New York" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>New York</td><td style="text-align:left">41° to 42°</td>
+      <td>4c</td><td>96c</td><td>25</td><td>$24.07</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="New York" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>New York</td><td style="text-align:left">34° or below</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="New York" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>New York</td><td style="text-align:left">43° or above</td>
+      <td>1c</td><td>99c</td><td>11</td><td>$10.90</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Philadelphia" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Philadelphia</td><td style="text-align:left">30° to 31°</td>
+      <td>2c</td><td>98c</td><td>3</td><td>$2.95</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Philadelphia" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Philadelphia</td><td style="text-align:left">32° to 33°</td>
+      <td>3c</td><td>97c</td><td>25</td><td>$24.31</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Louisville" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Louisville</td><td style="text-align:left">23° to 24°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Louisville" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Louisville</td><td style="text-align:left">25° to 26°</td>
+      <td>2c</td><td>98c</td><td>25</td><td>$24.54</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Louisville" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Louisville</td><td style="text-align:left">27° to 28°</td>
+      <td>3c</td><td>97c</td><td>1</td><td>$0.98</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Trenton" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Trenton</td><td style="text-align:left">25° to 26°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="lows" data-c="Trenton" data-s="open"><td>Wed Dec 9</td><td>Lows</td><td>Trenton</td><td style="text-align:left">24° or below</td>
+      <td>1c</td><td>99c</td><td>10</td><td>$9.91</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="main" data-c="Miami" data-s="open"><td>Wed Dec 9</td><td>Main</td><td>Miami</td><td style="text-align:left">87° to 88°</td>
+      <td>2c</td><td>98c</td><td>25</td><td>$24.54</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="main" data-c="New York" data-s="open"><td>Wed Dec 9</td><td>Main</td><td>New York</td><td style="text-align:left">48° to 49°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="main" data-c="New York" data-s="open"><td>Wed Dec 9</td><td>Main</td><td>New York</td><td style="text-align:left">54° to 55°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="main" data-c="New York" data-s="open"><td>Wed Dec 9</td><td>Main</td><td>New York</td><td style="text-align:left">47° or below</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="main" data-c="Philadelphia" data-s="open"><td>Wed Dec 9</td><td>Main</td><td>Philadelphia</td><td style="text-align:left">48° to 49°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Atlanta" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Atlanta</td><td style="text-align:left">51° or below</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Atlanta" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Atlanta</td><td style="text-align:left">60° or above</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Boston" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Boston</td><td style="text-align:left">47° to 48°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Washington" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Washington</td><td style="text-align:left">52° to 53°</td>
+      <td>2c</td><td>98c</td><td>21</td><td>$20.61</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Washington" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Washington</td><td style="text-align:left">58° to 59°</td>
+      <td>4c</td><td>96c</td><td>25</td><td>$24.07</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Newark" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Newark</td><td style="text-align:left">48° to 49°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Newark" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Newark</td><td style="text-align:left">50° to 51°</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Newark" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Newark</td><td style="text-align:left">47° or below</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Louisville" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Louisville</td><td style="text-align:left">52° to 53°</td>
+      <td>2c</td><td>98c</td><td>25</td><td>$24.54</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Louisville" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Louisville</td><td style="text-align:left">54° to 55°</td>
+      <td>2c</td><td>98c</td><td>12</td><td>$11.78</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Louisville" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Louisville</td><td style="text-align:left">56° or above</td>
+      <td>1c</td><td>99c</td><td>24</td><td>$23.78</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Trenton" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Trenton</td><td style="text-align:left">47° to 48°</td>
+      <td>2c</td><td>98c</td><td>25</td><td>$24.54</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Trenton" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Trenton</td><td style="text-align:left">46° or below</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
+    
+    <tr data-g="other_highs" data-c="Trenton" data-s="open"><td>Wed Dec 9</td><td>Other highs</td><td>Trenton</td><td style="text-align:left">55° or above</td>
+      <td>1c</td><td>99c</td><td>25</td><td>$24.77</td>
+      <td>—</td>
+      <td><span class="chip cn">Open</span></td>
+      <td class="">—</td>
+      <td class="muted">2026-12-08 22:00 UTC</td></tr>
     
     <tr data-g="evening" data-c="Los Angeles" data-s="open"><td>Tue Dec 8</td><td>Evening</td><td>Los Angeles</td><td style="text-align:left">68° to 69°</td>
       <td>2c</td><td>98c</td><td>23</td><td>$22.58</td>
