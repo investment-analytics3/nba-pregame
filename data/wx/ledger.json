@@ -34357,6 +34357,34 @@
    "actual": null
   },
   {
+   "id": "lows:KXLOWTDEN-26DEC08-B9.5",
+   "group": "lows",
+   "series": "KXLOWTDEN",
+   "city": "Denver",
+   "kind": "low",
+   "event": "KXLOWTDEN-26DEC08",
+   "ticker": "KXLOWTDEN-26DEC08-B9.5",
+   "date": "2026-12-08",
+   "bracket": "9\u00b0 to 10\u00b0",
+   "logged_utc": "2026-12-08T00:00:46+00:00",
+   "hours_before": 32.0,
+   "close_utc": "2026-12-09T08:00:00+00:00",
+   "yes_bid": 0.01,
+   "no_price": 0.99,
+   "depth": 100.01,
+   "contracts": 25,
+   "fee": 0.02,
+   "cost": 24.77,
+   "max_win": 0.23,
+   "forecast": null,
+   "volume": 0.0,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
    "id": "lows:KXLOWTEWR-26DEC08-B30.5",
    "group": "lows",
    "series": "KXLOWTEWR",
@@ -35169,6 +35197,62 @@
    "actual": null
   },
   {
+   "id": "main:KXHIGHDEN-26DEC08-B34.5",
+   "group": "main",
+   "series": "KXHIGHDEN",
+   "city": "Denver",
+   "kind": "high",
+   "event": "KXHIGHDEN-26DEC08",
+   "ticker": "KXHIGHDEN-26DEC08-B34.5",
+   "date": "2026-12-08",
+   "bracket": "34\u00b0 to 35\u00b0",
+   "logged_utc": "2026-12-08T00:00:46+00:00",
+   "hours_before": 32.0,
+   "close_utc": "2026-12-09T08:00:00+00:00",
+   "yes_bid": 0.01,
+   "no_price": 0.99,
+   "depth": 377.0,
+   "contracts": 25,
+   "fee": 0.02,
+   "cost": 24.77,
+   "max_win": 0.23,
+   "forecast": 31.2,
+   "volume": 148.0,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
+   "id": "main:KXHIGHDEN-26DEC08-B36.5",
+   "group": "main",
+   "series": "KXHIGHDEN",
+   "city": "Denver",
+   "kind": "high",
+   "event": "KXHIGHDEN-26DEC08",
+   "ticker": "KXHIGHDEN-26DEC08-B36.5",
+   "date": "2026-12-08",
+   "bracket": "36\u00b0 to 37\u00b0",
+   "logged_utc": "2026-12-08T00:00:46+00:00",
+   "hours_before": 32.0,
+   "close_utc": "2026-12-09T08:00:00+00:00",
+   "yes_bid": 0.02,
+   "no_price": 0.98,
+   "depth": 773.0,
+   "contracts": 25,
+   "fee": 0.04,
+   "cost": 24.54,
+   "max_win": 0.46,
+   "forecast": 31.2,
+   "volume": 404.3,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
    "id": "main:KXHIGHNY-26DEC08-B45.5",
    "group": "main",
    "series": "KXHIGHNY",
@@ -35898,16 +35982,6 @@
   }
  ],
  "checked": [
-  [
-   "main",
-   "KXHIGHDEN-26NOV28",
-   "2026-11-28T00:00:39+00:00"
-  ],
-  [
-   "lows",
-   "KXLOWTDEN-26NOV28",
-   "2026-11-28T00:00:39+00:00"
-  ],
   [
    "main",
    "KXHIGHLAX-26NOV28",
@@ -39227,6 +39301,21 @@
    "main",
    "KXHIGHMIA-26DEC08",
    "2026-12-07T23:45:37+00:00"
+  ],
+  [
+   "main",
+   "KXHIGHMIA-26DEC08",
+   "2026-12-08T00:00:46+00:00"
+  ],
+  [
+   "main",
+   "KXHIGHDEN-26DEC08",
+   "2026-12-08T00:00:46+00:00"
+  ],
+  [
+   "lows",
+   "KXLOWTDEN-26DEC08",
+   "2026-12-08T00:00:46+00:00"
   ]
  ]
 }
