@@ -3,8 +3,8 @@
  "date_label": "Tuesday, December 8",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-08T07:00:55-08:00",
- "built_label": "Tue Dec 8, 7:00 AM PT",
+ "built_at": "2026-12-08T08:00:55-08:00",
+ "built_label": "Tue Dec 8, 8:00 AM PT",
  "metrics_through": "2026-12-07",
  "metrics_through_label": "Dec 7",
  "max": 40,
@@ -1663,9 +1663,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC08NYRCAR",
-    "fav_prob": 0.755,
-    "bid": 0.75,
-    "ask": 0.76
+    "fav_prob": 0.765,
+    "bid": 0.76,
+    "ask": 0.77
    },
    "readout": {
     "matchup": "NYR @ CAR",
@@ -4354,9 +4354,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC08SEASJ",
-    "fav_prob": 0.555,
+    "fav_prob": 0.56,
     "bid": 0.55,
-    "ask": 0.56
+    "ask": 0.57
    }
   },
   {
@@ -5174,16 +5174,16 @@
    "venue": "Grand Casino Arena",
    "favorite": "home",
    "line": {
-    "details": "MIN -162",
+    "details": "MIN -155",
     "provider": "DraftKings",
-    "ml_home": -162,
+    "ml_home": -155,
     "ml_away": null,
     "puck_line": -1.5,
-    "total": 6.5,
-    "fav_price": 0.6183
+    "total": 5.5,
+    "fav_price": 0.6078
    },
    "spread": {
-    "details": "MIN -162",
+    "details": "MIN -155",
     "provider": "DraftKings",
     "puck_line": -1.5
    },
@@ -5387,7 +5387,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-162"
+    "spread_text": "-155"
    },
    "away": {
     "id": "6",
@@ -7662,12 +7662,12 @@
      "avg": 23.0
     },
     "goalie": {
-     "name": "Stuart Skinner",
-     "last": "Skinner",
-     "espn_id": "4268767",
-     "confirmed": false
+     "name": "Nico Daws",
+     "last": "Daws",
+     "espn_id": "4697683",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "S. Skinner",
     "goalies": [
      {
@@ -7945,13 +7945,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 13 of 40"
+      "detail": "Score 11 of 40"
      },
      {
       "rule": "Goalie",
       "name": "WPG's regular goalie starts",
-      "pass": true,
-      "detail": "Stuart Skinner (probable)"
+      "pass": false,
+      "detail": "Nico Daws listed instead of S. Skinner: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -7964,8 +7964,10 @@
      "Not a top-7 vs bottom-7 matchup (WPG #23, PHI #30)"
     ],
     "warnings": [],
-    "flags": [],
-    "score": 13,
+    "flags": [
+     "WPG backup goalie starting (Nico Daws)"
+    ],
+    "score": 11,
     "max": 40,
     "band": "red",
     "parts": [
@@ -7984,7 +7986,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 1,
       "max": 4
      },
      {
@@ -8264,13 +8266,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (WPG #23, PHI #30). Stuart Skinner in goal for WPG (probable). WPG 0-2-1 in its last 3, PHI 0-3-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (WPG #23, PHI #30). WPG start their backup goalie, Nico Daws (regular: S. Skinner). WPG 0-2-1 in its last 3, PHI 0-3-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC08PHIWPG",
-    "fav_prob": 0.555,
-    "bid": 0.55,
-    "ask": 0.56
+    "fav_prob": 0.545,
+    "bid": 0.54,
+    "ask": 0.55
    }
   }
  ],
@@ -8285,7 +8287,7 @@
   "in_range": 1,
   "qualified": 0,
   "watch": 1,
-  "built_label": "Tue Dec 8, 7:00 AM PT"
+  "built_label": "Tue Dec 8, 8:00 AM PT"
  },
  "power_table": [
   {
