@@ -3,8 +3,8 @@
  "date_label": "Tuesday, December 8",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-07T22:00:51-08:00",
- "built_label": "Mon Dec 7, 10:00 PM PT",
+ "built_at": "2026-12-07T22:20:56-08:00",
+ "built_label": "Mon Dec 7, 10:20 PM PT",
  "metrics_through": "2026-12-06",
  "metrics_through_label": "Dec 6",
  "max": 40,
@@ -26,7 +26,7 @@
    "favorite": "home",
    "line": {
     "details": "CAR -310",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -310,
     "ml_away": null,
     "puck_line": -1.5,
@@ -35,7 +35,7 @@
    },
    "spread": {
     "details": "CAR -310",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -424,11 +424,32 @@
       "comment": "Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post."
      },
      {
+      "name": "Oliver Bjorkstrand",
+      "last": "Bjorkstrand",
+      "status": "Injured Reserve",
+      "date": "2026-11-21T16:33Z",
+      "comment": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+     },
+     {
       "name": "Alberts Smits",
       "last": "Smits",
       "status": "Injured Reserve",
       "date": "2026-11-21T16:18Z",
       "comment": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday."
+     },
+     {
+      "name": "Joe Veleno",
+      "last": "Veleno",
+      "status": "Injured Reserve",
+      "date": "2026-11-20T16:23Z",
+      "comment": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
+     },
+     {
+      "name": "Igor Shesterkin",
+      "last": "Shesterkin",
+      "status": "Injured Reserve",
+      "date": "2026-10-11T21:06Z",
+      "comment": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
      },
      {
       "name": "Aidan Thompson",
@@ -802,6 +823,111 @@
     "fav_prob": 0.755,
     "bid": 0.75,
     "ask": 0.76
+   },
+   "readout": {
+    "matchup": "NYR @ CAR",
+    "fav": "CAR",
+    "dog": "NYR",
+    "summary": "No track: not a top-7 vs bottom-7 game (Carolina 1st vs the Rangers 15th in the power rank, score 24). Both sources that pick a side back Carolina, priced around -308 to -337 (about 75%); Dimers' model has the Hurricanes at 68.9%, below that price. Carolina is 22-4-3 with points in 11 of its last 12 and beat New York 5-2 and 5-0 in November; the Rangers are 15-12-2 and play the second night of a back-to-back after facing New Jersey on Monday, while Carolina has two days of rest (TheRx). New York is without Shesterkin for the season and Adam Fox missed Saturday's game; Ehlers and Svechnikov are day-to-day for Carolina. Daily Faceoff projects Bussi vs Garand, both unconfirmed. TheRx takes Carolina -1.5 and Under 6.5, citing the Rangers' ~85% penalty kill.",
+    "picks": [
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Hurricanes to win (best bet locked behind Dimers Pro)",
+      "price": "CAR 68.9% (model); CAR -308",
+      "note": "Model projects Carolina 3.6-2.7"
+     },
+     {
+      "source": "TheRx",
+      "side": "fav",
+      "bet": "Hurricanes -1.5; Under 6.5",
+      "price": "CAR -337",
+      "note": "NYR on a back-to-back; CAR won both meetings 5-2, 5-0"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Dimers (model projection)",
+      "fav": 3.6,
+      "dog": 2.7
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Brandon Bussi",
+      "status": "Expected"
+     },
+     "dog": {
+      "name": "Dylan Garand",
+      "status": "Expected"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Andrei Svechnikov",
+       "status": "Day-to-day",
+       "note": "LW; est. return Dec 8 (ESPN, Dec 7)"
+      },
+      {
+       "player": "Nikolaj Ehlers",
+       "status": "Day-to-day",
+       "note": "LW; est. return Dec 8 (ESPN, Dec 7)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Adam Fox",
+       "status": "Unknown",
+       "note": "D, upper body; missed Dec 5, availability open (TheRx, Dec 7)"
+      },
+      {
+       "player": "Igor Shesterkin",
+       "status": "Out",
+       "note": "G, season-ending knee injury (ESPN, Dec 7)"
+      },
+      {
+       "player": "Pavel Dorofeyev",
+       "status": "Injured reserve",
+       "note": "RW; week-to-week (ESPN, Dec 5)"
+      },
+      {
+       "player": "Gabe Perreault",
+       "status": "Injured reserve",
+       "note": "RW, lower body (ESPN, Nov 26)"
+      },
+      {
+       "player": "Oliver Bjorkstrand",
+       "status": "Injured reserve",
+       "note": "RW, upper body, 2-3 months (ESPN, Nov 21)"
+      },
+      {
+       "player": "Joe Veleno",
+       "status": "Injured reserve",
+       "note": "C, lower body (ESPN, Nov 20)"
+      }
+     ],
+     "note": "ESPN injury page as of Dec 7; Fox's status for Dec 8 not reported yet."
+    },
+    "sources": [
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nhl/predictions/2026_71_car_nyr"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/nhl/rangers-hurricanes-prediction-december-8-2026/56878/"
+     },
+     {
+      "site": "Daily Faceoff (starting goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-08"
+     },
+     {
+      "site": "ESPN NHL injuries",
+      "url": "https://www.espn.com/nhl/injuries"
+     }
+    ],
+    "updated": "2026-12-07T22:20-08:00"
    }
   },
   {
@@ -816,7 +942,7 @@
    "favorite": "home",
    "line": {
     "details": "OTT -192",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -192,
     "ml_away": null,
     "puck_line": -1.5,
@@ -825,7 +951,7 @@
    },
    "spread": {
     "details": "OTT -192",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -1562,6 +1688,89 @@
     "fav_prob": 0.64,
     "bid": 0.63,
     "ask": 0.65
+   },
+   "readout": {
+    "matchup": "ANA @ OTT",
+    "fav": "OTT",
+    "dog": "ANA",
+    "summary": "No track: not a top-7 vs bottom-7 game (Ottawa 6th vs Anaheim 25th in the power rank, score 22). The sources lean Ottawa, priced around -178 to -182 (about 64%); Dimers' model has the Senators at 61.8% and projects 3.7-3.0. The theme is goals: Anaheim scores 3.93 a game but allows 3.80 with a .858 team save percentage and has lost five straight on the road, while Ottawa has won three of its last five, including a 4-0 shutout of Tampa Bay. TheRx takes Ottawa -1.5 (+120) and Over 6.5; PickDawgz also takes the Over, noting the Ducks have gone over 6.5 in six straight. Ottawa is without Foegele (broken jaw) and Eklund. Daily Faceoff projects Ersson, not Ullmark, against Dostal, both unconfirmed.",
+    "picks": [
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Senators to win (best bet locked behind Dimers Pro)",
+      "price": "OTT 61.8% (model); OTT -178",
+      "note": "Model projects Ottawa 3.7-3.0"
+     },
+     {
+      "source": "TheRx",
+      "side": "fav",
+      "bet": "Senators -1.5 (+120); Over 6.5 (-105)",
+      "note": "Ducks lost five straight road games; leaky defense"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Dimers (model projection)",
+      "fav": 3.7,
+      "dog": 3.0
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Samuel Ersson",
+      "status": "Expected"
+     },
+     "dog": {
+      "name": "Lukas Dostal",
+      "status": "Expected"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Warren Foegele",
+       "status": "Out",
+       "note": "LW, fractured jaw, out indefinitely (ESPN, Dec 6)"
+      },
+      {
+       "player": "William Eklund",
+       "status": "Injured reserve",
+       "note": "LW, ankle; unlikely back before Christmas (ESPN, Dec 2)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Tim Washe",
+       "status": "Day-to-day",
+       "note": "C, leg cut; one shift vs WPG (ESPN, Dec 6)"
+      }
+     ],
+     "note": "ESPN injury page as of Dec 7."
+    },
+    "sources": [
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nhl/predictions/2026_71_ott_ana"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/nhl/ducks-senators-prediction-december-8-2026/56879/"
+     },
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/nhl-picks/ducks-vs-senators-prediction-12-8-2026-todays-nhl-picks/"
+     },
+     {
+      "site": "Daily Faceoff (starting goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-08"
+     },
+     {
+      "site": "ESPN NHL injuries",
+      "url": "https://www.espn.com/nhl/injuries"
+     }
+    ],
+    "updated": "2026-12-07T22:20-08:00"
    }
   },
   {
@@ -1576,7 +1785,7 @@
    "favorite": "away",
    "line": {
     "details": "COL -110",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -110,
     "puck_line": 1.5,
@@ -1585,7 +1794,7 @@
    },
    "spread": {
     "details": "COL -110",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -1777,6 +1986,13 @@
       "status": "Day-To-Day",
       "date": "2026-12-07T14:11Z",
       "comment": "day-to-day"
+     },
+     {
+      "name": "Torey Krug",
+      "last": "Krug",
+      "status": "Injured Reserve",
+      "date": "2026-10-13T01:42Z",
+      "comment": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
      }
     ],
     "injuries_known": true,
@@ -1981,6 +2197,13 @@
       "status": "Injured Reserve",
       "date": "2026-11-28T18:52Z",
       "comment": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site."
+     },
+     {
+      "name": "Josh Manson",
+      "last": "Manson",
+      "status": "Injured Reserve",
+      "date": "2026-11-09T22:18Z",
+      "comment": "ir"
      }
     ],
     "injuries_known": true,
@@ -2344,6 +2567,132 @@
     "fav_prob": 0.515,
     "bid": 0.51,
     "ask": 0.52
+   },
+   "readout": {
+    "matchup": "COL @ STL",
+    "fav": "COL",
+    "dog": "STL",
+    "summary": "No track: not a top-7 vs bottom-7 game (Colorado 3rd vs St. Louis 16th in the power rank, score 22). This is close to a coin flip: Colorado is about -104 to -111 and Dimers' model gives it 53.2% (a 2.2% edge at 51c). The Avalanche ride an eight-game win streak but are thin: Nathan MacKinnon is on injured reserve, Mackenzie Blackwood (ankle) is out at least a week, and Colorado played the Islanders on Monday, so this is the second night of a back-to-back. St. Louis is 7-2-1 in its last 10 and beat Nashville 5-4 in overtime. iHeart's model takes Colorado 4-3; PickDawgz is the contrarian, backing the Blues for the back-to-back and missing stars. Daily Faceoff projects Wedgewood; PickDawgz names Hofer for St. Louis while Daily Faceoff lists Binnington.",
+    "picks": [
+     {
+      "source": "iHeart Sports (computer model)",
+      "side": "fav",
+      "bet": "Avalanche ML (-111); Avalanche +1.5",
+      "price": "COL -111",
+      "note": "Model projects 4-3 Colorado"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Avalanche win (best bet)",
+      "price": "COL 53.2% (model); 51c Novig",
+      "note": "2.2% edge over the price"
+     },
+     {
+      "source": "PickDawgz (David Racey)",
+      "side": "dog",
+      "bet": "Blues ML",
+      "price": "STL -110",
+      "note": "COL on a back-to-back, MacKinnon and starting goalie out"
+     }
+    ],
+    "scores": [
+     {
+      "source": "iHeart Sports (computer model)",
+      "fav": 4,
+      "dog": 3
+     },
+     {
+      "source": "Dimers (model projection)",
+      "fav": 3.4,
+      "dog": 3.0
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Scott Wedgewood",
+      "status": "Expected"
+     },
+     "dog": {
+      "name": "Jordan Binnington or Joel Hofer",
+      "status": "Unknown"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Nathan MacKinnon",
+       "status": "Injured reserve",
+       "note": "C, lower body; est. return Feb (ESPN, Nov 28)"
+      },
+      {
+       "player": "Mackenzie Blackwood",
+       "status": "Out",
+       "note": "G, ankle; at least one week (ESPN, Dec 5)"
+      },
+      {
+       "player": "Fedor Svechkov",
+       "status": "Out",
+       "note": "C, lower body; missed Dec 7 vs NYI (ESPN, Dec 7)"
+      },
+      {
+       "player": "Josh Manson",
+       "status": "Injured reserve",
+       "note": "D (ESPN, Dec 7)"
+      },
+      {
+       "player": "Zachary L'Heureux",
+       "status": "Injured reserve",
+       "note": "LW, upper body (ESPN, Dec 1)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Pavel Buchnevich",
+       "status": "Day-to-day",
+       "note": "LW; est. return Dec 8 (ESPN, Dec 7)"
+      },
+      {
+       "player": "Dillon Dube",
+       "status": "Injured reserve",
+       "note": "C, neck; out until early January (ESPN, Dec 7)"
+      },
+      {
+       "player": "Tyler Tucker",
+       "status": "Injured reserve",
+       "note": "D, knee; week-to-week (ESPN, Dec 7)"
+      },
+      {
+       "player": "Torey Krug",
+       "status": "Injured reserve",
+       "note": "D, ankle; long-term IR (ESPN, Oct 12)"
+      }
+     ],
+     "note": "ESPN injury page as of Dec 7. St. Louis starter conflicts between sources."
+    },
+    "sources": [
+     {
+      "site": "iHeart Sports",
+      "url": "https://foxsportsabq.iheart.com/content/2026-12-07-avalanche-vs-blues-prediction-picks-dec-8/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nhl/predictions/2026_71_stl_col"
+     },
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/nhl-picks/avalanche-vs-blues-prediction-12-8-2026-todays-nhl-picks/"
+     },
+     {
+      "site": "Daily Faceoff (starting goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-08"
+     },
+     {
+      "site": "ESPN NHL injuries",
+      "url": "https://www.espn.com/nhl/injuries"
+     }
+    ],
+    "updated": "2026-12-07T22:20-08:00"
    }
   },
   {
@@ -2358,7 +2707,7 @@
    "favorite": "away",
    "line": {
     "details": "NSH -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -142,
     "puck_line": 1.5,
@@ -2367,7 +2716,7 @@
    },
    "spread": {
     "details": "NSH -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -3113,6 +3462,102 @@
     "fav_prob": 0.575,
     "bid": 0.57,
     "ask": 0.58
+   },
+   "readout": {
+    "matchup": "NSH @ CGY",
+    "fav": "NSH",
+    "dog": "CGY",
+    "summary": "No track: not a top-7 vs bottom-7 game (Nashville 17th vs Calgary 27th in the power rank, score 22). All three sources back Nashville, priced around -140 to -143 (about 58%). Calgary is 12-17-2, has lost five straight at home and seven of its last nine, was outscored 3-14 in its last two (including 10-3 by Washington) and ranks 30th in goals per game and 26th in goals against. Nashville (15-8-7) has lost three of its last four but has won four straight against Calgary, scoring four or more each time, and has the league's best penalty kill (90.9%). iHeart's model projects 4-3 Nashville but takes Calgary +1.5; TheRx prefers Nashville -1.5 and Under 6.5. Daily Faceoff projects Annunen, not Saros, against Wolf, both unconfirmed.",
+    "picks": [
+     {
+      "source": "iHeart Sports (computer model)",
+      "side": "fav",
+      "bet": "Predators ML (-143); Flames +1.5",
+      "price": "NSH -143",
+      "note": "Model projects 4-3 Nashville"
+     },
+     {
+      "source": "TheRx",
+      "side": "fav",
+      "bet": "Predators -1.5 (+173); Under 6.5 (+115)",
+      "price": "NSH -140",
+      "note": "Calgary lost five straight at home; low scoring"
+     },
+     {
+      "source": "PickDawgz (Randy Chambers)",
+      "side": "fav",
+      "bet": "Predators (road team)",
+      "price": "NSH -142",
+      "note": "Flames awful at both ends; NSH won four straight vs CGY"
+     }
+    ],
+    "scores": [
+     {
+      "source": "iHeart Sports (computer model)",
+      "fav": 4,
+      "dog": 3
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Justus Annunen",
+      "status": "Expected"
+     },
+     "dog": {
+      "name": "Dustin Wolf",
+      "status": "Expected"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Nino Niederreiter",
+       "status": "Day-to-day",
+       "note": "RW (ESPN, Dec 7; PickDawgz, Dec 8)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Jonathan Huberdeau",
+       "status": "Injured reserve",
+       "note": "LW, undisclosed; week-to-week (ESPN, Dec 1)"
+      },
+      {
+       "player": "Kevin Bahl",
+       "status": "Out",
+       "note": "D, ruptured Achilles, out for season (ESPN, Nov 8)"
+      },
+      {
+       "player": "Brennan Othmann",
+       "status": "Day-to-day",
+       "note": "LW, upper body; PickDawgz lists him out (ESPN, Dec 7)"
+      }
+     ],
+     "note": "ESPN injury page as of Dec 7."
+    },
+    "sources": [
+     {
+      "site": "iHeart Sports",
+      "url": "https://790louisville.iheart.com/content/2026-12-07-predators-vs-flames-prediction-picks-dec-8/"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/nhl/predators-flames-prediction-december-8-2026/56877/"
+     },
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/nhl-picks/predators-vs-flames-prediction-12-8-2026-todays-nhl-picks/"
+     },
+     {
+      "site": "Daily Faceoff (starting goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-08"
+     },
+     {
+      "site": "ESPN NHL injuries",
+      "url": "https://www.espn.com/nhl/injuries"
+     }
+    ],
+    "updated": "2026-12-07T22:20-08:00"
    }
   },
   {
@@ -3127,7 +3572,7 @@
    "favorite": "home",
    "line": {
     "details": "PIT -205",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -205,
     "ml_away": null,
     "puck_line": -1.5,
@@ -3136,7 +3581,7 @@
    },
    "spread": {
     "details": "PIT -205",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -3328,6 +3773,20 @@
       "status": "Injured Reserve",
       "date": "2026-11-26T03:11Z",
       "comment": "ir"
+     },
+     {
+      "name": "Nick Robertson",
+      "last": "Robertson",
+      "status": "Injured Reserve",
+      "date": "2026-11-20T16:08Z",
+      "comment": "ir"
+     },
+     {
+      "name": "Ryan Graves",
+      "last": "Graves",
+      "status": "Injured Reserve",
+      "date": "2026-09-27T15:21Z",
+      "comment": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
      }
     ],
     "injuries_known": true,
@@ -3917,7 +4376,7 @@
    "favorite": "home",
    "line": {
     "details": "MIN -162",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -162,
     "ml_away": null,
     "puck_line": -1.5,
@@ -3926,7 +4385,7 @@
    },
    "spread": {
     "details": "MIN -162",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -4712,7 +5171,7 @@
    "favorite": "home",
    "line": {
     "details": "SJ -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -135,
     "ml_away": null,
     "puck_line": -1.5,
@@ -4721,7 +5180,7 @@
    },
    "spread": {
     "details": "SJ -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -5122,6 +5581,13 @@
       "status": "Injured Reserve",
       "date": "2026-11-28T17:09Z",
       "comment": "ir"
+     },
+     {
+      "name": "Jared McCann",
+      "last": "McCann",
+      "status": "Injured Reserve",
+      "date": "2026-10-25T17:08Z",
+      "comment": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday."
      }
     ],
     "injuries_known": true,
@@ -5497,7 +5963,7 @@
    "favorite": "away",
    "line": {
     "details": "VGK -112",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -112,
     "puck_line": 1.5,
@@ -5506,7 +5972,7 @@
    },
    "spread": {
     "details": "VGK -112",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -5705,6 +6171,13 @@
       "status": "Injured Reserve",
       "date": "2026-11-24T14:59Z",
       "comment": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports."
+     },
+     {
+      "name": "Chris Kreider",
+      "last": "Kreider",
+      "status": "Injured Reserve",
+      "date": "2026-11-15T18:04Z",
+      "comment": "ir"
      }
     ],
     "injuries_known": true,
@@ -6272,7 +6745,7 @@
    "favorite": "home",
    "line": {
     "details": "FLA -155",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -155,
     "ml_away": null,
     "puck_line": -1.5,
@@ -6281,7 +6754,7 @@
    },
    "spread": {
     "details": "FLA -155",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -6464,6 +6937,13 @@
       "status": "Out",
       "date": "2026-12-07T17:30Z",
       "comment": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports."
+     },
+     {
+      "name": "Jonah Gadjovich",
+      "last": "Gadjovich",
+      "status": "Injured Reserve",
+      "date": "2026-11-19T16:20Z",
+      "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
      }
     ],
     "injuries_known": true,
@@ -7022,7 +7502,7 @@
    "favorite": "home",
    "line": {
     "details": "WPG -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -142,
     "ml_away": null,
     "puck_line": -1.5,
@@ -7031,7 +7511,7 @@
    },
    "spread": {
     "details": "WPG -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -7207,7 +7687,29 @@
      "M. Scheifele",
      "M. Ferraro"
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "name": "Dylan DeMelo",
+      "last": "DeMelo",
+      "status": "Injured Reserve",
+      "date": "2026-11-19T16:39Z",
+      "comment": "DeMelo (lower body) is expected to be out of action for 4-6 weeks, Mitchell Clinton of the Jets' official site reports Thursday."
+     },
+     {
+      "name": "Vladislav Namestnikov",
+      "last": "Namestnikov",
+      "status": "Injured Reserve",
+      "date": "2026-10-23T18:11Z",
+      "comment": "ir"
+     },
+     {
+      "name": "Nick Bjugstad",
+      "last": "Bjugstad",
+      "status": "Injured Reserve",
+      "date": "2026-10-23T16:48Z",
+      "comment": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
+     }
+    ],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [],
@@ -7396,6 +7898,13 @@
       "status": "Day-To-Day",
       "date": "2026-12-06T13:46Z",
       "comment": "day-to-day"
+     },
+     {
+      "name": "Nikita Grebenkin",
+      "last": "Grebenkin",
+      "status": "Injured Reserve",
+      "date": "2026-10-10T16:58Z",
+      "comment": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
      }
     ],
     "injuries_known": true,
@@ -7769,7 +8278,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Mon Dec 7, 10:00 PM PT"
+  "built_label": "Mon Dec 7, 10:20 PM PT"
  },
  "power_table": [
   {
