@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-08T07:00:53-08:00",
- "built_label": "Tue Dec 8, 7:00 AM PT",
+ "built_at": "2026-12-09T07:00:51-08:00",
+ "built_label": "Wed Dec 9, 7:00 AM PT",
  "games": [
   {
    "id": "401873109",
@@ -24,10 +24,10 @@
    "open_spread": 4.5,
    "total": 39.5,
    "total_open": 43.5,
-   "fav_ml": -237.0,
+   "fav_ml": -224.0,
    "favorite": "away",
-   "spread": -5.5,
-   "movement": 10.0,
+   "spread": -4.5,
+   "movement": 9.0,
    "total_move": -4.0,
    "fav_home": false,
    "home": {
@@ -100,9 +100,9 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
+     "Charles Woods",
      "Christian Elliss",
-     "DeMario Douglas",
-     "Marcus Jones"
+     "DeMario Douglas"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -110,6 +110,11 @@
     "qb_active": true,
     "qb_reset": "T.DeVito, 92 dropbacks this season",
     "injury_list": [
+     {
+      "name": "DeMario Douglas",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Carlton Davis III",
       "pos": "CB",
@@ -121,25 +126,20 @@
       "status": "Questionable"
      },
      {
-      "name": "Marcus Jones",
-      "pos": "CB",
-      "status": "Questionable"
-     },
-     {
       "name": "Christian Elliss",
       "pos": "LB",
       "status": "Questionable"
      },
      {
-      "name": "DeMario Douglas",
-      "pos": "WR",
+      "name": "Charles Woods",
+      "pos": "CB",
       "status": "Questionable"
      }
     ],
     "power": {
-     "consensus": 20,
+     "consensus": 17,
      "fpi": 20,
-     "nfl_com": 21
+     "nfl_com": 14
     },
     "fpi_win": 0.303
    },
@@ -211,9 +211,10 @@
      "rank": 11
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Andrew Van Ginkel"
+    ],
     "key_questionable": [
-     "Andrew Van Ginkel",
      "Blake Cashman",
      "Isaiah Rodgers"
     ],
@@ -223,6 +224,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Blake Cashman",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "Isaiah Rodgers",
       "pos": "CB",
       "status": "Questionable"
@@ -230,12 +236,7 @@
      {
       "name": "Andrew Van Ginkel",
       "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Blake Cashman",
-      "pos": "LB",
-      "status": "Questionable"
+      "status": "Out"
      },
      {
       "name": "Myles Price",
@@ -243,15 +244,15 @@
       "status": "Questionable"
      },
      {
-      "name": "Charles Demmings",
-      "pos": "CB",
-      "status": "Questionable"
+      "name": "Bo Richter",
+      "pos": "LB",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
-     "consensus": 9,
+     "consensus": 7,
      "fpi": 10,
-     "nfl_com": 7
+     "nfl_com": 4
     },
     "fpi_win": 0.694
    },
@@ -270,7 +271,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 16 of 40"
+      "detail": "Score 15 of 40"
      },
      {
       "rule": "B",
@@ -281,14 +282,14 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "MIN key starter out: Andrew Van Ginkel"
      },
      {
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "NE: consensus #20, ESPN FPI #20, NFL.com #21"
+      "detail": "NE: consensus #17, ESPN FPI #20, NFL.com #14"
      }
     ],
     "context": [
@@ -319,18 +320,18 @@
     ],
     "qualifiers": [],
     "fails": [
-     "Score 16 (watch list from 18, qualifies at 28)"
+     "MIN key starter out: Andrew Van Ginkel"
     ],
     "failed": [
-     "Score 16 (watch list from 18, qualifies at 28)"
+     "MIN key starter out: Andrew Van Ginkel"
     ],
     "hero": {
-     "score": 16,
+     "score": 15,
      "band": "red",
      "parts": {
       "fav_strength": 4,
       "dog_weakness": 6,
-      "health": 4,
+      "health": 3,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -352,7 +353,7 @@
      },
      {
       "level": "yellow",
-      "text": "Line moved +10 toward the favorite (4+): downgrade"
+      "text": "Line moved +9 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
@@ -360,11 +361,11 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Andrew Van Ginkel, Blake Cashman, Isaiah Rodgers"
+      "text": "Favorite questionable: Blake Cashman, Isaiah Rodgers"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Christian Elliss, DeMario Douglas, Marcus Jones"
+      "text": "Underdog questionable: Charles Woods, Christian Elliss, DeMario Douglas"
      }
     ],
     "under": {
@@ -438,7 +439,7 @@
    "open_spread": -6.0,
    "total": 43.5,
    "total_open": 48.5,
-   "fav_ml": -133.0,
+   "fav_ml": -136.0,
    "favorite": "home",
    "spread": -2.5,
    "movement": -3.5,
@@ -550,9 +551,9 @@
      }
     ],
     "power": {
-     "consensus": 24,
+     "consensus": 27,
      "fpi": 21,
-     "nfl_com": 27
+     "nfl_com": 30
     },
     "fpi_win": 0.384
    },
@@ -648,7 +649,7 @@
      }
     ],
     "power": {
-     "consensus": 17,
+     "consensus": 18,
      "fpi": 15,
      "nfl_com": 20
     },
@@ -687,7 +688,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "TB: consensus #17, ESPN FPI #15, NFL.com #20"
+      "detail": "TB: consensus #18, ESPN FPI #15, NFL.com #20"
      }
     ],
     "context": [
@@ -825,7 +826,7 @@
    "open_spread": -2.5,
    "total": 45.5,
    "total_open": 43.5,
-   "fav_ml": -250.0,
+   "fav_ml": -249.0,
    "favorite": "home",
    "spread": -5.5,
    "movement": 3.0,
@@ -935,7 +936,7 @@
     "power": {
      "consensus": 16,
      "fpi": 17,
-     "nfl_com": 13
+     "nfl_com": 17
     },
     "fpi_win": 0.715
    },
@@ -1048,9 +1049,9 @@
      }
     ],
     "power": {
-     "consensus": 29,
+     "consensus": 25,
      "fpi": 26,
-     "nfl_com": 30
+     "nfl_com": 24
     },
     "fpi_win": 0.283
    },
@@ -1087,7 +1088,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "NO: consensus #29, ESPN FPI #26, NFL.com #30"
+      "detail": "NO: consensus #25, ESPN FPI #26, NFL.com #24"
      }
     ],
     "context": [
@@ -1229,13 +1230,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": 1.5,
-   "total": 47.5,
+   "total": 46.5,
    "total_open": 48.5,
-   "fav_ml": -143.0,
+   "fav_ml": -144.0,
    "favorite": "away",
-   "spread": -3.0,
-   "movement": 4.5,
-   "total_move": -1.0,
+   "spread": -2.5,
+   "movement": 4.0,
+   "total_move": -2.0,
    "fav_home": false,
    "home": {
     "code": "CIN",
@@ -1342,9 +1343,9 @@
      }
     ],
     "power": {
-     "consensus": 8,
+     "consensus": 11,
      "fpi": 9,
-     "nfl_com": 8
+     "nfl_com": 13
     },
     "fpi_win": 0.428
    },
@@ -1427,6 +1428,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "L'Jarius Sneed",
+      "pos": "CB",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Peter Woods",
       "pos": "DT",
       "status": "Questionable"
@@ -1444,11 +1450,6 @@
      {
       "name": "Omarr Norman-Lott",
       "pos": "DT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Joshua Ezeudu",
-      "pos": "G",
       "status": "Questionable"
      }
     ],
@@ -1492,7 +1493,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": false,
-      "detail": "CIN top 10 in power ranking: consensus #8, ESPN FPI #9, NFL.com #8"
+      "detail": "CIN top 10 in power ranking: ESPN FPI #9"
      }
     ],
     "context": [
@@ -1527,11 +1528,11 @@
      "def_epa"
     ],
     "fails": [
-     "CIN top 10 in power ranking: consensus #8, ESPN FPI #9, NFL.com #8",
+     "CIN top 10 in power ranking: ESPN FPI #9",
      "Would be on the watch list otherwise (score 25)"
     ],
     "failed": [
-     "CIN top 10 in power ranking: consensus #8, ESPN FPI #9, NFL.com #8",
+     "CIN top 10 in power ranking: ESPN FPI #9",
      "Would be on the watch list otherwise (score 25)"
     ],
     "hero": {
@@ -1558,15 +1559,11 @@
     "flags": [
      {
       "level": "red",
-      "text": "CIN top 10 in power ranking: consensus #8, ESPN FPI #9, NFL.com #8 (no track)"
+      "text": "CIN top 10 in power ranking: ESPN FPI #9 (no track)"
      },
      {
       "level": "yellow",
-      "text": "Line moved +4.5 toward the favorite (4+): downgrade"
-     },
-     {
-      "level": "yellow",
-      "text": "Line crossed key number 3"
+      "text": "Line moved +4 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
@@ -1583,7 +1580,7 @@
       5,
       4
      ],
-     "total_move": -1.0,
+     "total_move": -2.0,
      "note": ""
     },
     "call": "No track",
@@ -1623,8 +1620,8 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC13KCCIN",
-    "fav_prob": 0.58,
-    "bid": 0.57,
+    "fav_prob": 0.585,
+    "bid": 0.58,
     "ask": 0.59
    }
   },
@@ -1648,10 +1645,10 @@
    "open_spread": -1.5,
    "total": 36.5,
    "total_open": 40.5,
-   "fav_ml": -219.0,
+   "fav_ml": -206.0,
    "favorite": "home",
-   "spread": -4.5,
-   "movement": 3.0,
+   "spread": -3.5,
+   "movement": 2.0,
    "total_move": -4.0,
    "fav_home": true,
    "home": {
@@ -1722,11 +1719,10 @@
      "rank": 19
     },
     "injuries_known": true,
-    "key_out": [
-     "Carson Schwesinger"
-    ],
+    "key_out": [],
     "key_questionable": [],
     "key_long_term": [
+     "Carson Schwesinger",
      "Deshaun Watson"
     ],
     "interior_ol_out": [],
@@ -1737,6 +1733,11 @@
     "qb_reset": "Deshaun Watson out",
     "injury_list": [
      {
+      "name": "Carson Schwesinger",
+      "pos": "LB",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Malachi Corley",
       "pos": "WR",
       "status": "Questionable"
@@ -1745,11 +1746,6 @@
       "name": "Derek Barnett",
       "pos": "DE",
       "status": "Questionable"
-     },
-     {
-      "name": "Carson Schwesinger",
-      "pos": "LB",
-      "status": "Out"
      },
      {
       "name": "Toriano Pride Jr.",
@@ -1763,9 +1759,9 @@
      }
     ],
     "power": {
-     "consensus": 22,
+     "consensus": 19,
      "fpi": 28,
-     "nfl_com": 18
+     "nfl_com": 12
     },
     "fpi_win": 0.596
    },
@@ -1881,7 +1877,7 @@
     "power": {
      "consensus": 30,
      "fpi": 29,
-     "nfl_com": 28
+     "nfl_com": 29
     },
     "fpi_win": 0.401
    },
@@ -1889,9 +1885,9 @@
    "dog": "ATL",
    "scoring": {
     "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -1900,7 +1896,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 20 of 40"
+      "detail": "Score 21 of 40"
      },
      {
       "rule": "B",
@@ -1911,14 +1907,14 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "CLE key starter out: Carson Schwesinger (on injured reserve, not counted: Deshaun Watson)"
+      "pass": true,
+      "detail": "Clear (on injured reserve, not counted: Carson Schwesinger, Deshaun Watson)"
      },
      {
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "ATL: consensus #30, ESPN FPI #29, NFL.com #28"
+      "detail": "ATL: consensus #30, ESPN FPI #29, NFL.com #29"
      }
     ],
     "context": [
@@ -1952,20 +1948,18 @@
      "def_sr"
     ],
     "fails": [
-     "CLE key starter out: Carson Schwesinger",
-     "Would be on the watch list otherwise (score 20)"
+     "Watch list: score 21 (qualifies at 28)"
     ],
     "failed": [
-     "CLE key starter out: Carson Schwesinger",
-     "Would be on the watch list otherwise (score 20)"
+     "Watch list: score 21 (qualifies at 28)"
     ],
     "hero": {
-     "score": 20,
+     "score": 21,
      "band": "yellow",
      "parts": {
       "fav_strength": 6,
       "dog_weakness": 11,
-      "health": 1,
+      "health": 2,
       "home": 1,
       "rest": 0,
       "form": 1
@@ -2007,7 +2001,7 @@
      "total_move": -4.0,
      "note": ""
     },
-    "call": "No track",
+    "call": "Watch list",
     "matchups": [
      {
       "key": "def_def",
@@ -2069,10 +2063,10 @@
    "open_spread": -7.5,
    "total": 54.5,
    "total_open": 47.5,
-   "fav_ml": -493.0,
+   "fav_ml": -490.0,
    "favorite": "home",
-   "spread": -8.5,
-   "movement": 1.0,
+   "spread": -7.5,
+   "movement": 0.0,
    "total_move": 7.0,
    "fav_home": true,
    "home": {
@@ -2183,7 +2177,7 @@
     "power": {
      "consensus": 6,
      "fpi": 8,
-     "nfl_com": 5
+     "nfl_com": 6
     },
     "fpi_win": 0.859
    },
@@ -2293,9 +2287,9 @@
      }
     ],
     "power": {
-     "consensus": 27,
+     "consensus": 26,
      "fpi": 27,
-     "nfl_com": 26
+     "nfl_com": 23
     },
     "fpi_win": 0.14
    },
@@ -2332,7 +2326,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "TEN: consensus #27, ESPN FPI #27, NFL.com #26"
+      "detail": "TEN: consensus #26, ESPN FPI #27, NFL.com #23"
      }
     ],
     "context": [
@@ -2473,13 +2467,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -5.5,
-   "total": 43.5,
+   "total": 42.5,
    "total_open": 46.5,
-   "fav_ml": -2500.0,
+   "fav_ml": -1920.0,
    "favorite": "away",
    "spread": -16.5,
    "movement": 11.0,
-   "total_move": -3.0,
+   "total_move": -4.0,
    "fav_home": false,
    "home": {
     "code": "MIA",
@@ -2550,44 +2544,44 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "Austin Jackson"
+    "key_questionable": [],
+    "key_long_term": [
+     "Chris Johnson"
     ],
-    "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Jared Wayne",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
       "name": "Bradley Pinion",
       "pos": "P",
-      "status": "Questionable"
+      "status": "Injured Reserve"
      },
      {
-      "name": "Willie Gay Jr.",
-      "pos": "LB",
-      "status": "Questionable"
+      "name": "Rodney McGraw",
+      "pos": "DE",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Austin Jackson",
-      "pos": "OT",
-      "status": "Questionable"
+      "name": "Seydou Traore",
+      "pos": "TE",
+      "status": "Injured Reserve"
      },
      {
-      "name": "JuJu Brents",
+      "name": "Chris Johnson",
       "pos": "CB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Jared Wayne",
+      "pos": "WR",
       "status": "Questionable"
      }
     ],
     "power": {
-     "consensus": 31,
+     "consensus": 32,
      "fpi": 32,
-     "nfl_com": 29
+     "nfl_com": 32
     },
     "fpi_win": 0.112
    },
@@ -2699,7 +2693,7 @@
     "power": {
      "consensus": 4,
      "fpi": 6,
-     "nfl_com": 4
+     "nfl_com": 2
     },
     "fpi_win": 0.887
    },
@@ -2738,7 +2732,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "MIA: consensus #31, ESPN FPI #32, NFL.com #29"
+      "detail": "MIA: consensus #32, ESPN FPI #32, NFL.com #32"
      }
     ],
     "context": [
@@ -2812,10 +2806,6 @@
      {
       "level": "yellow",
       "text": "Favorite questionable: Caleb Williams"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Austin Jackson"
      }
     ],
     "under": {
@@ -2824,7 +2814,7 @@
       12,
       30
      ],
-     "total_move": -3.0,
+     "total_move": -4.0,
      "note": ""
     },
     "call": "No track",
@@ -2889,7 +2879,7 @@
    "open_spread": -5.5,
    "total": 42.5,
    "total_open": 40.5,
-   "fav_ml": -177.0,
+   "fav_ml": -154.0,
    "favorite": "away",
    "spread": -3.0,
    "movement": -2.5,
@@ -2973,6 +2963,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "David Bailey",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "Omar Cooper Jr.",
       "pos": "WR",
       "status": "Questionable"
@@ -2983,25 +2978,20 @@
       "status": "Injured Reserve"
      },
      {
-      "name": "David Bailey",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "David Onyemata",
-      "pos": "DT",
+      "name": "Max Mitchell",
+      "pos": "OT",
       "status": "Injured Reserve"
      },
      {
-      "name": "Max Mitchell",
-      "pos": "OT",
+      "name": "Kiko Mauigoa",
+      "pos": "LB",
       "status": "Injured Reserve"
      }
     ],
     "power": {
-     "consensus": 21,
+     "consensus": 23,
      "fpi": 24,
-     "nfl_com": 22
+     "nfl_com": 21
     },
     "fpi_win": 0.294
    },
@@ -3107,9 +3097,9 @@
      }
     ],
     "power": {
-     "consensus": 11,
+     "consensus": 9,
      "fpi": 11,
-     "nfl_com": 10
+     "nfl_com": 7
     },
     "fpi_win": 0.704
    },
@@ -3146,7 +3136,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "NYJ: consensus #21, ESPN FPI #24, NFL.com #22"
+      "detail": "NYJ: consensus #23, ESPN FPI #24, NFL.com #21"
      }
     ],
     "context": [
@@ -3261,9 +3251,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC13DENNYJ",
-    "fav_prob": 0.605,
-    "bid": 0.6,
-    "ask": 0.61
+    "fav_prob": 0.575,
+    "bid": 0.57,
+    "ask": 0.58
    }
   },
   {
@@ -3286,10 +3276,10 @@
    "open_spread": -5.5,
    "total": 41.5,
    "total_open": 46.5,
-   "fav_ml": -157.0,
+   "fav_ml": -145.0,
    "favorite": "home",
-   "spread": -3.0,
-   "movement": -2.5,
+   "spread": -2.5,
+   "movement": -3.0,
    "total_move": -5.0,
    "fav_home": true,
    "home": {
@@ -3397,9 +3387,9 @@
      }
     ],
     "power": {
-     "consensus": 26,
+     "consensus": 29,
      "fpi": 25,
-     "nfl_com": 23
+     "nfl_com": 28
     },
     "fpi_win": 0.472
    },
@@ -3508,9 +3498,9 @@
      }
     ],
     "power": {
-     "consensus": 25,
+     "consensus": 22,
      "fpi": 23,
-     "nfl_com": 25
+     "nfl_com": 22
     },
     "fpi_win": 0.524
    },
@@ -3547,7 +3537,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "IND: consensus #25, ESPN FPI #23, NFL.com #25"
+      "detail": "IND: consensus #22, ESPN FPI #23, NFL.com #22"
      }
     ],
     "context": [
@@ -3664,9 +3654,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC13INDPHI",
-    "fav_prob": 0.595,
-    "bid": 0.59,
-    "ask": 0.6
+    "fav_prob": 0.575,
+    "bid": 0.57,
+    "ask": 0.58
    }
   },
   {
@@ -3689,10 +3679,10 @@
    "open_spread": -2.5,
    "total": 44.5,
    "total_open": 44.5,
-   "fav_ml": -145.0,
+   "fav_ml": -148.0,
    "favorite": "away",
-   "spread": -2.5,
-   "movement": 0.0,
+   "spread": -3.0,
+   "movement": 0.5,
    "total_move": 0.0,
    "fav_home": false,
    "home": {
@@ -3802,9 +3792,9 @@
      }
     ],
     "power": {
-     "consensus": 18,
+     "consensus": 21,
      "fpi": 18,
-     "nfl_com": 19
+     "nfl_com": 26
     },
     "fpi_win": 0.365
    },
@@ -3889,6 +3879,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Aireontae Ersery",
+      "pos": "OT",
+      "status": "Questionable"
+     },
+     {
       "name": "Nikko Remigio",
       "pos": "WR",
       "status": "Questionable"
@@ -3907,17 +3902,12 @@
       "name": "Kayshon Boutte",
       "pos": "WR",
       "status": "Questionable"
-     },
-     {
-      "name": "Aireontae Ersery",
-      "pos": "OT",
-      "status": "Questionable"
      }
     ],
     "power": {
      "consensus": 13,
      "fpi": 12,
-     "nfl_com": 16
+     "nfl_com": 18
     },
     "fpi_win": 0.632
    },
@@ -3954,7 +3944,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "WSH: consensus #18, ESPN FPI #18, NFL.com #19"
+      "detail": "WSH: consensus #21, ESPN FPI #18, NFL.com #26"
      }
     ],
     "context": [
@@ -4016,6 +4006,10 @@
     "flags": [
      {
       "level": "yellow",
+      "text": "Line crossed key number 3"
+     },
+     {
+      "level": "yellow",
       "text": "Favorite questionable: Aireontae Ersery, Danielle Hunter, Jake Hansen, Kayshon Boutte"
      },
      {
@@ -4069,9 +4063,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC13HOUWAS",
-    "fav_prob": 0.575,
-    "bid": 0.57,
-    "ask": 0.58
+    "fav_prob": 0.585,
+    "bid": 0.58,
+    "ask": 0.59
    }
   },
   {
@@ -4094,10 +4088,10 @@
    "open_spread": 5.5,
    "total": 43.5,
    "total_open": 43.5,
-   "fav_ml": -180.0,
+   "fav_ml": -160.0,
    "favorite": "home",
-   "spread": -3.5,
-   "movement": 9.0,
+   "spread": -3.0,
+   "movement": 8.5,
    "total_move": 0.0,
    "fav_home": true,
    "home": {
@@ -4205,9 +4199,9 @@
      }
     ],
     "power": {
-     "consensus": 23,
+     "consensus": 24,
      "fpi": 30,
-     "nfl_com": 17
+     "nfl_com": 19
     },
     "fpi_win": 0.376
    },
@@ -4318,7 +4312,7 @@
     "power": {
      "consensus": 28,
      "fpi": 22,
-     "nfl_com": 32
+     "nfl_com": 31
     },
     "fpi_win": 0.621
    },
@@ -4355,7 +4349,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "LAC: consensus #28, ESPN FPI #22, NFL.com #32"
+      "detail": "LAC: consensus #28, ESPN FPI #22, NFL.com #31"
      }
     ],
     "context": [
@@ -4415,7 +4409,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Line moved +9 toward the favorite (4+): downgrade"
+      "text": "Line moved +8.5 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
@@ -4476,9 +4470,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC13LACLV",
-    "fav_prob": 0.625,
-    "bid": 0.62,
-    "ask": 0.63
+    "fav_prob": 0.595,
+    "bid": 0.59,
+    "ask": 0.6
    }
   },
   {
@@ -4501,7 +4495,7 @@
    "open_spread": -7.5,
    "total": 40.5,
    "total_open": 45.5,
-   "fav_ml": -343.0,
+   "fav_ml": -322.0,
    "favorite": "home",
    "spread": -7.0,
    "movement": -0.5,
@@ -4611,9 +4605,9 @@
      }
     ],
     "power": {
-     "consensus": 10,
+     "consensus": 8,
      "fpi": 7,
-     "nfl_com": 14
+     "nfl_com": 9
     },
     "fpi_win": 0.781
    },
@@ -4723,9 +4717,9 @@
      }
     ],
     "power": {
-     "consensus": 14,
+     "consensus": 15,
      "fpi": 19,
-     "nfl_com": 9
+     "nfl_com": 11
     },
     "fpi_win": 0.217
    },
@@ -4733,9 +4727,9 @@
    "dog": "NYG",
    "scoring": {
     "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -4761,8 +4755,8 @@
      {
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
-      "pass": false,
-      "detail": "NYG top 10 in power ranking: NFL.com #9"
+      "pass": true,
+      "detail": "NYG: consensus #15, ESPN FPI #19, NFL.com #11"
      }
     ],
     "context": [
@@ -4796,12 +4790,10 @@
      "def_sr"
     ],
     "fails": [
-     "NYG top 10 in power ranking: NFL.com #9",
-     "Would be on the watch list otherwise (score 25)"
+     "Watch list: score 25 (qualifies at 28)"
     ],
     "failed": [
-     "NYG top 10 in power ranking: NFL.com #9",
-     "Would be on the watch list otherwise (score 25)"
+     "Watch list: score 25 (qualifies at 28)"
     ],
     "hero": {
      "score": 25,
@@ -4826,10 +4818,6 @@
     },
     "flags": [
      {
-      "level": "red",
-      "text": "NYG top 10 in power ranking: NFL.com #9 (no track)"
-     },
-     {
       "level": "yellow",
       "text": "Line crossed key number 7"
      },
@@ -4851,7 +4839,7 @@
      "total_move": -5.0,
      "note": ""
     },
-    "call": "No track",
+    "call": "Watch list",
     "matchups": [
      {
       "key": "def_def",
@@ -4888,9 +4876,9 @@
    "fav_defense_top10": true,
    "kalshi": {
     "event": "KXNFLGAME-26DEC13NYGSEA",
-    "fav_prob": 0.745,
-    "bid": 0.74,
-    "ask": 0.75
+    "fav_prob": 0.755,
+    "bid": 0.75,
+    "ask": 0.76
    }
   },
   {
@@ -4913,7 +4901,7 @@
    "open_spread": 1.5,
    "total": 46.5,
    "total_open": 49.5,
-   "fav_ml": -257.0,
+   "fav_ml": -270.0,
    "favorite": "home",
    "spread": -5.5,
    "movement": 7.0,
@@ -4987,18 +4975,23 @@
      "rank": 1
     },
     "injuries_known": true,
-    "key_out": [
-     "Malik Mustapha"
-    ],
+    "key_out": [],
     "key_questionable": [
      "Deebo Samuel",
      "Dominick Puni"
     ],
-    "key_long_term": [],
+    "key_long_term": [
+     "Malik Mustapha"
+    ],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Malik Mustapha",
+      "pos": "S",
+      "status": "Injured Reserve"
+     },
      {
       "name": "Dominick Puni",
       "pos": "G",
@@ -5007,11 +5000,6 @@
      {
       "name": "C.J. West",
       "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Malik Mustapha",
-      "pos": "S",
       "status": "Out"
      },
      {
@@ -5111,6 +5099,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Ethan Evans",
+      "pos": "P",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Omar Speights",
       "pos": "LB",
       "status": "Doubtful"
@@ -5119,11 +5112,6 @@
       "name": "Coleman Shelton",
       "pos": "C",
       "status": "Questionable"
-     },
-     {
-      "name": "Ethan Evans",
-      "pos": "P",
-      "status": "Out"
      },
      {
       "name": "Kyren Williams",
@@ -5137,9 +5125,9 @@
      }
     ],
     "power": {
-     "consensus": 7,
+     "consensus": 10,
      "fpi": 4,
-     "nfl_com": 11
+     "nfl_com": 15
     },
     "fpi_win": 0.352
    },
@@ -5158,7 +5146,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 16 of 40"
+      "detail": "Score 17 of 40"
      },
      {
       "rule": "B",
@@ -5169,14 +5157,14 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "SF key starter out: Malik Mustapha"
+      "pass": true,
+      "detail": "Clear (on injured reserve, not counted: Malik Mustapha)"
      },
      {
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": false,
-      "detail": "LAR top 10 in power ranking: consensus #7, ESPN FPI #4"
+      "detail": "LAR top 10 in power ranking: consensus #10, ESPN FPI #4"
      }
     ],
     "context": [
@@ -5210,20 +5198,18 @@
      "off_sr"
     ],
     "fails": [
-     "LAR top 10 in power ranking: consensus #7, ESPN FPI #4",
-     "SF key starter out: Malik Mustapha"
+     "LAR top 10 in power ranking: consensus #10, ESPN FPI #4"
     ],
     "failed": [
-     "LAR top 10 in power ranking: consensus #7, ESPN FPI #4",
-     "SF key starter out: Malik Mustapha"
+     "LAR top 10 in power ranking: consensus #10, ESPN FPI #4"
     ],
     "hero": {
-     "score": 16,
+     "score": 17,
      "band": "red",
      "parts": {
       "fav_strength": 9,
       "dog_weakness": 1,
-      "health": 3,
+      "health": 4,
       "home": 1,
       "rest": 0,
       "form": 2
@@ -5241,7 +5227,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "LAR top 10 in power ranking: consensus #7, ESPN FPI #4 (no track)"
+      "text": "LAR top 10 in power ranking: consensus #10, ESPN FPI #4 (no track)"
      },
      {
       "level": "yellow",
@@ -5331,7 +5317,7 @@
    "open_spread": 1.5,
    "total": 49.5,
    "total_open": 49.5,
-   "fav_ml": -148.0,
+   "fav_ml": -144.0,
    "favorite": "away",
    "spread": -2.5,
    "movement": 4.0,
@@ -5439,9 +5425,9 @@
      }
     ],
     "power": {
-     "consensus": 15,
+     "consensus": 14,
      "fpi": 14,
-     "nfl_com": 15
+     "nfl_com": 16
     },
     "fpi_win": 0.403
    },
@@ -5551,7 +5537,7 @@
     "power": {
      "consensus": 3,
      "fpi": 3,
-     "nfl_com": 2
+     "nfl_com": 5
     },
     "fpi_win": 0.594
    },
@@ -5588,7 +5574,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "GB: consensus #15, ESPN FPI #14, NFL.com #15"
+      "detail": "GB: consensus #14, ESPN FPI #14, NFL.com #16"
      }
     ],
     "context": [
@@ -5701,9 +5687,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC13BUFGB",
-    "fav_prob": 0.575,
-    "bid": 0.57,
-    "ask": 0.58
+    "fav_prob": 0.565,
+    "bid": 0.56,
+    "ask": 0.57
    }
   },
   {
@@ -5724,13 +5710,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -3.0,
-   "total": 40.5,
+   "total": 39.5,
    "total_open": 44.5,
-   "fav_ml": -260.0,
+   "fav_ml": -300.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 3.5,
-   "total_move": -4.0,
+   "total_move": -5.0,
    "fav_home": true,
    "home": {
     "code": "JAX",
@@ -5840,7 +5826,7 @@
     "power": {
      "consensus": 5,
      "fpi": 5,
-     "nfl_com": 6
+     "nfl_com": 8
     },
     "fpi_win": 0.665
    },
@@ -5948,7 +5934,7 @@
     "power": {
      "consensus": 12,
      "fpi": 13,
-     "nfl_com": 12
+     "nfl_com": 10
     },
     "fpi_win": 0.332
    },
@@ -5956,9 +5942,9 @@
    "dog": "PIT",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -5984,8 +5970,8 @@
      {
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
-      "pass": true,
-      "detail": "PIT: consensus #12, ESPN FPI #13, NFL.com #12"
+      "pass": false,
+      "detail": "PIT top 10 in power ranking: NFL.com #10"
      }
     ],
     "context": [
@@ -6019,10 +6005,12 @@
      "def_sr"
     ],
     "fails": [
-     "Watch list: score 21 (qualifies at 28)"
+     "PIT top 10 in power ranking: NFL.com #10",
+     "Would be on the watch list otherwise (score 21)"
     ],
     "failed": [
-     "Watch list: score 21 (qualifies at 28)"
+     "PIT top 10 in power ranking: NFL.com #10",
+     "Would be on the watch list otherwise (score 21)"
     ],
     "hero": {
      "score": 21,
@@ -6047,6 +6035,10 @@
     },
     "flags": [
      {
+      "level": "red",
+      "text": "PIT top 10 in power ranking: NFL.com #10 (no track)"
+     },
+     {
       "level": "yellow",
       "text": "Line crossed key number 3"
      },
@@ -6061,10 +6053,10 @@
       7,
       21
      ],
-     "total_move": -4.0,
+     "total_move": -5.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -6101,9 +6093,9 @@
    "fav_defense_top10": true,
    "kalshi": {
     "event": "KXNFLGAME-26DEC14PITJAC",
-    "fav_prob": 0.725,
-    "bid": 0.72,
-    "ask": 0.73
+    "fav_prob": 0.735,
+    "bid": 0.73,
+    "ask": 0.74
    }
   }
  ],
@@ -6128,7 +6120,7 @@
  "edge_required": 0.35,
  "data_through": "Week 13",
  "power_sources": {
-  "nfl_com_url": "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season"
+  "nfl_com_url": "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season"
  },
  "votes_status": "not gathered yet",
  "summary": {
@@ -6138,9 +6130,9 @@
   "upcoming": 15,
   "tracked": 0,
   "qualified": 0,
-  "watch": 7,
+  "watch": 8,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Tue Dec 8, 7:00 AM PT"
+  "built_label": "Wed Dec 9, 7:00 AM PT"
  }
 }
