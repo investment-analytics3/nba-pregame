@@ -389,8 +389,8 @@
    "opponent": "WIS",
    "fav_site": "neutral",
    "fav_side": "away",
-   "line": "-4.5",
-   "line_num": 4.5,
+   "line": "-4",
+   "line_num": 4.0,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -1145,8 +1145,8 @@
    "opponent": "LOU",
    "fav_site": "neutral",
    "fav_side": "home",
-   "line": "-7",
-   "line_num": 7.0,
+   "line": "-7.5",
+   "line_num": 7.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -1649,8 +1649,8 @@
    "opponent": "DUKE",
    "fav_site": "neutral",
    "fav_side": "home",
-   "line": "-5.5",
-   "line_num": 5.5,
+   "line": "-4.5",
+   "line_num": 4.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -3535,33 +3535,79 @@
    "period_label": "Week 15 + Bowls & CFP",
    "date": "2026-12-22",
    "start_utc": "2026-12-22T18:30:00+00:00",
-   "favorite": "M-OH",
-   "opponent": "DEL",
+   "favorite": "DEL",
+   "opponent": "M-OH",
    "fav_site": "neutral",
-   "fav_side": "home",
-   "line": "-2.5",
-   "line_num": 2.5,
+   "fav_side": "away",
+   "line": "-3",
+   "line_num": 3.0,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 14,
+   "score": 16,
    "band": "red",
    "flag": "No",
    "fav_team": {
-    "record": "8-4",
-    "form": "WW",
-    "pr": 73,
-    "rest": "27 days",
-    "rest_days": 27
-   },
-   "opp_team": {
     "record": "6-6",
     "form": "WL",
     "pr": 89,
     "rest": "23 days",
     "rest_days": 23
    },
+   "opp_team": {
+    "record": "8-4",
+    "form": "WW",
+    "pr": 73,
+    "rest": "27 days",
+    "rest_days": 27
+   },
    "fav_metrics": {
+    "season": {
+     "off_epa": {
+      "v": "+0.092",
+      "r": 44,
+      "c": "yellow"
+     },
+     "off_sr": {
+      "v": "45.6%",
+      "r": 41,
+      "c": "yellow"
+     },
+     "def_epa": {
+      "v": "+0.081",
+      "r": 100,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "45.3%",
+      "r": 106,
+      "c": "yellow"
+     }
+    },
+    "last3": {
+     "off_epa": {
+      "v": "+0.179",
+      "r": 20,
+      "c": "green"
+     },
+     "off_sr": {
+      "v": "53.2%",
+      "r": 8,
+      "c": "green"
+     },
+     "def_epa": {
+      "v": "+0.128",
+      "r": 111,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "45.6%",
+      "r": 90,
+      "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
     "season": {
      "off_epa": {
       "v": "+0.092",
@@ -3598,57 +3644,11 @@
      "def_epa": {
       "v": "-0.103",
       "r": 22,
-      "c": "green"
+      "c": "red"
      },
      "def_sr": {
       "v": "40.4%",
       "r": 42,
-      "c": "yellow"
-     }
-    }
-   },
-   "opp_metrics": {
-    "season": {
-     "off_epa": {
-      "v": "+0.092",
-      "r": 44,
-      "c": "yellow"
-     },
-     "off_sr": {
-      "v": "45.6%",
-      "r": 41,
-      "c": "yellow"
-     },
-     "def_epa": {
-      "v": "+0.081",
-      "r": 100,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "45.3%",
-      "r": 106,
-      "c": "yellow"
-     }
-    },
-    "last3": {
-     "off_epa": {
-      "v": "+0.179",
-      "r": 20,
-      "c": "red"
-     },
-     "off_sr": {
-      "v": "53.2%",
-      "r": 8,
-      "c": "deep-red"
-     },
-     "def_epa": {
-      "v": "+0.128",
-      "r": 111,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "45.6%",
-      "r": 90,
       "c": "yellow"
      }
     }
@@ -3917,8 +3917,8 @@
    "opponent": "TTU",
    "fav_site": "home",
    "fav_side": "home",
-   "line": "-6.5",
-   "line_num": 6.5,
+   "line": "-7",
+   "line_num": 7.0,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -4421,8 +4421,8 @@
    "opponent": "CIN",
    "fav_site": "neutral",
    "fav_side": "home",
-   "line": "-12.5",
-   "line_num": 12.5,
+   "line": "-13.5",
+   "line_num": 13.5,
    "tier": "watch",
    "tier_label": "Watch list",
    "route": "",
@@ -4673,8 +4673,8 @@
    "opponent": "USA",
    "fav_site": "neutral",
    "fav_side": "home",
-   "line": "-6",
-   "line_num": 6.0,
+   "line": "-5.5",
+   "line_num": 5.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -5051,8 +5051,8 @@
    "opponent": "ARMY",
    "fav_site": "neutral",
    "fav_side": "away",
-   "line": "-1.5",
-   "line_num": 1.5,
+   "line": "-2.5",
+   "line_num": 2.5,
    "tier": "watch",
    "tier_label": "Watch list",
    "route": "",
