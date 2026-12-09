@@ -3,8 +3,8 @@
  "date_label": "Wednesday, December 9",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-09T08:30:52-08:00",
- "built_label": "Wed Dec 9, 8:30 AM PT",
+ "built_at": "2026-12-09T09:30:48-08:00",
+ "built_label": "Wed Dec 9, 9:30 AM PT",
  "metrics_through": "2026-12-08",
  "metrics_through_label": "Dec 8",
  "max": 40,
@@ -34,16 +34,16 @@
    "venue": "Prudential Center",
    "favorite": "home",
    "line": {
-    "details": "NJ -218",
+    "details": "NJ -205",
     "provider": "Draft Kings",
-    "ml_home": -218,
+    "ml_home": -205,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 5.5,
-    "fav_price": 0.6855
+    "fav_price": 0.6721
    },
    "spread": {
-    "details": "NJ -218",
+    "details": "NJ -205",
     "provider": "Draft Kings",
     "puck_line": -1.5
    },
@@ -224,6 +224,20 @@
     ],
     "injuries": [
      {
+      "name": "Evan Rodrigues",
+      "last": "Rodrigues",
+      "status": "Out",
+      "date": "2026-12-09T16:41Z",
+      "comment": "Rodrigues (illness) will miss Wednesday's game against Detroit, per Amanda Stein of the Devils' official site."
+     },
+     {
+      "name": "Cody Glass",
+      "last": "Glass",
+      "status": "Out",
+      "date": "2026-12-09T16:34Z",
+      "comment": "Glass (lower body) was labeled week-to-week by the Devils on Wednesday."
+     },
+     {
       "name": "Brett Pesce",
       "last": "Pesce",
       "status": "Injured Reserve",
@@ -236,20 +250,6 @@
       "status": "Injured Reserve",
       "date": "2026-12-08T22:23Z",
       "comment": "Lombardi (concussion) was placed on injured reserve Tuesday."
-     },
-     {
-      "name": "Cody Glass",
-      "last": "Glass",
-      "status": "Out",
-      "date": "2026-12-08T18:28Z",
-      "comment": "out"
-     },
-     {
-      "name": "Evan Rodrigues",
-      "last": "Rodrigues",
-      "status": "Day-To-Day",
-      "date": "2026-12-08T18:03Z",
-      "comment": "day-to-day"
      },
      {
       "name": "Jesper Bratt",
@@ -272,7 +272,7 @@
     "key_long_term": [
      "Brett Pesce"
     ],
-    "spread_text": "-218"
+    "spread_text": "-205"
    },
    "away": {
     "id": "5",
@@ -828,9 +828,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC09DETNJ",
-    "fav_prob": 0.655,
-    "bid": 0.65,
-    "ask": 0.66
+    "fav_prob": 0.635,
+    "bid": 0.63,
+    "ask": 0.64
    },
    "readout": {
     "matchup": "DET @ NJD",
@@ -1769,16 +1769,16 @@
    "venue": "American Airlines Center",
    "favorite": "home",
    "line": {
-    "details": "DAL -198",
+    "details": "DAL -185",
     "provider": "Draft Kings",
-    "ml_home": -198,
+    "ml_home": -185,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 5.5,
-    "fav_price": 0.6644
+    "fav_price": 0.6491
    },
    "spread": {
-    "details": "DAL -198",
+    "details": "DAL -185",
     "provider": "Draft Kings",
     "puck_line": -1.5
    },
@@ -1986,7 +1986,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-198"
+    "spread_text": "-185"
    },
    "away": {
     "id": "21",
@@ -2131,12 +2131,12 @@
      "nhl_com": null
     },
     "goalie": {
-     "name": "Anthony Stolarz",
-     "last": "Stolarz",
-     "espn_id": "3067313",
-     "confirmed": false
+     "name": "Sergei Bobrovsky",
+     "last": "Bobrovsky",
+     "espn_id": "5571",
+     "confirmed": true
     },
-    "goalie_status": "backup",
+    "goalie_status": "regular",
     "regular_goalie_name": "S. Bobrovsky",
     "goalies": [
      {
@@ -2247,7 +2247,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 20 of 40"
+      "detail": "Score 19 of 40"
      },
      {
       "rule": "Goalie",
@@ -2265,11 +2265,9 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (DAL #9, TOR #28)"
     ],
-    "warnings": [
-     "Info: TOR starting its backup goalie (Anthony Stolarz)"
-    ],
+    "warnings": [],
     "flags": [],
-    "score": 20,
+    "score": 19,
     "max": 40,
     "band": "yellow",
     "parts": [
@@ -2288,7 +2286,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 4,
+      "points": 3,
       "max": 4
      },
      {
@@ -2572,9 +2570,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC09TORDAL",
-    "fav_prob": 0.645,
-    "bid": 0.64,
-    "ask": 0.65
+    "fav_prob": 0.635,
+    "bid": 0.63,
+    "ask": 0.64
    }
   }
  ],
@@ -2587,7 +2585,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Wed Dec 9, 8:30 AM PT"
+  "built_label": "Wed Dec 9, 9:30 AM PT"
  },
  "power_table": [
   {
