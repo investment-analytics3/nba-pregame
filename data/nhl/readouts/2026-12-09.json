@@ -1,110 +1,347 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-08T22:20-08:00",
+  "updated": "2026-12-09T11:40-08:00",
   "games": {
     "401892891": {
       "matchup": "DET @ NJD",
       "fav": "NJD",
       "dog": "DET",
-      "summary": "No track: not a top-7 vs bottom-7 game (Detroit is 25th in the consensus power rank, outside 26-32). The night-before consensus backs New Jersey, 23-8-0 on an eight-game win streak with 26 goals over its last four, against a Detroit side that is 10-16-3 and has lost four straight (3-7-0 in its last 10). Books have the Devils around -200 to -228. Scores24 takes a Devils regulation win, citing their pace and Detroit's defensive lapses; The Rx is the contrarian view on the puck line, taking Detroit +1.5 because of rest and a 5-4 overtime loss in October's meeting. New Jersey is short-handed: Jesper Bratt (face) is on injured reserve, and Brett Pesce and Cody Glass are out. Neither starting goalie was announced.",
+      "summary": "No track: not a top-7 vs bottom-7 game (Detroit is 25th in the consensus power rank, outside 26-32). The consensus backs New Jersey, 23-8-0 on an eight-game win streak and 13-3 at home, against a Detroit side that is 10-16-3 and has lost four straight, outscored 16-6. Books have the Devils around -196 to -230; numberFire gives them 63.3% and AccuScore 63.9%. Bettors Insider takes the moneyline (4-2), TheLines the puck line, Scores24 a regulation win. Connor Hellebuyck (13-1-0 as a Devil) was first off at the morning skate; Daniil Tarasov (.921) is confirmed for Detroit. New Jersey is short-handed (Bratt, Pesce, Glass, Mantha out). Contrarian views: Doc's Sports takes Detroit +184, The Rx Detroit +1.5.",
       "picks": [
-        {"source": "Scores24", "side": "fav", "bet": "New Jersey regulation win", "price": "-127 (regulation)", "note": "Six straight regulation wins, 26 goals in last four; DET defense leaky"},
-        {"source": "The Rx", "side": "dog", "bet": "DET +1.5 (also Over 6.5)", "price": "NJD -228 / DET +198", "note": "Detroit rested and lost October's meeting 5-4 in OT"}
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "Devils win (no best bet)",
+          "price": "NJD -230 / DET +188; model 63.3%",
+          "note": "numberFire projection only; no reasoning given"
+        },
+        {
+          "source": "Bettors Insider",
+          "side": "fav",
+          "bet": "Devils ML",
+          "price": "NJD about -218 to -225",
+          "note": "Eight straight wins, 4.10 vs 2.52 goals a game; prefers ML over puck line"
+        },
+        {
+          "source": "TheLines",
+          "side": "fav",
+          "bet": "NJD -1.5",
+          "price": "+114 (FanDuel)",
+          "note": "5+ goals in five of last six; DET outscored 16-6 in four-game skid"
+        },
+        {
+          "source": "Scores24",
+          "side": "fav",
+          "bet": "New Jersey regulation win",
+          "price": "-127 (regulation)",
+          "note": "Six straight regulation wins, 26 goals in last four; DET defense leaky"
+        },
+        {
+          "source": "AccuScore",
+          "side": "fav",
+          "bet": "Over 5.5 (no ML pick)",
+          "price": "NJD 63.9% model",
+          "note": "Simulation favors the Devils; best value on the Over"
+        },
+        {
+          "source": "Doc's Sports",
+          "side": "dog",
+          "bet": "Detroit ML",
+          "price": "DET +184 / NJD -218",
+          "note": "Value pick on the price; no detailed reason given"
+        },
+        {
+          "source": "The Rx",
+          "side": "dog",
+          "bet": "DET +1.5 (also Over 6.5)",
+          "price": "NJD -228 / DET +198",
+          "note": "Detroit rested and lost October's meeting 5-4 in OT"
+        }
       ],
-      "scores": [],
+      "scores": [
+        {
+          "source": "Bettors Insider",
+          "fav": 4,
+          "dog": 2
+        }
+      ],
       "goalies": {
-        "fav": {"name": "Not announced (Connor Hellebuyck started the last game)", "status": "Unknown"},
-        "dog": {"name": "Not announced", "status": "Unknown"}
+        "fav": {
+          "name": "Connor Hellebuyck",
+          "status": "Expected"
+        },
+        "dog": {
+          "name": "Daniil Tarasov",
+          "status": "Confirmed"
+        }
       },
       "injuries": {
         "fav": [
-          {"player": "Jesper Bratt", "status": "Injured reserve", "note": "facial injury; missed Monday's game (Sportbusy / The Rx, Dec 8)"},
-          {"player": "Brett Pesce", "status": "Out", "note": "hit in the throat by a stick, had tests (Sportbusy / Scores24, Dec 8)"},
-          {"player": "Cody Glass", "status": "Out", "note": "lower body, left the last game (Sportbusy / Scores24, Dec 8)"},
-          {"player": "Evan Rodrigues", "status": "Day-to-day", "note": "Sportbusy, Dec 8"},
-          {"player": "Amadeus Lombardi", "status": "Out", "note": "Sportbusy, Dec 8"},
-          {"player": "Johnathan Kovacevic", "status": "Injured reserve", "note": "Sportbusy, Dec 8"}
+          {
+            "player": "Jesper Bratt",
+            "status": "Out",
+            "note": "facial injury, on injured reserve (Bettors Insider, Dec 9)"
+          },
+          {
+            "player": "Brett Pesce",
+            "status": "Out",
+            "note": "hit in the throat by a stick (Bettors Insider, Dec 9)"
+          },
+          {
+            "player": "Cody Glass",
+            "status": "Out",
+            "note": "lower body (Bettors Insider, Dec 9)"
+          },
+          {
+            "player": "Anthony Mantha",
+            "status": "Out",
+            "note": "Bettors Insider, Dec 9"
+          },
+          {
+            "player": "Amadeus Lombardi",
+            "status": "Out",
+            "note": "Bettors Insider, Dec 9"
+          },
+          {
+            "player": "Evan Rodrigues",
+            "status": "Day-to-day",
+            "note": "Bettors Insider, Dec 9"
+          },
+          {
+            "player": "Johnathan Kovacevic",
+            "status": "Injured reserve",
+            "note": "Sportbusy, Dec 8"
+          }
         ],
         "dog": [
-          {"player": "Michael Rasmussen", "status": "Out", "note": "Sportbusy, Dec 8"},
-          {"player": "Mason Appleton", "status": "Injured reserve", "note": "Sportbusy / Scores24, Dec 8"},
-          {"player": "Sam Montembeault", "status": "Injured reserve", "note": "goalie (Sportbusy, Dec 8)"}
+          {
+            "player": "Michael Rasmussen",
+            "status": "Out",
+            "note": "Bettors Insider, Dec 9"
+          },
+          {
+            "player": "Mason Appleton",
+            "status": "Out",
+            "note": "injured reserve (Bettors Insider, Dec 9)"
+          },
+          {
+            "player": "Sam Montembeault",
+            "status": "Out",
+            "note": "goalie, injured reserve (Bettors Insider, Dec 9)"
+          }
         ],
-        "note": "Night-before statuses from game pages; Jack Hughes (44 points) is playing. Recheck in the morning run."
+        "note": "Statuses from Dec 9 game-day previews; Jack Hughes is playing. Hellebuyck was first goalie off at the morning skate (CBS Sports, Dec 9 10:53 AM ET); Tarasov confirmed by Daily Faceoff (Dec 8)."
       },
       "sources": [
-        {"site": "The Rx", "url": "https://www.therx.com/nhl/red-wings-devils-prediction-december-9-2026/56944/"},
-        {"site": "Scores24", "url": "https://scores24.live/en/ice-hockey/m-09-12-2026-new-jersey-devils-detroit-red-wings-prediction"},
-        {"site": "Sportbusy", "url": "https://www.sportbusy.com/games/nhl/14173832-detroit-red-wings-at-new-jersey-devils-2026-12-09/"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nhl/matchup/2026-12-09-detroit_red_wings-new_jersey_devils-n-1/"}
+        {
+          "site": "FanDuel Research",
+          "url": "https://www.fanduel.com/research/devils-vs-red-wings-prediction-nhl-odds-12-9-2026"
+        },
+        {
+          "site": "Bettors Insider",
+          "url": "https://bettorsinsider.com/sports-betting/2026/12/09/red-wings-vs-devils-prediction-new-jersey-rolls-on/"
+        },
+        {
+          "site": "TheLines",
+          "url": "https://www.thelines.com/nhl/picks/red-wings-vs-devils-prediction-odds-props-new-jersey-wins-again/"
+        },
+        {
+          "site": "Scores24",
+          "url": "https://scores24.live/en/ice-hockey/m-09-12-2026-new-jersey-devils-detroit-red-wings-prediction"
+        },
+        {
+          "site": "AccuScore",
+          "url": "https://www.accuscore.com/game/cmxeb845myilmp9017690lh5j"
+        },
+        {
+          "site": "Doc's Sports",
+          "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/detroit-red-wings-vs-new-jersey-devils-prediction-12-9-2026-nhl-picks-best-bets-odds.html"
+        },
+        {
+          "site": "The Rx",
+          "url": "https://www.therx.com/nhl/red-wings-devils-prediction-december-9-2026/56944/"
+        },
+        {
+          "site": "Daily Faceoff",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-09"
+        },
+        {
+          "site": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/hockey/news/devils-connor-hellebuyck-first-goalie-off-wednesday/"
+        },
+        {
+          "site": "Sportbusy",
+          "url": "https://www.sportbusy.com/games/nhl/14173832-detroit-red-wings-at-new-jersey-devils-2026-12-09/"
+        }
       ]
     },
     "401892893": {
       "matchup": "SJS @ LAK",
       "fav": "LAK",
       "dog": "SJS",
-      "summary": "No track: not a top-7 vs bottom-7 game (Los Angeles is 21st in the consensus power rank). Every source found backs the Kings, priced around -185 to -210: they are 4-1-0 in their last five with 21 goals in that stretch and three days of rest. San Jose is 1-4 in its last five and plays the second half of a back-to-back. The Rx takes LAK -1.5, also citing the Kings' 7-2 win over San Jose on Nov. 4. The main risk it flags is the Kings' 5-9-0 home record (12-13-2 overall vs San Jose's 13-17-3). Neither starter was announced: Anton Forsberg or Darcy Kuemper for LA, and an unclear rotation for San Jose (Yaroslav Askarov stopped 30 vs Pittsburgh). No injuries were reported in the sources.",
+      "summary": "No track: not a top-7 vs bottom-7 game (Los Angeles is 21st in the consensus power rank). Most sources back the Kings, priced around -199 to -218 (Dimers 63%, FS Roundup 65%): LA is 7-2 since Nov. 17, rested since Saturday and has the NHL's lowest expected goals against per Covers, while San Jose plays the second half of a back-to-back after a 5-4 OT comeback win over Seattle and allows 3.82 goals a game. Covers and The Rx take LAK -1.5; Bettors Insider (4-2) and TheLines the moneyline. Darcy Kuemper is expected for LA; Alex Nedeljkovic is projected for San Jose, though he played most of Tuesday after relieving Yaroslav Askarov. Sharks forward Mason Marchment is questionable. Doc's Sports is the contrarian, taking San Jose +170; Celebrini and Stenberg ride seven-game point streaks.",
       "picks": [
-        {"source": "The Rx", "side": "fav", "bet": "LAK -1.5 (also Over 6.5)", "price": "LAK -185 / SJS +162", "note": "Kings rested, SJS on a back-to-back; LA won 7-2 on Nov 4"},
-        {"source": "BettingNews (expert consensus)", "side": "fav", "bet": "LAK (6 of 6 listed experts)", "price": "LAK -200 to -210", "note": "BetQL, Covers, CBS Sports and others all on LA; no reasons given"}
-      ],
-      "scores": [],
-      "goalies": {
-        "fav": {"name": "Not announced (Anton Forsberg or Darcy Kuemper)", "status": "Unknown"},
-        "dog": {"name": "Not announced", "status": "Unknown"}
-      },
-      "injuries": {
-        "fav": [],
-        "dog": [],
-        "note": "None reported in the night-before sources (Dec 8). Recheck in the morning run."
-      },
-      "sources": [
-        {"site": "The Rx", "url": "https://www.therx.com/nhl/sharks-kings-prediction-december-9-2026/56945/"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nhl/matchup/2026-12-09-san_jose_sharks-los_angeles_kings-n-1/"}
-      ]
-    },
-    "401892892": {
-      "matchup": "TOR @ DAL",
-      "fav": "DAL",
-      "dog": "TOR",
-      "summary": "No track: not a top-7 vs bottom-7 game (Dallas is 9th in the consensus power rank). Two of three sources back Dallas, priced around -198 to -206. Dallas is 18-9-2, has won three of its last four with 19 goals over that stretch, beat Vancouver 5-2 Saturday and has won the last three meetings. Toronto is 11-15-5, lost its first two December games and has blown leads in five of its last six losses; it is 0-5 in its last five against the Central. The Rx is the contrarian view on the puck line (TOR +1.5): four of Toronto's last five games were one-goal results. Starters are unconfirmed (Jake Oettinger 16-5-1, 2.10; Anthony Stolarz for Toronto). Toronto is missing Gavin McKenna and Chris Tanev; Dallas is without Matt Duchene and Radek Faksa.",
-      "picks": [
-        {"source": "AM 1300 The Zone (iHeart)", "side": "fav", "bet": "Stars ML", "price": "DAL -206", "note": "Computer projection model: Stars 4, Maple Leafs 2"},
-        {"source": "PickDawgz", "side": "fav", "bet": "Stars to win in regulation", "price": "DAL -198 / TOR +164", "note": "DAL won 3 of 4, 4+ goals each; TOR 0-5 vs Central"},
-        {"source": "The Rx", "side": "dog", "bet": "TOR +1.5 (also Over 5.5)", "price": "DAL -198 / TOR +173", "note": "Four of Toronto's last five decided by one goal"}
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "LAK -1.5 (1 unit)",
+          "price": "Kings 67% / Sharks 34% implied",
+          "note": "Sharks on a back-to-back; Kings lowest xGA in the NHL"
+        },
+        {
+          "source": "Bettors Insider",
+          "side": "fav",
+          "bet": "Kings ML",
+          "price": "LAK -205 to -210",
+          "note": "Kuemper over Nedeljkovic; SJS allows 3.82 goals a game"
+        },
+        {
+          "source": "TheLines",
+          "side": "fav",
+          "bet": "Kings ML",
+          "price": "LAK -218 / SJS +180 (BetMGM)",
+          "note": "Kings 7 of last 9; Nedeljkovic allowed 5+ in last three starts"
+        },
+        {
+          "source": "The Rx",
+          "side": "fav",
+          "bet": "LAK -1.5 (also Over 6.5)",
+          "price": "LAK -185 / SJS +162",
+          "note": "Kings rested, SJS on a back-to-back; LA won 7-2 on Nov 4"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "No free pick (model)",
+          "price": "LAK 63.3% / SJS 36.6%; LAK -199",
+          "note": "Model projects Kings 3.5, Sharks 2.8"
+        },
+        {
+          "source": "BettingNews (expert consensus)",
+          "side": "fav",
+          "bet": "LAK (6 of 6 listed experts)",
+          "price": "LAK -200 to -210",
+          "note": "BetQL, Covers, CBS Sports and others all on LA; no reasons given"
+        },
+        {
+          "source": "Doc's Sports",
+          "side": "dog",
+          "bet": "San Jose ML",
+          "price": "SJS +170 / LAK -200",
+          "note": "Value on the price; Kings 29th in shots"
+        }
       ],
       "scores": [
-        {"source": "AM 1300 The Zone (iHeart)", "fav": 4, "dog": 2}
+        {
+          "source": "Bettors Insider",
+          "fav": 4,
+          "dog": 2
+        },
+        {
+          "source": "Dimers (projection)",
+          "fav": 3.5,
+          "dog": 2.8
+        },
+        {
+          "source": "FS Roundup (projection)",
+          "fav": 3.39,
+          "dog": 2.89
+        }
       ],
       "goalies": {
-        "fav": {"name": "Jake Oettinger", "status": "Unknown"},
-        "dog": {"name": "Anthony Stolarz", "status": "Unknown"}
+        "fav": {
+          "name": "Darcy Kuemper",
+          "status": "Expected"
+        },
+        "dog": {
+          "name": "Alex Nedeljkovic",
+          "status": "Expected"
+        }
       },
       "injuries": {
         "fav": [
-          {"player": "Matt Duchene", "status": "Out", "note": "abdomen, est. return Jan 11 (CBS Sports, Dec 8)"},
-          {"player": "Radek Faksa", "status": "Injured reserve", "note": "lower body (Field Level Media, Dec 8)"},
-          {"player": "Lian Bichsel", "status": "Injured reserve", "note": "lower body (Field Level Media, Dec 8)"},
-          {"player": "Kyle Capobianco", "status": "Out", "note": "leg, est. return Dec 11 (CBS Sports, Dec 8)"}
+          {
+            "player": "Erik Gustafsson",
+            "status": "Out",
+            "note": "notable absence (Bettors Insider, Dec 9)"
+          }
         ],
         "dog": [
-          {"player": "Gavin McKenna", "status": "Injured reserve", "note": "upper body, misses a second straight game (Field Level Media, Dec 8)"},
-          {"player": "Christopher Tanev", "status": "Out", "note": "lower body, est. return Jan 8 (CBS Sports, Dec 8)"},
-          {"player": "Oliver Ekman-Larsson", "status": "Day-to-day", "note": "upper body (Field Level Media, Dec 8)"},
-          {"player": "Max Domi", "status": "Out", "note": "back (CBS Sports, Dec 8)"},
-          {"player": "Miles Wood", "status": "Out", "note": "undisclosed (CBS Sports, Dec 8)"},
-          {"player": "Elvis Merzlikins", "status": "Out", "note": "goalie, shoulder (CBS Sports, Dec 8)"}
+          {
+            "player": "Mason Marchment",
+            "status": "Questionable",
+            "note": "lower body, missed the past two games (107.5 The Game / Bettors Insider, Dec 9)"
+          },
+          {
+            "player": "Logan Couture",
+            "status": "Out",
+            "note": "Bettors Insider, Dec 9"
+          },
+          {
+            "player": "Quentin Musty",
+            "status": "Out",
+            "note": "Bettors Insider, Dec 9"
+          },
+          {
+            "player": "Igor Chernyshov",
+            "status": "Out",
+            "note": "Bettors Insider, Dec 9"
+          },
+          {
+            "player": "Kyle Keyser",
+            "status": "Out",
+            "note": "goalie (Bettors Insider, Dec 9)"
+          }
         ],
-        "note": "Field Level Media spells the Dallas defenseman 'Bischel'; CBS lists Lian Bichsel. The Rx names Stolarz and Oettinger, but neither start is confirmed."
+        "note": "Goalies: Daily Faceoff lists Kuemper and Askarov, both unconfirmed; Bettors Insider, TheLines and FS Roundup project Nedeljkovic, and CBS Sports (Dec 9) says it's unclear whether he starts after playing most of Tuesday. Kevin Fiala is back for LA."
       },
       "sources": [
-        {"site": "AM 1300 The Zone (iHeart)", "url": "https://am1300thezone.iheart.com/content/2026-12-08-maple-leafs-vs-stars-prediction-picks-dec-9/"},
-        {"site": "PickDawgz", "url": "https://pickdawgz.com/nhl-picks/maple-leafs-vs-stars-prediction-12-9-2026-todays-nhl-picks/"},
-        {"site": "The Rx", "url": "https://www.therx.com/nhl/maple-leafs-stars-prediction-december-9-2026/56943/"},
-        {"site": "Field Level Media", "url": "https://fieldlevelmedia.com/news/maple-leafs-visit-stars-while-enduring-another-poor-start-to-month/"},
-        {"site": "CBS Sports", "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261209_TOR@DAL/"}
+        {
+          "site": "Covers",
+          "url": "https://www.covers.com/nhl/sharks-vs-kings-prediction-picks-dec-9-2026"
+        },
+        {
+          "site": "Bettors Insider",
+          "url": "https://bettorsinsider.com/nhl/2026/12/09/sharks-vs-kings-prediction-los-angeles-edge-at-home/"
+        },
+        {
+          "site": "TheLines",
+          "url": "https://www.thelines.com/nhl/picks/sharks-vs-kings-prediction-odds-props-back-royalty-tonight/"
+        },
+        {
+          "site": "The Rx",
+          "url": "https://www.therx.com/nhl/sharks-kings-prediction-december-9-2026/56945/"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nhl/predictions/2026_72_la_sj"
+        },
+        {
+          "site": "BettingNews",
+          "url": "https://www.bettingnews.com/nhl/matchup/2026-12-09-san_jose_sharks-los_angeles_kings-n-1/"
+        },
+        {
+          "site": "Doc's Sports",
+          "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/san-jose-sharks-vs-los-angeles-kings-prediction-12-9-2026-nhl-picks-best-bets-odds.html"
+        },
+        {
+          "site": "FS Roundup",
+          "url": "https://www.fsroundup.com/nhl/game/sharks-at-kings-2026-12-09"
+        },
+        {
+          "site": "107.5 The Game",
+          "url": "https://www.1075thegame.com/2026/12/09/kings-with-offense-rounding-into-form-prepare-to-oppose-sharks/"
+        },
+        {
+          "site": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/hockey/news/sharks-alex-nedeljkovic-settles-things-down-tuesday/"
+        },
+        {
+          "site": "Daily Faceoff",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-09"
+        }
       ]
     }
   },
-  "notes": "Evening run (night-before pass, Dec 8 ~10:30 PM PT); the morning run will refresh goalies and injuries. No game is tracked; all three score over 20 (NJD 25, LAK 24, DAL 22), ordered by score. None of the owner's preferred sources (Yahoo/NBC, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) had previews for these games yet. DET @ NJD and SJS @ LAK each have only two pick sources; no predicted final scores found for them. No starting goalie was confirmed for any game. The board lists Connor Hellebuyck as the NJD regular goalie; sources only say he started the Devils' last game."
+  "notes": "Morning run (game-day refresh, Dec 9 ~11:30 AM PT), replacing the night-before pass. No game is tracked; both covered games score 24 (over 20), ordered by start. TOR @ DAL dropped: it now scores 19 and is no longer covered. FanDuel Research and Action Network had pages for both games, but Action Network's pages could not be opened, so it isn't used; no SI Betting, Yahoo/NBC or Sports Betting Dime preview for these games was found. Doc's Sports pick pages name goalies without saying whether they are confirmed. No goalie for these games is officially confirmed except Detroit's Tarasov; San Jose's starter is unsettled (Askarov vs Nedeljkovic) on a back-to-back. Dimers and FS Roundup scores are model projections (decimals)."
 }
