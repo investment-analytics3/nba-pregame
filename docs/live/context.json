@@ -1,8 +1,193 @@
 {
- "date": "2026-12-09",
- "built_at": "2026-12-09T06:00:31-05:00",
- "games": [],
- "closers": {},
+ "date": "2026-12-10",
+ "built_at": "2026-12-09T20:00:29-05:00",
+ "games": [
+  {
+   "id": "401937117",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 52.89,
+      "r": 10
+     },
+     "def": {
+      "v": 109.83,
+      "r": 11
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 53.36,
+      "r": 13
+     },
+     "def": {
+      "v": 112.19,
+      "r": 16
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-11T03:30Z",
+   "tip_pt": "7:30 PM PT",
+   "fav": "HOU",
+   "dog": "LAC",
+   "qualifiers": [
+    "eFG%",
+    "Off Eff"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 21,
+   "band": "yellow",
+   "spread": "HOU -9.5",
+   "away": {
+    "id": "10",
+    "abbr": "HOU",
+    "name": "Rockets",
+    "display": "Houston Rockets",
+    "record": "18-5"
+   },
+   "home": {
+    "id": "12",
+    "abbr": "LAC",
+    "name": "Clippers",
+    "display": "LA Clippers",
+    "record": "5-17"
+   }
+  },
+  {
+   "id": "401937108",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 54.1,
+      "r": 16
+     },
+     "def": {
+      "v": 110.68,
+      "r": 14
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 49.8,
+      "r": 4
+     },
+     "def": {
+      "v": 105.04,
+      "r": 5
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-11T00:00Z",
+   "tip_pt": "4:00 PM PT",
+   "fav": "ORL",
+   "dog": "CHI",
+   "qualifiers": [],
+   "tier": "watch",
+   "route": "",
+   "score": 19,
+   "band": "yellow",
+   "spread": "ORL -8.5",
+   "away": {
+    "id": "4",
+    "abbr": "CHI",
+    "name": "Bulls",
+    "display": "Chicago Bulls",
+    "record": "8-14"
+   },
+   "home": {
+    "id": "19",
+    "abbr": "ORL",
+    "name": "Magic",
+    "display": "Orlando Magic",
+    "record": "11-10"
+   }
+  }
+ ],
+ "closers": {
+  "HOU": {
+   "closers": [
+    "Kevin Durant",
+    "Alperen Sengun"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Kevin Durant": {
+     "ppm": 0.626,
+     "ppg": 20.8,
+     "gp": 23
+    },
+    "Alperen Sengun": {
+     "ppm": 0.679,
+     "ppg": 22.7,
+     "gp": 21
+    }
+   }
+  },
+  "LAC": {
+   "closers": [
+    "Darius Garland",
+    "Rui Hachimura"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Darius Garland": {
+     "ppm": 0.61,
+     "ppg": 19.7,
+     "gp": 22
+    },
+    "Rui Hachimura": {
+     "ppm": 0.476,
+     "ppg": 14.3,
+     "gp": 19
+    }
+   }
+  },
+  "CHI": {
+   "closers": [
+    "Caleb Wilson",
+    "Josh Giddey"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Caleb Wilson": {
+     "ppm": 0.616,
+     "ppg": 18.9,
+     "gp": 10
+    },
+    "Josh Giddey": {
+     "ppm": 0.361,
+     "ppg": 10.3,
+     "gp": 20
+    }
+   }
+  },
+  "ORL": {
+   "closers": [
+    "Franz Wagner",
+    "Desmond Bane"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Franz Wagner": {
+     "ppm": 0.694,
+     "ppg": 25.2,
+     "gp": 21
+    },
+    "Desmond Bane": {
+     "ppm": 0.543,
+     "ppg": 18.8,
+     "gp": 20
+    }
+   }
+  }
+ },
  "league": {
   "opp_efg": [
    50.07,
