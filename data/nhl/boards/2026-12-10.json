@@ -3,8 +3,8 @@
  "date_label": "Thursday, December 10",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-10T07:00:57-08:00",
- "built_label": "Thu Dec 10, 7:00 AM PT",
+ "built_at": "2026-12-10T08:01:07-08:00",
+ "built_label": "Thu Dec 10, 8:01 AM PT",
  "metrics_through": "2026-12-09",
  "metrics_through_label": "Dec 9",
  "max": 40,
@@ -35,7 +35,7 @@
    "favorite": "away",
    "line": {
     "details": "MIN -148",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": null,
     "ml_away": -148,
     "puck_line": 1.5,
@@ -44,7 +44,7 @@
    },
    "spread": {
     "details": "MIN -148",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": 1.5
    },
    "home": {
@@ -190,12 +190,12 @@
      "nhl_com": null
     },
     "goalie": {
-     "name": "Cam Talbot",
-     "last": "Talbot",
-     "espn_id": "5734",
+     "name": "Jet Greaves",
+     "last": "Greaves",
+     "espn_id": "4894366",
      "confirmed": false
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "C. Talbot",
     "goalies": [
      {
@@ -453,7 +453,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": true,
-      "detail": "Score 22 of 40"
+      "detail": "Score 23 of 40"
      },
      {
       "rule": "Goalie",
@@ -469,11 +469,13 @@
      }
     ],
     "fails": [
-     "Would qualify (score 22) but no matchup over the last 5: Watch list"
+     "Would qualify (score 23) but no matchup over the last 5: Watch list"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: CBJ starting its backup goalie (Jet Greaves)"
+    ],
     "flags": [],
-    "score": 22,
+    "score": 23,
     "max": 40,
     "band": "green",
     "parts": [
@@ -492,7 +494,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 4,
       "max": 4
      },
      {
@@ -772,7 +774,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Would qualify (score 22) but no matchup over the last 5: Watch list. Jesper Wallstedt in goal for MIN (probable). Biggest edge over the last 5: xGA/60 5v5 (MIN #4, CBJ #23). MIN 2-1-0 in its last 3, CBJ 3-0-0.",
+   "summary": "Would qualify (score 23) but no matchup over the last 5: Watch list. Jesper Wallstedt in goal for MIN (probable). Biggest edge over the last 5: xGA/60 5v5 (MIN #4, CBJ #23). MIN 2-1-0 in its last 3, CBJ 3-0-0.",
    "lean": "Lean: MIN (watch list)",
    "kalshi": {
     "event": "KXNHLGAME-26DEC10MINCBJ",
@@ -882,7 +884,7 @@
    "favorite": "away",
    "line": {
     "details": "WSH -180",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": null,
     "ml_away": -180,
     "puck_line": 1.5,
@@ -891,7 +893,7 @@
    },
    "spread": {
     "details": "WSH -180",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": 1.5
    },
    "home": {
@@ -1090,13 +1092,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-28T17:09Z",
       "comment": "ir"
-     },
-     {
-      "name": "Jared McCann",
-      "last": "McCann",
-      "status": "Injured Reserve",
-      "date": "2026-10-25T17:08Z",
-      "comment": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday."
      }
     ],
     "injuries_known": true,
@@ -1786,17 +1781,17 @@
    "venue": "KeyBank Center",
    "favorite": "away",
    "line": {
-    "details": "EDM -118",
-    "provider": "DraftKings",
+    "details": "EDM -125",
+    "provider": "Draft Kings",
     "ml_home": null,
-    "ml_away": -118,
+    "ml_away": -125,
     "puck_line": 1.5,
     "total": 6.5,
-    "fav_price": 0.5413
+    "fav_price": 0.5556
    },
    "spread": {
-    "details": "EDM -118",
-    "provider": "DraftKings",
+    "details": "EDM -125",
+    "provider": "Draft Kings",
     "puck_line": 1.5
    },
    "home": {
@@ -2002,13 +1997,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-27T19:25Z",
       "comment": "ir"
-     },
-     {
-      "name": "Matt Grzelcyk",
-      "last": "Grzelcyk",
-      "status": "Injured Reserve",
-      "date": "2026-10-13T20:51Z",
-      "comment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
      }
     ],
     "injuries_known": true,
@@ -2235,7 +2223,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-118"
+    "spread_text": "-125"
    },
    "scoring": {
     "scored": true,
@@ -2585,9 +2573,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC10EDMBUF",
-    "fav_prob": 0.525,
+    "fav_prob": 0.53,
     "bid": 0.52,
-    "ask": 0.53
+    "ask": 0.54
    },
    "readout": {
     "matchup": "EDM @ BUF",
@@ -2739,16 +2727,16 @@
    "favorite": "home",
    "line": {
     "details": "NYI -175",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -175,
     "ml_away": null,
     "puck_line": -1.5,
-    "total": 6.5,
+    "total": 5.5,
     "fav_price": 0.6364
    },
    "spread": {
     "details": "NYI -175",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -2930,13 +2918,6 @@
       "comment": "Pulock (shoulder) will not be in the lineup against Calgary on Thursday, Stefen Rosner of NHL.com reports."
      },
      {
-      "name": "Adam Pelech",
-      "last": "Pelech",
-      "status": "Day-To-Day",
-      "date": "2026-12-09T15:49Z",
-      "comment": "Pelech didn't participate in Wednesday's practice session due to personal reasons."
-     },
-     {
       "name": "Anthony Duclair",
       "last": "Duclair",
       "status": "Injured Reserve",
@@ -2949,20 +2930,11 @@
       "status": "Injured Reserve",
       "date": "2026-11-27T15:49Z",
       "comment": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
-     },
-     {
-      "name": "Alexander Romanov",
-      "last": "Romanov",
-      "status": "Injured Reserve",
-      "date": "2026-10-19T13:56Z",
-      "comment": "ir"
      }
     ],
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "Adam Pelech"
-    ],
+    "key_questionable": [],
     "key_long_term": [],
     "spread_text": "-175"
    },
@@ -3665,7 +3637,7 @@
    "favorite": "away",
    "line": {
     "details": "NSH -285",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": null,
     "ml_away": -285,
     "puck_line": 1.5,
@@ -3674,7 +3646,7 @@
    },
    "spread": {
     "details": "NSH -285",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": 1.5
    },
    "home": {
@@ -3901,13 +3873,6 @@
       "status": "Injured Reserve",
       "date": "2026-09-29T17:03Z",
       "comment": "ir-nr"
-     },
-     {
-      "name": "Thatcher Demko",
-      "last": "Demko",
-      "status": "Injured Reserve",
-      "date": "2026-09-28T17:58Z",
-      "comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
      }
     ],
     "injuries_known": true,
@@ -4585,7 +4550,7 @@
    "favorite": "home",
    "line": {
     "details": "MTL -162",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -162,
     "ml_away": null,
     "puck_line": -1.5,
@@ -4594,7 +4559,7 @@
    },
    "spread": {
     "details": "MTL -162",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -4788,13 +4753,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-24T14:59Z",
       "comment": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports."
-     },
-     {
-      "name": "Chris Kreider",
-      "last": "Kreider",
-      "status": "Injured Reserve",
-      "date": "2026-11-15T18:04Z",
-      "comment": "ir"
      }
     ],
     "injuries_known": true,
@@ -5357,17 +5315,17 @@
    "venue": "Amerant Bank Arena",
    "favorite": "home",
    "line": {
-    "details": "FLA -180",
-    "provider": "DraftKings",
-    "ml_home": -180,
+    "details": "FLA -185",
+    "provider": "Draft Kings",
+    "ml_home": -185,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 6.5,
-    "fav_price": 0.6429
+    "fav_price": 0.6491
    },
    "spread": {
-    "details": "FLA -180",
-    "provider": "DraftKings",
+    "details": "FLA -185",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -5516,7 +5474,7 @@
      "name": "Jacob Markstrom",
      "last": "Markstrom",
      "espn_id": "5452",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "J. Markstrom",
@@ -5549,9 +5507,9 @@
      {
       "name": "Lars Eller",
       "last": "Eller",
-      "status": "Day-To-Day",
-      "date": "2026-12-09T03:22Z",
-      "comment": "day-to-day"
+      "status": "Out",
+      "date": "2026-12-10T15:51Z",
+      "comment": "out"
      },
      {
       "name": "Garnet Hathaway",
@@ -5559,20 +5517,13 @@
       "status": "Out",
       "date": "2026-12-07T17:30Z",
       "comment": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports."
-     },
-     {
-      "name": "Jonah Gadjovich",
-      "last": "Gadjovich",
-      "status": "Injured Reserve",
-      "date": "2026-11-19T16:20Z",
-      "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
      }
     ],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-180"
+    "spread_text": "-185"
    },
    "away": {
     "id": "16",
@@ -5758,20 +5709,6 @@
       "status": "Injured Reserve",
       "date": "2026-11-26T03:11Z",
       "comment": "ir"
-     },
-     {
-      "name": "Nick Robertson",
-      "last": "Robertson",
-      "status": "Injured Reserve",
-      "date": "2026-11-20T16:08Z",
-      "comment": "ir"
-     },
-     {
-      "name": "Ryan Graves",
-      "last": "Graves",
-      "status": "Injured Reserve",
-      "date": "2026-09-27T15:21Z",
-      "comment": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
      }
     ],
     "injuries_known": true,
@@ -5811,7 +5748,7 @@
       "rule": "Goalie",
       "name": "FLA's regular goalie starts",
       "pass": true,
-      "detail": "Jacob Markstrom (probable)"
+      "detail": "Jacob Markstrom (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -6124,13 +6061,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (FLA #11, PIT #24). Jacob Markstrom in goal for FLA (probable). Biggest edge over the last 5: GSAx/gm (FLA #7, PIT #28). FLA 2-1-0 in its last 3, PIT 2-1-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (FLA #11, PIT #24). Jacob Markstrom in goal for FLA (confirmed). Biggest edge over the last 5: GSAx/gm (FLA #7, PIT #28). FLA 2-1-0 in its last 3, PIT 2-1-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC10PITFLA",
-    "fav_prob": 0.63,
+    "fav_prob": 0.625,
     "bid": 0.62,
-    "ask": 0.64
+    "ask": 0.63
    }
   },
   {
@@ -6145,7 +6082,7 @@
    "favorite": "home",
    "line": {
     "details": "UTAH -142",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -142,
     "ml_away": null,
     "puck_line": -1.5,
@@ -6154,7 +6091,7 @@
    },
    "spread": {
     "details": "UTAH -142",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -6563,13 +6500,6 @@
       "status": "Injured Reserve",
       "date": "2026-12-07T18:05Z",
       "comment": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
-     },
-     {
-      "name": "Torey Krug",
-      "last": "Krug",
-      "status": "Injured Reserve",
-      "date": "2026-10-13T01:42Z",
-      "comment": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
      }
     ],
     "injuries_known": true,
@@ -6943,7 +6873,7 @@
    "favorite": "home",
    "line": {
     "details": "OTT -130",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -130,
     "ml_away": null,
     "puck_line": -1.5,
@@ -6952,7 +6882,7 @@
    },
    "spread": {
     "details": "OTT -130",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -7132,13 +7062,6 @@
     ],
     "injuries": [
      {
-      "name": "Artem Zub",
-      "last": "Zub",
-      "status": "Day-To-Day",
-      "date": "2026-12-09T14:33Z",
-      "comment": "day-to-day"
-     },
-     {
       "name": "Warren Foegele",
       "last": "Foegele",
       "status": "Injured Reserve",
@@ -7155,9 +7078,7 @@
     ],
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "Artem Zub"
-    ],
+    "key_questionable": [],
     "key_long_term": [],
     "spread_text": "-130"
    },
@@ -7703,7 +7624,7 @@
    "favorite": "home",
    "line": {
     "details": "TB -155",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -155,
     "ml_away": null,
     "puck_line": -1.5,
@@ -7712,7 +7633,7 @@
    },
    "spread": {
     "details": "TB -155",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -7887,6 +7808,13 @@
     ],
     "injuries": [
      {
+      "name": "Sam O'Reilly",
+      "last": "O'Reilly",
+      "status": "Out",
+      "date": "2026-12-10T15:44Z",
+      "comment": "out"
+     },
+     {
       "name": "Nikita Kucherov",
       "last": "Kucherov",
       "status": "Out",
@@ -7899,13 +7827,6 @@
       "status": "Out",
       "date": "2026-12-09T17:31Z",
       "comment": "Cirelli (lower body) will not be in the lineup versus Boston on Thursday, Eduardo A. Encina of the Tampa Bay Times reports."
-     },
-     {
-      "name": "Sam O'Reilly",
-      "last": "O'Reilly",
-      "status": "Day-To-Day",
-      "date": "2026-12-08T14:11Z",
-      "comment": "day-to-day"
      },
      {
       "name": "Emil Lilleberg",
@@ -8491,8 +8412,8 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC10BOSTB",
-    "fav_prob": 0.595,
-    "bid": 0.59,
+    "fav_prob": 0.59,
+    "bid": 0.58,
     "ask": 0.6
    }
   },
@@ -8507,17 +8428,17 @@
    "venue": "Canada Life Centre",
    "favorite": "home",
    "line": {
-    "details": "WPG -230",
-    "provider": "DraftKings",
-    "ml_home": -230,
+    "details": "WPG -225",
+    "provider": "Draft Kings",
+    "ml_home": -225,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 6.5,
-    "fav_price": 0.697
+    "fav_price": 0.6923
    },
    "spread": {
-    "details": "WPG -230",
-    "provider": "DraftKings",
+    "details": "WPG -225",
+    "provider": "Draft Kings",
     "puck_line": -1.5
    },
    "home": {
@@ -8663,12 +8584,12 @@
      "nhl_com": null
     },
     "goalie": {
-     "name": "Stuart Skinner",
-     "last": "Skinner",
-     "espn_id": "4268767",
-     "confirmed": false
+     "name": "Nico Daws",
+     "last": "Daws",
+     "espn_id": "4697683",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "S. Skinner",
     "goalies": [
      {
@@ -8702,27 +8623,13 @@
       "status": "Day-To-Day",
       "date": "2026-12-09T14:33Z",
       "comment": "day-to-day"
-     },
-     {
-      "name": "Dylan DeMelo",
-      "last": "DeMelo",
-      "status": "Injured Reserve",
-      "date": "2026-11-19T16:39Z",
-      "comment": "DeMelo (lower body) is expected to be out of action for 4-6 weeks, Mitchell Clinton of the Jets' official site reports Thursday."
-     },
-     {
-      "name": "Nick Bjugstad",
-      "last": "Bjugstad",
-      "status": "Injured Reserve",
-      "date": "2026-10-23T16:48Z",
-      "comment": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
      }
     ],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-230"
+    "spread_text": "-225"
    },
    "away": {
     "id": "4",
@@ -8960,13 +8867,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 15 of 40"
+      "detail": "Score 13 of 40"
      },
      {
       "rule": "Goalie",
       "name": "WPG's regular goalie starts",
-      "pass": true,
-      "detail": "Stuart Skinner (probable)"
+      "pass": false,
+      "detail": "Nico Daws listed instead of S. Skinner: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -8979,8 +8886,10 @@
      "Not a top-7 vs bottom-7 matchup (WPG #19, CHI #29)"
     ],
     "warnings": [],
-    "flags": [],
-    "score": 15,
+    "flags": [
+     "WPG backup goalie starting (Nico Daws)"
+    ],
+    "score": 13,
     "max": 40,
     "band": "red",
     "parts": [
@@ -8999,7 +8908,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 1,
       "max": 4
      },
      {
@@ -9279,7 +9188,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (WPG #19, CHI #29). Stuart Skinner in goal for WPG (probable). WPG 1-2-0 in its last 3, CHI 0-3-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (WPG #19, CHI #29). WPG start their backup goalie, Nico Daws (regular: S. Skinner). WPG 1-2-0 in its last 3, CHI 0-3-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC10CHIWPG",
@@ -9298,7 +9207,7 @@
   "in_range": 1,
   "qualified": 0,
   "watch": 1,
-  "built_label": "Thu Dec 10, 7:00 AM PT"
+  "built_label": "Thu Dec 10, 8:01 AM PT"
  },
  "power_table": [
   {
