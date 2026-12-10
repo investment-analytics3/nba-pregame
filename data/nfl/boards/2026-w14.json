@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-10T12:01:08-08:00",
- "built_label": "Thu Dec 10, 12:01 PM PT",
+ "built_at": "2026-12-10T13:00:51-08:00",
+ "built_label": "Thu Dec 10, 1:00 PM PT",
  "games": [
   {
    "id": "401873109",
@@ -24,7 +24,7 @@
    "open_spread": 4.5,
    "total": 40.5,
    "total_open": 43.5,
-   "fav_ml": -244.0,
+   "fav_ml": -245.0,
    "favorite": "away",
    "spread": -4.5,
    "movement": 9.0,
@@ -222,14 +222,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Isaiah Rodgers",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
       "name": "Blake Cashman",
       "pos": "LB",
       "status": "Questionable"
+     },
+     {
+      "name": "Isaiah Rodgers",
+      "pos": "CB",
+      "status": "Out"
      },
      {
       "name": "Myles Price",
@@ -858,9 +858,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC13TBBAL",
-    "fav_prob": 0.565,
-    "bid": 0.56,
-    "ask": 0.57
+    "fav_prob": 0.555,
+    "bid": 0.55,
+    "ask": 0.56
    },
    "votes": {
     "fav": 3,
@@ -921,7 +921,7 @@
    "open_spread": -2.5,
    "total": 45.5,
    "total_open": 43.5,
-   "fav_ml": -245.0,
+   "fav_ml": -253.0,
    "favorite": "home",
    "spread": -5.5,
    "movement": 3.0,
@@ -997,10 +997,9 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Damien Lewis",
      "Darren Waller",
-     "Patrick Jones II",
-     "Robert Hunt"
+     "Devin Lloyd",
+     "Tommy Tremble"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -1008,9 +1007,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Patrick Jones II",
-      "pos": "LB",
+      "name": "Feleipe Franks",
+      "pos": "TE",
       "status": "Questionable"
+     },
+     {
+      "name": "Ikem Ekwonu",
+      "pos": "OT",
+      "status": "Out"
      },
      {
       "name": "Darren Waller",
@@ -1018,18 +1022,13 @@
       "status": "Questionable"
      },
      {
-      "name": "Jaycee Horn",
-      "pos": "CB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Damien Lewis",
-      "pos": "G",
+      "name": "Tommy Tremble",
+      "pos": "TE",
       "status": "Questionable"
      },
      {
-      "name": "Robert Hunt",
-      "pos": "G",
+      "name": "Devin Lloyd",
+      "pos": "LB",
       "status": "Questionable"
      }
     ],
@@ -1250,7 +1249,7 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Damien Lewis, Darren Waller, Patrick Jones II, Robert Hunt"
+      "text": "Favorite questionable: Darren Waller, Devin Lloyd, Tommy Tremble"
      },
      {
       "level": "yellow",
@@ -1823,7 +1822,7 @@
    "open_spread": -1.5,
    "total": 35.5,
    "total_open": 40.5,
-   "fav_ml": -175.0,
+   "fav_ml": -178.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": 1.5,
@@ -2013,22 +2012,28 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
+     "Gervon Dexter",
      "Jahan Dotson",
      "Kyle Pitts"
     ],
-    "key_long_term": [],
+    "key_long_term": [
+     "Michael Penix"
+    ],
     "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
+    "qb_out": [
+     "Michael Penix Jr."
+    ],
+    "qb_active": false,
+    "qb_reset": "Michael Penix Jr. out",
     "injury_list": [
      {
-      "name": "Beaux Collins",
-      "pos": "WR",
-      "status": "Questionable"
+      "name": "Michael Penix Jr.",
+      "pos": "QB",
+      "status": "Injured Reserve"
      },
      {
-      "name": "Kyle Pitts Sr.",
-      "pos": "TE",
+      "name": "Gervon Dexter Sr.",
+      "pos": "DT",
       "status": "Questionable"
      },
      {
@@ -2042,8 +2047,8 @@
       "status": "Questionable"
      },
      {
-      "name": "DeMarcco Hellams",
-      "pos": "S",
+      "name": "Kyle Pitts Sr.",
+      "pos": "TE",
       "status": "Questionable"
      }
     ],
@@ -2149,6 +2154,10 @@
     },
     "flags": [
      {
+      "level": "red",
+      "text": "Underdog QB change (Michael Penix Jr. out): call capped at Lean"
+     },
+     {
       "level": "yellow",
       "text": "Line crossed key number 3"
      },
@@ -2158,7 +2167,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Jahan Dotson, Kyle Pitts"
+      "text": "Underdog questionable: Gervon Dexter, Jahan Dotson, Kyle Pitts"
      }
     ],
     "under": {
@@ -2270,7 +2279,7 @@
    "open_spread": -7.5,
    "total": 53.5,
    "total_open": 47.5,
-   "fav_ml": -552.0,
+   "fav_ml": -558.0,
    "favorite": "home",
    "spread": -9.5,
    "movement": 2.0,
@@ -2703,7 +2712,7 @@
    "open_spread": -5.5,
    "total": 40.5,
    "total_open": 46.5,
-   "fav_ml": -1280.0,
+   "fav_ml": -1260.0,
    "favorite": "away",
    "spread": -15.5,
    "movement": 10.0,
@@ -2901,14 +2910,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Josh Blackwell",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
       "name": "D'Andre Swift",
       "pos": "RB",
       "status": "Questionable"
+     },
+     {
+      "name": "Josh Blackwell",
+      "pos": "CB",
+      "status": "Out"
      },
      {
       "name": "Colston Loveland",
@@ -3593,7 +3602,7 @@
    "open_spread": -5.5,
    "total": 42.5,
    "total_open": 46.5,
-   "fav_ml": -164.0,
+   "fav_ml": -162.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": -2.5,
@@ -3788,6 +3797,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Drew Ogletree",
+      "pos": "TE",
+      "status": "Questionable"
+     },
+     {
       "name": "Will Mallory",
       "pos": "TE",
       "status": "Questionable"
@@ -3806,11 +3820,6 @@
       "name": "Arden Key",
       "pos": "DE",
       "status": "Questionable"
-     },
-     {
-      "name": "Alec Pierce",
-      "pos": "WR",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4924,7 +4933,7 @@
    "open_spread": -7.5,
    "total": 40.5,
    "total_open": 45.5,
-   "fav_ml": -389.0,
+   "fav_ml": -384.0,
    "favorite": "home",
    "spread": -7.5,
    "movement": 0.0,
@@ -6268,7 +6277,7 @@
    "open_spread": -3.0,
    "total": 38.5,
    "total_open": 44.5,
-   "fav_ml": -304.0,
+   "fav_ml": -307.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 3.5,
@@ -6462,6 +6471,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Rico Dowdle",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
       "name": "Donte Kent",
       "pos": "CB",
       "status": "Out"
@@ -6474,11 +6488,6 @@
      {
       "name": "Brandin Echols",
       "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Rico Dowdle",
-      "pos": "RB",
       "status": "Questionable"
      },
      {
@@ -6728,6 +6737,6 @@
   "watch": 8,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Thu Dec 10, 12:01 PM PT"
+  "built_label": "Thu Dec 10, 1:00 PM PT"
  }
 }
