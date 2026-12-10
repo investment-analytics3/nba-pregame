@@ -1,69 +1,378 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-09T22:55-08:00",
+  "updated": "2026-12-10T09:55-08:00",
   "games": {
     "401937117": {
       "matchup": "HOU @ LAC",
       "fav": "HOU",
       "dog": "LAC",
-      "summary": "Every model and preview we found expects Houston to win: the Fox Sports/iHeart computer projects 118-108 and Dimers gives the Rockets a 76.3% win chance (115-107). The Rockets (18-5) have won six straight, all at home, and are only 5-4 on the road; the Clippers (5-17) have lost four of five, though their last four losses came by two points or fewer. The split is on the margin, not the winner: The Rx, the iHeart model and Dimers all lean Clippers +9.5 or +8.5, citing LA's four straight covers and Houston's road form, and LA covered as a 12.5-point underdog in the Nov 23 meeting (Houston won 116-104). Houston reports no injuries; LA is without Bradley Beal (knee) and Jordan Miller (shoulder). Night-before read: refreshed in the morning.",
+      "summary": "Every preview and model expects Houston to win: Covers' moneyline column takes the Rockets (Polymarket 79%), numberFire gives them 63.1%, Dimers 76.3% (115-107) and the Fox Sports/iHeart model 118-108. The Rockets (18-5) have won six straight, all at home, and are 5-4 on the road; the Clippers (5-17) have lost nine of 10, though Covers notes Houston ranks 2nd in rebounding rate to LA's 28th. The split is on the margin: SI Betting, Bleacher Nation, The Rx, Dimers and the iHeart model all lean Clippers +8.5/+9.5, citing LA's 4-1 ATS record as a home underdog and Houston's 3-4 ATS as a road favorite. Houston lists no injuries; LA is without Bradley Beal (knee) and Jordan Miller (shoulder), with Yanic Konan Niederhauser questionable (toe).",
       "picks": [
-        {"source": "Fox Sports model (iHeart)", "side": "fav", "bet": "HOU ML; LAC +9.5; Over 220.5", "price": "HOU -422", "note": "Model favors HOU; LAC 3-0 ATS as a 9.5+ underdog"},
-        {"source": "Dimers", "side": "fav", "bet": "HOU to win; lean LAC +8.5 (52.7%)", "price": "HOU 76.3%", "note": "Projected 8-point margin falls short of the spread"},
-        {"source": "The Rx", "side": "dog", "bet": "LAC +9.5 (-110) (spread pick only)", "price": "HOU -390", "note": "LA covered four straight; HOU 5-4 on the road"}
+        {
+          "source": "SI Betting",
+          "side": "dog",
+          "bet": "LAC +8.5 (-110) (spread pick only)",
+          "price": "HOU -410",
+          "note": "LAC 4-1 ATS as home dog; HOU 3-4 ATS as road favorite"
+        },
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "Rockets win",
+          "price": "HOU 63.1%",
+          "note": "Model projection; HOU six straight wins, LAC 5-17"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "HOU ML",
+          "price": "HOU 79% (Polymarket)",
+          "note": "HOU 2nd in net rating and rebounding rate; LAC 28th"
+        },
+        {
+          "source": "Bleacher Nation",
+          "side": "fav",
+          "bet": "LAC +9.5; Over 221.5; HOU ML -391",
+          "price": "HOU -391",
+          "note": "HOU 16-5 as favorite; LAC 3-0 ATS as 9.5+ dog"
+        },
+        {
+          "source": "Fox Sports model (iHeart)",
+          "side": "fav",
+          "bet": "HOU ML; LAC +9.5; Over 220.5",
+          "price": "HOU -422",
+          "note": "Model favors HOU; LAC 3-0 ATS as a 9.5+ underdog"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "HOU to win; lean LAC +8.5 (52.7%)",
+          "price": "HOU 76.3%",
+          "note": "Projected 8-point margin falls short of the spread"
+        },
+        {
+          "source": "The Rx",
+          "side": "dog",
+          "bet": "LAC +9.5 (-110) (spread pick only)",
+          "price": "HOU -390",
+          "note": "LA covered four straight; HOU 5-4 on the road"
+        }
       ],
       "scores": [
-        {"source": "Fox Sports model (iHeart)", "fav": 118, "dog": 108},
-        {"source": "Dimers", "fav": 115, "dog": 107}
+        {
+          "source": "Fox Sports model (iHeart)",
+          "fav": 118,
+          "dog": 108
+        },
+        {
+          "source": "Dimers",
+          "fav": 115,
+          "dog": 107
+        }
       ],
       "injuries": {
         "fav": [],
         "dog": [
-          {"player": "Bradley Beal", "status": "Out", "note": "knee; missed the previous game (Fox/iHeart and The Rx, Dec 9)"},
-          {"player": "Jordan Miller", "status": "Out", "note": "shoulder (Fox/iHeart, Dec 9)"},
-          {"player": "Yanic Konan Niederhauser", "status": "Day-to-day", "note": "toe (Fox/iHeart, Dec 9)"}
+          {
+            "player": "Bradley Beal",
+            "status": "Out",
+            "note": "knee (SI Betting and official report, Dec 10)"
+          },
+          {
+            "player": "Jordan Miller",
+            "status": "Out",
+            "note": "shoulder surgery (SI Betting and official report, Dec 10)"
+          },
+          {
+            "player": "Yanic Konan Niederhauser",
+            "status": "Questionable",
+            "note": "toe (SI Betting and official report, Dec 10)"
+          }
         ],
-        "note": "Houston: none listed (Fox/iHeart, Dec 9). The Rx says neither team had filed Thursday designations on the Dec 9 1:45 PM ET official report."
+        "note": "Houston: none to report (SI Betting, Dec 10; official report 6 AM ET Dec 10 lists none)."
       },
       "sources": [
-        {"site": "Fox Sports model (iHeart)", "url": "https://am1300thezone.iheart.com/content/2026-12-09-rockets-vs-clippers-predictions-odds-stats-dec-10/"},
-        {"site": "Dimers", "url": "https://www.dimers.com/nba/predictions/2026_52_lac_hou"},
-        {"site": "The Rx", "url": "https://www.therx.com/nba/rockets-vs-clippers-prediction-december-10-2026-nba-picks/57002/"}
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/rockets-vs-clippers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"
+        },
+        {
+          "site": "FanDuel Research (numberFire)",
+          "url": "https://www.fanduel.com/research/clippers-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-10-2026"
+        },
+        {
+          "site": "Covers",
+          "url": "https://covers.com/nba/moneyline-predictions-picks-dec-10-2026"
+        },
+        {
+          "site": "Bleacher Nation",
+          "url": "https://www.bleachernation.com/bn-all/2026/12/10/rockets-vs-clippers-predictions-best-bets-and-odds-thursday-december-10-2026/"
+        },
+        {
+          "site": "Fox Sports model (iHeart)",
+          "url": "https://am1300thezone.iheart.com/content/2026-12-09-rockets-vs-clippers-predictions-odds-stats-dec-10/"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/predictions/2026_52_lac_hou"
+        },
+        {
+          "site": "The Rx",
+          "url": "https://www.therx.com/nba/rockets-vs-clippers-prediction-december-10-2026-nba-picks/57002/"
+        }
       ]
     },
     "401937108": {
       "matchup": "CHI @ ORL",
       "fav": "ORL",
       "dog": "CHI",
-      "summary": "The previews agree Orlando should win at home: the Fox Sports/iHeart model projects 118-109 and picks the Magic on the moneyline and at -8.5, and BangTheBook takes Orlando -344. The Magic (11-10) have won four straight, all on the road, and allow only 109.7 points a game; the Bulls (8-14) have lost two in a row, most recently 118-91 at Brooklyn, and allow 121.1. The caution is Orlando at home: The Rx notes the Magic are 1-6 at home and have failed to cover in all seven home games, so it backs Bulls +8 and the Under. Orlando is again without Paolo Banchero (ankle) and Jonathan Isaac (knee); Chicago is without Caleb Wilson (hand), with Josh Giddey probable or day-to-day (hamstring). Night-before read: refreshed in the morning.",
+      "summary": "The models agree Orlando should win at home: Dimers gives the Magic 72.6% (114-107), Covers takes them on the moneyline (74%) citing a four-game win streak and the league's 2nd-best net rating over two weeks, and the Fox Sports/iHeart model projects 118-109. The Magic (11-10) swept a four-game road trip; the Bulls (8-14) have lost two straight, most recently 118-91 to Brooklyn. The split is on the spread: SI Betting, Dimers (55.6% cover) and The Rx all back Chicago +7.5/+8 because Orlando is 1-6 straight up and 0-7 ATS at home, while Chicago is 13-6 as an underdog. Orlando is without Paolo Banchero (high ankle sprain) and Jonathan Isaac; Chicago is without Caleb Wilson (hand), with Josh Giddey probable (hamstring).",
       "picks": [
-        {"source": "Fox Sports model (iHeart)", "side": "fav", "bet": "ORL ML; ORL -8.5; Over 221.5", "price": "ORL -358", "note": "Model projects a 9-point Magic win"},
-        {"source": "BangTheBook", "side": "fav", "bet": "ORL ML", "price": "ORL -344", "note": "Orlando's defense and four-game streak vs. Chicago's two straight losses"},
-        {"source": "The Rx", "side": "dog", "bet": "CHI +8 (-110) (spread pick only); Under 221.5", "price": "ORL -334", "note": "Magic 0-7 ATS at home; Bulls 13-9 ATS"}
+        {
+          "source": "SI Betting",
+          "side": "dog",
+          "bet": "CHI +7.5 (-110) (spread pick only)",
+          "price": "ORL -344",
+          "note": "ORL 0-7 ATS at home; CHI 13-6 as underdogs"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "ORL ML",
+          "price": "ORL 74% (Polymarket)",
+          "note": "Four straight wins; 2nd-best net rating over two weeks"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "ORL to win; best value CHI +7.5 (-109)",
+          "price": "ORL 72.6%",
+          "note": "Projects 7-point win; 55.6% Bulls cover"
+        },
+        {
+          "source": "Fox Sports model (iHeart)",
+          "side": "fav",
+          "bet": "ORL ML; ORL -8.5; Over 221.5",
+          "price": "ORL -358",
+          "note": "Model projects a 9-point Magic win"
+        },
+        {
+          "source": "BangTheBook",
+          "side": "fav",
+          "bet": "ORL ML",
+          "price": "ORL -344",
+          "note": "Orlando's defense and four-game streak vs. Chicago's two straight losses"
+        },
+        {
+          "source": "The Rx",
+          "side": "dog",
+          "bet": "CHI +8 (-110) (spread pick only); Under 221.5",
+          "price": "ORL -334",
+          "note": "Magic 0-7 ATS at home; Bulls 13-9 ATS"
+        }
       ],
       "scores": [
-        {"source": "Fox Sports model (iHeart)", "fav": 118, "dog": 109}
+        {
+          "source": "Dimers",
+          "fav": 114,
+          "dog": 107
+        },
+        {
+          "source": "Fox Sports model (iHeart)",
+          "fav": 118,
+          "dog": 109
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Paolo Banchero", "status": "Out", "note": "right high ankle sprain (Fox/iHeart, The Rx, BangTheBook, Dec 9)"},
-          {"player": "Jonathan Isaac", "status": "Out", "note": "knee (Dec 9 reports)"},
-          {"player": "Noah Penda", "status": "Out", "note": "hamstring (Fox/iHeart, BangTheBook, Dec 9)"},
-          {"player": "Izaiyah Nelson", "status": "Out", "note": "ankle (Fox/iHeart, BangTheBook, Dec 9)"}
+          {
+            "player": "Paolo Banchero",
+            "status": "Out",
+            "note": "right high ankle sprain (Fox/iHeart, The Rx, BangTheBook, Dec 9)"
+          },
+          {
+            "player": "Jonathan Isaac",
+            "status": "Out",
+            "note": "knee (Dec 9 reports)"
+          },
+          {
+            "player": "Noah Penda",
+            "status": "Out",
+            "note": "hamstring (Fox/iHeart, BangTheBook, Dec 9)"
+          },
+          {
+            "player": "Izaiyah Nelson",
+            "status": "Out",
+            "note": "ankle (Fox/iHeart, BangTheBook, Dec 9)"
+          }
         ],
         "dog": [
-          {"player": "Caleb Wilson", "status": "Out", "note": "right hand fracture (Dec 9 reports)"},
-          {"player": "Josh Giddey", "status": "Probable", "note": "right hamstring soreness; The Rx says probable, Fox/iHeart and BangTheBook list day-to-day (Dec 9)"},
-          {"player": "Norman Powell", "status": "Day-to-day", "note": "hamstring (Fox/iHeart, Dec 9)"}
+          {
+            "player": "Caleb Wilson",
+            "status": "Out",
+            "note": "right hand fracture (Dec 9 reports)"
+          },
+          {
+            "player": "Josh Giddey",
+            "status": "Probable",
+            "note": "right hamstring soreness; probable (SI Betting and official report, Dec 10)"
+          },
+          {
+            "player": "Norman Powell",
+            "status": "Day-to-day",
+            "note": "hamstring (Fox/iHeart, Dec 9)"
+          }
         ],
-        "note": "The board's injury feed (official report, Dec 9 8 PM ET) also lists Banchero Out but does not count him as a key player."
+        "note": "Statuses confirmed by SI Betting (Dec 10) and the official report (6 AM ET Dec 10); Goga Bitadze available (facemask). The board does not count Banchero as a key player."
       },
       "sources": [
-        {"site": "Fox Sports model (iHeart)", "url": "https://957wdae.iheart.com/content/2026-12-09-bulls-vs-magic-predictions-odds-stats-dec-10/"},
-        {"site": "The Rx", "url": "https://www.therx.com/nba/bulls-vs-magic-prediction-december-10-2026-nba-picks/57000/"},
-        {"site": "BangTheBook", "url": "https://bangthebook.com/chicago-bulls-vs-orlando-magic-prediction-2026-12-10/"}
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/bulls-vs-magic-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"
+        },
+        {
+          "site": "Covers",
+          "url": "https://covers.com/nba/moneyline-predictions-picks-dec-10-2026"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/chicago-bulls-vs-orlando-magic-prediction-12-10-2026-ac"
+        },
+        {
+          "site": "Fox Sports model (iHeart)",
+          "url": "https://957wdae.iheart.com/content/2026-12-09-bulls-vs-magic-predictions-odds-stats-dec-10/"
+        },
+        {
+          "site": "The Rx",
+          "url": "https://www.therx.com/nba/bulls-vs-magic-prediction-december-10-2026-nba-picks/57000/"
+        },
+        {
+          "site": "BangTheBook",
+          "url": "https://bangthebook.com/chicago-bulls-vs-orlando-magic-prediction-2026-12-10/"
+        }
+      ]
+    },
+    "401937116": {
+      "matchup": "MIN @ SAC",
+      "fav": "MIN",
+      "dog": "SAC",
+      "summary": "No track: Anthony Edwards and LaMelo Ball out (score 25 would otherwise be Watch list). Every source still picks Minnesota: numberFire gives 81.5%, Squawka about 77% (115-104) and the Fox Sports/iHeart model 119-104, with Covers also on the Wolves moneyline. Minnesota (18-6) has the league's best defense, is 8-2 on the road and 9-1 ATS away, and won the Nov 29 meeting 116-98; Sacramento (2-20) has lost six straight and is 1-12 at home. Both Squawka and the iHeart model back Minnesota -9.5, though the market report says 99% of spread money is on Kings +9.5. Sacramento is without Zach LaVine and Ben Simmons.",
+      "picks": [
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "Timberwolves win",
+          "price": "MIN 81.5%",
+          "note": "MIN 17-7 ATS, 9-1 ATS on the road"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "MIN ML",
+          "note": "SAC worst team; MIN +8.7 road margin, 8-2 away"
+        },
+        {
+          "source": "Fox Sports model (iHeart)",
+          "side": "fav",
+          "bet": "MIN ML; MIN -9.5; Over 217.5",
+          "price": "MIN -403",
+          "note": "Model projects a 15-point win"
+        },
+        {
+          "source": "Squawka",
+          "side": "fav",
+          "bet": "MIN ML; lean MIN -9.5",
+          "price": "MIN ~77% (fair)",
+          "note": "Best defense, +9.0 net; SAC six straight losses"
+        }
+      ],
+      "scores": [
+        {
+          "source": "Fox Sports model (iHeart)",
+          "fav": 119,
+          "dog": 104
+        },
+        {
+          "source": "Squawka",
+          "fav": 115,
+          "dog": 104
+        }
+      ],
+      "injuries": {
+        "fav": [
+          {
+            "player": "Anthony Edwards",
+            "status": "Out",
+            "note": "right knee arthroscopy (Squawka, official report, Dec 10)"
+          },
+          {
+            "player": "LaMelo Ball",
+            "status": "Out",
+            "note": "left ankle sprain (Squawka, Cleatz, official report, Dec 10; Fox/iHeart listed day-to-day)"
+          },
+          {
+            "player": "Donte DiVincenzo",
+            "status": "Out",
+            "note": "Achilles (Dec 10 reports)"
+          },
+          {
+            "player": "Jaylen Clark",
+            "status": "Out",
+            "note": "hamstring (Dec 10 reports)"
+          },
+          {
+            "player": "Joan Beringer",
+            "status": "Questionable",
+            "note": "knee (Squawka, official report, Dec 10)"
+          },
+          {
+            "player": "Terrence Shannon Jr.",
+            "status": "Questionable",
+            "note": "knee (Squawka, official report, Dec 10)"
+          },
+          {
+            "player": "Jaden McDaniels",
+            "status": "Day-to-day",
+            "note": "illness (Fox/iHeart only, Dec 10)"
+          }
+        ],
+        "dog": [
+          {
+            "player": "Zach LaVine",
+            "status": "Out",
+            "note": "right knee patellofemoral pain (Dec 10 reports)"
+          },
+          {
+            "player": "Ben Simmons",
+            "status": "Out",
+            "note": "Achilles, out for season (Dec 10 reports)"
+          }
+        ],
+        "note": "Official report 6 AM ET Dec 10 and Squawka/Cleatz agree on Ball Out; only Fox/iHeart lists McDaniels."
+      },
+      "sources": [
+        {
+          "site": "FanDuel Research (numberFire)",
+          "url": "https://www.fanduel.com/research/kings-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-10-2026"
+        },
+        {
+          "site": "Covers",
+          "url": "https://covers.com/nba/moneyline-predictions-picks-dec-10-2026"
+        },
+        {
+          "site": "Fox Sports model (iHeart)",
+          "url": "https://kxno.iheart.com/content/2026-12-10-timberwolves-vs-kings-predictions-odds-stats-dec-10/"
+        },
+        {
+          "site": "Squawka",
+          "url": "https://www.squawka.com/ca/news/nba/timberwolves-vs-kings-prediction-team-news-10-december-2026/"
+        },
+        {
+          "site": "Cleatz market report",
+          "url": "https://cleatz.com/nba-market-report-dec-10-2026/"
+        }
       ]
     }
   },
-  "notes": "Evening (night-before) pass, written Dec 9 around 10:50 PM PT; the morning run will refresh it. Covered: the two Watch list games (HOU @ LAC score 21, CHI @ ORL score 19); no No-track game scored over 20, and DEN @ GS, UTAH @ LAL and MIN @ SAC had no spread yet. No Dec 10 previews were found yet from Yahoo/NBC Sports, FanDuel Research, SI Betting, Action Network or Sports Betting Dime. Bettingnews.com was left out: its moneyline (HOU -215) did not match the market (about -400). Dimers was not checked for CHI @ ORL on this pass."
+  "notes": "Morning game-day refresh (Dec 10, ~9:50 AM PT) of the night-before pass. Covered: the two Watch list games (HOU @ LAC score 21, CHI @ ORL score 19) and one No-track game over 20 (MIN @ SAC, score 25; Edwards and Ball out). Added Dec 10 SI Betting, FanDuel Research (numberFire), Covers and others; Dec 9 night-before sources kept. Action Network pages (game previews and best bets), the SI Timberwolves-Kings preview, the Dimers MIN-SAC pages and BetMGM did not load and were left out. No Dec 10 Yahoo/NBC Sports or Sports Betting Dime previews were found. Covers' MIN 63% Polymarket figure does not match the market (about -400 / 80%), so only its pick is used. numberFire pages give win probability but no projected score."
 }
