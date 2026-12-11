@@ -3,8 +3,8 @@
  "date_label": "Friday, December 11",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-11T11:20:33-08:00",
- "built_label": "Fri Dec 11, 11:20 AM PT",
+ "built_at": "2026-12-11T12:30:52-08:00",
+ "built_label": "Fri Dec 11, 12:30 PM PT",
  "metrics_through": "2026-12-10",
  "metrics_through_label": "Dec 10",
  "max": 40,
@@ -35,7 +35,7 @@
    "favorite": "home",
    "line": {
     "details": "CAR -395",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -395,
     "ml_away": null,
     "puck_line": -1.5,
@@ -44,7 +44,7 @@
    },
    "spread": {
     "details": "CAR -395",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -423,6 +423,13 @@
       "status": "Injured Reserve",
       "date": "2026-11-27T15:49Z",
       "comment": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
+     },
+     {
+      "name": "Alexander Romanov",
+      "last": "Romanov",
+      "status": "Injured Reserve",
+      "date": "2026-10-19T13:56Z",
+      "comment": "ir"
      }
     ],
     "injuries_known": true,
@@ -983,7 +990,7 @@
    "favorite": "away",
    "line": {
     "details": "LA -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -135,
     "puck_line": 1.5,
@@ -992,7 +999,7 @@
    },
    "spread": {
     "details": "LA -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -1138,12 +1145,12 @@
      "nhl_com": null
     },
     "goalie": {
-     "name": "Yaroslav Askarov",
-     "last": "Askarov",
-     "espn_id": "4697394",
-     "confirmed": false
+     "name": "Alex Nedeljkovic",
+     "last": "Nedeljkovic",
+     "espn_id": "3114994",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "Y. Askarov",
     "goalies": [
      {
@@ -1170,8 +1177,8 @@
       "name": "Igor Chernyshov",
       "last": "Chernyshov",
       "status": "Injured Reserve",
-      "date": "2026-11-15T23:51Z",
-      "comment": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News."
+      "date": "2026-12-11T20:16Z",
+      "comment": "Chernyshov (upper body) might participate in Saturday's practice, per Curtis Pashelka of The San Jose Mercury News."
      },
      {
       "name": "Quentin Musty",
@@ -1340,7 +1347,7 @@
      "name": "Darcy Kuemper",
      "last": "Kuemper",
      "espn_id": "2610321",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "D. Kuemper",
@@ -1406,13 +1413,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": true,
-      "detail": "Score 24 of 40"
+      "detail": "Score 25 of 40"
      },
      {
       "rule": "Goalie",
       "name": "LAK's regular goalie starts",
       "pass": true,
-      "detail": "Darcy Kuemper (probable)"
+      "detail": "Darcy Kuemper (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -1424,9 +1431,11 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (LAK #21, SJS #31)"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: SJS starting its backup goalie (Alex Nedeljkovic)"
+    ],
     "flags": [],
-    "score": 24,
+    "score": 25,
     "max": 40,
     "band": "green",
     "parts": [
@@ -1445,7 +1454,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 4,
       "max": 4
      },
      {
@@ -1725,7 +1734,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (LAK #21, SJS #31). Darcy Kuemper in goal for LAK (probable). Biggest edge over the last 5: PP%+PK% (LAK #10, SJS #26). LAK 2-1-0 in its last 3, SJS 1-1-1.",
+   "summary": "Not a top-7 vs bottom-7 matchup (LAK #21, SJS #31). Darcy Kuemper in goal for LAK (confirmed). Biggest edge over the last 5: PP%+PK% (LAK #10, SJS #26). LAK 2-1-0 in its last 3, SJS 1-1-1.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC11LASJ",
@@ -1902,7 +1911,7 @@
    "favorite": "home",
    "line": {
     "details": "PHI -205",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -205,
     "ml_away": null,
     "puck_line": -1.5,
@@ -1911,7 +1920,7 @@
    },
    "spread": {
     "details": "PHI -205",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -2088,9 +2097,9 @@
      {
       "name": "Porter Martone",
       "last": "Martone",
-      "status": "Day-To-Day",
-      "date": "2026-12-11T15:39Z",
-      "comment": "Martone (illness) isn't yet feeling 100 percent, and his status for Friday's game against Calgary is uncertain, Jordan Hall of NBC Sports Philadelphia reports."
+      "status": "Out",
+      "date": "2026-12-11T20:09Z",
+      "comment": "out"
      },
      {
       "name": "Dan Vladar",
@@ -2098,6 +2107,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-07T16:44Z",
       "comment": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday."
+     },
+     {
+      "name": "Nikita Grebenkin",
+      "last": "Grebenkin",
+      "status": "Injured Reserve",
+      "date": "2026-10-10T16:58Z",
+      "comment": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
      }
     ],
     "injuries_known": true,
@@ -2842,17 +2858,17 @@
    "venue": "Little Caesars Arena",
    "favorite": "home",
    "line": {
-    "details": "DET -122",
-    "provider": "Draft Kings",
-    "ml_home": -122,
+    "details": "DET -130",
+    "provider": "DraftKings",
+    "ml_home": -130,
     "ml_away": null,
     "puck_line": -1.5,
-    "total": 6.5,
-    "fav_price": 0.5495
+    "total": 5.5,
+    "fav_price": 0.5652
    },
    "spread": {
-    "details": "DET -122",
-    "provider": "Draft Kings",
+    "details": "DET -130",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -3057,7 +3073,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-122"
+    "spread_text": "-130"
    },
    "away": {
     "id": "13",
@@ -3257,11 +3273,32 @@
       "comment": "Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post."
      },
      {
+      "name": "Oliver Bjorkstrand",
+      "last": "Bjorkstrand",
+      "status": "Injured Reserve",
+      "date": "2026-11-21T16:33Z",
+      "comment": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+     },
+     {
       "name": "Alberts Smits",
       "last": "Smits",
       "status": "Injured Reserve",
       "date": "2026-11-21T16:18Z",
       "comment": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday."
+     },
+     {
+      "name": "Joe Veleno",
+      "last": "Veleno",
+      "status": "Injured Reserve",
+      "date": "2026-11-20T16:23Z",
+      "comment": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
+     },
+     {
+      "name": "Igor Shesterkin",
+      "last": "Shesterkin",
+      "status": "Injured Reserve",
+      "date": "2026-10-11T21:06Z",
+      "comment": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
      },
      {
       "name": "Aidan Thompson",
@@ -3651,7 +3688,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Fri Dec 11, 11:20 AM PT"
+  "built_label": "Fri Dec 11, 12:30 PM PT"
  },
  "power_table": [
   {
