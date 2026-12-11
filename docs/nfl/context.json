@@ -1,45 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-10T16:15:49-08:00",
+ "built_at": "2026-12-11T07:00:48-08:00",
  "games": [
-  {
-   "id": "401873109",
-   "nflverse_id": "2026_14_MIN_NE",
-   "kick_utc": "2026-12-11T01:15:00+00:00",
-   "day_et": "2026-12-10",
-   "home": "NE",
-   "away": "MIN",
-   "fav": "MIN",
-   "dog": "NE",
-   "spread": -4.5,
-   "fav_defense_top10": false,
-   "tracked": false,
-   "readout": false,
-   "alerts": false,
-   "tier": "out",
-   "tier_label": "No track",
-   "kalshi_away": "MIN",
-   "kalshi_home": "NE",
-   "away_abbr": "MIN",
-   "home_abbr": "NE",
-   "fav_abbr": "MIN",
-   "dog_abbr": "NE",
-   "qbs": {
-    "MIN": {
-     "regular": "K.Cousins",
-     "rank": 11
-    },
-    "NE": {
-     "regular": "T.DeVito",
-     "rank": null
-    }
-   },
-   "hero": 15,
-   "band": "red",
-   "call": "No track",
-   "kick_pt": "Thu 5:15 PM PT"
-  },
   {
    "id": "401873116",
    "nflverse_id": "2026_14_TB_BAL",
@@ -197,7 +160,7 @@
    "away": "TEN",
    "fav": "DET",
    "dog": "TEN",
-   "spread": -9.5,
+   "spread": -10.0,
    "fav_defense_top10": false,
    "tracked": true,
    "readout": true,
@@ -347,11 +310,11 @@
    "dog": "WAS",
    "spread": -3.0,
    "fav_defense_top10": false,
-   "tracked": false,
-   "readout": false,
+   "tracked": true,
+   "readout": true,
    "alerts": false,
-   "tier": "out",
-   "tier_label": "No track",
+   "tier": "watch",
+   "tier_label": "Watch list",
    "kalshi_away": "HOU",
    "kalshi_home": "WAS",
    "away_abbr": "HOU",
@@ -368,9 +331,9 @@
      "rank": 22
     }
    },
-   "hero": 18,
+   "hero": 19,
    "band": "yellow",
-   "call": "No track",
+   "call": "Watch list",
    "kick_pt": "Sun 10:00 AM PT"
   },
   {
@@ -419,7 +382,7 @@
    "away": "NYG",
    "fav": "SEA",
    "dog": "NYG",
-   "spread": -7.5,
+   "spread": -8.5,
    "fav_defense_top10": true,
    "tracked": true,
    "readout": true,
@@ -557,6 +520,43 @@
    "band": "yellow",
    "call": "No track",
    "kick_pt": "Mon 5:15 PM PT"
+  },
+  {
+   "id": "401873109",
+   "nflverse_id": "2026_14_MIN_NE",
+   "kick_utc": "2026-12-11T01:15:00+00:00",
+   "day_et": "2026-12-10",
+   "home": "NE",
+   "away": "MIN",
+   "fav": "MIN",
+   "dog": "NE",
+   "spread": -4.5,
+   "fav_defense_top10": false,
+   "tracked": false,
+   "readout": false,
+   "alerts": false,
+   "tier": "out",
+   "tier_label": "No track",
+   "kalshi_away": "MIN",
+   "kalshi_home": "NE",
+   "away_abbr": "MIN",
+   "home_abbr": "NE",
+   "fav_abbr": "MIN",
+   "dog_abbr": "NE",
+   "qbs": {
+    "MIN": {
+     "regular": "K.Cousins",
+     "rank": 11
+    },
+    "NE": {
+     "regular": "T.DeVito",
+     "rank": null
+    }
+   },
+   "hero": 15,
+   "band": "red",
+   "call": "No track",
+   "kick_pt": "Thu 5:15 PM PT"
   }
  ]
 }
