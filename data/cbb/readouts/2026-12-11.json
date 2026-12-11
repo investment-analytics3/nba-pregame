@@ -1,66 +1,212 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-10T22:35-08:00",
+  "updated": "2026-12-11T05:35-08:00",
   "games": {
     "401925016": {
       "matchup": "LAM @ ORST",
       "fav": "ORST",
       "dog": "LAM",
-      "summary": "Night-before read: the few previews out all expect unbeaten Oregon State (10-0, first 10-0 start since 1980-81) to win at Gill Coliseum; the CappersPicks AI model projects 85-72, close to the 12.5-point line. The Beavers lean on shooting: the school notes they are eighth nationally in 3-point percentage, sixth in free-throw percentage and ninth in scoring, with Daniel Freitag coming off a 43-point game. Lamar (6-3) plays fast (94.8 points a game, led by Quante Berry's 22.1) and is on the second night of a Pacific Northwest trip after playing at Portland on Thursday. The split is on the margin, not the winner: Scores24 takes Lamar +11.5 and both Dimers and Scores24 lean Under the total. One model lists Freitag as Questionable with no reason given; no other source mentions it.",
+      "summary": "Every preview picks unbeaten Oregon State (10-0, 7-0 at home) to win at Gill Coliseum; projections run from a 10-point margin (iHeart 86-76) to 13-14 (Dimers 86-72, CappersPicks 85-72), around the 12.5 line, and Dimers' model gives the Beavers 88.1%. Oregon State leans on shooting (10.6 made 3s a game per AP) and Daniel Freitag (19.7 ppg, 43 against Southern Miss), with Josiah Lake adding 14.7. Lamar (6-4) scores 93.2 a game behind Quante Berry (22.5), is seventh nationally in offensive rebounds, and plays the second night of a Pacific Northwest trip after Thursday's game at Portland. The split is on the margin: iHeart and Scores24 take Lamar +12.5/+11.5, while Dimers' model leans Oregon State -12.5 (53.9%); several lean Under. One AI model lists Freitag Questionable with no reason; AP's game-day preview doesn't mention it.",
       "picks": [
-        {"source": "CappersPicks (AI)", "side": "fav", "bet": "Oregon State to win by 13", "price": "ORST -1000 / LAM +660", "note": "Perfect record and strong home play; Lamar weak on the road"},
-        {"source": "Scores24", "side": "dog", "bet": "Lamar +11.5 (spread pick only)", "price": "2.00", "note": "Lamar's high-scoring offense can keep it within the number"},
-        {"source": "Dimers", "side": "fav", "bet": "Under 164.5 (total only; side shown = consensus favorite)", "price": "-105, model 57.7%", "note": "Model value on the Under; no side pick"}
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "Oregon State -12.5 (model lean); Under 165.5",
+          "price": "ORST 88.1%; ORST -1000 / LAM +675",
+          "note": "Model: ORST covers 53.9%, Under 55.1%"
+        },
+        {
+          "source": "iHeart (Ticket 760)",
+          "side": "fav",
+          "bet": "Lamar +12.5 (spread pick; expects ORST to win); Under 165.5",
+          "price": "ORST -1075 / LAM +650",
+          "note": "Projects ORST 86-76, inside the number"
+        },
+        {
+          "source": "CappersPicks (AI)",
+          "side": "fav",
+          "bet": "Oregon State to win by 13",
+          "price": "ORST -1000 / LAM +660",
+          "note": "Perfect record and strong home play; Lamar weak on the road"
+        },
+        {
+          "source": "Scores24",
+          "side": "dog",
+          "bet": "Lamar +11.5 (spread pick only)",
+          "price": "2.00",
+          "note": "Lamar's high-scoring offense can keep it within the number"
+        }
       ],
       "scores": [
-        {"source": "CappersPicks (AI)", "fav": 85, "dog": 72}
+        {
+          "source": "Dimers",
+          "fav": 86,
+          "dog": 72
+        },
+        {
+          "source": "iHeart (Ticket 760)",
+          "fav": 86,
+          "dog": 76
+        },
+        {
+          "source": "CappersPicks (AI)",
+          "fav": 85,
+          "dog": 72
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Daniel Freitag", "status": "Questionable", "note": "no injury given; CappersPicks AI preview only (published by Dec 10); not mentioned by the school's Dec 7 preview"}
+          {
+            "player": "Daniel Freitag",
+            "status": "Questionable",
+            "note": "no reason given; CappersPicks AI preview only (by Dec 10); AP's Dec 11 preview lists him as the leading scorer with no injury note"
+          }
         ],
         "dog": [],
-        "note": "Lamar: none reported (CappersPicks says no injuries). ESPN has no college injury list; recheck Freitag in the morning run."
+        "note": "Lamar: none reported. No source other than the AI model mentions any injury; ESPN has no college injury list."
       },
       "sources": [
-        {"site": "Oregon State Athletics", "url": "https://osubeavers.com/news/2026/12/7/mens-basketball-beavers-set-to-host-lamar"},
-        {"site": "CappersPicks", "url": "https://www.capperspicks.com/free-picks/ai/lamar-cardinals-at-oregon-state-beavers-pick-ncaa-basketball-prediction-preview-odds-12-11-2026/"},
-        {"site": "BVM Sports", "url": "https://bvmsports.com/2026/12/09/lamar-cardinals-open-road-trip-vs-portland-oregon-state/"},
-        {"site": "CBS Sports", "url": "https://cbssports.com/betting/news/lamar-portland-prediction-odds-time-college-basketball-picks-thursday-december-10"},
-        {"site": "Scores24", "url": "https://scores24.live/en/basketball/m-11-12-2026-oregon-state-beavers-lamar-cardinals-prediction"},
-        {"site": "Dimers", "url": "https://www.dimers.com/news/best-bets-12-11-2026-ac"}
+        {
+          "site": "Yahoo Sports (AP)",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/freitag-leads-oregon-state-against-092232024.html"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/cbb/predictions/2026_41_orst_lam"
+        },
+        {
+          "site": "iHeart (Ticket 760)",
+          "url": "https://ticket760.iheart.com/content/2026-12-11-lamar-vs-oregon-state-predictions-dec-11/"
+        },
+        {
+          "site": "Oregon State Athletics",
+          "url": "https://osubeavers.com/news/2026/12/7/mens-basketball-beavers-set-to-host-lamar"
+        },
+        {
+          "site": "CappersPicks",
+          "url": "https://www.capperspicks.com/free-picks/ai/lamar-cardinals-at-oregon-state-beavers-pick-ncaa-basketball-prediction-preview-odds-12-11-2026/"
+        },
+        {
+          "site": "BVM Sports",
+          "url": "https://bvmsports.com/2026/12/09/lamar-cardinals-open-road-trip-vs-portland-oregon-state/"
+        },
+        {
+          "site": "CBS Sports",
+          "url": "https://cbssports.com/betting/news/lamar-portland-prediction-odds-time-college-basketball-picks-thursday-december-10"
+        },
+        {
+          "site": "Scores24",
+          "url": "https://scores24.live/en/basketball/m-11-12-2026-oregon-state-beavers-lamar-cardinals-prediction"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/news/best-bets-12-11-2026-ac"
+        }
       ]
     },
     "401927391": {
       "matchup": "UNI @ UCI",
       "fav": "UCI",
       "dog": "UNI",
-      "summary": "Night-before read: every preview found picks UC Irvine (6-3, 5-0 at home, 2-0 Big West) over Northern Iowa (5-6, 0-4 away). The two models agree on the margin, about 11-12 points (CappersPicks 80-68, YouWager 81-70), right around the 11.5 line. Their reasons are rebounding (46.6 vs 32.8 a game per YouWager), defense (UCI opponents shoot 35.2% per ESPN; UNI allows 79.1 points) and Northern Iowa's road slide: ESPN cites a 5-game road losing streak, Scores24 says 7. Greyson Uelmen (16.5 ppg) leads UNI; Jovan Jester Jr. and Tama Isaac lead UCI. Availability is unclear for UCI's 7-foot-9 center Olivier Rioux: one AI preview lists him Out (\"Redshirt\"), but the others list him among UCI's leaders. No contrarian side picks were found.",
+      "summary": "Every side pick found expects UC Irvine (6-3, 5-0 at home) to beat Northern Iowa (5-6), and the projections cluster near the 11.5 line: Predictem 80-66, CappersPicks 80-68, YouWager 81-70. Predictem's best bet is UCI -11.5: UNI is 0-6 away from home, losing by about 20 on average, with a defense it rates 295th in KenPom that gives up offensive rebounds, while UCI (43rd in KenPom defense) attacks the rim and crashes the glass. UNI coach Kyle Green told KJAN he is worried about UCI's size, above all 7-foot-9 center Olivier Rioux (8.6 rebounds in 18.6 minutes), which settles last night's 'Redshirt' listing: he is playing. UNI wing Tate McCubbin (9.2 ppg) has missed five games with a shoulder injury. Doc's Sports takes UNI against the spread; Predictem flags UCI's 65.8% free-throw shooting and turnovers.",
       "picks": [
-        {"source": "CappersPicks (AI)", "side": "fav", "bet": "UC Irvine to win by 12", "price": "UCI -728 / UNI +505", "note": "UNI struggles on the road; UCI home record and rebounding edge"},
-        {"source": "YouWager", "side": "fav", "bet": "UC Irvine ML", "note": "UCI allows 67.1 a game vs UNI's 79.1; big rebounding edge"},
-        {"source": "Scores24", "side": "fav", "bet": "UC Irvine to win (inc. OT); also Over 145.5", "price": "1.14", "note": "UNI lost its last 7 away games; UCI averages 86.25 at home"}
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "UC Irvine -11.5 (best bet)",
+          "note": "UNI 0-6 away from home, losing by ~20; UCI rim pressure and glass"
+        },
+        {
+          "source": "CappersPicks (AI)",
+          "side": "fav",
+          "bet": "UC Irvine to win by 12",
+          "price": "UCI -728 / UNI +505",
+          "note": "UNI struggles on the road; UCI home record and rebounding edge"
+        },
+        {
+          "source": "YouWager",
+          "side": "fav",
+          "bet": "UC Irvine ML",
+          "note": "UCI allows 67.1 a game vs UNI's 79.1; big rebounding edge"
+        },
+        {
+          "source": "Scores24",
+          "side": "fav",
+          "bet": "UC Irvine to win (inc. OT); also Over 145.5",
+          "price": "1.14",
+          "note": "UNI lost its last 7 away games; UCI averages 86.25 at home"
+        },
+        {
+          "source": "Doc's Sports",
+          "side": "dog",
+          "bet": "UNI against the spread (spread pick only; line not given)",
+          "note": "No reason given beyond a stat comparison"
+        }
       ],
       "scores": [
-        {"source": "CappersPicks (AI)", "fav": 80, "dog": 68},
-        {"source": "YouWager", "fav": 81, "dog": 70}
+        {
+          "source": "Predictem",
+          "fav": 80,
+          "dog": 66
+        },
+        {
+          "source": "CappersPicks (AI)",
+          "fav": 80,
+          "dog": 68
+        },
+        {
+          "source": "YouWager",
+          "fav": 81,
+          "dog": 70
+        }
       ],
       "injuries": {
-        "fav": [
-          {"player": "Olivier Rioux", "status": "Out", "note": "listed \"Redshirt\" by CappersPicks AI only (by Dec 10); YouWager and ESPN list him among UCI's leaders, so unconfirmed"}
-        ],
+        "fav": [],
         "dog": [
-          {"player": "Cade Courbat", "status": "Out", "note": "no reason given; CappersPicks AI preview (by Dec 10)"}
+          {
+            "player": "Tate McCubbin",
+            "status": "Out",
+            "note": "shoulder; has missed the last five games (Predictem, Dec 11 preview)"
+          },
+          {
+            "player": "Cade Courbat",
+            "status": "Out",
+            "note": "no reason given; CappersPicks AI preview only (by Dec 10), unconfirmed"
+          }
         ],
-        "note": "From one AI model page only; ESPN has no college injury list. Recheck in the morning run."
+        "note": "UCI: none reported. Olivier Rioux, listed 'Redshirt'/Out by one AI page last night, is described as active by Predictem and KJAN (Dec 10-11), so he was removed from the list. ESPN has no college injury list."
       },
       "sources": [
-        {"site": "ESPN", "url": "https://www.espn.com/mens-college-basketball/preview/_/gameId/401927391"},
-        {"site": "CappersPicks", "url": "https://www.capperspicks.com/free-picks/ai/northern-iowa-panthers-at-uc-irvine-anteaters-pick-ncaa-basketball-prediction-preview-odds-12-11-2026/"},
-        {"site": "YouWager", "url": "https://blog.youwager.lv/2026/12/10/northern-iowa-vs-uc-irvine-betting-prediction-december-11-2026/"},
-        {"site": "Scores24", "url": "https://scores24.live/en/basketball/m-12-12-2026-uc-irvine-anteaters-northern-iowa-panthers-prediction"}
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/uncategorized/northern-iowa-at-uc-irvine-prediction-odds/"
+        },
+        {
+          "site": "KJAN",
+          "url": "https://www.kjan.com/sports/northern-iowa-men-visit-uc-irvine-friday-night/"
+        },
+        {
+          "site": "Doc's Sports",
+          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/uni-panthers-vs-uc-irvine-anteaters-prediction-12-11-2026-college-basketball-picks-best-bets-odds.html"
+        },
+        {
+          "site": "ESPN",
+          "url": "https://www.espn.com/mens-college-basketball/preview/_/gameId/401927391"
+        },
+        {
+          "site": "CappersPicks",
+          "url": "https://www.capperspicks.com/free-picks/ai/northern-iowa-panthers-at-uc-irvine-anteaters-pick-ncaa-basketball-prediction-preview-odds-12-11-2026/"
+        },
+        {
+          "site": "YouWager",
+          "url": "https://blog.youwager.lv/2026/12/10/northern-iowa-vs-uc-irvine-betting-prediction-december-11-2026/"
+        },
+        {
+          "site": "Scores24",
+          "url": "https://scores24.live/en/basketball/m-12-12-2026-uc-irvine-anteaters-northern-iowa-panthers-prediction"
+        }
       ]
     }
   },
-  "notes": "Evening (night-before) pass, run 10:13 PM PT Dec 10; the morning run will refresh it. Covered both readout games (2 Watch list; no No-track game scored over 20). None of the owner's preferred sources (Yahoo/NBC, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) had a preview for either game yet; Bang the Book's UNI-UCI page failed to load. Injury lines come from one AI model page and conflict with other previews (Rioux), so treat them as unconfirmed. Scores24 dates the LAM-ORST page 11.12.2026 (European format) and says Lamar lost at Portland; the Thursday result was not confirmed elsewhere."
+  "notes": "Morning refresh, run 5:13 AM PT Dec 11 (game-day pass; replaces the 10:13 PM PT Dec 10 night-before pass). Covered both readout games (2 Watch list; no No-track game scored over 20). Of the owner's preferred sources only Yahoo Sports (AP game preview, facts only, no pick) had this game; no FanDuel Research, SI Betting, Action Network or Sports Betting Dime preview was found for either game. Tony's Picks and Bang the Book pages failed to load; Dimers' daily best-bets page also failed (its game page loaded). Decided: dropped Rioux from UCI's injury list (two newer sources show him active); kept Freitag Questionable as a single-source, unconfirmed flag. AP lists Lamar 6-4 (6-3 before Thursday's game at Portland), consistent with Scores24 saying Lamar lost there; the score itself was not found."
 }
