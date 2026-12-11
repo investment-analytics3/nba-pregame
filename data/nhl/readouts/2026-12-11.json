@@ -1,13 +1,41 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-10T22:40-08:00",
+  "updated": "2026-12-11T11:45-08:00",
   "games": {
     "401892907": {
       "matchup": "NYI @ CAR",
       "fav": "CAR",
       "dog": "NYI",
-      "summary": "No track: not a top-7 vs bottom-7 game (the Islanders sit mid-pack). Every source so far backs Carolina: Bangthebook and TheRx take the Hurricanes (TheRx on the -1.5 puck line), PuckCast's model gives them 78.3% (grade A), and OG.com calls Carolina the stronger case. The reasons are the same everywhere: Carolina is 23-4-3 with a +59 goal differential, 4-1 in its last five, leads the league in shots and 5v5 xG share (61.2% vs 47.7%), and has won the last four meetings. The Islanders play the second night of a back-to-back after losing 3-2 at home to Calgary on Thursday, where Ilya Sorokin started. Neither starter is confirmed: Pyotr Kochetkov (15-2-1, 1.78 GAA) is Carolina's likely choice. Nikolaj Ehlers (lower body) is day-to-day for Carolina; Ryan Pulock is out for New York. TheRx also likes the Under 6.5.",
+      "summary": "No track: not a top-7 vs bottom-7 game (the Islanders sit mid-pack). Every source backs Carolina, most on the -1.5 puck line: FanDuel Research, Squawka (Hurricanes 4-2) and PickDawgz take Carolina -1.5 at about -150, Covers and Bangthebook the moneyline (Covers: 79% on Novig), and PuckCast's model gives 78.3%. The case: Carolina is 23-4-3, 11-1-1 in its last 13, leads the league in 5v5 xG share and allows a league-low 22.4 shots, and has won five straight against New York. The Islanders have lost three in a row and play the second night of a back-to-back after Thursday's 3-2 loss to Calgary. Goalies changed this morning: Brandon Bussi (8-2-2, .901) was reported in Carolina's starter's crease at the morning skate (unconfirmed by the team), so Kochetkov likely rests; Semyon Varlamov is expected for New York. Ehlers stays out; Pulock is out.",
       "picks": [
+        {
+          "source": "FanDuel Research",
+          "side": "fav",
+          "bet": "Hurricanes -1.5",
+          "price": "-148 to -152",
+          "note": "+2.0 goal differential a game; Islanders on a back-to-back"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "Hurricanes moneyline",
+          "price": "CAR 79% (Novig)",
+          "note": "Won 7 of 8, lead NHL in xG share, 5 straight vs NYI"
+        },
+        {
+          "source": "Squawka",
+          "side": "fav",
+          "bet": "Hurricanes -1.5",
+          "price": "-154 (TonyBet); ML -380",
+          "note": "Moneyline too short; 6 of last 10 wins by 2+"
+        },
+        {
+          "source": "PickDawgz",
+          "side": "fav",
+          "bet": "Hurricanes -1.5",
+          "price": "-155; CAR ML -395",
+          "note": "Islanders lost 3 straight, 0-5 on visits to Carolina"
+        },
         {
           "source": "Bangthebook",
           "side": "fav",
@@ -37,60 +65,103 @@
           "note": "Carolina leads NHL in shots and 5v5 xGF/60; Islanders 24th in xGA/60"
         }
       ],
-      "scores": [],
+      "scores": [
+        {
+          "source": "Squawka",
+          "fav": 4,
+          "dog": 2
+        }
+      ],
       "goalies": {
         "fav": {
-          "name": "Pyotr Kochetkov",
+          "name": "Brandon Bussi",
           "status": "Expected"
         },
         "dog": {
-          "name": "Ilya Sorokin or Semyon Varlamov",
-          "status": "Unknown"
+          "name": "Semyon Varlamov",
+          "status": "Expected"
         }
       },
       "injuries": {
         "fav": [
           {
             "player": "Nikolaj Ehlers",
-            "status": "Day-to-day",
-            "note": "lower body; OG.com lists him out, coach expects a short absence (Dec 10-11 reports)"
+            "status": "Out",
+            "note": "lower body since Nov 21; held out until 100% (NHL.com preview, Dec 11)"
           },
           {
             "player": "William Carrier",
             "status": "Day-to-day",
-            "note": "left Tuesday's game early; coach fairly confident he plays (Dec 10)"
+            "note": "left Tuesday's game; check morning skate (Squawka, CBS, Dec 11)"
           },
           {
             "player": "Andrei Svechnikov",
             "status": "Expected to play",
-            "note": "returned Tuesday after missing two games (Dec 10)"
+            "note": "returned Tuesday from a lower-body injury (CBS, Dec 11)"
           }
         ],
         "dog": [
           {
             "player": "Ryan Pulock",
             "status": "Out",
-            "note": "shoulder; TheRx says he won't travel to Carolina (Dec 10-11)"
+            "note": "shoulder, no timetable (Squawka, Dec 11)"
           },
           {
-            "player": "Adam Pelech",
-            "status": "Day-to-day",
-            "note": "personal (birth of his son); coach expects him to play (Dec 10)"
+            "player": "Alexander Romanov",
+            "status": "Injured reserve",
+            "note": "knee (Squawka, Dec 11)"
           },
           {
             "player": "Anthony Duclair",
             "status": "Injured reserve",
-            "note": "lower body; listed to return Dec 30"
+            "note": "lower body (Squawka, Dec 11)"
           },
           {
             "player": "Kyle Palmieri",
             "status": "Injured reserve",
-            "note": "knee"
+            "note": "knee (Squawka, Dec 11)"
+          },
+          {
+            "player": "Adam Pelech",
+            "status": "Day-to-day",
+            "note": "personal; coach expected him to play (Dec 10)"
           }
         ],
-        "note": "Statuses from Bangthebook (checked Dec 11 00:03 UTC), OG.com and TheRx (Dec 10)."
+        "note": "Dec 11 statuses from Squawka, CBS Sports and the Hurricanes' NHL.com preview; Pelech from the Dec 10 pass."
       },
       "sources": [
+        {
+          "site": "FanDuel Research",
+          "url": "https://www.fanduel.com/research/nhl-picks-today-predictions-props-friday-dec-11"
+        },
+        {
+          "site": "Covers",
+          "url": "https://www.covers.com/nhl/moneyline-picks-dec-11-2026"
+        },
+        {
+          "site": "Squawka",
+          "url": "https://www.squawka.com/ca/news/nhl/hurricanes-vs-islanders-prediction-team-news/"
+        },
+        {
+          "site": "PickDawgz",
+          "url": "https://pickdawgz.com/nhl-picks/islanders-vs-hurricanes-prediction-12-11-2026-todays-nhl-picks/"
+        },
+        {
+          "site": "CBS Sports",
+          "url": "https://www.cbssports.com/nhl/news/hurricanes-look-to-extend-historic-start-against-slumping-islanders/"
+        },
+        {
+          "site": "NHL.com (Hurricanes preview)",
+          "url": "https://www.nhl.com/hurricanes/news/preview-december-11-vs-ny-islanders"
+        },
+        {
+          "site": "Wisevoter (Bussi at morning skate)",
+          "url": "https://wisevoter.com/world/us/2026/12/11/bussi-expected-start-hurricanes-islanders"
+        },
+        {
+          "site": "Daily Faceoff starting goalies",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-11"
+        },
         {
           "site": "Bangthebook",
           "url": "https://bangthebook.com/new-york-islanders-vs-carolina-hurricanes-prediction-2026-12-11/"
@@ -117,8 +188,29 @@
       "matchup": "LAK @ SJS",
       "fav": "LAK",
       "dog": "SJS",
-      "summary": "No track: not a top-7 vs bottom-7 game (the Kings rank 21st in the board's power consensus). All five sources pick Los Angeles, but as a modest road favorite around -130: the iHeart model sees Kings 4-3, PuckCast gives them 57.2% (grade B), and Bangthebook, TheRx and the Sports Gambling Podcast all back the Kings. The case: Los Angeles is 8-2 in its last 10 and 7-4-2 on the road, beat San Jose on Wednesday, and the Sharks allow about 3.9 goals and 30 shots a game, 31st and 30th in the league. Both penalty kills rank 28th or worse, so TheRx adds the Over 6. The hedge: iHeart pairs its Kings pick with Sharks +1.5, and San Jose has the extra rest day at home. Starters are unconfirmed; Darcy Kuemper and Yaroslav Askarov started Wednesday.",
+      "summary": "No track: not a top-7 vs bottom-7 game (the Kings rank 21st in the board's power consensus). Most sources still take Los Angeles as a modest road favorite around -130: Bettors Insider (Kings 4-2), the iHeart model (4-3), Bangthebook, TheRx, the Sports Gambling Podcast and PuckCast (57.2%). The case: the Kings are 8-2 in their last 10, beat San Jose 6-3 on Wednesday, and San Jose allows about 3.9 goals a game with a 30th-ranked penalty kill. This morning brought a real split: Covers and PickDawgz take the Sharks at about +114, citing LA's weak shot share over the last 10 games, San Jose's bad finishing luck and LA's poor record as a road favorite in the division. SI likes the Over 6.5 (eight straight meetings over). Starters are unconfirmed and sources disagree: Kuemper or Forsberg for LA, Askarov or Nedeljkovic for San Jose.",
       "picks": [
+        {
+          "source": "Bettors Insider",
+          "side": "fav",
+          "bet": "Kings moneyline",
+          "price": "LAK -134 (FanDuel)",
+          "note": "Kings 8-2 last 10; Sharks PK 69.7%, 30th"
+        },
+        {
+          "source": "Covers",
+          "side": "dog",
+          "bet": "Sharks moneyline",
+          "price": "SJS 44% (Novig)",
+          "note": "Kings 26th in shot share last 10; Sharks due for correction"
+        },
+        {
+          "source": "PickDawgz",
+          "side": "dog",
+          "bet": "Sharks moneyline",
+          "price": "SJS +114",
+          "note": "LA lost 8 of 11 as road favorite vs Pacific teams"
+        },
         {
           "source": "FOX Sports (iHeart)",
           "side": "fav",
@@ -157,6 +249,11 @@
       ],
       "scores": [
         {
+          "source": "Bettors Insider",
+          "fav": 4,
+          "dog": 2
+        },
+        {
           "source": "FOX Sports (iHeart)",
           "fav": 4,
           "dog": 3
@@ -177,7 +274,7 @@
           {
             "player": "Erik Gustafsson",
             "status": "Injured reserve",
-            "note": "hand (Bangthebook, checked Dec 11)"
+            "note": "broken hand (Bettors Insider, Dec 11)"
           }
         ],
         "dog": [
@@ -197,9 +294,29 @@
             "note": "upper body (Dec 11)"
           }
         ],
-        "note": "Only Bangthebook lists injuries; no new day-to-day names reported."
+        "note": "No new day-to-day names on Dec 11 (Bettors Insider, Bangthebook); Sharks list unchanged."
       },
       "sources": [
+        {
+          "site": "Bettors Insider",
+          "url": "https://bettorsinsider.com/nhl/2026/12/11/kings-vs-sharks-prediction-la-rolls-into-san-jose-hot/"
+        },
+        {
+          "site": "Covers",
+          "url": "https://www.covers.com/nhl/moneyline-picks-dec-11-2026"
+        },
+        {
+          "site": "PickDawgz",
+          "url": "https://pickdawgz.com/nhl-picks/kings-vs-sharks-prediction-12-11-2026-todays-nhl-picks/"
+        },
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-rangers-red-wings-flames-flyers-kings-sharks-01m9hr0sr1qz"
+        },
+        {
+          "site": "Squawka starting goalies",
+          "url": "https://www.squawka.com/ca/nhl/starting-goalies/"
+        },
         {
           "site": "FOX Sports (iHeart)",
           "url": "https://sportssd.iheart.com/content/2026-12-10-kings-vs-sharks-prediction-picks-dec-11/"
@@ -226,8 +343,36 @@
       "matchup": "CGY @ PHI",
       "fav": "PHI",
       "dog": "CGY",
-      "summary": "No track: not a top-7 vs bottom-7 game (both teams rank near the bottom of the power consensus). Four sources pick Philadelphia at about -180 to -189: the iHeart model sees Flyers 4-2, and Bangthebook, TheRx (on the -1.5 puck line) and ProBettors Academy agree. The main reason is rest: Calgary plays the second night of a road back-to-back after winning 3-2 on Long Island Thursday, where Dustin Wolf made 39 saves, while the Flyers have had two days off at home. Calgary allows 3.59 goals a game and is missing Jonathan Huberdeau, Kevin Bahl and Brennan Othmann. The caution: Philadelphia has lost five straight, all by one goal, and scores little; ProBettors' own model prices the Flyers at only -140. Three sources like the Over 5.5. Joseph Woll is the likely Flyers starter with Dan Vladar on injured reserve.",
+      "summary": "No track: not a top-7 vs bottom-7 game (both teams rank near the bottom of the power consensus). Most sources pick Philadelphia at about -185 to -205: SI Betting (Flyers -1.5 at +142), Daily Faceoff (Flyers in regulation), Bettors Insider (Flyers 4-3), the iHeart model (4-2), Bangthebook, TheRx and ProBettors Academy. The main reason is rest: Calgary plays the second night of a road back-to-back after winning 3-2 on Long Island, while the Flyers have been off since Tuesday at home. Covers dissents with the Flames (36% on Novig): Calgary has won two straight and Philadelphia is 5-of-15 at home on a five-game losing streak. Goalies: Joseph Woll expected for the Flyers (Dan Vladar on injured reserve), Devin Cooley expected for Calgary after Wolf played Thursday. Calgary is without Huberdeau, Bahl and Othmann.",
       "picks": [
+        {
+          "source": "SI Betting",
+          "side": "fav",
+          "bet": "Flyers -1.5",
+          "price": "+142 (DraftKings)",
+          "note": "Rested Flyers; Calgary lost 10-3 and 4-0 recently"
+        },
+        {
+          "source": "Daily Faceoff",
+          "side": "fav",
+          "bet": "Flyers 60-minute ML",
+          "price": "-120 (DraftKings); PHI ML -192",
+          "note": "Calgary outplayed at NYI, short trip; Flyers desperate"
+        },
+        {
+          "source": "Bettors Insider",
+          "side": "fav",
+          "bet": "Flyers moneyline",
+          "price": "PHI -205 (DraftKings)",
+          "note": "Calgary on back-to-back with Cooley; Flyers out-shooting teams"
+        },
+        {
+          "source": "Covers",
+          "side": "dog",
+          "bet": "Flames moneyline",
+          "price": "CGY 36% (Novig)",
+          "note": "Flames won two straight; Flyers 5-of-15 at home"
+        },
         {
           "source": "FOX Sports (iHeart)",
           "side": "fav",
@@ -259,6 +404,11 @@
       ],
       "scores": [
         {
+          "source": "Bettors Insider",
+          "fav": 4,
+          "dog": 3
+        },
+        {
           "source": "FOX Sports (iHeart)",
           "fav": 4,
           "dog": 2
@@ -270,8 +420,8 @@
           "status": "Expected"
         },
         "dog": {
-          "name": "Dustin Wolf or Devin Cooley",
-          "status": "Unknown"
+          "name": "Devin Cooley",
+          "status": "Expected"
         }
       },
       "injuries": {
@@ -309,9 +459,29 @@
             "note": "upper body; out since Dec 4"
           }
         ],
-        "note": "Statuses from Bangthebook (checked Dec 11 00:03 UTC), ProBettors Academy and TheRx (Dec 10)."
+        "note": "Statuses from Bettors Insider and Daily Faceoff (Dec 11), Bangthebook, ProBettors Academy and TheRx (Dec 10-11). Daily Faceoff says Vladar is out for a few weeks."
       },
       "sources": [
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-rangers-red-wings-flames-flyers-kings-sharks-01m9hr0sr1qz"
+        },
+        {
+          "site": "Daily Faceoff",
+          "url": "https://www.dailyfaceoff.com/news/calgary-flames-vs-philadelphia-flyers-nhl-prediction-pick-odds-friday-december-11"
+        },
+        {
+          "site": "Bettors Insider",
+          "url": "https://bettorsinsider.com/nhl/2026/12/11/flames-vs-flyers-prediction-philly-rested-edge-on-friday/"
+        },
+        {
+          "site": "Covers",
+          "url": "https://www.covers.com/nhl/moneyline-picks-dec-11-2026"
+        },
+        {
+          "site": "Squawka starting goalies",
+          "url": "https://www.squawka.com/ca/nhl/starting-goalies/"
+        },
         {
           "site": "FOX Sports (iHeart)",
           "url": "https://foxphlgambler.iheart.com/content/2026-12-11-flames-vs-flyers-prediction-picks-dec-11/"
@@ -335,5 +505,5 @@
       ]
     }
   },
-  "notes": "Night-before pass (evening run, Dec 10, 10:40 PM PT); the morning run will refresh it. No game is tracked; all three are covered because they score over 20 (CAR 29, LAK 24, PHI 22). NYR @ DET (16) is not covered. Order: by score. None of the owner's preferred sources (Yahoo/NBC, FanDuel Research, SI, Action Network, Sports Betting Dime) had published previews for these games yet; Covers had no expert picks. No starting goalie is confirmed: Kochetkov and Woll are listed as Expected because both the board and the previews name them as the likely starters; ProBettors Academy calls Wolf and Woll confirmed, but Wolf started Thursday in Calgary's 3-2 win at NYI, so Calgary's starter is left Unknown. Sources disagree on the score of LA's Dec 9 win over San Jose (6-3 vs 4-1), so it is left out."
+  "notes": "Morning game-day refresh (Dec 11, 11:45 AM PT) of the night-before pass. No game is tracked; all three are covered because they score over 20 (CAR 27, LAK 24, PHI 22); NYR @ DET (16) is not. Order: by score. Preferred sources used: FanDuel Research (CAR pick; its LA-SJ pick is an assist prop, left out), SI Betting (PHI puck line; LA-SJ Over 6.5 only, so not counted in the pick tally). Action Network's Dec 11 page did not load; Yahoo/NBC and Sports Betting Dime had nothing for these games. Goalies: none confirmed by a team. Carolina: Brandon Bussi listed Expected from a morning-skate report (he took the starter's crease) and the board, although several earlier previews named Kochetkov. Kings and Sharks starters are left Unknown because sources split (Kuemper vs Forsberg; Askarov vs Nedeljkovic). Doc's Sports (CGY pick) was not used: its stats did not match the teams' recent games. Bettors Insider's NYI-CAR page was empty. Earlier night-before picks are kept below the new ones."
 }
