@@ -1,46 +1,58 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-11T22:55-08:00",
+  "updated": "2026-12-12T09:42-08:00",
   "games": {
     "401910090": {
       "matchup": "MIL @ MEM",
       "fav": "MEM",
       "dog": "MIL",
-      "summary": "No track: Cameron Boozer and Ty Jerome out (would be on the Watch list otherwise, score 24). The models still lean clearly to Memphis: Statz.ai gives the Grizzlies 75% and projects 118-109, Dimers 74.3%, and the iHeart model picks Memphis on the moneyline (-389) and -8.5 with a 121-105 projection. Memphis (16-9) has the far better defense (108.5 allowed, 6th) against Milwaukee's 120.1 (28th) and has had three days off, while the 5-20 Bucks played Toronto on Dec 10. The caution: Memphis is 1-4 in its last five and is missing five or six players (Boozer, Jerome, GG Jackson, Saunders, Lopez; Jerami Grant also listed out), while Milwaukee is without Myles Turner and Kyle Kuzma. Dimers' one contrarian angle is Bucks +8.5, a spread play, not a Milwaukee win.",
+      "summary": "No track: Cameron Boozer and Ty Jerome out (would be on the Watch list otherwise, score 24). Every model and analyst expects Memphis to win: Statz.ai gives 75%, Dimers 76.7%, and projections run from 115-104 to 121-105; Pick Dawgz and the iHeart model back the Grizzlies outright. The case is defense and opponent: the 5-20 Bucks are 1-10 on the road, allow 120.1 points a game and lost their last two by a combined 38. The split is on the margin. Yahoo, The Rx, TheSpread and Dimers all take Milwaukee +8.5 to +9, because Memphis has lost four of five and scored 89-102 in that stretch without its two leading scorers, and Milwaukee's offense ranks seventh over its last 10. Milwaukee is without Myles Turner and Kyle Kuzma; TheSpread reports Jerami Grant off the Memphis report after nine games out.",
       "picks": [
         {"source": "iHeart (97.3 The Game) model", "side": "fav", "bet": "MEM ML; MEM -8.5; Over 226.5", "price": "MEM -389", "note": "Model projects 121-105; MEM 11-2 as favorites"},
-        {"source": "Dimers", "side": "dog", "bet": "MIL +8.5 (+101), spread only", "price": "MEM 74.3% to win", "note": "Model edge 3.3% on the spread; still has Memphis winning"}
+        {"source": "Pick Dawgz", "side": "fav", "bet": "MEM -9.5 (-106)", "price": "MEM -386", "note": "Memphis won 7 of last 10 meetings; Bucks lost last two by 38"},
+        {"source": "Predictem", "side": "fav", "bet": "Under 226.5", "note": "Projects 115-104; Memphis offense slumping, slower game"},
+        {"source": "Yahoo Sports", "side": "dog", "bet": "MIL +8.5 (-103), spread only", "price": "MEM -386 / MIL +306", "note": "Bucks 7th in off. rating last 10; MEM 28th without Boozer, Jerome"},
+        {"source": "Dimers", "side": "dog", "bet": "MIL +8.5 (+100), spread only", "price": "MEM 76.7% to win", "note": "3.5% model edge on the spread; still has Memphis winning 117-109"},
+        {"source": "The Rx", "side": "dog", "bet": "MIL +8.5 (-110); Over 224.5 (provisional)", "price": "MEM -300 / MIL +250 (BetOnline)", "note": "Memphis offense slumping, 5-6 ATS at home"},
+        {"source": "TheSpread", "side": "dog", "bet": "Under 226.5 (-110); MIL +9.0 (-105)", "price": "MEM -410 / MIL +305", "note": "Memphis ~95.7 possessions last 10; failed to cover 4 of last 5"}
       ],
       "scores": [
         {"source": "Statz.ai", "fav": 118, "dog": 109},
-        {"source": "iHeart (97.3 The Game) model", "fav": 121, "dog": 105}
+        {"source": "iHeart (97.3 The Game) model", "fav": 121, "dog": 105},
+        {"source": "Dimers", "fav": 117, "dog": 109},
+        {"source": "Predictem", "fav": 115, "dog": 104}
       ],
       "injuries": {
         "fav": [
-          {"player": "Cameron Boozer", "status": "Out", "note": "right ankle; est. return Dec 21 (Dec 11 reports)"},
-          {"player": "Ty Jerome", "status": "Out", "note": "right hamstring; est. return Jan 3 (Dec 11)"},
-          {"player": "Jerami Grant", "status": "Out", "note": "left calf; listed est. return Dec 12 (Hoops Nightly, Dec 11)"},
-          {"player": "GG Jackson", "status": "Out", "note": "left foot (Dec 11)"},
-          {"player": "Richie Saunders", "status": "Out", "note": "right knee (Dec 11)"},
-          {"player": "Karim Lopez", "status": "Out", "note": "hamstring (iHeart, Statz.ai, Dec 11)"}
+          {"player": "Cameron Boozer", "status": "Out", "note": "right ankle sprain; est. return Dec 21 (Dec 12 previews)"},
+          {"player": "Ty Jerome", "status": "Out", "note": "right hamstring strain; at least three weeks (TheSpread, Dec 12)"},
+          {"player": "GG Jackson", "status": "Out", "note": "left foot (5th metatarsal) fracture (Dec 12)"},
+          {"player": "Richie Saunders", "status": "Out", "note": "right knee (Dec 12)"},
+          {"player": "Karim Lopez", "status": "Out", "note": "right hamstring strain per TheSpread (Dec 12)"},
+          {"player": "Jerami Grant", "status": "Available (unconfirmed)", "note": "left calf; TheSpread says off the report after nine games out (Dec 12); Hoops Nightly had him Out (Dec 11)"}
         ],
         "dog": [
-          {"player": "Myles Turner", "status": "Out", "note": "right knee; est. return Jan 12 (Dec 11)"},
-          {"player": "Kyle Kuzma", "status": "Out", "note": "adductor (iHeart, Statz.ai, Dec 11)"},
-          {"player": "Gary Trent Jr.", "status": "Day-to-day", "note": "groin/adductor (Dec 11)"},
+          {"player": "Myles Turner", "status": "Out", "note": "right MCL sprain; est. return Jan 12 (Dec 12)"},
+          {"player": "Kyle Kuzma", "status": "Out", "note": "right adductor soreness (Dec 12)"},
+          {"player": "Gary Trent Jr.", "status": "Questionable", "note": "left adductor soreness (TheSpread, Pick Dawgz, Predictem, Dec 12)"},
           {"player": "Kasparas Jakucionis", "status": "Out", "note": "no reason given (Statz.ai, Dec 11)"},
           {"player": "Kam Jones", "status": "Out", "note": "no reason given (Statz.ai, Dec 11)"},
           {"player": "Bogoljub Markovic", "status": "Out", "note": "no reason given (Statz.ai, Dec 11)"}
         ],
-        "note": "From previews dated Dec 11; the official NBA report on game day may differ. Jerami Grant appears only in Hoops Nightly's list."
+        "note": "From game-day previews (Dec 12) citing the NBA report, plus Statz.ai (Dec 11). Jerami Grant's status conflicts between sources; check the 1:30 PM ET official report."
       },
       "sources": [
+        {"site": "Yahoo Sports", "url": "https://sports.yahoo.com/betting/articles/bucks-vs-grizzlies-prediction-pick-122145475.html"},
+        {"site": "Dimers", "url": "https://www.dimers.com/nba/news/milwaukee-bucks-vs-memphis-grizzlies-prediction-12-12-2026-ac"},
+        {"site": "Predictem", "url": "https://www.predictem.com/nba/bucks-at-grizzlies-nba-prediction-odds-best-bet-dec-12/"},
+        {"site": "The Rx", "url": "https://www.therx.com/nba/milwaukee-bucks-memphis-grizzlies-prediction-december-12-2026/57138/"},
+        {"site": "TheSpread", "url": "https://www.thespread.com/nba-articles/bucks-vs-grizzlies-prediction-december-12-2026/"},
+        {"site": "Pick Dawgz", "url": "https://pickdawgz.com/nba-picks/bucks-vs-grizzlies-prediction-12-12-2026-nba-picks-today/"},
         {"site": "Statz.ai", "url": "https://statz.ai/nba/games/memphis-grizzlies-vs-milwaukee-bucks-2026-12-12/preview"},
         {"site": "iHeart (97.3 The Game)", "url": "https://973thegame.iheart.com/content/2026-12-11-bucks-vs-grizzlies-predictions-odds-stats-dec-12/"},
-        {"site": "Hoops Nightly", "url": "https://hoopsnightly.com/games/2026-12-12-mil-at-mem"},
-        {"site": "Dimers", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"}
+        {"site": "Hoops Nightly", "url": "https://hoopsnightly.com/games/2026-12-12-mil-at-mem"}
       ]
     }
   },
-  "notes": "Night-before pass (evening run, Dec 11 PT); the morning run will refresh it. Only one game is covered: MIL @ MEM (No track, injury gate; score 24). No other game is tracked or scores over 20. None of the preferred sources (Yahoo/NBC, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) had a Dec 12 preview yet; four other sources used. Statz.ai gives a projection but no explicit pick, so it is in scores only. Line in the sources: MEM -8.5 / -389 (board slate: DraftKings MEM -9.5, -386)."
+  "notes": "Morning game-day refresh (Dec 12 PT) of the night-before pass. Only one game is covered: MIL @ MEM (No track, injury gate; score 24); no other game is tracked or scores over 20. Added Yahoo Sports (preferred), Dimers game preview, Predictem, The Rx, TheSpread and Pick Dawgz; kept Statz.ai, iHeart and Hoops Nightly from last night. Action Network's preview exists but its page would not load; no FanDuel Research, SI Betting or Sports Betting Dime preview for this game was found. 'side' on spread-only underdog picks follows the bet, not a Milwaukee win call (Dimers still projects a Memphis win). The Rx article is dated Dec 11 for this game. Lines in sources: MEM -8.5 to -9.5, -300 to -410 (board slate: DraftKings MEM -9.5, -386)."
 }
