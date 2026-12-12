@@ -4310,5 +4310,537 @@
     "away": 38
    }
   }
+ },
+ "401862844": {
+  "at": "2026-12-12T11:00:40-08:00",
+  "week": 15,
+  "game": {
+   "id": "401862844",
+   "kick_utc": "2026-12-12T20:00:00+00:00",
+   "kick_pt": "Sat 12:00 PM PT",
+   "day_et": "2026-12-12",
+   "state": "pre",
+   "detail": "12/12 - 3:00 PM EST",
+   "neutral": true,
+   "venue": "MetLife Stadium",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -3.0,
+   "open_spread": -2.5,
+   "line_source": "DraftKings",
+   "total": 40.5,
+   "fav_ml": -166.0,
+   "movement": 0.5,
+   "home": {
+    "code": 349,
+    "abbr": "ARMY",
+    "name": "Army",
+    "display": "Army Black Knights",
+    "season": {
+     "off_epa": 0.2186,
+     "off_sr": 0.4905,
+     "def_epa": 0.1858,
+     "def_sr": 0.4708,
+     "games": 11,
+     "ranks": {
+      "off_epa": 8,
+      "off_sr": 19,
+      "def_epa": 132,
+      "def_sr": 125
+     }
+    },
+    "last3": {
+     "off_epa": 0.0358,
+     "off_sr": 0.4171,
+     "def_epa": 0.0494,
+     "def_sr": 0.454,
+     "games": 3,
+     "ranks": {
+      "off_epa": 74,
+      "off_sr": 87,
+      "def_epa": 74,
+      "def_sr": 90
+     }
+    },
+    "net": 0.0328,
+    "net_rank": 64,
+    "record": "6-5",
+    "last2_results": [
+     "L",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "W"
+    ],
+    "rest": 14,
+    "qb": {
+     "regular": "Cale Hellums",
+     "dropbacks": 112,
+     "epa_db": -0.044,
+     "rank": 111
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 70,
+     "fpi": 79,
+     "own_net": 64
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.544
+   },
+   "away": {
+    "code": 2426,
+    "abbr": "NAVY",
+    "name": "Navy",
+    "display": "Navy Midshipmen",
+    "season": {
+     "off_epa": 0.1643,
+     "off_sr": 0.4945,
+     "def_epa": 0.1749,
+     "def_sr": 0.4441,
+     "games": 11,
+     "ranks": {
+      "off_epa": 21,
+      "off_sr": 15,
+      "def_epa": 131,
+      "def_sr": 85
+     }
+    },
+    "last3": {
+     "off_epa": 0.171,
+     "off_sr": 0.5095,
+     "def_epa": 0.1725,
+     "def_sr": 0.4118,
+     "games": 3,
+     "ranks": {
+      "off_epa": 21,
+      "off_sr": 13,
+      "def_epa": 125,
+      "def_sr": 49
+     }
+    },
+    "net": -0.0106,
+    "net_rank": 83,
+    "record": "5-6",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 14,
+    "qb": {
+     "regular": "Jackson Gutierrez",
+     "dropbacks": 116,
+     "epa_db": 0.169,
+     "rank": 38
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 85,
+     "fpi": 85,
+     "own_net": 83
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.456
+   },
+   "fav": 2426,
+   "dog": 349,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 NAVY last-3 top 25 in 2 of 4 \u00b7 \u2717 ARMY last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 NAVY season outside 1-69: Def EPA allowed #131, Def success allowed #85 \u00b7 \u2717 ARMY season top 25: Off EPA/play #8, Off success #19"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "ARMY: consensus #70, ESPN FPI #79"
+     }
+    ],
+    "fails": [
+     "Watch list: score 19 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 4,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for NAVY yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC12NAVYARMY",
+    "fav_prob": 0.595,
+    "bid": 0.59,
+    "ask": 0.6
+   },
+   "locked_at": "2026-12-12T11:00:40-08:00",
+   "readout": {
+    "matchup": "NAVY @ ARMY",
+    "fav": "NAVY",
+    "dog": "ARMY",
+    "summary": "The 127th Army-Navy Game (MetLife, neutral, 3 PM ET, CBS) has moved from Army -1.5 at the open to Navy -2.5/-3 (FanDuel Navy -137, Army +114; total down from 40.5 to 37.5), though Cleatz reports 80% of spread money on Army. The tally now leans Navy, 9 to 7. Navy backers (SI, Covers, VSiN, Pickswise, TheRX, SportsChatPlace, WagerTalk, Bettors Insider) cite three straight wins since QB Jackson Gutierrez (FBS-best 23 rushing TDs) took over and more offensive options; numberFire gives Navy 70.1%. Army backers (Sports Betting Dime, ClutchPoints, CappersPicks, Pick Dawgz, ScoresAndStats, RG.org, Dimers) lean on Army's run game (about 312 yards a game) and how close this rivalry runs. The Under remains the most common total bet. Army is without co-captain DB Stephen Nnadozie; Navy is without WR Truman Brasfield.",
+    "picks": [
+     {
+      "source": "SI Betting (Iain MacMillan)",
+      "side": "fav",
+      "bet": "Navy ML (-110)",
+      "price": "NAVY -110 / ARMY -110 (FanDuel, Dec 8)",
+      "note": "Navy 39th in net success rate vs Army 74th; more weapons"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "fav",
+      "bet": "Navy -2.5; Under 37.5",
+      "price": "NAVY 57% / ARMY 43%",
+      "note": "Navy 18th in offensive success rate; better vs the triple option"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "fav",
+      "bet": "Navy -2.5",
+      "price": "Navy -2 (Circa, Dec 9)",
+      "note": "Gutierrez dynamic under OC Drew Cronic; Hellums less explosive"
+     },
+     {
+      "source": "WagerTalk (GoldSheet)",
+      "side": "fav",
+      "bet": "Under 37.5 (-118) best bet; Navy ML; Navy -2.5 lean",
+      "note": "unders 49-15-1 in Commander-in-Chief games; Gutierrez downfield passing"
+     },
+     {
+      "source": "Bettors Insider (Carmelo Roldan)",
+      "side": "fav",
+      "bet": "Under 37.5 (-120) best bet; Navy -2.5 lean",
+      "price": "NAVY -134 to -137 / ARMY +110 to +114; Kalshi Navy ~56%",
+      "note": "two clock-draining option offenses"
+     },
+     {
+      "source": "Sports Betting Dime (Ryan Potts)",
+      "side": "dog",
+      "bet": "Army ML; Under 37.5",
+      "price": "ARMY 51% / NAVY 49.5% (Novig, Dec 6)",
+      "note": "Army 5.9 yards per carry, leads nation in EPA per rush"
+     },
+     {
+      "source": "Pick Dawgz (Randy Chambers)",
+      "side": "dog",
+      "bet": "Army +2.5 (spread)",
+      "price": "NAVY -148 / ARMY +124",
+      "note": "won't lay points with Navy's defense (89th in total defense)"
+     },
+     {
+      "source": "ScoresAndStats",
+      "side": "dog",
+      "bet": "Army +2.5 (-105)",
+      "price": "NAVY -135 / ARMY +114 (DK); ESPN FPI Army 54.4%",
+      "note": "model Army by 0.5, a 3-point edge on the line"
+     },
+     {
+      "source": "RG.org (Sergey Demidov)",
+      "side": "dog",
+      "bet": "Army +2.5 (-110); Under 37.5; best ML Army +116",
+      "price": "ARMY +116 (BetRivers, Dec 9)",
+      "note": "rivalry games almost always close; Navy favoritism too generous"
+     },
+     {
+      "source": "Dimers (model, Nov 30)",
+      "side": "dog",
+      "bet": "Army to win (projection, no bet)",
+      "price": "ARMY 51.9% / NAVY 48.1%",
+      "note": "early model projection when Army was favored"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Navy to win (projection, no best bet)",
+      "price": "NAVY -137 / ARMY +114 (FanDuel); numberFire Navy 70.1%",
+      "note": "model projection; Navy 2-4 ATS as a 2.5+ favorite"
+     },
+     {
+      "source": "Pickswise (Chad Hartsock)",
+      "side": "fav",
+      "bet": "Navy -2.5 (-110)",
+      "price": "DK Navy -2.5 (-118); BetMGM/Fanatics -3",
+      "note": "Navy better at stopping the run, more options since QB change"
+     },
+     {
+      "source": "TheRX (Ryan Callahan)",
+      "side": "fav",
+      "bet": "Navy -2.5; Over 37",
+      "price": "NAVY -138 / ARMY +113 (MyBookie)",
+      "note": "Gutierrez's form and Army's run-defense weaknesses"
+     },
+     {
+      "source": "SportsChatPlace (David Racey)",
+      "side": "fav",
+      "bet": "Navy ML",
+      "price": "NAVY -135 / ARMY +114",
+      "note": "three straight wins, 28+ points in four of last five"
+     },
+     {
+      "source": "ClutchPoints (Richard Pereira)",
+      "side": "dog",
+      "bet": "Army +2.5 (-105); Under 36.5",
+      "note": "a tossup; Army has the better ground game (311.5 yds/g)"
+     },
+     {
+      "source": "CappersPicks (Aaron Mayberry)",
+      "side": "dog",
+      "bet": "Army +2",
+      "price": "NAVY -125 / ARMY +105 (opening)",
+      "note": "Navy allowed 95 points in its three-game win streak"
+     }
+    ],
+    "scores": [
+     {
+      "source": "WagerTalk (GoldSheet)",
+      "fav": 20,
+      "dog": 14
+     },
+     {
+      "source": "Bettors Insider",
+      "fav": 20,
+      "dog": 17
+     },
+     {
+      "source": "Dimers (Nov 30)",
+      "fav": 20,
+      "dog": 21
+     },
+     {
+      "source": "CappersPicks",
+      "fav": 17,
+      "dog": 20
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Landon Walker (RB)",
+       "status": "Out",
+       "note": "listed as missing (Bettors Insider, Dec 10)"
+      },
+      {
+       "player": "Jeremiah Chalmers (WR)",
+       "status": "Out",
+       "note": "listed as missing (Bettors Insider, Dec 10)"
+      },
+      {
+       "player": "Merrick Barlow (TE)",
+       "status": "Out",
+       "note": "listed as missing (Bettors Insider, Dec 10)"
+      },
+      {
+       "player": "Truman Brasfield (WR)",
+       "status": "Out",
+       "note": "will not play, per Navy's official game preview (TheRX, Dec 10)"
+      },
+      {
+       "player": "Jake Norris (TE)",
+       "status": "Questionable",
+       "note": "Bettors Insider, Dec 10"
+      },
+      {
+       "player": "Evan Blouir",
+       "status": "Questionable",
+       "note": "undisclosed (Pick Dawgz, Dec 10)"
+      },
+      {
+       "player": "Joshua Guerin",
+       "status": "Questionable",
+       "note": "undisclosed (Pick Dawgz, Dec 10)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Stephen Nnadozie (DB)",
+       "status": "Out",
+       "note": "co-captain, right leg injury vs Rice; Army will be without him (Field Level Media, Dec 9)"
+      },
+      {
+       "player": "Sean Donovan (DL)",
+       "status": "Out",
+       "note": "out for season (Bettors Insider, Dec 10)"
+      },
+      {
+       "player": "David Thom-Rogers (S)",
+       "status": "Out",
+       "note": "out for season (Bettors Insider, Dec 10)"
+      },
+      {
+       "player": "Brady Mott (WR)",
+       "status": "Out",
+       "note": "ClutchPoints, Dec 10-11 (Pick Dawgz: undisclosed issue)"
+      },
+      {
+       "player": "Josh Milhollin",
+       "status": "Unknown",
+       "note": "undisclosed issue (Pick Dawgz, Dec 10)"
+      },
+      {
+       "player": "Noah Dolbin (WR)",
+       "status": "Questionable",
+       "note": "ClutchPoints, Dec 10-11"
+      },
+      {
+       "player": "Ronan Boyle (TE)",
+       "status": "Questionable",
+       "note": "ClutchPoints, Dec 10-11"
+      },
+      {
+       "player": "Parker Poloskey (TE)",
+       "status": "Questionable",
+       "note": "ClutchPoints, Dec 10-11"
+      },
+      {
+       "player": "Brady Anderson (WR)",
+       "status": "Questionable",
+       "note": "ClutchPoints, Dec 10-11"
+      }
+     ],
+     "note": "No official availability report found; statuses come from previews. Navy's game preview (via TheRX) rules out WR Truman Brasfield; Field Level Media (Dec 9) says Army will be without DB Stephen Nnadozie. ClutchPoints (Dec 10-11) repeats Navy's Walker, Chalmers and Barlow as Out and Norris Questionable, and lists Army WR Brady Mott Out plus four Army receivers/TEs Questionable. WagerTalk (Dec 8) reported no significant injuries. Both regular QBs (Gutierrez, Hellums) are expected to play (AP, Dec 10)."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/navy-vs-army-prediction-odds-and-key-players-for-college-football-week-15-2026"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/navy-vs-army-prediction-picks-dec-12-2026"
+     },
+     {
+      "site": "Covers (early leans)",
+      "url": "https://www.covers.com/ncaaf/army-vs-navy-prediction-picks-odds-early-leans-week-15-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/army-navy-football-game-prediction-december-12-2026/"
+     },
+     {
+      "site": "WagerTalk",
+      "url": "https://www.wagertalk.com/news/college-football/navy-vs-army-predictions-picks-odds-december-12-2026/"
+     },
+     {
+      "site": "Bettors Insider",
+      "url": "https://bettorsinsider.com/college-football/2026/12/10/navy-vs-army-preview-odds-prediction-best-bet/"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/news/college-football/early-navy-army-prediction-odds-betting-line/"
+     },
+     {
+      "site": "Pick Dawgz",
+      "url": "https://pickdawgz.com/college-football-picks/navy-vs-army-prediction-12-12-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "ScoresAndStats",
+      "url": "https://www.scoresandstats.com/predictions/football/ncaaf/navy-midshipmen-vs-army-black-knights-odds-picks/2026-12-12/"
+     },
+     {
+      "site": "RG.org",
+      "url": "https://rg.org/news/football/army-vs-navy-odds-spread-and-prediction-127th-game-at-metlife"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_15_army_navy"
+     },
+     {
+      "site": "FTN Fantasy",
+      "url": "https://ftnfantasy.com/cfb/breaking-down-the-army-navy-game"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://www.fanduel.com/research/navy-vs-army-college-football-odds-picks-best-bets-for-12-12-2026"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/games/army-navy-college-football-2026-12-12-1500/picks/"
+     },
+     {
+      "site": "TheRX",
+      "url": "https://www.therx.com/college-football/navy-vs-army-prediction-college-football-picks-2026/56995/"
+     },
+     {
+      "site": "SportsChatPlace",
+      "url": "https://sportschatplace.com/college-football-picks/army-vs-navy-prediction-football-picks-today-12-12-26/"
+     },
+     {
+      "site": "ClutchPoints",
+      "url": "https://clutchpoints.com/betting/navy-vs-army-prediction-odds-pick-college-football-2026-week-15"
+     },
+     {
+      "site": "CappersPicks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/navy-midshipmen-vs-army-black-knights-betting-prediction-12-12-2026/"
+     },
+     {
+      "site": "AP (via YourValley.net)",
+      "url": "https://www.yourvalley.net/stories/army-navy-game-looks-evenly-matched-as-midshipmen-try-to-win-third-straight-in-the-rivalry,748473"
+     },
+     {
+      "site": "Field Level Media",
+      "url": "https://fieldlevelmedia.com/ncaaf/timeless-army-navy-rivalry-owns-second-saturday-in-december-one-last-time/"
+     },
+     {
+      "site": "CLEATZ (line movement, splits)",
+      "url": "https://cleatz.com/army-navy-2026-betting-preview/"
+     }
+    ],
+    "updated": "2026-12-12T06:05-08:00"
+   }
+  }
  }
 }
