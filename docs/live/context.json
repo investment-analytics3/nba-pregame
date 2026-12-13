@@ -1,72 +1,260 @@
 {
- "date": "2026-12-12",
- "built_at": "2026-12-12T15:30:27-05:00",
- "games": [],
- "closers": {},
+ "date": "2026-12-13",
+ "built_at": "2026-12-13T00:30:29-05:00",
+ "games": [
+  {
+   "id": "401910101",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 52.79,
+      "r": 10
+     },
+     "def": {
+      "v": 109.72,
+      "r": 10
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 53.17,
+      "r": 12
+     },
+     "def": {
+      "v": 110.83,
+      "r": 14
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-13T23:00Z",
+   "tip_pt": "3:00 PM PT",
+   "fav": "HOU",
+   "dog": "CHI",
+   "qualifiers": [
+    "eFG%",
+    "Off Eff"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 22,
+   "band": "yellow",
+   "spread": "HOU -10.5",
+   "away": {
+    "id": "10",
+    "abbr": "HOU",
+    "name": "Rockets",
+    "display": "Houston Rockets",
+    "record": "19-5"
+   },
+   "home": {
+    "id": "4",
+    "abbr": "CHI",
+    "name": "Bulls",
+    "display": "Chicago Bulls",
+    "record": "9-14"
+   }
+  },
+  {
+   "id": "401910098",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 50.19,
+      "r": 1
+     },
+     "def": {
+      "v": 103.28,
+      "r": 1
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 48.23,
+      "r": 2
+     },
+     "def": {
+      "v": 98.2,
+      "r": 1
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-13T20:00Z",
+   "tip_pt": "12:00 PM PT",
+   "fav": "BOS",
+   "dog": "BKN",
+   "qualifiers": [
+    "Opp eFG%",
+    "Def Eff"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 20,
+   "band": "yellow",
+   "spread": "BOS -8.5",
+   "away": {
+    "id": "2",
+    "abbr": "BOS",
+    "name": "Celtics",
+    "display": "Boston Celtics",
+    "record": "16-8"
+   },
+   "home": {
+    "id": "17",
+    "abbr": "BKN",
+    "name": "Nets",
+    "display": "Brooklyn Nets",
+    "record": "8-15"
+   }
+  }
+ ],
+ "closers": {
+  "BKN": {
+   "closers": [
+    "Julius Randle",
+    "Mikel Brown Jr."
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Julius Randle": {
+     "ppm": 0.662,
+     "ppg": 22.4,
+     "gp": 23
+    },
+    "Mikel Brown Jr.": {
+     "ppm": 0.542,
+     "ppg": 13.6,
+     "gp": 19
+    }
+   }
+  },
+  "HOU": {
+   "closers": [
+    "Kevin Durant",
+    "Alperen Sengun"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Kevin Durant": {
+     "ppm": 0.641,
+     "ppg": 21.3,
+     "gp": 24
+    },
+    "Alperen Sengun": {
+     "ppm": 0.677,
+     "ppg": 22.6,
+     "gp": 22
+    }
+   }
+  },
+  "CHI": {
+   "closers": [
+    "Caleb Wilson",
+    "Josh Giddey"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Caleb Wilson": {
+     "ppm": 0.616,
+     "ppg": 18.9,
+     "gp": 10
+    },
+    "Josh Giddey": {
+     "ppm": 0.371,
+     "ppg": 10.7,
+     "gp": 21
+    }
+   }
+  },
+  "BOS": {
+   "closers": [
+    "Jayson Tatum",
+    "Paul George"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Jayson Tatum": {
+     "ppm": 0.735,
+     "ppg": 25.8,
+     "gp": 23
+    },
+    "Paul George": {
+     "ppm": 0.608,
+     "ppg": 18.8,
+     "gp": 21
+    }
+   }
+  }
+ },
  "league": {
   "opp_efg": [
-   49.98,
    50.19,
-   50.69,
+   50.3,
    50.75,
+   50.84,
    51.02,
-   51.35,
-   51.87,
-   52.29,
+   51.46,
+   52.32,
+   52.34,
    52.37,
    52.79,
-   53.52,
+   53.23,
    53.61,
-   53.68,
-   53.84,
+   53.76,
    53.86,
-   53.91,
-   54.05,
+   53.88,
+   53.9,
+   53.96,
    54.17,
-   54.41,
    54.48,
-   54.77,
-   54.89,
+   54.9,
+   55.11,
+   55.19,
+   55.2,
    55.34,
    55.43,
-   55.45,
-   55.59,
+   55.47,
    55.62,
    55.64,
-   56.32,
-   56.5
+   56.09,
+   56.32
   ],
   "def": [
    103.28,
-   103.47,
+   104.14,
    105.3,
    105.61,
-   107.25,
-   107.68,
-   107.82,
-   107.92,
+   107.37,
+   107.51,
+   107.85,
+   108.05,
    109.66,
    109.72,
    109.79,
    110.11,
-   110.7,
-   110.72,
-   110.78,
+   110.24,
+   110.44,
+   111.08,
    111.62,
    111.82,
-   111.93,
-   112.43,
-   113.49,
-   113.65,
+   111.95,
+   112.51,
+   112.74,
    113.91,
-   114.34,
-   114.42,
+   113.96,
+   114.29,
+   114.48,
    115.04,
-   115.27,
+   115.21,
    115.32,
    115.57,
    116.55,
-   117.68
+   118.23
   ]
  },
  "fav10": {
