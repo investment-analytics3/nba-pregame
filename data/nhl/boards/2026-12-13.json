@@ -3,8 +3,8 @@
  "date_label": "Sunday, December 13",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-13T07:00:53-08:00",
- "built_label": "Sun Dec 13, 7:00 AM PT",
+ "built_at": "2026-12-13T08:15:36-08:00",
+ "built_label": "Sun Dec 13, 8:15 AM PT",
  "metrics_through": "2026-12-12",
  "metrics_through_label": "Dec 12",
  "max": 40,
@@ -34,17 +34,17 @@
    "venue": "Lenovo Center",
    "favorite": "home",
    "line": {
-    "details": "CAR -425",
-    "provider": "Draft Kings",
-    "ml_home": -425,
+    "details": "CAR -440",
+    "provider": "DraftKings",
+    "ml_home": -440,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 6.5,
-    "fav_price": 0.8095
+    "fav_price": 0.8148
    },
    "spread": {
-    "details": "CAR -425",
-    "provider": "Draft Kings",
+    "details": "CAR -440",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -193,7 +193,7 @@
      "name": "Pyotr Kochetkov",
      "last": "Kochetkov",
      "espn_id": "4565259",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "P. Kochetkov",
@@ -217,20 +217,12 @@
      "S. Aho",
      "J. Blake"
     ],
-    "injuries": [
-     {
-      "name": "Nikolaj Ehlers",
-      "last": "Ehlers",
-      "status": "Day-To-Day",
-      "date": "2026-12-12T14:53Z",
-      "comment": "day-to-day"
-     }
-    ],
+    "injuries": [],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-425"
+    "spread_text": "-440"
    },
    "away": {
     "id": "1",
@@ -466,7 +458,7 @@
       "rule": "Goalie",
       "name": "CAR's regular goalie starts",
       "pass": true,
-      "detail": "Pyotr Kochetkov (probable)"
+      "detail": "Pyotr Kochetkov (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -781,7 +773,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (CAR #1, BOS #11). Pyotr Kochetkov in goal for CAR (probable). Biggest edge over the last 5: xGF% 5v5 (CAR #2, BOS #31). CAR 3-0-0 in its last 3, BOS 1-2-0; BOS played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (CAR #1, BOS #11). Pyotr Kochetkov in goal for CAR (confirmed). Biggest edge over the last 5: xGF% 5v5 (CAR #2, BOS #31). CAR 3-0-0 in its last 3, BOS 1-2-0; BOS played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC13BOSCAR",
@@ -917,7 +909,7 @@
    "favorite": "home",
    "line": {
     "details": "TOR -130",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -130,
     "ml_away": null,
     "puck_line": -1.5,
@@ -926,7 +918,7 @@
    },
    "spread": {
     "details": "TOR -130",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -1115,11 +1107,25 @@
       "comment": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday."
      },
      {
+      "name": "Miles Wood",
+      "last": "Wood",
+      "status": "Injured Reserve",
+      "date": "2026-10-29T00:11Z",
+      "comment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+     },
+     {
       "name": "Marshall Rifai",
       "last": "Rifai",
       "status": "Injured Reserve",
       "date": "2026-10-23T02:22Z",
       "comment": "ir"
+     },
+     {
+      "name": "Max Domi",
+      "last": "Domi",
+      "status": "Injured Reserve",
+      "date": "2026-09-30T18:51Z",
+      "comment": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
      },
      {
       "name": "Cade Webber",
@@ -1696,9 +1702,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC13ANATOR",
-    "fav_prob": 0.535,
-    "bid": 0.53,
-    "ask": 0.54
+    "fav_prob": 0.545,
+    "bid": 0.54,
+    "ask": 0.55
    }
   },
   {
@@ -1713,7 +1719,7 @@
    "favorite": "home",
    "line": {
     "details": "NYR -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -142,
     "ml_away": null,
     "puck_line": -1.5,
@@ -1722,7 +1728,7 @@
    },
    "spread": {
     "details": "NYR -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -1868,12 +1874,12 @@
      "nhl_com": null
     },
     "goalie": {
-     "name": "Joonas Korpisalo",
-     "last": "Korpisalo",
-     "espn_id": "3069266",
-     "confirmed": false
+     "name": "Dylan Garand",
+     "last": "Garand",
+     "espn_id": "4697705",
+     "confirmed": true
     },
-    "goalie_status": "backup",
+    "goalie_status": "regular",
     "regular_goalie_name": "D. Garand",
     "goalies": [
      {
@@ -1923,11 +1929,32 @@
       "comment": "Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post."
      },
      {
+      "name": "Oliver Bjorkstrand",
+      "last": "Bjorkstrand",
+      "status": "Injured Reserve",
+      "date": "2026-11-21T16:33Z",
+      "comment": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+     },
+     {
       "name": "Alberts Smits",
       "last": "Smits",
       "status": "Injured Reserve",
       "date": "2026-11-21T16:18Z",
       "comment": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday."
+     },
+     {
+      "name": "Joe Veleno",
+      "last": "Veleno",
+      "status": "Injured Reserve",
+      "date": "2026-11-20T16:23Z",
+      "comment": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
+     },
+     {
+      "name": "Igor Shesterkin",
+      "last": "Shesterkin",
+      "status": "Injured Reserve",
+      "date": "2026-10-11T21:06Z",
+      "comment": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
      },
      {
       "name": "Aidan Thompson",
@@ -2152,13 +2179,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 16 of 40"
+      "detail": "Score 18 of 40"
      },
      {
       "rule": "Goalie",
       "name": "NYR's regular goalie starts",
-      "pass": false,
-      "detail": "Joonas Korpisalo listed instead of D. Garand: capped at the Watch list"
+      "pass": true,
+      "detail": "Dylan Garand (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -2173,12 +2200,10 @@
     "warnings": [
      "Info: CBJ starting its backup goalie (Jet Greaves)"
     ],
-    "flags": [
-     "NYR backup goalie starting (Joonas Korpisalo)"
-    ],
-    "score": 16,
+    "flags": [],
+    "score": 18,
     "max": 40,
-    "band": "red",
+    "band": "yellow",
     "parts": [
      {
       "key": "fav_metrics",
@@ -2195,7 +2220,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 2,
+      "points": 4,
       "max": 4
      },
      {
@@ -2475,7 +2500,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (NYR #18, CBJ #29). NYR start their backup goalie, Joonas Korpisalo (regular: D. Garand). NYR 1-2-0 in its last 3, CBJ 2-1-0; CBJ played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (NYR #18, CBJ #29). Dylan Garand in goal for NYR (confirmed). NYR 1-2-0 in its last 3, CBJ 2-1-0; CBJ played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC13CBJNYR",
@@ -2495,17 +2520,17 @@
    "venue": "Enterprise Center",
    "favorite": "away",
    "line": {
-    "details": "TB -122",
-    "provider": "Draft Kings",
+    "details": "TB -125",
+    "provider": "DraftKings",
     "ml_home": null,
-    "ml_away": -122,
+    "ml_away": -125,
     "puck_line": 1.5,
     "total": 6.5,
-    "fav_price": 0.5495
+    "fav_price": 0.5556
    },
    "spread": {
-    "details": "TB -122",
-    "provider": "Draft Kings",
+    "details": "TB -125",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -2699,6 +2724,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-07T18:05Z",
       "comment": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
+     },
+     {
+      "name": "Torey Krug",
+      "last": "Krug",
+      "status": "Injured Reserve",
+      "date": "2026-10-13T01:42Z",
+      "comment": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
      }
     ],
     "injuries_known": true,
@@ -2938,7 +2970,7 @@
     "key_long_term": [
      "Brandon Hagel"
     ],
-    "spread_text": "-122"
+    "spread_text": "-125"
    },
    "scoring": {
     "scored": true,
@@ -3309,7 +3341,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Sun Dec 13, 7:00 AM PT"
+  "built_label": "Sun Dec 13, 8:15 AM PT"
  },
  "power_table": [
   {
