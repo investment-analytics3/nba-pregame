@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-13T14:00:45-08:00",
- "built_label": "Sun Dec 13, 2:00 PM PT",
+ "built_at": "2026-12-13T15:00:45-08:00",
+ "built_label": "Sun Dec 13, 3:00 PM PT",
  "games": [
   {
    "id": "401873118",
@@ -11,16 +11,16 @@
    "kick_pt": "Sun 1:05 PM PT",
    "day_et": "2026-12-13",
    "state": "in",
-   "detail": "9:48 - 2nd",
+   "detail": "7:59 - 3rd",
    "neutral": false,
    "venue": "Allegiant Stadium",
    "home_code": "LV",
    "away_code": "LAC",
    "score": {
-    "home": 6,
-    "away": 14
+    "home": 9,
+    "away": 21
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 5.5,
    "total": 43.5,
    "total_open": 43.5,
@@ -699,16 +699,16 @@
    "kick_pt": "Sun 1:25 PM PT",
    "day_et": "2026-12-13",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "Halftime",
    "neutral": false,
    "venue": "Lumen Field",
    "home_code": "SEA",
    "away_code": "NYG",
    "score": {
-    "home": 7,
-    "away": 7
+    "home": 17,
+    "away": 10
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -7.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -1321,16 +1321,16 @@
    "kick_pt": "Sun 1:25 PM PT",
    "day_et": "2026-12-13",
    "state": "in",
-   "detail": "15:00 - 2nd",
+   "detail": "12:06 - 3rd",
    "neutral": false,
    "venue": "Levi's Stadium",
    "home_code": "SF",
    "away_code": "LA",
    "score": {
-    "home": 7,
-    "away": 3
+    "home": 17,
+    "away": 6
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 46.5,
    "total_open": 49.5,
@@ -1768,11 +1768,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 51.5,
    "total_open": 49.5,
-   "fav_ml": -150.0,
+   "fav_ml": -151.0,
    "favorite": "away",
    "spread": -2.5,
    "movement": 4.0,
@@ -2378,11 +2378,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.0,
    "total": 37.5,
    "total_open": 44.5,
-   "fav_ml": -284.0,
+   "fav_ml": -285.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 3.5,
@@ -2826,7 +2826,7 @@
     "home": 9,
     "away": 10
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 4.5,
    "total": 39.5,
    "total_open": 43.5,
@@ -3268,7 +3268,7 @@
     "home": 32,
     "away": 33
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -6.0,
    "total": 43.5,
    "total_open": 48.5,
@@ -3703,7 +3703,7 @@
     "home": 52,
     "away": 35
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -2.5,
    "total": 45.5,
    "total_open": 43.5,
@@ -3895,20 +3895,29 @@
     "injuries_known": true,
     "key_out": [
      "Asim Richards",
-     "Bryce Lance"
+     "Bryce Lance",
+     "Tyler Shough"
     ],
     "key_questionable": [
      "Pete Werner"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
+    "qb_out": [
+     "Tyler Shough"
+    ],
+    "qb_active": false,
+    "qb_reset": "Tyler Shough out",
     "injury_list": [
      {
       "name": "Jalen Moreno-Cropper",
       "pos": "WR",
       "status": "Questionable"
+     },
+     {
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "status": "Out"
      },
      {
       "name": "Pete Werner",
@@ -3923,11 +3932,6 @@
      {
       "name": "Asim Richards",
       "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Nathan Shepherd",
-      "pos": "DT",
       "status": "Out"
      }
     ],
@@ -4032,6 +4036,10 @@
      "adjusted_recent_gap": 0.057
     },
     "flags": [
+     {
+      "level": "red",
+      "text": "Underdog QB change (Tyler Shough out): call capped at Lean"
+     },
      {
       "level": "yellow",
       "text": "Line moved +4.5 toward the favorite (4+): downgrade"
@@ -4148,7 +4156,7 @@
     "home": 30,
     "away": 20
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 49.5,
    "total_open": 48.5,
@@ -4336,12 +4344,19 @@
     "key_out": [
      "Kahlil Benson"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Patrick Mahomes"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "status": "Questionable"
+     },
      {
       "name": "Kahlil Benson",
       "pos": "OT",
@@ -4360,11 +4375,6 @@
      {
       "name": "Diego Pounds",
       "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Tyreke Smith",
-      "pos": "DE",
       "status": "Out"
      }
     ],
@@ -4476,6 +4486,10 @@
      {
       "level": "red",
       "text": "CIN top 10 in power ranking: ESPN FPI #9 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Patrick Mahomes"
      }
     ],
     "under": {
@@ -4734,7 +4748,7 @@
     "home": 27,
     "away": 13
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 37.5,
    "total_open": 40.5,
@@ -5166,7 +5180,7 @@
     "home": 31,
     "away": 24
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -7.5,
    "total": 53.5,
    "total_open": 47.5,
@@ -5256,9 +5270,9 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Jahmyr Gibbs",
-      "pos": "RB",
-      "status": "Out"
+      "name": "Blake Miller",
+      "pos": "OT",
+      "status": "Questionable"
      },
      {
       "name": "Sione Vaki",
@@ -5266,9 +5280,9 @@
       "status": "Questionable"
      },
      {
-      "name": "Blake Miller",
-      "pos": "OT",
-      "status": "Questionable"
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "status": "Out"
      },
      {
       "name": "Seth McLaughlin",
@@ -5826,7 +5840,7 @@
     "home": 23,
     "away": 29
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -5.5,
    "total": 39.5,
    "total_open": 46.5,
@@ -5916,6 +5930,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
       "name": "Will Kacmarek",
       "pos": "TE",
       "status": "Questionable"
@@ -5923,11 +5942,6 @@
      {
       "name": "Jaylin Simpson",
       "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Caleb Douglas",
-      "pos": "WR",
       "status": "Questionable"
      },
      {
@@ -6026,13 +6040,13 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Austin Booker",
-      "pos": "DE",
+      "name": "Devin Bush",
+      "pos": "LB",
       "status": "Questionable"
      },
      {
-      "name": "Devin Bush",
-      "pos": "LB",
+      "name": "Austin Booker",
+      "pos": "DE",
       "status": "Questionable"
      },
      {
@@ -6459,7 +6473,7 @@
     "home": 22,
     "away": 24
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -5.5,
    "total": 43.5,
    "total_open": 40.5,
@@ -7056,7 +7070,7 @@
     "home": 0,
     "away": 27
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -5.5,
    "total": 41.5,
    "total_open": 46.5,
@@ -7483,7 +7497,7 @@
     "home": 22,
     "away": 19
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -2.5,
    "total": 44.5,
    "total_open": 44.5,
@@ -7571,6 +7585,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Sam Cosmi",
+      "pos": "G",
+      "status": "Questionable"
+     },
+     {
       "name": "Dyami Brown",
       "pos": "WR",
       "status": "Questionable"
@@ -7588,11 +7607,6 @@
      {
       "name": "Antonio Williams",
       "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Esa Pole",
-      "pos": "OT",
       "status": "Out"
      }
     ],
@@ -7938,6 +7952,6 @@
   "watch": 2,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sun Dec 13, 2:00 PM PT"
+  "built_label": "Sun Dec 13, 3:00 PM PT"
  }
 }
