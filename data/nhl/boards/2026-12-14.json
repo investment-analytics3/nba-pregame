@@ -3,10 +3,10 @@
  "date_label": "Monday, December 14",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-13T23:15:43-08:00",
- "built_label": "Sun Dec 13, 11:15 PM PT",
- "metrics_through": "2026-12-12",
- "metrics_through_label": "Dec 12",
+ "built_at": "2026-12-14T06:00:59-08:00",
+ "built_label": "Mon Dec 14, 6:00 AM PT",
+ "metrics_through": "2026-12-13",
+ "metrics_through_label": "Dec 13",
  "max": 40,
  "top": 7,
  "bottom_from": 26,
@@ -30,16 +30,16 @@
    "venue": "Canadian Tire Centre",
    "favorite": "home",
    "line": {
-    "details": "OTT -175",
+    "details": "OTT -180",
     "provider": "DraftKings",
-    "ml_home": -175,
+    "ml_home": -180,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 5.5,
-    "fav_price": 0.6364
+    "fav_price": 0.6429
    },
    "spread": {
-    "details": "OTT -175",
+    "details": "OTT -180",
     "provider": "DraftKings",
     "puck_line": -1.5
    },
@@ -64,9 +64,9 @@
      "pk": 80.8,
      "ranks": {
       "xgf": 7,
-      "xga60": 1,
+      "xga60": 2,
       "gsax": 8,
-      "st": 26,
+      "st": 27,
       "xgf60": 13
      }
     },
@@ -81,10 +81,10 @@
      "pk": 100.0,
      "ranks": {
       "xgf": 15,
-      "xga60": 8,
+      "xga60": 9,
       "gsax": 2,
-      "st": 8,
-      "xgf60": 25
+      "st": 9,
+      "xgf60": 24
      }
     },
     "last3_games": [
@@ -237,7 +237,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-175"
+    "spread_text": "-180"
    },
    "away": {
     "id": "2",
@@ -259,9 +259,9 @@
      "pp": 15.6,
      "pk": 72.6,
      "ranks": {
-      "xgf": 15,
+      "xgf": 16,
       "xga60": 20,
-      "gsax": 18,
+      "gsax": 17,
       "st": 30,
       "xgf60": 11
      }
@@ -277,9 +277,9 @@
      "pk": 70.0,
      "ranks": {
       "xgf": 11,
-      "xga60": 23,
-      "gsax": 13,
-      "st": 29,
+      "xga60": 21,
+      "gsax": 12,
+      "st": 28,
       "xgf60": 7
      }
     },
@@ -376,8 +376,8 @@
     "b2b": false,
     "power": {
      "rank": 19,
-     "own": 18,
-     "avg": 19.0,
+     "own": 19,
+     "avg": 19.5,
      "espn": 20
     },
     "goalie": {
@@ -469,7 +469,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": true,
-      "detail": "Score 26 of 40"
+      "detail": "Score 25 of 40"
      },
      {
       "rule": "Goalie",
@@ -491,7 +491,7 @@
      "Info: BUF starting its backup goalie (Colten Ellis)"
     ],
     "flags": [],
-    "score": 26,
+    "score": 25,
     "max": 40,
     "band": "green",
     "parts": [
@@ -504,7 +504,7 @@
      {
       "key": "dog_metrics",
       "label": "Underdog metrics",
-      "points": 11,
+      "points": 10,
       "max": 16
      },
      {
@@ -553,7 +553,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 25,
+        "rank": 24,
         "color": "red"
        },
        {
@@ -569,8 +569,8 @@
         "role": "dog",
         "window": "last5",
         "metric": "xga60",
-        "rank": 23,
-        "color": "green"
+        "rank": 21,
+        "color": "yellow"
        }
       ]
      },
@@ -586,7 +586,7 @@
         "role": "fav",
         "window": "season",
         "metric": "xga60",
-        "rank": 1,
+        "rank": 2,
         "color": "green"
        },
        {
@@ -594,7 +594,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "xga60",
-        "rank": 8,
+        "rank": 9,
         "color": "green"
        },
        {
@@ -643,7 +643,7 @@
         "role": "dog",
         "window": "season",
         "metric": "xgf",
-        "rank": 15,
+        "rank": 16,
         "color": "yellow"
        },
        {
@@ -684,7 +684,7 @@
         "role": "dog",
         "window": "season",
         "metric": "gsax",
-        "rank": 18,
+        "rank": 17,
         "color": "yellow"
        },
        {
@@ -692,7 +692,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "gsax",
-        "rank": 13,
+        "rank": 12,
         "color": "yellow"
        }
       ]
@@ -709,7 +709,7 @@
         "role": "fav",
         "window": "season",
         "metric": "st",
-        "rank": 26,
+        "rank": 27,
         "color": "red"
        },
        {
@@ -717,7 +717,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "st",
-        "rank": 8,
+        "rank": 9,
         "color": "green"
        },
        {
@@ -733,7 +733,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "st",
-        "rank": 29,
+        "rank": 28,
         "color": "green"
        }
       ]
@@ -745,7 +745,7 @@
       "label": "Offense vs offense",
       "fav_metric": "xgf60",
       "dog_metric": "xgf60",
-      "fav_rank": 25,
+      "fav_rank": 24,
       "dog_rank": 7,
       "counts": true,
       "met": false
@@ -755,8 +755,8 @@
       "label": "Defense vs defense",
       "fav_metric": "xga60",
       "dog_metric": "xga60",
-      "fav_rank": 8,
-      "dog_rank": 23,
+      "fav_rank": 9,
+      "dog_rank": 21,
       "counts": true,
       "met": false
      },
@@ -765,7 +765,7 @@
       "label": "Defense vs offense",
       "fav_metric": "xga60",
       "dog_metric": "xgf60",
-      "fav_rank": 8,
+      "fav_rank": 9,
       "dog_rank": 7,
       "counts": true,
       "met": false
@@ -775,8 +775,8 @@
       "label": "Offense vs defense",
       "fav_metric": "xgf60",
       "dog_metric": "xga60",
-      "fav_rank": 25,
-      "dog_rank": 23,
+      "fav_rank": 24,
+      "dog_rank": 21,
       "counts": false,
       "met": false
      }
@@ -790,13 +790,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (OTT #4, BUF #19). Linus Ullmark in goal for OTT (probable). Biggest edge over the last 5: PP%+PK% (OTT #8, BUF #29). OTT 2-0-1 in its last 3, BUF 1-2-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (OTT #4, BUF #19). Linus Ullmark in goal for OTT (probable). Biggest edge over the last 5: PP%+PK% (OTT #9, BUF #28). OTT 2-0-1 in its last 3, BUF 1-2-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC14BUFOTT",
-    "fav_prob": 0.625,
-    "bid": 0.62,
-    "ask": 0.63
+    "fav_prob": 0.635,
+    "bid": 0.63,
+    "ask": 0.64
    },
    "readout": {
     "matchup": "BUF @ OTT",
@@ -969,8 +969,8 @@
       "xgf": 10,
       "xga60": 7,
       "gsax": 25,
-      "st": 21,
-      "xgf60": 21
+      "st": 20,
+      "xgf60": 19
      }
     },
     "last3_games": [
@@ -1157,11 +1157,11 @@
      "pp": 25.0,
      "pk": 45.5,
      "ranks": {
-      "xgf": 25,
+      "xgf": 24,
       "xga60": 15,
       "gsax": 30,
-      "st": 30,
-      "xgf60": 29
+      "st": 29,
+      "xgf60": 28
      }
     },
     "last3_games": [
@@ -1183,7 +1183,7 @@
       "pts": 1,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 13
+      "opp_power_rank": 14
      },
      {
       "game_id": 2026020485,
@@ -1390,7 +1390,7 @@
       "rule": "Matchup",
       "name": "SJS top 7 vs VAN bottom 7 in a matchup (last 5)",
       "pass": true,
-      "detail": "Defense vs offense: SJS #7 vs VAN #29"
+      "detail": "Defense vs offense: SJS #7 vs VAN #28"
      }
     ],
     "fails": [
@@ -1462,7 +1462,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 21,
+        "rank": 19,
         "color": "yellow"
        },
        {
@@ -1519,7 +1519,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 29,
+        "rank": 28,
         "color": "green"
        }
       ]
@@ -1560,7 +1560,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "xgf",
-        "rank": 25,
+        "rank": 24,
         "color": "green"
        }
       ]
@@ -1626,7 +1626,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "st",
-        "rank": 21,
+        "rank": 20,
         "color": "yellow"
        },
        {
@@ -1642,7 +1642,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "st",
-        "rank": 30,
+        "rank": 29,
         "color": "green"
        }
       ]
@@ -1654,8 +1654,8 @@
       "label": "Offense vs offense",
       "fav_metric": "xgf60",
       "dog_metric": "xgf60",
-      "fav_rank": 21,
-      "dog_rank": 29,
+      "fav_rank": 19,
+      "dog_rank": 28,
       "counts": true,
       "met": false
      },
@@ -1675,7 +1675,7 @@
       "fav_metric": "xga60",
       "dog_metric": "xgf60",
       "fav_rank": 7,
-      "dog_rank": 29,
+      "dog_rank": 28,
       "counts": true,
       "met": true
      },
@@ -1684,7 +1684,7 @@
       "label": "Offense vs defense",
       "fav_metric": "xgf60",
       "dog_metric": "xga60",
-      "fav_rank": 21,
+      "fav_rank": 19,
       "dog_rank": 15,
       "counts": false,
       "met": false
@@ -1699,13 +1699,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (SJS #31, VAN #32). Yaroslav Askarov in goal for SJS (probable). Biggest edge over the last 5: xGF% 5v5 (SJS #10, VAN #25). SJS 2-1-0 in its last 3, VAN 1-2-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (SJS #31, VAN #32). Yaroslav Askarov in goal for SJS (probable). SJS 2-1-0 in its last 3, VAN 1-2-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC14VANSJ",
-    "fav_prob": 0.665,
-    "bid": 0.66,
-    "ask": 0.67
+    "fav_prob": 0.675,
+    "bid": 0.67,
+    "ask": 0.68
    },
    "readout": {
     "matchup": "VAN @ SJS",
@@ -1879,7 +1879,7 @@
      "pp": 24.7,
      "pk": 82.6,
      "ranks": {
-      "xgf": 6,
+      "xgf": 5,
       "xga60": 11,
       "gsax": 14,
       "st": 9,
@@ -1898,8 +1898,8 @@
      "ranks": {
       "xgf": 4,
       "xga60": 6,
-      "gsax": 8,
-      "st": 5,
+      "gsax": 6,
+      "st": 4,
       "xgf60": 6
      }
     },
@@ -1922,7 +1922,7 @@
       "pts": 2,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 16
+      "opp_power_rank": 18
      },
      {
       "game_id": 2026020482,
@@ -1932,7 +1932,7 @@
       "pts": 2,
       "opp_pts": 1,
       "extra": true,
-      "opp_power_rank": 18
+      "opp_power_rank": 17
      }
     ],
     "trend_games": [
@@ -2116,9 +2116,9 @@
      "pk": 82.4,
      "ranks": {
       "xgf": 16,
-      "xga60": 21,
-      "gsax": 18,
-      "st": 24,
+      "xga60": 19,
+      "gsax": 17,
+      "st": 23,
       "xgf60": 11
      }
     },
@@ -2141,7 +2141,7 @@
       "pts": 3,
       "opp_pts": 1,
       "extra": false,
-      "opp_power_rank": 16
+      "opp_power_rank": 18
      },
      {
       "game_id": 2026020474,
@@ -2303,7 +2303,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 19 of 40"
+      "detail": "Score 20 of 40"
      },
      {
       "rule": "Goalie",
@@ -2325,14 +2325,14 @@
     "flags": [
      "COL backup goalie starting (Scott Wedgewood)"
     ],
-    "score": 19,
+    "score": 20,
     "max": 40,
     "band": "yellow",
     "parts": [
      {
       "key": "fav_metrics",
       "label": "Favorite metrics",
-      "points": 8,
+      "points": 9,
       "max": 16
      },
      {
@@ -2403,7 +2403,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "xga60",
-        "rank": 21,
+        "rank": 19,
         "color": "yellow"
        }
       ]
@@ -2461,7 +2461,7 @@
         "role": "fav",
         "window": "season",
         "metric": "xgf",
-        "rank": 6,
+        "rank": 5,
         "color": "green"
        },
        {
@@ -2510,7 +2510,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "gsax",
-        "rank": 8,
+        "rank": 6,
         "color": "green"
        },
        {
@@ -2526,7 +2526,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "gsax",
-        "rank": 18,
+        "rank": 17,
         "color": "yellow"
        }
       ]
@@ -2551,7 +2551,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "st",
-        "rank": 5,
+        "rank": 4,
         "color": "green"
        },
        {
@@ -2567,7 +2567,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "st",
-        "rank": 24,
+        "rank": 23,
         "color": "green"
        }
       ]
@@ -2590,7 +2590,7 @@
       "fav_metric": "xga60",
       "dog_metric": "xga60",
       "fav_rank": 6,
-      "dog_rank": 21,
+      "dog_rank": 19,
       "counts": true,
       "met": false
      },
@@ -2610,7 +2610,7 @@
       "fav_metric": "xgf60",
       "dog_metric": "xga60",
       "fav_rank": 6,
-      "dog_rank": 21,
+      "dog_rank": 19,
       "counts": false,
       "met": false
      }
@@ -2624,7 +2624,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (COL #5, UTA #10). COL start their backup goalie, Scott Wedgewood (regular: M. Blackwood). Biggest edge over the last 5: PP%+PK% (COL #5, UTA #24). COL 1-2-0 in its last 3, UTA 2-1-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (COL #5, UTA #10). COL start their backup goalie, Scott Wedgewood (regular: M. Blackwood). Biggest edge over the last 5: PP%+PK% (COL #4, UTA #23). COL 1-2-0 in its last 3, UTA 2-1-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC14UTACOL",
@@ -2677,9 +2677,9 @@
      "pp": 17.8,
      "pk": 80.8,
      "ranks": {
-      "xgf": 27,
+      "xgf": 26,
       "xga60": 22,
-      "gsax": 20,
+      "gsax": 19,
       "st": 19,
       "xgf60": 26
      }
@@ -2695,8 +2695,8 @@
      "pk": 80.0,
      "ranks": {
       "xgf": 6,
-      "xga60": 18,
-      "gsax": 16,
+      "xga60": 17,
+      "gsax": 15,
       "st": 16,
       "xgf60": 2
      }
@@ -2893,7 +2893,7 @@
      "ranks": {
       "xgf": 19,
       "xga60": 13,
-      "gsax": 6,
+      "gsax": 7,
       "st": 12,
       "xgf60": 24
      }
@@ -2909,10 +2909,10 @@
      "pk": 78.6,
      "ranks": {
       "xgf": 27,
-      "xga60": 26,
+      "xga60": 27,
       "gsax": 3,
       "st": 17,
-      "xgf60": 22
+      "xgf60": 20
      }
     },
     "last3_games": [
@@ -3008,8 +3008,8 @@
     "b2b": false,
     "power": {
      "rank": 12,
-     "own": 13,
-     "avg": 11.5,
+     "own": 14,
+     "avg": 12.0,
      "espn": 10
     },
     "goalie": {
@@ -3181,7 +3181,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 22,
+        "rank": 20,
         "color": "yellow"
        },
        {
@@ -3197,7 +3197,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "xga60",
-        "rank": 18,
+        "rank": 17,
         "color": "yellow"
        }
       ]
@@ -3222,7 +3222,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "xga60",
-        "rank": 26,
+        "rank": 27,
         "color": "red"
        },
        {
@@ -3271,7 +3271,7 @@
         "role": "dog",
         "window": "season",
         "metric": "xgf",
-        "rank": 27,
+        "rank": 26,
         "color": "green"
        },
        {
@@ -3296,7 +3296,7 @@
         "role": "fav",
         "window": "season",
         "metric": "gsax",
-        "rank": 6,
+        "rank": 7,
         "color": "green"
        },
        {
@@ -3312,7 +3312,7 @@
         "role": "dog",
         "window": "season",
         "metric": "gsax",
-        "rank": 20,
+        "rank": 19,
         "color": "yellow"
        },
        {
@@ -3320,7 +3320,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "gsax",
-        "rank": 16,
+        "rank": 15,
         "color": "yellow"
        }
       ]
@@ -3373,7 +3373,7 @@
       "label": "Offense vs offense",
       "fav_metric": "xgf60",
       "dog_metric": "xgf60",
-      "fav_rank": 22,
+      "fav_rank": 20,
       "dog_rank": 2,
       "counts": true,
       "met": false
@@ -3383,8 +3383,8 @@
       "label": "Defense vs defense",
       "fav_metric": "xga60",
       "dog_metric": "xga60",
-      "fav_rank": 26,
-      "dog_rank": 18,
+      "fav_rank": 27,
+      "dog_rank": 17,
       "counts": true,
       "met": false
      },
@@ -3393,7 +3393,7 @@
       "label": "Defense vs offense",
       "fav_metric": "xga60",
       "dog_metric": "xgf60",
-      "fav_rank": 26,
+      "fav_rank": 27,
       "dog_rank": 2,
       "counts": true,
       "met": false
@@ -3403,8 +3403,8 @@
       "label": "Offense vs defense",
       "fav_metric": "xgf60",
       "dog_metric": "xga60",
-      "fav_rank": 22,
-      "dog_rank": 18,
+      "fav_rank": 20,
+      "dog_rank": 17,
       "counts": false,
       "met": false
      }
@@ -3474,7 +3474,7 @@
       "xgf": 12,
       "xga60": 18,
       "gsax": 9,
-      "st": 22,
+      "st": 21,
       "xgf60": 8
      }
     },
@@ -3489,8 +3489,8 @@
      "pk": 87.5,
      "ranks": {
       "xgf": 5,
-      "xga60": 11,
-      "gsax": 17,
+      "xga60": 12,
+      "gsax": 16,
       "st": 6,
       "xgf60": 5
      }
@@ -3587,9 +3587,9 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 14,
-     "own": 14,
-     "avg": 14.0,
+     "rank": 13,
+     "own": 13,
+     "avg": 13.5,
      "espn": 14
     },
     "goalie": {
@@ -3671,10 +3671,10 @@
      "pp": 27.7,
      "pk": 80.2,
      "ranks": {
-      "xgf": 22,
-      "xga60": 9,
+      "xgf": 23,
+      "xga60": 8,
       "gsax": 5,
-      "st": 7,
+      "st": 6,
       "xgf60": 31
      }
     },
@@ -3688,11 +3688,11 @@
      "pp": 25.0,
      "pk": 81.8,
      "ranks": {
-      "xgf": 22,
-      "xga60": 10,
+      "xgf": 20,
+      "xga60": 11,
       "gsax": 1,
       "st": 12,
-      "xgf60": 31
+      "xgf60": 30
      }
     },
     "last3_games": [
@@ -3788,8 +3788,8 @@
     "b2b": false,
     "power": {
      "rank": 7,
-     "own": 11,
-     "avg": 7.5,
+     "own": 12,
+     "avg": 8.0,
      "espn": 4
     },
     "goalie": {
@@ -3880,13 +3880,13 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "MTL #14 vs EDM #7"
+      "detail": "MTL #13 vs EDM #7"
      },
      {
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 12 of 40"
+      "detail": "Score 14 of 40"
      },
      {
       "rule": "Goalie",
@@ -3898,15 +3898,15 @@
       "rule": "Matchup",
       "name": "MTL top 7 vs EDM bottom 7 in a matchup (last 5)",
       "pass": true,
-      "detail": "Offense vs offense: MTL #5 vs EDM #31"
+      "detail": "Offense vs offense: MTL #5 vs EDM #30"
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (MTL #14, EDM #7)"
+     "Not a top-7 vs bottom-7 matchup (MTL #13, EDM #7)"
     ],
     "warnings": [],
     "flags": [],
-    "score": 12,
+    "score": 14,
     "max": 40,
     "band": "red",
     "parts": [
@@ -3919,7 +3919,7 @@
      {
       "key": "dog_metrics",
       "label": "Underdog metrics",
-      "points": 3,
+      "points": 5,
       "max": 16
      },
      {
@@ -3976,7 +3976,7 @@
         "role": "dog",
         "window": "season",
         "metric": "xga60",
-        "rank": 9,
+        "rank": 8,
         "color": "red"
        },
        {
@@ -3984,8 +3984,8 @@
         "role": "dog",
         "window": "last5",
         "metric": "xga60",
-        "rank": 10,
-        "color": "red"
+        "rank": 11,
+        "color": "yellow"
        }
       ]
      },
@@ -4009,7 +4009,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "xga60",
-        "rank": 11,
+        "rank": 12,
         "color": "yellow"
        },
        {
@@ -4025,7 +4025,7 @@
         "role": "dog",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 31,
+        "rank": 30,
         "color": "green"
        }
       ]
@@ -4058,15 +4058,15 @@
         "role": "dog",
         "window": "season",
         "metric": "xgf",
-        "rank": 22,
-        "color": "yellow"
+        "rank": 23,
+        "color": "green"
        },
        {
         "team": "EDM",
         "role": "dog",
         "window": "last5",
         "metric": "xgf",
-        "rank": 22,
+        "rank": 20,
         "color": "yellow"
        }
       ]
@@ -4091,7 +4091,7 @@
         "role": "fav",
         "window": "last5",
         "metric": "gsax",
-        "rank": 17,
+        "rank": 16,
         "color": "yellow"
        },
        {
@@ -4124,7 +4124,7 @@
         "role": "fav",
         "window": "season",
         "metric": "st",
-        "rank": 22,
+        "rank": 21,
         "color": "yellow"
        },
        {
@@ -4140,7 +4140,7 @@
         "role": "dog",
         "window": "season",
         "metric": "st",
-        "rank": 7,
+        "rank": 6,
         "color": "red"
        },
        {
@@ -4161,7 +4161,7 @@
       "fav_metric": "xgf60",
       "dog_metric": "xgf60",
       "fav_rank": 5,
-      "dog_rank": 31,
+      "dog_rank": 30,
       "counts": true,
       "met": true
      },
@@ -4170,8 +4170,8 @@
       "label": "Defense vs defense",
       "fav_metric": "xga60",
       "dog_metric": "xga60",
-      "fav_rank": 11,
-      "dog_rank": 10,
+      "fav_rank": 12,
+      "dog_rank": 11,
       "counts": true,
       "met": false
      },
@@ -4180,8 +4180,8 @@
       "label": "Defense vs offense",
       "fav_metric": "xga60",
       "dog_metric": "xgf60",
-      "fav_rank": 11,
-      "dog_rank": 31,
+      "fav_rank": 12,
+      "dog_rank": 30,
       "counts": true,
       "met": false
      },
@@ -4191,7 +4191,7 @@
       "fav_metric": "xgf60",
       "dog_metric": "xga60",
       "fav_rank": 5,
-      "dog_rank": 10,
+      "dog_rank": 11,
       "counts": false,
       "met": false
      }
@@ -4205,13 +4205,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (MTL #14, EDM #7). Jacob Fowler in goal for MTL (probable). Biggest edge over the last 5: xGF% 5v5 (MTL #5, EDM #22). MTL 1-1-1 in its last 3, EDM 3-0-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (MTL #13, EDM #7). Jacob Fowler in goal for MTL (probable). Biggest edge over the last 5: xGF% 5v5 (MTL #5, EDM #20). MTL 1-1-1 in its last 3, EDM 3-0-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC14EDMMTL",
-    "fav_prob": 0.505,
-    "bid": 0.5,
-    "ask": 0.51
+    "fav_prob": 0.515,
+    "bid": 0.51,
+    "ask": 0.52
    }
   }
  ],
@@ -4224,7 +4224,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Sun Dec 13, 11:15 PM PT"
+  "built_label": "Mon Dec 14, 6:00 AM PT"
  },
  "power_table": [
   {
@@ -4272,8 +4272,8 @@
   {
    "abbr": "EDM",
    "rank": 7,
-   "own": 11,
-   "avg": 7.5,
+   "own": 12,
+   "avg": 8.0,
    "espn": 4
   },
   {
@@ -4300,30 +4300,30 @@
   {
    "abbr": "BOS",
    "rank": 11,
-   "own": 12,
-   "avg": 11.5,
+   "own": 11,
+   "avg": 11.0,
    "espn": 11
   },
   {
    "abbr": "FLA",
    "rank": 12,
-   "own": 13,
-   "avg": 11.5,
+   "own": 14,
+   "avg": 12.0,
    "espn": 10
   },
   {
-   "abbr": "NSH",
+   "abbr": "MTL",
    "rank": 13,
-   "own": 15,
+   "own": 13,
    "avg": 13.5,
-   "espn": 12
+   "espn": 14
   },
   {
-   "abbr": "MTL",
+   "abbr": "NSH",
    "rank": 14,
-   "own": 14,
+   "own": 16,
    "avg": 14.0,
-   "espn": 14
+   "espn": 12
   },
   {
    "abbr": "WSH",
@@ -4333,31 +4333,31 @@
    "espn": 19
   },
   {
-   "abbr": "STL",
-   "rank": 16,
-   "own": 16,
-   "avg": 17.0,
-   "espn": 18
-  },
-  {
    "abbr": "NYR",
-   "rank": 17,
-   "own": 17,
-   "avg": 17.0,
+   "rank": 16,
+   "own": 15,
+   "avg": 16.0,
    "espn": 17
   },
   {
    "abbr": "NYI",
-   "rank": 18,
-   "own": 19,
-   "avg": 17.0,
+   "rank": 17,
+   "own": 17,
+   "avg": 16.0,
    "espn": 15
+  },
+  {
+   "abbr": "STL",
+   "rank": 18,
+   "own": 18,
+   "avg": 18.0,
+   "espn": 18
   },
   {
    "abbr": "BUF",
    "rank": 19,
-   "own": 18,
-   "avg": 19.0,
+   "own": 19,
+   "avg": 19.5,
    "espn": 20
   },
   {
@@ -4384,8 +4384,8 @@
   {
    "abbr": "SEA",
    "rank": 23,
-   "own": 27,
-   "avg": 24.0,
+   "own": 28,
+   "avg": 24.5,
    "espn": 21
   },
   {
@@ -4412,8 +4412,8 @@
   {
    "abbr": "CGY",
    "rank": 27,
-   "own": 28,
-   "avg": 27.0,
+   "own": 27,
+   "avg": 26.5,
    "espn": 26
   },
   {
