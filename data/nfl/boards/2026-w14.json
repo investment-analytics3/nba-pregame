@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-14T09:30:50-08:00",
- "built_label": "Mon Dec 14, 9:30 AM PT",
+ "built_at": "2026-12-14T10:46:08-08:00",
+ "built_label": "Mon Dec 14, 10:46 AM PT",
  "games": [
   {
    "id": "401873123",
@@ -20,11 +20,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.0,
    "total": 37.5,
    "total_open": 44.5,
-   "fav_ml": -285.0,
+   "fav_ml": -284.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 3.0,
@@ -468,7 +468,7 @@
     "home": 9,
     "away": 10
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 4.5,
    "total": 39.5,
    "total_open": 43.5,
@@ -913,7 +913,7 @@
     "home": 32,
     "away": 33
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -6.0,
    "total": 43.5,
    "total_open": 48.5,
@@ -1348,7 +1348,7 @@
     "home": 52,
     "away": 35
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 45.5,
    "total_open": 43.5,
@@ -1428,16 +1428,20 @@
     "injuries_known": true,
     "key_out": [
      "Darren Waller",
+     "Devin Lloyd",
      "Patrick Jones II"
     ],
-    "key_questionable": [
-     "Devin Lloyd"
-    ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Devin Lloyd",
+      "pos": "LB",
+      "status": "Out"
+     },
      {
       "name": "Darren Waller",
       "pos": "TE",
@@ -1447,11 +1451,6 @@
       "name": "Patrick Jones II",
       "pos": "LB",
       "status": "Out"
-     },
-     {
-      "name": "Devin Lloyd",
-      "pos": "LB",
-      "status": "Questionable"
      },
      {
       "name": "Ikem Ekwonu",
@@ -1611,7 +1610,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "CAR key starter out: Darren Waller, Patrick Jones II"
+      "detail": "CAR key starter out: Darren Waller, Devin Lloyd, Patrick Jones II"
      },
      {
       "rule": "Power",
@@ -1650,11 +1649,11 @@
      "off_epa"
     ],
     "fails": [
-     "CAR key starter out: Darren Waller, Patrick Jones II",
+     "CAR key starter out: Darren Waller, Devin Lloyd, Patrick Jones II",
      "Would be on the watch list otherwise (score 20)"
     ],
     "failed": [
-     "CAR key starter out: Darren Waller, Patrick Jones II",
+     "CAR key starter out: Darren Waller, Devin Lloyd, Patrick Jones II",
      "Would be on the watch list otherwise (score 20)"
     ],
     "hero": {
@@ -1690,10 +1689,6 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3, 7"
-     },
-     {
-      "level": "yellow",
-      "text": "Favorite questionable: Devin Lloyd"
      },
      {
       "level": "yellow",
@@ -1799,7 +1794,7 @@
     "home": 30,
     "away": 20
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 49.5,
    "total_open": 48.5,
@@ -2387,7 +2382,7 @@
     "home": 27,
     "away": 13
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 37.5,
    "total_open": 40.5,
@@ -2838,7 +2833,7 @@
     "home": 31,
     "away": 24
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -7.5,
    "total": 53.5,
    "total_open": 47.5,
@@ -3500,7 +3495,7 @@
     "home": 23,
     "away": 29
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -5.5,
    "total": 39.5,
    "total_open": 46.5,
@@ -3584,11 +3579,28 @@
     "key_questionable": [
      "Caleb Douglas"
     ],
-    "key_long_term": [],
+    "key_long_term": [
+     "Malik Willis"
+    ],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Malik Willis",
+      "pos": "QB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Chukwuebuka Godrick",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Jared Wayne",
       "pos": "WR",
@@ -3598,21 +3610,6 @@
       "name": "Ollie Gordon II",
       "pos": "RB",
       "status": "Out"
-     },
-     {
-      "name": "Caleb Douglas",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Will Kacmarek",
-      "pos": "TE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Jaylin Simpson",
-      "pos": "S",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -3724,7 +3721,7 @@
      {
       "name": "Stephen Carlson",
       "pos": "TE",
-      "status": "Questionable"
+      "status": "Out"
      }
     ],
     "power": {
@@ -4141,7 +4138,7 @@
     "home": 22,
     "away": 24
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -5.5,
    "total": 43.5,
    "total_open": 40.5,
@@ -4738,7 +4735,7 @@
     "home": 0,
     "away": 27
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -5.5,
    "total": 41.5,
    "total_open": 46.5,
@@ -5160,7 +5157,7 @@
     "home": 22,
     "away": 19
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 44.5,
    "total_open": 44.5,
@@ -5597,7 +5594,7 @@
     "home": 18,
     "away": 41
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 5.5,
    "total": 43.5,
    "total_open": 43.5,
@@ -6292,7 +6289,7 @@
     "home": 38,
     "away": 10
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -7.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -6371,11 +6368,10 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Abraham Lucas"
-    ],
-    "key_questionable": [
+     "Abraham Lucas",
      "Ty Okada"
     ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
@@ -6394,7 +6390,7 @@
      {
       "name": "Ty Okada",
       "pos": "S",
-      "status": "Questionable"
+      "status": "Doubtful"
      },
      {
       "name": "Irv Charles",
@@ -6483,6 +6479,7 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
+     "Bryan Hudson",
      "Darnell Mooney",
      "Jevon Holland"
     ],
@@ -6491,6 +6488,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Bryan Hudson",
+      "pos": "C",
+      "status": "Questionable"
+     },
      {
       "name": "Darnell Mooney",
       "pos": "WR",
@@ -6509,11 +6511,6 @@
      {
       "name": "Jaxson Dart",
       "pos": "QB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Korie Black",
-      "pos": "CB",
       "status": "Injured Reserve"
      }
     ],
@@ -6550,7 +6547,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "SEA key starter out: Abraham Lucas"
+      "detail": "SEA key starter out: Abraham Lucas, Ty Okada"
      },
      {
       "rule": "Power",
@@ -6590,11 +6587,11 @@
      "def_sr"
     ],
     "fails": [
-     "SEA key starter out: Abraham Lucas",
+     "SEA key starter out: Abraham Lucas, Ty Okada",
      "Would be on the watch list otherwise (score 24)"
     ],
     "failed": [
-     "SEA key starter out: Abraham Lucas",
+     "SEA key starter out: Abraham Lucas, Ty Okada",
      "Would be on the watch list otherwise (score 24)"
     ],
     "hero": {
@@ -6621,11 +6618,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Ty Okada"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Darnell Mooney, Jevon Holland"
+      "text": "Underdog questionable: Bryan Hudson, Darnell Mooney, Jevon Holland"
      }
     ],
     "under": {
@@ -6928,7 +6921,7 @@
     "home": 27,
     "away": 12
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 46.5,
    "total_open": 49.5,
@@ -7377,7 +7370,7 @@
     "home": 37,
     "away": 40
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 51.5,
    "total_open": 49.5,
@@ -7468,14 +7461,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Skyy Moore",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
       "name": "Tucker Kraft",
       "pos": "TE",
       "status": "Doubtful"
+     },
+     {
+      "name": "Skyy Moore",
+      "pos": "WR",
+      "status": "Out"
      },
      {
       "name": "Brandon Cisse",
@@ -8002,6 +7995,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 14, 9:30 AM PT"
+  "built_label": "Mon Dec 14, 10:46 AM PT"
  }
 }
