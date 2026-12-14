@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-14T11:45:47-08:00",
- "built_label": "Mon Dec 14, 11:45 AM PT",
+ "built_at": "2026-12-14T12:45:39-08:00",
+ "built_label": "Mon Dec 14, 12:45 PM PT",
  "games": [
   {
    "id": "401873123",
@@ -24,7 +24,7 @@
    "open_spread": -3.0,
    "total": 37.5,
    "total_open": 44.5,
-   "fav_ml": -279.0,
+   "fav_ml": -276.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 3.0,
@@ -1114,6 +1114,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Alex Anzalone",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "Antoine Winfield Jr.",
       "pos": "S",
       "status": "Out"
@@ -1122,11 +1127,6 @@
       "name": "Justin Skule",
       "pos": "OT",
       "status": "Out"
-     },
-     {
-      "name": "Alex Anzalone",
-      "pos": "LB",
-      "status": "Questionable"
      },
      {
       "name": "Chris Godwin Jr.",
@@ -2912,15 +2912,21 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Blake Miller",
-     "Jahmyr Gibbs"
+     "Blake Miller"
     ],
     "key_questionable": [],
-    "key_long_term": [],
+    "key_long_term": [
+     "Chuck Clark"
+    ],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Chuck Clark",
+      "pos": "S",
+      "status": "Suspension"
+     },
      {
       "name": "Sione Vaki",
       "pos": "RB",
@@ -2939,11 +2945,6 @@
      {
       "name": "Blake Miller",
       "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Jahmyr Gibbs",
-      "pos": "RB",
       "status": "Out"
      }
     ],
@@ -3091,7 +3092,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "DET key starter out: Blake Miller, Jahmyr Gibbs"
+      "detail": "DET key starter out: Blake Miller (on injured reserve, not counted: Chuck Clark)"
      },
      {
       "rule": "Power",
@@ -3131,11 +3132,11 @@
      "off_sr"
     ],
     "fails": [
-     "DET key starter out: Blake Miller, Jahmyr Gibbs",
+     "DET key starter out: Blake Miller",
      "Would be on the watch list otherwise (score 23)"
     ],
     "failed": [
-     "DET key starter out: Blake Miller, Jahmyr Gibbs",
+     "DET key starter out: Blake Miller",
      "Would be on the watch list otherwise (score 23)"
     ],
     "hero": {
@@ -3568,19 +3569,28 @@
      "rank": 39
     },
     "injuries_known": true,
-    "key_out": [
-     "Ollie Gordon"
-    ],
+    "key_out": [],
     "key_questionable": [
      "Caleb Douglas"
     ],
     "key_long_term": [
+     "Chris Johnson",
      "Malik Willis"
     ],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Chris Johnson",
+      "pos": "CB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Will Kacmarek",
+      "pos": "TE",
+      "status": "Questionable"
+     },
      {
       "name": "Malik Willis",
       "pos": "QB",
@@ -3595,16 +3605,6 @@
       "name": "Caleb Douglas",
       "pos": "WR",
       "status": "Questionable"
-     },
-     {
-      "name": "Jared Wayne",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Ollie Gordon II",
-      "pos": "RB",
-      "status": "Out"
      }
     ],
     "power": {
@@ -3694,6 +3694,16 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Cam Lewis",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Stephen Carlson",
+      "pos": "TE",
+      "status": "Out"
+     },
+     {
       "name": "Colston Loveland",
       "pos": "TE",
       "status": "Out"
@@ -3707,16 +3717,6 @@
       "name": "Austin Booker",
       "pos": "DE",
       "status": "Questionable"
-     },
-     {
-      "name": "Cam Lewis",
-      "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Stephen Carlson",
-      "pos": "TE",
-      "status": "Out"
      }
     ],
     "power": {
@@ -4809,15 +4809,21 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Dallas Goedert",
      "Riq Woolen"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Jalyx Hunt"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Jalyx Hunt",
+      "pos": "LB",
+      "status": "Questionable"
+     },
      {
       "name": "Riq Woolen",
       "pos": "CB",
@@ -4836,11 +4842,6 @@
      {
       "name": "Jonathan Jones",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Dallas Goedert",
-      "pos": "TE",
       "status": "Out"
      }
     ],
@@ -4986,7 +4987,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "PHI key starter out: Dallas Goedert, Riq Woolen"
+      "detail": "PHI key starter out: Riq Woolen"
      },
      {
       "rule": "Power",
@@ -5023,10 +5024,10 @@
     ],
     "qualifiers": [],
     "fails": [
-     "PHI key starter out: Dallas Goedert, Riq Woolen"
+     "PHI key starter out: Riq Woolen"
     ],
     "failed": [
-     "PHI key starter out: Dallas Goedert, Riq Woolen"
+     "PHI key starter out: Riq Woolen"
     ],
     "hero": {
      "score": 17,
@@ -5053,6 +5054,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Jalyx Hunt"
      },
      {
       "level": "yellow",
@@ -5246,6 +5251,11 @@
       "status": "Out"
      },
      {
+      "name": "Dyami Brown",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
       "name": "Charles Omenihu",
       "pos": "DE",
       "status": "Out"
@@ -5253,11 +5263,6 @@
      {
       "name": "Sam Cosmi",
       "pos": "G",
-      "status": "Questionable"
-     },
-     {
-      "name": "Dyami Brown",
-      "pos": "WR",
       "status": "Questionable"
      },
      {
@@ -7456,6 +7461,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Brandon Cisse",
+      "pos": "CB",
+      "status": "Doubtful"
+     },
+     {
       "name": "Tucker Kraft",
       "pos": "TE",
       "status": "Doubtful"
@@ -7464,11 +7474,6 @@
       "name": "Skyy Moore",
       "pos": "WR",
       "status": "Out"
-     },
-     {
-      "name": "Brandon Cisse",
-      "pos": "CB",
-      "status": "Doubtful"
      },
      {
       "name": "Karl Brooks",
@@ -7990,6 +7995,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 14, 11:45 AM PT"
+  "built_label": "Mon Dec 14, 12:45 PM PT"
  }
 }
