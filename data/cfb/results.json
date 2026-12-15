@@ -3917,8 +3917,8 @@
    "opponent": "TTU",
    "fav_site": "home",
    "fav_side": "home",
-   "line": "-8.5",
-   "line_num": 8.5,
+   "line": "-7.5",
+   "line_num": 7.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -4291,33 +4291,79 @@
    "period_label": "Bowls & CFP",
    "date": "2026-12-18",
    "start_utc": "2026-12-19T01:00:00+00:00",
-   "favorite": "BYU",
-   "opponent": "IU",
-   "fav_site": "home",
-   "fav_side": "home",
+   "favorite": "IU",
+   "opponent": "BYU",
+   "fav_site": "away",
+   "fav_side": "away",
    "line": "-1.5",
    "line_num": 1.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 14,
-   "band": "red",
+   "score": 18,
+   "band": "yellow",
    "flag": "No",
    "fav_team": {
-    "record": "10-2",
-    "form": "WW",
-    "pr": 15,
-    "rest": "20 days",
-    "rest_days": 20
-   },
-   "opp_team": {
     "record": "11-2",
     "form": "WW",
     "pr": 6,
     "rest": "13 days",
     "rest_days": 13
    },
+   "opp_team": {
+    "record": "10-2",
+    "form": "WW",
+    "pr": 15,
+    "rest": "20 days",
+    "rest_days": 20
+   },
    "fav_metrics": {
+    "season": {
+     "off_epa": {
+      "v": "+0.152",
+      "r": 24,
+      "c": "green"
+     },
+     "off_sr": {
+      "v": "44.2%",
+      "r": 65,
+      "c": "yellow"
+     },
+     "def_epa": {
+      "v": "-0.101",
+      "r": 15,
+      "c": "green"
+     },
+     "def_sr": {
+      "v": "37.3%",
+      "r": 7,
+      "c": "green"
+     }
+    },
+    "last3": {
+     "off_epa": {
+      "v": "+0.081",
+      "r": 54,
+      "c": "yellow"
+     },
+     "off_sr": {
+      "v": "38.6%",
+      "r": 110,
+      "c": "yellow"
+     },
+     "def_epa": {
+      "v": "-0.041",
+      "r": 36,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "40.8%",
+      "r": 48,
+      "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
     "season": {
      "off_epa": {
       "v": "+0.144",
@@ -4359,53 +4405,7 @@
      "def_sr": {
       "v": "37.9%",
       "r": 21,
-      "c": "green"
-     }
-    }
-   },
-   "opp_metrics": {
-    "season": {
-     "off_epa": {
-      "v": "+0.152",
-      "r": 24,
       "c": "red"
-     },
-     "off_sr": {
-      "v": "44.2%",
-      "r": 65,
-      "c": "yellow"
-     },
-     "def_epa": {
-      "v": "-0.101",
-      "r": 15,
-      "c": "red"
-     },
-     "def_sr": {
-      "v": "37.3%",
-      "r": 7,
-      "c": "deep-red"
-     }
-    },
-    "last3": {
-     "off_epa": {
-      "v": "+0.081",
-      "r": 54,
-      "c": "yellow"
-     },
-     "off_sr": {
-      "v": "38.6%",
-      "r": 110,
-      "c": "yellow"
-     },
-     "def_epa": {
-      "v": "-0.041",
-      "r": 36,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "40.8%",
-      "r": 48,
-      "c": "yellow"
      }
     }
    },

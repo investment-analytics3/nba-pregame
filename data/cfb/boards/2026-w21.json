@@ -1,16 +1,16 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-15T14:30:52-08:00",
- "built_label": "Tue Dec 15, 2:30 PM PT",
+ "built_at": "2026-12-15T15:31:04-08:00",
+ "built_label": "Tue Dec 15, 3:31 PM PT",
  "games": [
   {
    "id": "401874403",
    "kick_utc": "2026-12-15T22:30:00+00:00",
    "kick_pt": "Tue 2:30 PM PT",
    "day_et": "2026-12-15",
-   "state": "pre",
-   "detail": "12/15 - 5:30 PM EST",
+   "state": "in",
+   "detail": "6:58 - 2nd",
    "neutral": true,
    "venue": "Cramton Bowl",
    "favorite": "home",
@@ -418,8 +418,8 @@
     "updated": "2026-12-15T05:58-08:00"
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 7,
+    "away": 17
    }
   },
   {
@@ -435,7 +435,7 @@
    "fav_home": true,
    "spread": -13.5,
    "open_spread": -11.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 55.5,
    "fav_ml": -440.0,
    "movement": 2.0,
@@ -810,7 +810,7 @@
    "fav_home": true,
    "spread": -4.0,
    "open_spread": -6.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 55.5,
    "fav_ml": -180.0,
    "movement": -2.0,
@@ -1023,7 +1023,7 @@
    "fav_home": false,
    "spread": -2.5,
    "open_spread": -3.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 67.5,
    "fav_ml": -125.0,
    "movement": -0.5,
@@ -1236,7 +1236,7 @@
    "fav_home": true,
    "spread": -14.0,
    "open_spread": -11.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 54.5,
    "fav_ml": -550.0,
    "movement": 2.5,
@@ -1447,14 +1447,14 @@
    "detail": "12/18 - 8:00 PM EST",
    "neutral": false,
    "venue": "LaVell Edwards Stadium",
-   "favorite": "home",
-   "fav_home": true,
+   "favorite": "away",
+   "fav_home": false,
    "spread": -1.5,
-   "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "open_spread": -2.5,
+   "line_source": "DraftKings",
    "total": 44.5,
-   "fav_ml": -112.0,
-   "movement": 4.0,
+   "fav_ml": -108.0,
+   "movement": -1.0,
    "home": {
     "code": 252,
     "abbr": "BYU",
@@ -1587,8 +1587,8 @@
     "injury_list": [],
     "fpi_win": 0.484
    },
-   "fav": 252,
-   "dog": 84,
+   "fav": 84,
+   "dog": 252,
    "scoring": {
     "qualified": false,
     "tier": "out",
@@ -1602,13 +1602,13 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 14 of 40"
+      "detail": "Score 18 of 40"
      },
      {
       "rule": "B",
       "name": "Last-3 mismatch (3 of 4) with a season floor",
       "pass": false,
-      "detail": "\u2717 BYU last-3 top 25 in 1 of 4 \u00b7 \u2717 IU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 BYU season top half (1-69) in all four \u00b7 \u2717 IU season top 25: Off EPA/play #24, Def EPA allowed #15, Def success allowed #7"
+      "detail": "\u2717 IU last-3 top 25 in 0 of 4 \u00b7 \u2717 BYU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 IU season top half (1-69) in all four \u00b7 \u2713 BYU season top 25 in none"
      },
      {
       "rule": "Injury",
@@ -1620,20 +1620,21 @@
       "rule": "Power",
       "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
       "pass": false,
-      "detail": "IU ranked: AP Top 25 #8, CFP #9, ESPN FPI #8"
+      "detail": "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #16"
      }
     ],
     "fails": [
-     "IU ranked: AP Top 25 #8, CFP #9, ESPN FPI #8"
+     "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #16",
+     "Would be on the watch list otherwise (score 18)"
     ],
     "hero": {
-     "score": 14,
-     "band": "red",
+     "score": 18,
+     "band": "yellow",
      "parts": {
-      "fav_strength": 1,
-      "dog_weakness": 5,
+      "fav_strength": 4,
+      "dog_weakness": 7,
       "health": 4,
-      "home": 1,
+      "home": 0,
       "rest": 1,
       "form": 2
      },
@@ -1643,11 +1644,11 @@
     "flags": [
      {
       "level": "red",
-      "text": "IU ranked: AP Top 25 #8, CFP #9, ESPN FPI #8 (no track)"
+      "text": "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #16 (no track)"
      },
      {
       "level": "yellow",
-      "text": "No injury report for BYU yet: check before betting"
+      "text": "No injury report for IU yet: check before betting"
      }
     ]
    },
@@ -1672,7 +1673,7 @@
    "fav_home": true,
    "spread": -4.5,
    "open_spread": -6.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 36.5,
    "fav_ml": -225.0,
    "movement": -1.5,
@@ -1894,7 +1895,7 @@
    "fav_home": true,
    "spread": -18.5,
    "open_spread": -21.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -1200.0,
    "movement": -2.5,
@@ -2114,12 +2115,12 @@
    "venue": "Hard Rock Stadium",
    "favorite": "home",
    "fav_home": true,
-   "spread": -8.5,
+   "spread": -7.5,
    "open_spread": -6.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 61.5,
-   "fav_ml": -375.0,
-   "movement": 2.0,
+   "fav_ml": -345.0,
+   "movement": 1.0,
    "home": {
     "code": 2390,
     "abbr": "MIA",
@@ -2320,9 +2321,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC19TTUMIA",
-    "fav_prob": 0.745,
-    "bid": 0.74,
-    "ask": 0.75
+    "fav_prob": 0.735,
+    "bid": 0.73,
+    "ask": 0.74
    }
   },
   {
@@ -2338,7 +2339,7 @@
    "fav_home": false,
    "spread": -6.0,
    "open_spread": -4.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 52.5,
    "fav_ml": -225.0,
    "movement": 2.0,
@@ -2545,7 +2546,7 @@
    "fav_home": true,
    "spread": -13.5,
    "open_spread": -7.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 55.5,
    "fav_ml": -440.0,
    "movement": 6.0,
@@ -2758,7 +2759,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 55.5,
    "fav_ml": -142.0,
    "movement": 5.5,
@@ -2971,7 +2972,7 @@
    "fav_home": true,
    "spread": -7.5,
    "open_spread": -7.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 53.5,
    "fav_ml": -290.0,
    "movement": 0.0,
@@ -3166,8 +3167,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC22TOLGASO",
-    "fav_prob": 0.71,
-    "bid": 0.7,
+    "fav_prob": 0.715,
+    "bid": 0.71,
     "ask": 0.72
    }
   },
@@ -3184,7 +3185,7 @@
    "fav_home": true,
    "spread": -6.0,
    "open_spread": -4.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 50.5,
    "fav_ml": -230.0,
    "movement": 1.5,
@@ -3399,7 +3400,7 @@
    "fav_home": false,
    "spread": -2.5,
    "open_spread": 1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 50.5,
    "fav_ml": -135.0,
    "movement": 4.0,
@@ -3612,7 +3613,7 @@
    "fav_home": true,
    "spread": -8.5,
    "open_spread": -7.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 53.5,
    "fav_ml": -305.0,
    "movement": 1.0,
@@ -3811,9 +3812,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC23UTSAAFA",
-    "fav_prob": 0.715,
+    "fav_prob": 0.72,
     "bid": 0.71,
-    "ask": 0.72
+    "ask": 0.73
    }
   },
   {
@@ -3829,7 +3830,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 65.5,
    "fav_ml": -130.0,
    "movement": 1.0,
@@ -4042,7 +4043,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 43.5,
    "fav_ml": -155.0,
    "movement": 0.5,
@@ -4261,7 +4262,7 @@
    "fav_home": false,
    "spread": -2.5,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 45.5,
    "fav_ml": -130.0,
    "movement": 0.0,
@@ -4474,7 +4475,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -130.0,
    "movement": 1.0,
@@ -4687,7 +4688,7 @@
    "fav_home": true,
    "spread": -1.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 42.5,
    "fav_ml": -120.0,
    "movement": 0.0,
@@ -4900,7 +4901,7 @@
    "fav_home": false,
    "spread": -3.5,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -185.0,
    "movement": 1.0,
@@ -5113,7 +5114,7 @@
    "fav_home": true,
    "spread": -6.5,
    "open_spread": -4.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 47.5,
    "fav_ml": -250.0,
    "movement": 2.5,
@@ -5326,7 +5327,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 48.5,
    "fav_ml": -155.0,
    "movement": 0.5,
@@ -5539,7 +5540,7 @@
    "fav_home": true,
    "spread": -3.5,
    "open_spread": -3.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 41.5,
    "fav_ml": -162.0,
    "movement": 0.0,
@@ -5752,7 +5753,7 @@
    "fav_home": true,
    "spread": -3.5,
    "open_spread": -3.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -166.0,
    "movement": 0.0,
@@ -5965,7 +5966,7 @@
    "fav_home": true,
    "spread": -4.5,
    "open_spread": -5.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -205.0,
    "movement": -1.0,
@@ -6180,7 +6181,7 @@
    "fav_home": true,
    "spread": -14.5,
    "open_spread": -11.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 45.5,
    "fav_ml": -575.0,
    "movement": 3.0,
@@ -6393,7 +6394,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -130.0,
    "movement": 5.0,
@@ -6606,7 +6607,7 @@
    "fav_home": true,
    "spread": -3.5,
    "open_spread": -4.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 55.5,
    "fav_ml": -175.0,
    "movement": -0.5,
@@ -6827,7 +6828,7 @@
    "fav_home": true,
    "spread": -7.0,
    "open_spread": -7.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -270.0,
    "movement": 0.0,
@@ -7046,7 +7047,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": -3.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 46.5,
    "fav_ml": -148.0,
    "movement": -0.5,
@@ -7260,7 +7261,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 46.5,
    "fav_ml": -142.0,
    "movement": 0.5,
@@ -7479,7 +7480,7 @@
    "fav_home": true,
    "spread": -4.5,
    "open_spread": -4.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -198.0,
    "movement": 0.0,
@@ -7676,9 +7677,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC31SMUUCLA",
-    "fav_prob": 0.655,
+    "fav_prob": 0.66,
     "bid": 0.65,
-    "ask": 0.66
+    "ask": 0.67
    }
   },
   {
@@ -7694,7 +7695,7 @@
    "fav_home": false,
    "spread": -1.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 60.5,
    "fav_ml": -118.0,
    "movement": 0.0,
@@ -7915,7 +7916,7 @@
    "fav_home": true,
    "spread": -3.0,
    "open_spread": -7.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 41.5,
    "fav_ml": -155.0,
    "movement": -4.0,
@@ -8128,7 +8129,7 @@
    "fav_home": false,
    "spread": -4.0,
    "open_spread": -5.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 37.5,
    "fav_ml": -198.0,
    "movement": -1.5,
@@ -8348,7 +8349,7 @@
    "fav_home": false,
    "spread": -7.0,
    "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 56.5,
    "fav_ml": -258.0,
    "movement": 9.5,
@@ -8543,9 +8544,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02MEMLT",
-    "fav_prob": 0.705,
-    "bid": 0.7,
-    "ask": 0.71
+    "fav_prob": 0.715,
+    "bid": 0.71,
+    "ask": 0.72
    }
   },
   {
@@ -8561,7 +8562,7 @@
    "fav_home": true,
    "spread": -10.0,
    "open_spread": -10.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 44.5,
    "fav_ml": -395.0,
    "movement": 0.0,
@@ -8774,7 +8775,7 @@
    "fav_home": true,
    "spread": -6.5,
    "open_spread": -6.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -245.0,
    "movement": 0.0,
@@ -8992,10 +8993,10 @@
   "week": 21,
   "games": 40,
   "range_short": "FBS games, any spread",
-  "upcoming": 40,
+  "upcoming": 39,
   "qualified": 0,
   "watch": 11,
   "other_fbs_games": 0,
-  "built_label": "Tue Dec 15, 2:30 PM PT"
+  "built_label": "Tue Dec 15, 3:31 PM PT"
  }
 }
