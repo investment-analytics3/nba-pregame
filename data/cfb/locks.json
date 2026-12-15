@@ -1,1 +1,420 @@
-{}
+{
+ "401874403": {
+  "at": "2026-12-15T13:30:45-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874403",
+   "kick_utc": "2026-12-15T22:30:00+00:00",
+   "kick_pt": "Tue 2:30 PM PT",
+   "day_et": "2026-12-15",
+   "state": "pre",
+   "detail": "12/15 - 5:30 PM EST",
+   "neutral": true,
+   "venue": "Cramton Bowl",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -3.5,
+   "open_spread": -6.5,
+   "line_source": "DraftKings",
+   "total": 55.5,
+   "fav_ml": -192.0,
+   "movement": -3.0,
+   "home": {
+    "code": 202,
+    "abbr": "TLSA",
+    "name": "Tulsa",
+    "display": "Tulsa Golden Hurricane",
+    "season": {
+     "off_epa": 0.1481,
+     "off_sr": 0.4343,
+     "def_epa": -0.0254,
+     "def_sr": 0.3975,
+     "games": 12,
+     "ranks": {
+      "off_epa": 26,
+      "off_sr": 80,
+      "def_epa": 37,
+      "def_sr": 31
+     }
+    },
+    "last3": {
+     "off_epa": 0.0789,
+     "off_sr": 0.4185,
+     "def_epa": -0.0855,
+     "def_sr": 0.3433,
+     "games": 3,
+     "ranks": {
+      "off_epa": 55,
+      "off_sr": 84,
+      "def_epa": 26,
+      "def_sr": 3
+     }
+    },
+    "net": 0.1735,
+    "net_rank": 19,
+    "record": "7-5",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 18,
+    "qb": {
+     "regular": "Baylor Hayes",
+     "dropbacks": 333,
+     "epa_db": 0.236,
+     "rank": 25
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 42,
+     "fpi": 70,
+     "own_net": 19
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.713
+   },
+   "away": {
+    "code": 338,
+    "abbr": "KENN",
+    "name": "Kennesaw St",
+    "display": "Kennesaw State Owls",
+    "season": {
+     "off_epa": 0.0425,
+     "off_sr": 0.4509,
+     "def_epa": 0.0285,
+     "def_sr": 0.4455,
+     "games": 12,
+     "ranks": {
+      "off_epa": 78,
+      "off_sr": 49,
+      "def_epa": 67,
+      "def_sr": 90
+     }
+    },
+    "last3": {
+     "off_epa": 0.1215,
+     "off_sr": 0.4715,
+     "def_epa": 0.0183,
+     "def_sr": 0.4554,
+     "games": 3,
+     "ranks": {
+      "off_epa": 43,
+      "off_sr": 32,
+      "def_epa": 55,
+      "def_sr": 89
+     }
+    },
+    "net": 0.0139,
+    "net_rank": 75,
+    "record": "6-6",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 17,
+    "qb": {
+     "regular": "Rickie Collins",
+     "dropbacks": 249,
+     "epa_db": 0.026,
+     "rank": 85
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 94,
+     "fpi": 105,
+     "own_net": 75
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.287
+   },
+   "fav": 202,
+   "dog": 338,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 16 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 TLSA last-3 top 25 in 1 of 4 \u00b7 \u2717 KENN last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 TLSA season outside 1-69: Off success #80 \u00b7 \u2713 KENN season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "KENN: consensus #94, ESPN FPI #105"
+     }
+    ],
+    "fails": [
+     "Score 16 (watch list from 18, qualifies at 28)"
+    ],
+    "hero": {
+     "score": 16,
+     "band": "red",
+     "parts": {
+      "fav_strength": 2,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for TLSA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC15KENNTLSA",
+    "fav_prob": 0.625,
+    "bid": 0.62,
+    "ask": 0.63
+   },
+   "locked_at": "2026-12-15T13:30:45-08:00",
+   "readout": {
+    "matchup": "KENN @ TLSA",
+    "fav": "TLSA",
+    "dog": "KENN",
+    "summary": "No track: Analysis Score 16 (under 18); on the board only because every bowl gets a readout. The market has moved Tulsa from the board's -4.5 to -6.5/-7 (DK Tulsa -290, Kennesaw State +235; total 53.5) at the Salute to Veterans Bowl in Montgomery. Tulsa starting QB Baylor Hayes has opted out for the transfer portal, so Dexter Williams II, a former Kennesaw State QB, starts; Covers and CappersPicks add that both starting cornerbacks are portal losses. That is why most betting writers (SI, Covers, VSiN, Predictem, Oddspedia, CappersPicks) take Kennesaw State with the points: the Owls have won five straight after a 1-6 start with Landon Varnes at QB. Even so, nearly every source picks Tulsa to win outright (Predictem 27-23, Oddspedia 31-27, GameHaus 35-24; Dimers 66%); only CappersPicks has the Owls winning, 27-24. Kennesaw State's regular QB Rickie Collins is questionable after missing three games. CBS/SportsLine and Covers lean Under.",
+    "picks": [
+     {
+      "source": "SI Betting",
+      "side": "dog",
+      "bet": "Kennesaw State +7 (-108)",
+      "price": "TLSA -290 / KENN +235 (DraftKings)",
+      "note": "Tulsa without Hayes; former Owls QB starts; KSU won five straight"
+     },
+     {
+      "source": "Covers (Chris Hatfield)",
+      "side": "dog",
+      "bet": "Kennesaw State +6.5; Under 53.5; 1H Under 27.5",
+      "note": "backup QB and two portal cornerbacks weaken Tulsa"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "dog",
+      "bet": "Kennesaw State +5.5",
+      "note": "Hayes gone; Owls scored 182 points over final five games"
+     },
+     {
+      "source": "Predictem (Joe Jensen)",
+      "side": "fav",
+      "bet": "Kennesaw State +7 (lean Under)",
+      "note": "expects Tulsa win by 4; Hayes loss not in SP+/FPI"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Kennesaw State +6.5 best bet; also Over 53.5, Tulsa ML -280",
+      "price": "TLSA -280 / KENN +230",
+      "note": "close game, Tulsa's better offense wins"
+     },
+     {
+      "source": "CappersPicks",
+      "side": "dog",
+      "bet": "Kennesaw State +7",
+      "price": "TLSA -284 / KENN +225",
+      "note": "Owls 36.4 ppg over last five; Tulsa secondary depleted"
+     },
+     {
+      "source": "Pickswise",
+      "side": "fav",
+      "bet": "Tulsa -5.5 (playable to -7)",
+      "note": "Tulsa's five losses were close; KSU's record overstates it"
+     },
+     {
+      "source": "Yahoo Sports / SB Nation (Charles Post)",
+      "side": "fav",
+      "bet": "Tulsa -6.5",
+      "note": "Tulsa's 33.3 ppg offense too much"
+     },
+     {
+      "source": "The GameHaus",
+      "side": "fav",
+      "bet": "Tulsa (straight up)",
+      "note": "balanced Tulsa offense scores even with backup QB"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Tulsa -6.5 (53.3%); Over 53.5 (51.9%)",
+      "price": "TLSA 66.3% / KENN 33.7%; TLSA -194 (FanDuel)",
+      "note": "model simulation"
+     },
+     {
+      "source": "CBS Sports / SportsLine (model)",
+      "side": "fav",
+      "bet": "Under 53.5 (projects 52 points); side paywalled",
+      "price": "TLSA -215 / KENN +191",
+      "note": "both teams top-four scoring defenses in their conferences; side not named, recorded as Tulsa only because it is the favorite"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Predictem",
+      "fav": 27,
+      "dog": 23
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 31,
+      "dog": 27
+     },
+     {
+      "source": "CappersPicks",
+      "fav": 24,
+      "dog": 27
+     },
+     {
+      "source": "The GameHaus",
+      "fav": 35,
+      "dog": 24
+     },
+     {
+      "source": "Dimers",
+      "fav": 30,
+      "dog": 25
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Baylor Hayes (QB)",
+       "status": "Out",
+       "note": "opted out, entering transfer portal; Dexter Williams II starts (Dec 9-14 reports)"
+      },
+      {
+       "player": "Tyson Williams (CB)",
+       "status": "Out",
+       "note": "transfer portal (Covers, Dec 14)"
+      },
+      {
+       "player": "Devin Robinson (CB)",
+       "status": "Out",
+       "note": "transfer portal (Covers, Dec 14)"
+      },
+      {
+       "player": "JaQuan Adams (OT)",
+       "status": "Injured",
+       "note": "listed injured by Covers (Dec 14)"
+      },
+      {
+       "player": "Cam East (OT)",
+       "status": "Injured",
+       "note": "listed injured by Covers (Dec 14)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Rickie Collins (QB)",
+       "status": "Questionable",
+       "note": "missed last three games, undisclosed injury; Landon Varnes has started since (CBS, Dec 14)"
+      },
+      {
+       "player": "Jaiden Grimes (DL)",
+       "status": "Uncertain",
+       "note": "sack leader, availability a concern (CappersPicks, Dec 12)"
+      },
+      {
+       "player": "Jackson Cooper (NT)",
+       "status": "Uncertain",
+       "note": "availability a concern (CappersPicks, Dec 12)"
+      }
+     ],
+     "note": "No official availability report; statuses from the betting previews. The board's 'regular' QBs (Hayes, Collins) are both out or doubtful."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/kennesaw-state-vs-tulsa-prediction-odds-and-key-players-for-college-football-salute-to-veterans-bowl-2026"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/kennesaw-state-vs-tulsa-picks-odds-dec-15-2026"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/betting/news/tulsa-kennesaw-state-odds-prediction-time-2026-salute-to-veterans-bowl-picks/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/kennesaw-state-vs-tulsa-prediction-salute-to-veterans-bowl-december-15-2026/"
+     },
+     {
+      "site": "Yahoo Sports / SB Nation",
+      "url": "https://sports.yahoo.com/betting/articles/picking-every-single-bowl-game-130000494.html"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/college-football/kennesaw-state-vs-tulsa-prediction-salute-to-veterans-bowl/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/salute-to-veterans-bowl-odds"
+     },
+     {
+      "site": "CappersPicks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/kennesaw-state-owls-vs-tulsa-golden-hurricane-betting-prediction-12-15-2026/"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/games/tulsa-kennesaw-state-college-football-2026-12-15-1730/picks/"
+     },
+     {
+      "site": "The GameHaus",
+      "url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_16_tlsa_kenn"
+     }
+    ],
+    "updated": "2026-12-15T05:58-08:00"
+   }
+  }
+ }
+}
