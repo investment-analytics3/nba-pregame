@@ -11,8 +11,8 @@
    "opponent": "WSH",
    "fav_site": "home",
    "fav_side": "home",
-   "line": "-130",
-   "line_num": 0.5652,
+   "line": "-125",
+   "line_num": 0.5556,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -747,27 +747,19 @@
    "period_label": "2026-12-15",
    "date": "2026-12-15",
    "start_utc": "2026-12-16T00:30:00+00:00",
-   "favorite": "DET",
-   "opponent": "LAK",
-   "fav_site": "home",
-   "fav_side": "home",
-   "line": "-108",
-   "line_num": 0.5192,
+   "favorite": "LAK",
+   "opponent": "DET",
+   "fav_site": "away",
+   "fav_side": "away",
+   "line": "-112",
+   "line_num": 0.5283,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 9,
-   "band": "red",
+   "score": 21,
+   "band": "yellow",
    "flag": "No",
    "fav_team": {
-    "record": "10-17-5",
-    "form": "0-1-2",
-    "pr": 26,
-    "rest": "No",
-    "goalie": "Michal Postava",
-    "goalie_role": "Backup"
-   },
-   "opp_team": {
     "record": "13-15-2",
     "form": "1-2-0",
     "pr": 21,
@@ -775,7 +767,71 @@
     "goalie": "Darcy Kuemper",
     "goalie_role": "Starter"
    },
+   "opp_team": {
+    "record": "10-17-5",
+    "form": "0-1-2",
+    "pr": 26,
+    "rest": "No",
+    "goalie": "Michal Postava",
+    "goalie_role": "Backup"
+   },
    "fav_metrics": {
+    "season": {
+     "xgf60": {
+      "v": "2.27",
+      "r": 27,
+      "c": "red"
+     },
+     "xga60": {
+      "v": "2.27",
+      "r": 7,
+      "c": "green"
+     },
+     "xgf": {
+      "v": "50.1%",
+      "r": 16,
+      "c": "yellow"
+     },
+     "gsax": {
+      "v": "-0.38",
+      "r": 28,
+      "c": "red"
+     },
+     "st": {
+      "v": "96.2",
+      "r": 22,
+      "c": "yellow"
+     }
+    },
+    "last5": {
+     "xgf60": {
+      "v": "2.18",
+      "r": 25,
+      "c": "red"
+     },
+     "xga60": {
+      "v": "2.21",
+      "r": 10,
+      "c": "green"
+     },
+     "xgf": {
+      "v": "49.6%",
+      "r": 15,
+      "c": "yellow"
+     },
+     "gsax": {
+      "v": "-0.45",
+      "r": 20,
+      "c": "yellow"
+     },
+     "st": {
+      "v": "126.0",
+      "r": 4,
+      "c": "green"
+     }
+    }
+   },
+   "opp_metrics": {
     "season": {
      "xgf60": {
       "v": "2.49",
@@ -795,12 +851,12 @@
      "gsax": {
       "v": "-0.31",
       "r": 24,
-      "c": "red"
+      "c": "green"
      },
      "st": {
       "v": "89.8",
       "r": 29,
-      "c": "red"
+      "c": "green"
      }
     },
     "last5": {
@@ -822,68 +878,12 @@
      "gsax": {
       "v": "-2.54",
       "r": 32,
-      "c": "red"
+      "c": "green"
      },
      "st": {
       "v": "52.9",
       "r": 32,
-      "c": "red"
-     }
-    }
-   },
-   "opp_metrics": {
-    "season": {
-     "xgf60": {
-      "v": "2.27",
-      "r": 27,
       "c": "green"
-     },
-     "xga60": {
-      "v": "2.27",
-      "r": 7,
-      "c": "red"
-     },
-     "xgf": {
-      "v": "50.1%",
-      "r": 16,
-      "c": "yellow"
-     },
-     "gsax": {
-      "v": "-0.38",
-      "r": 28,
-      "c": "green"
-     },
-     "st": {
-      "v": "96.2",
-      "r": 22,
-      "c": "yellow"
-     }
-    },
-    "last5": {
-     "xgf60": {
-      "v": "2.18",
-      "r": 25,
-      "c": "green"
-     },
-     "xga60": {
-      "v": "2.21",
-      "r": 10,
-      "c": "red"
-     },
-     "xgf": {
-      "v": "49.6%",
-      "r": 15,
-      "c": "yellow"
-     },
-     "gsax": {
-      "v": "-0.45",
-      "r": 20,
-      "c": "yellow"
-     },
-     "st": {
-      "v": "126.0",
-      "r": 4,
-      "c": "deep-red"
      }
     }
    },
