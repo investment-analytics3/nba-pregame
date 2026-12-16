@@ -5645,7 +5645,707 @@
     "bid": 0.84,
     "ask": 0.85
    },
-   "locked_at": "2026-12-16T14:15:59-08:00"
+   "locked_at": "2026-12-16T14:15:59-08:00",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ "401920242": {
+  "at": "2026-12-16T14:31:46-08:00",
+  "day": "2026-12-16",
+  "game": {
+   "id": "401920242",
+   "tip_utc": "2026-12-16T23:30:00+00:00",
+   "tip_pt": "3:30 PM PT",
+   "day_et": "2026-12-16",
+   "state": "pre",
+   "detail": "12/16 - 6:30 PM EST",
+   "neutral": false,
+   "venue": "Liacouras Center",
+   "favorite": "home",
+   "spread": {
+    "spread": 10.5,
+    "details": "TEM -10.5",
+    "provider": "Draft Kings",
+    "ml_home": -563,
+    "ml_away": 430
+   },
+   "home": {
+    "id": "218",
+    "abbr": "TEM",
+    "name": "Temple",
+    "display": "Temple Owls",
+    "mascot": "Owls",
+    "record": "5-6",
+    "l3_record": "2-1",
+    "games": 10,
+    "season": {
+     "efg": 51.09,
+     "opp_efg": 55.22,
+     "off": 112.02,
+     "def": 115.12,
+     "net": -3.1,
+     "poss_per_game": 67.7,
+     "ranks": {
+      "efg": 181,
+      "off": 115,
+      "opp_efg": 317,
+      "def": 298,
+      "net": 196
+     }
+    },
+    "last3": {
+     "efg": 52.56,
+     "opp_efg": 55.79,
+     "off": 118.08,
+     "def": 122.08,
+     "net": -4.0,
+     "poss_per_game": 66.6,
+     "ranks": {
+      "efg": 150,
+      "off": 63,
+      "opp_efg": 296,
+      "def": 333,
+      "net": 203
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 401925860,
+      "date": "2026-12-12",
+      "site": "home",
+      "opp_id": 179,
+      "opp": "SBU",
+      "d1_opp": true,
+      "pts": 72,
+      "opp_pts": 68,
+      "metrics": {
+       "efg": 50.98,
+       "opp_efg": 43.33,
+       "off": 112.63,
+       "def": 106.37,
+       "net": 6.26
+      },
+      "opp_power_rank": 99
+     },
+     {
+      "game_id": 401925859,
+      "date": "2026-12-09",
+      "site": "home",
+      "opp_id": 2129,
+      "opp": "CHEY",
+      "d1_opp": false,
+      "pts": 142,
+      "opp_pts": 54,
+      "metrics": {
+       "efg": 75.56,
+       "opp_efg": 34.78,
+       "off": 192.48,
+       "def": 73.2,
+       "net": 119.28
+      },
+      "opp_power_rank": null
+     },
+     {
+      "game_id": 401929279,
+      "date": "2026-12-05",
+      "site": "away",
+      "opp_id": 219,
+      "opp": "PENN",
+      "d1_opp": true,
+      "pts": 88,
+      "opp_pts": 94,
+      "metrics": {
+       "efg": 59.38,
+       "opp_efg": 57.76,
+       "off": 123.83,
+       "def": 132.28,
+       "net": -8.44
+      },
+      "opp_power_rank": 161
+     }
+    ],
+    "is_fav": true,
+    "spread_text": "-10.5",
+    "b2b": false,
+    "power": {
+     "rank": 163,
+     "bpi": 130,
+     "own_net": 196
+    },
+    "key_players": [
+     "Cam Scott",
+     "Gavin Griffiths",
+     "Derrian Ford",
+     "Jordan Marsh",
+     "Baboucarr Njie",
+     "Sir Issac Herron"
+    ],
+    "top_scorers": [
+     {
+      "name": "Cam Scott",
+      "ppg": 15.7
+     },
+     {
+      "name": "Derrian Ford",
+      "ppg": 13.5
+     }
+    ],
+    "injuries": [],
+    "injuries_known": false,
+    "key_out": [],
+    "key_questionable": []
+   },
+   "away": {
+    "id": "159",
+    "abbr": "DART",
+    "name": "Dartmouth",
+    "display": "Dartmouth Big Green",
+    "mascot": "Big Green",
+    "record": "6-5",
+    "l3_record": "2-1",
+    "games": 8,
+    "season": {
+     "efg": 52.34,
+     "opp_efg": 51.63,
+     "off": 107.2,
+     "def": 109.36,
+     "net": -2.16,
+     "poss_per_game": 69.4,
+     "ranks": {
+      "efg": 140,
+      "off": 184,
+      "opp_efg": 206,
+      "def": 219,
+      "net": 188
+     }
+    },
+    "last3": {
+     "efg": 54.31,
+     "opp_efg": 49.73,
+     "off": 110.31,
+     "def": 112.23,
+     "net": -1.92,
+     "poss_per_game": 69.5,
+     "ranks": {
+      "efg": 98,
+      "off": 145,
+      "opp_efg": 143,
+      "def": 240,
+      "net": 186
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 401920241,
+      "date": "2026-12-12",
+      "site": "away",
+      "opp_id": 160,
+      "opp": "UNH",
+      "d1_opp": true,
+      "pts": 87,
+      "opp_pts": 75,
+      "metrics": {
+       "efg": 67.35,
+       "opp_efg": 51.64,
+       "off": 135.94,
+       "def": 117.19,
+       "net": 18.75
+      },
+      "opp_power_rank": 278
+     },
+     {
+      "game_id": 401920240,
+      "date": "2026-12-06",
+      "site": "home",
+      "opp_id": 274,
+      "opp": "UMMA",
+      "d1_opp": false,
+      "pts": 98,
+      "opp_pts": 61,
+      "metrics": {
+       "efg": 54.11,
+       "opp_efg": 51.75,
+       "off": 136.47,
+       "def": 84.94,
+       "net": 51.52
+      },
+      "opp_power_rank": null
+     },
+     {
+      "game_id": 401920239,
+      "date": "2026-12-02",
+      "site": "away",
+      "opp_id": 2166,
+      "opp": "DAV",
+      "d1_opp": true,
+      "pts": 59,
+      "opp_pts": 74,
+      "metrics": {
+       "efg": 49.11,
+       "opp_efg": 50.0,
+       "off": 86.46,
+       "def": 108.44,
+       "net": -21.98
+      },
+      "opp_power_rank": 82
+     }
+    ],
+    "is_fav": false,
+    "spread_text": "+10.5",
+    "b2b": false,
+    "power": {
+     "rank": 216,
+     "bpi": 249,
+     "own_net": 188
+    },
+    "key_players": [
+     "Cameron McNamee",
+     "Cam Hiatt",
+     "Landon Williams",
+     "Nikola Abusara",
+     "Anton Strelnikov"
+    ],
+    "top_scorers": [
+     {
+      "name": "Anton Strelnikov",
+      "ppg": 14.2
+     },
+     {
+      "name": "Ernas Valauskas",
+      "ppg": 12.2
+     }
+    ],
+    "injuries": [],
+    "injuries_known": false,
+    "key_out": [],
+    "key_questionable": []
+   },
+   "scoring": {
+    "scored": true,
+    "fav": "TEM",
+    "dog": "DART",
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "qualifiers": [],
+    "would_qualify": false,
+    "early": false,
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Analysis Score 28+",
+      "pass": false,
+      "detail": "Score 12 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 TEM last-3 top 50 in 0 of 4 \u00b7 \u2717 DART last-3 bottom 50 (316+) in 0 of 4 \u00b7 \u2717 TEM season outside 1-182: Opp eFG% #317, Def Eff #298 \u00b7 \u2713 DART season top 50 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury list from ESPN (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25 or ESPN BPI top 50",
+      "pass": true,
+      "detail": "DART: consensus #216, BPI #249, our net #188"
+     }
+    ],
+    "fails": [
+     "Score 12 (watch list from 18, qualifies at 28)"
+    ],
+    "warnings": [
+     "No injury list for TEM: check news before betting"
+    ],
+    "score": 12,
+    "max": 40,
+    "band": "red",
+    "parts": [
+     {
+      "key": "fav_metrics",
+      "label": "Favorite metrics",
+      "points": 0,
+      "max": 16
+     },
+     {
+      "key": "dog_metrics",
+      "label": "Underdog metrics",
+      "points": 8,
+      "max": 16
+     },
+     {
+      "key": "net",
+      "label": "Net rating",
+      "points": 0,
+      "max": 2
+     },
+     {
+      "key": "form",
+      "label": "Last-3 form",
+      "points": 1,
+      "max": 2
+     },
+     {
+      "key": "power",
+      "label": "Power rank",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "home",
+      "label": "Home court",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "health",
+      "label": "Health",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "points": 1,
+      "max": 1
+     }
+    ],
+    "pills": [
+     {
+      "team": "TEM",
+      "role": "fav",
+      "window": "season",
+      "cells": [
+       {
+        "metric": "efg",
+        "rank": 181,
+        "color": "red"
+       },
+       {
+        "metric": "off",
+        "rank": 115,
+        "color": "yellow"
+       },
+       {
+        "metric": "opp_efg",
+        "rank": 317,
+        "color": "red"
+       },
+       {
+        "metric": "def",
+        "rank": 298,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "team": "TEM",
+      "role": "fav",
+      "window": "last3",
+      "cells": [
+       {
+        "metric": "efg",
+        "rank": 150,
+        "color": "yellow"
+       },
+       {
+        "metric": "off",
+        "rank": 63,
+        "color": "yellow"
+       },
+       {
+        "metric": "opp_efg",
+        "rank": 296,
+        "color": "red"
+       },
+       {
+        "metric": "def",
+        "rank": 333,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "team": "DART",
+      "role": "dog",
+      "window": "season",
+      "cells": [
+       {
+        "metric": "opp_efg",
+        "rank": 206,
+        "color": "green"
+       },
+       {
+        "metric": "def",
+        "rank": 219,
+        "color": "green"
+       },
+       {
+        "metric": "efg",
+        "rank": 140,
+        "color": "yellow"
+       },
+       {
+        "metric": "off",
+        "rank": 184,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "team": "DART",
+      "role": "dog",
+      "window": "last3",
+      "cells": [
+       {
+        "metric": "opp_efg",
+        "rank": 143,
+        "color": "yellow"
+       },
+       {
+        "metric": "def",
+        "rank": 240,
+        "color": "green"
+       },
+       {
+        "metric": "efg",
+        "rank": 98,
+        "color": "yellow"
+       },
+       {
+        "metric": "off",
+        "rank": 145,
+        "color": "yellow"
+       }
+      ]
+     }
+    ],
+    "grid": [
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off",
+      "dog_metric": "def",
+      "cells": [
+       {
+        "team": "TEM",
+        "role": "fav",
+        "window": "season",
+        "metric": "off",
+        "rank": 115,
+        "color": "yellow"
+       },
+       {
+        "team": "TEM",
+        "role": "fav",
+        "window": "last3",
+        "metric": "off",
+        "rank": 63,
+        "color": "yellow"
+       },
+       {
+        "team": "DART",
+        "role": "dog",
+        "window": "season",
+        "metric": "def",
+        "rank": 219,
+        "color": "green"
+       },
+       {
+        "team": "DART",
+        "role": "dog",
+        "window": "last3",
+        "metric": "def",
+        "rank": 240,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "key": "shoot",
+      "label": "Shooting vs shot defense",
+      "fav_metric": "efg",
+      "dog_metric": "opp_efg",
+      "cells": [
+       {
+        "team": "TEM",
+        "role": "fav",
+        "window": "season",
+        "metric": "efg",
+        "rank": 181,
+        "color": "red"
+       },
+       {
+        "team": "TEM",
+        "role": "fav",
+        "window": "last3",
+        "metric": "efg",
+        "rank": 150,
+        "color": "yellow"
+       },
+       {
+        "team": "DART",
+        "role": "dog",
+        "window": "season",
+        "metric": "opp_efg",
+        "rank": 206,
+        "color": "green"
+       },
+       {
+        "team": "DART",
+        "role": "dog",
+        "window": "last3",
+        "metric": "opp_efg",
+        "rank": 143,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def",
+      "dog_metric": "off",
+      "cells": [
+       {
+        "team": "TEM",
+        "role": "fav",
+        "window": "season",
+        "metric": "def",
+        "rank": 298,
+        "color": "red"
+       },
+       {
+        "team": "TEM",
+        "role": "fav",
+        "window": "last3",
+        "metric": "def",
+        "rank": 333,
+        "color": "red"
+       },
+       {
+        "team": "DART",
+        "role": "dog",
+        "window": "season",
+        "metric": "off",
+        "rank": 184,
+        "color": "green"
+       },
+       {
+        "team": "DART",
+        "role": "dog",
+        "window": "last3",
+        "metric": "off",
+        "rank": 145,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "shotd",
+      "label": "Shot defense vs shooting",
+      "fav_metric": "opp_efg",
+      "dog_metric": "efg",
+      "cells": [
+       {
+        "team": "TEM",
+        "role": "fav",
+        "window": "season",
+        "metric": "opp_efg",
+        "rank": 317,
+        "color": "red"
+       },
+       {
+        "team": "TEM",
+        "role": "fav",
+        "window": "last3",
+        "metric": "opp_efg",
+        "rank": 296,
+        "color": "red"
+       },
+       {
+        "team": "DART",
+        "role": "dog",
+        "window": "season",
+        "metric": "efg",
+        "rank": 140,
+        "color": "yellow"
+       },
+       {
+        "team": "DART",
+        "role": "dog",
+        "window": "last3",
+        "metric": "efg",
+        "rank": 98,
+        "color": "yellow"
+       }
+      ]
+     }
+    ],
+    "matchups": [
+     {
+      "key": "off_off",
+      "label": "Offense vs offense",
+      "fav_metric": "off",
+      "dog_metric": "off",
+      "fav_rank": 63,
+      "dog_rank": 145,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "def",
+      "dog_metric": "def",
+      "fav_rank": 333,
+      "dog_rank": 240,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def",
+      "dog_metric": "off",
+      "fav_rank": 333,
+      "dog_rank": 145,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off",
+      "dog_metric": "def",
+      "fav_rank": 63,
+      "dog_rank": 240,
+      "counts": false,
+      "met": false
+     }
+    ]
+   },
+   "summary": "No track: score 12 (watch list from 18, qualifies at 28). Biggest edge over the last 3: TEM Off Eff (#63) against DART Def Eff (#240). TEM 2-1 in its last 3, DART 2-1.",
+   "lean": "No lean",
+   "kalshi": {
+    "event": "KXNCAAMBGAME-26DEC16DARTTEM",
+    "fav_prob": 0.825,
+    "bid": 0.82,
+    "ask": 0.83
+   },
+   "locked_at": "2026-12-16T14:31:46-08:00"
   }
  }
 }
