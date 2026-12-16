@@ -3,8 +3,8 @@
  "date_label": "Wednesday, December 16",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-16T10:01:00-08:00",
- "built_label": "Wed Dec 16, 10:01 AM PT",
+ "built_at": "2026-12-16T11:00:56-08:00",
+ "built_label": "Wed Dec 16, 11:00 AM PT",
  "metrics_through": "2026-12-15",
  "metrics_through_label": "Dec 15",
  "max": 40,
@@ -892,16 +892,16 @@
    "venue": "Honda Center",
    "favorite": "home",
    "line": {
-    "details": "ANA -265",
+    "details": "ANA -278",
     "provider": "DraftKings",
-    "ml_home": -265,
+    "ml_home": -278,
     "ml_away": null,
     "puck_line": -1.5,
     "total": 6.5,
-    "fav_price": 0.726
+    "fav_price": 0.7354
    },
    "spread": {
-    "details": "ANA -265",
+    "details": "ANA -278",
     "provider": "DraftKings",
     "puck_line": -1.5
    },
@@ -1048,12 +1048,12 @@
      "nhl_com": null
     },
     "goalie": {
-     "name": "Lukas Dostal",
-     "last": "Dostal",
-     "espn_id": "4588165",
-     "confirmed": false
+     "name": "Ville Husso",
+     "last": "Husso",
+     "espn_id": "3151137",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "L. Dostal",
     "goalies": [
      {
@@ -1100,7 +1100,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-265"
+    "spread_text": "-278"
    },
    "away": {
     "id": "22",
@@ -1354,13 +1354,13 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": true,
-      "detail": "Score 24 of 40"
+      "detail": "Score 22 of 40"
      },
      {
       "rule": "Goalie",
       "name": "ANA's regular goalie starts",
-      "pass": true,
-      "detail": "Lukas Dostal (probable)"
+      "pass": false,
+      "detail": "Ville Husso listed instead of L. Dostal: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -1375,8 +1375,10 @@
     "warnings": [
      "Info: VAN starting its backup goalie (Leevi Merilainen)"
     ],
-    "flags": [],
-    "score": 24,
+    "flags": [
+     "ANA backup goalie starting (Ville Husso)"
+    ],
+    "score": 22,
     "max": 40,
     "band": "green",
     "parts": [
@@ -1395,7 +1397,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 4,
+      "points": 2,
       "max": 4
      },
      {
@@ -1675,7 +1677,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (ANA #23, VAN #32). Lukas Dostal in goal for ANA (probable). ANA 2-0-1 in its last 3, VAN 1-2-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (ANA #23, VAN #32). ANA start their backup goalie, Ville Husso (regular: L. Dostal). ANA 2-0-1 in its last 3, VAN 1-2-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC16VANANA",
@@ -1962,10 +1964,10 @@
      "nhl_com": 5
     },
     "goalie": {
-     "name": "Scott Wedgewood",
-     "last": "Wedgewood",
-     "espn_id": "5622",
-     "confirmed": false
+     "name": "Ilya Nabokov",
+     "last": "Nabokov",
+     "espn_id": "5216913",
+     "confirmed": true
     },
     "goalie_status": "backup",
     "regular_goalie_name": "M. Blackwood",
@@ -1995,6 +1997,13 @@
      "A. Lehkonen"
     ],
     "injuries": [
+     {
+      "name": "Logan O'Connor",
+      "last": "O'Connor",
+      "status": "Out",
+      "date": "2026-12-16T18:36Z",
+      "comment": "out"
+     },
      {
       "name": "Nathan MacKinnon",
       "last": "MacKinnon",
@@ -2171,7 +2180,7 @@
      "name": "Semyon Varlamov",
      "last": "Varlamov",
      "espn_id": "3759",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "backup",
     "regular_goalie_name": "I. Sorokin",
@@ -2262,7 +2271,7 @@
       "rule": "Goalie",
       "name": "COL's regular goalie starts",
       "pass": false,
-      "detail": "Scott Wedgewood listed instead of M. Blackwood: capped at the Watch list"
+      "detail": "Ilya Nabokov listed instead of M. Blackwood: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -2278,7 +2287,7 @@
      "Info: NYI starting its backup goalie (Semyon Varlamov)"
     ],
     "flags": [
-     "COL backup goalie starting (Scott Wedgewood)"
+     "COL backup goalie starting (Ilya Nabokov)"
     ],
     "score": 19,
     "max": 40,
@@ -2579,7 +2588,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (COL #4, NYI #17). COL start their backup goalie, Scott Wedgewood (regular: M. Blackwood). Biggest edge over the last 5: xGA/60 5v5 (COL #8, NYI #28). COL 0-2-1 in its last 3, NYI 1-1-1; NYI played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (COL #4, NYI #17). COL start their backup goalie, Ilya Nabokov (regular: M. Blackwood). Biggest edge over the last 5: xGA/60 5v5 (COL #8, NYI #28). COL 0-2-1 in its last 3, NYI 1-1-1; NYI played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC16NYICOL",
@@ -2787,8 +2796,8 @@
       "name": "Porter Martone",
       "last": "Martone",
       "status": "Day-To-Day",
-      "date": "2026-12-15T14:24Z",
-      "comment": "day-to-day"
+      "date": "2026-12-16T18:16Z",
+      "comment": "Martone (illness) will be a game-time decision for Wednesday's matchup with the Rangers, Jackie Spiegel of The Philadelphia Inquirer reports."
      },
      {
       "name": "Dan Vladar",
@@ -3420,7 +3429,7 @@
   "in_range": 1,
   "qualified": 1,
   "watch": 0,
-  "built_label": "Wed Dec 16, 10:01 AM PT"
+  "built_label": "Wed Dec 16, 11:00 AM PT"
  },
  "power_table": [
   {
