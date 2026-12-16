@@ -804,5 +804,359 @@
     "away": 35
    }
   }
+ },
+ "401932016": {
+  "at": "2026-12-16T15:31:01-08:00",
+  "week": 21,
+  "game": {
+   "id": "401932016",
+   "kick_utc": "2026-12-17T00:30:00+00:00",
+   "kick_pt": "Wed 4:30 PM PT",
+   "day_et": "2026-12-16",
+   "state": "pre",
+   "detail": "12/16 - 7:30 PM EST",
+   "neutral": true,
+   "venue": "Hiram Bithorn Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -3.0,
+   "open_spread": -6.0,
+   "line_source": "DraftKings",
+   "total": 56.5,
+   "fav_ml": -148.0,
+   "movement": -3.0,
+   "home": {
+    "code": 278,
+    "abbr": "FRES",
+    "name": "Fresno St",
+    "display": "Fresno State Bulldogs",
+    "season": {
+     "off_epa": 0.0901,
+     "off_sr": 0.4151,
+     "def_epa": 0.1019,
+     "def_sr": 0.4665,
+     "games": 12,
+     "ranks": {
+      "off_epa": 46,
+      "off_sr": 111,
+      "def_epa": 112,
+      "def_sr": 123
+     }
+    },
+    "last3": {
+     "off_epa": 0.0988,
+     "off_sr": 0.4,
+     "def_epa": 0.3811,
+     "def_sr": 0.5245,
+     "games": 3,
+     "ranks": {
+      "off_epa": 50,
+      "off_sr": 101,
+      "def_epa": 137,
+      "def_sr": 134
+     }
+    },
+    "net": -0.0118,
+    "net_rank": 83,
+    "record": "6-6",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "L"
+    ],
+    "rest": 17,
+    "qb": {
+     "regular": "Jayden Mandal",
+     "dropbacks": 352,
+     "epa_db": 0.202,
+     "rank": 29
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 83,
+     "fpi": 78,
+     "own_net": 83
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.723
+   },
+   "away": {
+    "code": 6,
+    "abbr": "USA",
+    "name": "South Alabama",
+    "display": "South Alabama Jaguars",
+    "season": {
+     "off_epa": 0.1184,
+     "off_sr": 0.4377,
+     "def_epa": 0.1893,
+     "def_sr": 0.4774,
+     "games": 12,
+     "ranks": {
+      "off_epa": 36,
+      "off_sr": 76,
+      "def_epa": 132,
+      "def_sr": 129
+     }
+    },
+    "last3": {
+     "off_epa": 0.1411,
+     "off_sr": 0.4162,
+     "def_epa": 0.0471,
+     "def_sr": 0.4195,
+     "games": 3,
+     "ranks": {
+      "off_epa": 36,
+      "off_sr": 87,
+      "def_epa": 73,
+      "def_sr": 58
+     }
+    },
+    "net": -0.0709,
+    "net_rank": 109,
+    "record": "7-5",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 19,
+    "qb": {
+     "regular": "Jared Hollins",
+     "dropbacks": 165,
+     "epa_db": 0.112,
+     "rank": 53
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 110,
+     "fpi": 103,
+     "own_net": 109
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.277
+   },
+   "fav": 278,
+   "dog": 6,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 16 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 FRES last-3 top 25 in 0 of 4 \u00b7 \u2717 USA last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 FRES season outside 1-69: Off success #111, Def EPA allowed #112, Def success allowed #123 \u00b7 \u2713 USA season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "USA: consensus #110, ESPN FPI #103"
+     }
+    ],
+    "fails": [
+     "Score 16 (watch list from 18, qualifies at 28)"
+    ],
+    "hero": {
+     "score": 16,
+     "band": "red",
+     "parts": {
+      "fav_strength": 0,
+      "dog_weakness": 10,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for FRES yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC16USAFRES",
+    "fav_prob": 0.575,
+    "bid": 0.57,
+    "ask": 0.58
+   },
+   "locked_at": "2026-12-16T15:31:01-08:00",
+   "readout": {
+    "matchup": "USA @ FRES",
+    "fav": "FRES",
+    "dog": "USA",
+    "summary": "No track: hero score 16 (written because every postseason board game gets a readout). TransPerfect San Juan Bowl in Puerto Rico, a neutral site; the line has moved from Fresno State -6 toward -3.5/-4. The betting previews lean South Alabama: Covers, VSiN, Predictem and TheRx all take the Jaguars with the points, citing Fresno's 2-5 finish after a 4-1 start, the firing of OC Josh Davis on Nov. 30, its road scoring drop (35.8 at home vs 20.0 away) and defensive-line portal losses against USA's run game (about 208 rush yards a game) and a healthy QB Bishop Davenport on a three-game win streak. Straight-up, the predicted scores still have Fresno State winning (30-27, 38-29, 24-20). South Alabama's defense is among the worst in FBS (130th-137th in EPA allowed per play) and it is missing two portal offensive linemen; Fresno WR Josiah Freeman's participation is uncertain.",
+    "picks": [
+     {
+      "source": "Covers",
+      "side": "dog",
+      "bet": "USA +4.5 (-117); also Over 55.5",
+      "price": "FRES -160 / USA +175",
+      "note": "Fresno 1-4 in one-score games, lost OC and three DL to portal"
+     },
+     {
+      "source": "VSiN",
+      "side": "dog",
+      "bet": "USA +3.5",
+      "note": "Fade Fresno's 2-5 finish; Davenport's running and accuracy the difference"
+     },
+     {
+      "source": "Predictem",
+      "side": "fav",
+      "bet": "USA +5.5 (spread pick; predicts Fresno to win by 3)",
+      "note": "Situational edge: Fresno's offense slipped since OC firing, weak on the road"
+     },
+     {
+      "source": "TheRx",
+      "side": "dog",
+      "bet": "USA +4 (-110); lean Over 55.5",
+      "price": "FRES -194 / USA +156",
+      "note": "USA rushing depth and Davenport's mobility; Fresno DL uncertainty"
+     },
+     {
+      "source": "The Game Haus",
+      "side": "fav",
+      "bet": "Fresno State to win",
+      "note": "Solid offense, better defense; expects a big game from Josiah Freeman"
+     },
+     {
+      "source": "Cappers Picks",
+      "side": "fav",
+      "bet": "Under 55.5",
+      "price": "FRES -235 / USA +186 (table)",
+      "note": "Fresno offense stalled late; expects both teams in the 20s"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Predictem",
+      "fav": 30,
+      "dog": 27
+     },
+     {
+      "source": "The Game Haus",
+      "fav": 38,
+      "dog": 29
+     },
+     {
+      "source": "Cappers Picks",
+      "fav": 24,
+      "dog": 20
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Josiah Freeman (WR)",
+       "status": "Uncertain",
+       "note": "leading receiver (63-893-6); called an opt-out candidate (VSiN, TheRx, Dec 14)"
+      },
+      {
+       "player": "Martin Owusu (DT)",
+       "status": "Portal, unconfirmed",
+       "note": "starting DT; announced portal entry, bowl status unconfirmed (Predictem Dec 11, TheRx Dec 14)"
+      },
+      {
+       "player": "Mordecai Hines (DL)",
+       "status": "Portal",
+       "note": "led the interior DL in pressures; listed as lost to the portal (Covers Dec 14)"
+      },
+      {
+       "player": "Ethan Tierney (S)",
+       "status": "Portal, unconfirmed",
+       "note": "free safety; announced portal entry (Predictem Dec 11)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Ethan Hubbard (RT)",
+       "status": "Portal",
+       "note": "starting right tackle; transfer plans reported (Predictem Dec 11, TheRx Dec 14)"
+      },
+      {
+       "player": "Jamal Siler (LG)",
+       "status": "Portal",
+       "note": "starting left guard; missed the final two games per TheRx (Dec 14)"
+      }
+     ],
+     "note": "No official bowl availability report found; statuses come from betting previews dated Dec 9-14. Fresno State will also have a new play-caller after OC Josh Davis was fired Nov 30. QB Bishop Davenport (USA) is healthy after missing much of Sept-Oct."
+    },
+    "sources": [
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/south-alabama-vs-fresno-state-picks-odds-dec-16-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/fresno-state-vs-south-alabama-prediction-san-juan-bowl-december-16-2026/"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/college-football/south-alabama-vs-fresno-state-odds-best-bet-san-juan-bowl/"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/college-football/south-alabama-fresno-state-prediction-san-juan-bowl-2026/57256/"
+     },
+     {
+      "site": "The Game Haus",
+      "url": "https://thegamehaus.com/college-football/2026-transperfect-san-juan-bowl-preview/2026/12/09/"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/fresno-state-bulldogs-vs-south-alabama-jaguars-betting-prediction-12-16-2026/"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/games/south-alabama-fresno-state-college-football-2026-12-16-1930/picks/"
+     },
+     {
+      "site": "SportsLine (lines only)",
+      "url": "https://www.sportsline.com/college-football/game-forecast/NCAAF_20261216_SALA@FRESNO/"
+     }
+    ],
+    "updated": "2026-12-16T05:55-08:00"
+   }
+  }
  }
 }
