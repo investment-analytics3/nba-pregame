@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 15,
- "built_at": "2026-12-17T09:52:20-08:00",
- "built_label": "Thu Dec 17, 9:52 AM PT",
+ "built_at": "2026-12-17T11:01:03-08:00",
+ "built_label": "Thu Dec 17, 11:01 AM PT",
  "games": [
   {
    "id": "401873124",
@@ -24,7 +24,7 @@
    "open_spread": 2.5,
    "total": 50.5,
    "total_open": 47.5,
-   "fav_ml": -630.0,
+   "fav_ml": -575.0,
    "favorite": "away",
    "spread": -10.0,
    "movement": 12.5,
@@ -415,9 +415,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC17SFLAC",
-    "fav_prob": 0.835,
-    "bid": 0.83,
-    "ask": 0.84
+    "fav_prob": 0.815,
+    "bid": 0.81,
+    "ask": 0.82
    },
    "votes": {
     "fav": 4,
@@ -1165,7 +1165,7 @@
    "open_spread": -3.5,
    "total": 56.5,
    "total_open": 51.5,
-   "fav_ml": -163.0,
+   "fav_ml": -160.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": -0.5,
@@ -1247,13 +1247,13 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Greg Rousseau",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
       "name": "Keleki Latu",
       "pos": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Greg Rousseau",
+      "pos": "LB",
       "status": "Questionable"
      },
      {
@@ -1357,6 +1357,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Austin Booker",
+      "pos": "DE",
+      "status": "Questionable"
+     },
+     {
       "name": "Coby Bryant",
       "pos": "S",
       "status": "Injured Reserve"
@@ -1374,11 +1379,6 @@
      {
       "name": "Clark Phillips III",
       "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Austin Booker",
-      "pos": "DE",
       "status": "Questionable"
      }
     ],
@@ -1610,7 +1610,7 @@
    "open_spread": -2.5,
    "total": 55.5,
    "total_open": 47.5,
-   "fav_ml": -197.0,
+   "fav_ml": -196.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 1.0,
@@ -2039,7 +2039,7 @@
    "open_spread": -10.5,
    "total": 42.5,
    "total_open": 45.5,
-   "fav_ml": -880.0,
+   "fav_ml": -870.0,
    "favorite": "home",
    "spread": -13.5,
    "movement": 3.0,
@@ -2115,6 +2115,7 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
+     "Christian Watson",
      "Lukas Van Ness"
     ],
     "key_long_term": [
@@ -2124,6 +2125,16 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Christian Watson",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "status": "Questionable"
+     },
      {
       "name": "Tucker Kraft",
       "pos": "TE",
@@ -2137,16 +2148,6 @@
      {
       "name": "Lukas Van Ness",
       "pos": "DE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Micah Parsons",
-      "pos": "DE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Josh Jacobs",
-      "pos": "RB",
       "status": "Questionable"
      }
     ],
@@ -2227,9 +2228,9 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Chop Robinson",
      "Dante Trader",
-     "Greg Dulcich"
+     "Greg Dulcich",
+     "Ollie Gordon"
     ],
     "key_long_term": [
      "Malik Willis"
@@ -2238,6 +2239,16 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Malik Willis",
+      "pos": "QB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Ollie Gordon II",
+      "pos": "RB",
+      "status": "Questionable"
+     },
      {
       "name": "Dante Trader Jr.",
       "pos": "S",
@@ -2249,18 +2260,8 @@
       "status": "Questionable"
      },
      {
-      "name": "Malik Willis",
-      "pos": "QB",
-      "status": "Injured Reserve"
-     },
-     {
       "name": "Greg Dulcich",
       "pos": "TE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Chop Robinson",
-      "pos": "LB",
       "status": "Questionable"
      }
     ],
@@ -2364,11 +2365,11 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Lukas Van Ness"
+      "text": "Favorite questionable: Christian Watson, Lukas Van Ness"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Chop Robinson, Dante Trader, Greg Dulcich"
+      "text": "Underdog questionable: Dante Trader, Greg Dulcich, Ollie Gordon"
      }
     ],
     "under": {
@@ -2474,7 +2475,7 @@
    "open_spread": -3.0,
    "total": 42.5,
    "total_open": 43.5,
-   "fav_ml": -155.0,
+   "fav_ml": -160.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": 0.0,
@@ -2911,7 +2912,7 @@
    "open_spread": -4.5,
    "total": 41.5,
    "total_open": 40.5,
-   "fav_ml": -149.0,
+   "fav_ml": -150.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": -1.5,
@@ -3001,6 +3002,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Bryan Hudson",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
       "name": "Xavier Gipson",
       "pos": "WR",
       "status": "Questionable"
@@ -3014,11 +3020,6 @@
       "name": "Darnell Mooney",
       "pos": "WR",
       "status": "Questionable"
-     },
-     {
-      "name": "Bryan Hudson",
-      "pos": "C",
-      "status": "Doubtful"
      },
      {
       "name": "Jevon Holland",
@@ -3121,13 +3122,13 @@
       "status": "Questionable"
      },
      {
-      "name": "Harold Fannin Jr.",
-      "pos": "TE",
+      "name": "Quinshon Judkins",
+      "pos": "RB",
       "status": "Questionable"
      },
      {
-      "name": "Quinshon Judkins",
-      "pos": "RB",
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
       "status": "Questionable"
      },
      {
@@ -3462,6 +3463,11 @@
     "qb_reset": "M.Rudolph, 81 dropbacks this season",
     "injury_list": [
      {
+      "name": "Chris Boswell",
+      "pos": "PK",
+      "status": "Questionable"
+     },
+     {
       "name": "Zach Frazier",
       "pos": "C",
       "status": "Questionable"
@@ -3470,11 +3476,6 @@
       "name": "Mason McCormick",
       "pos": "G",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Chris Boswell",
-      "pos": "PK",
-      "status": "Questionable"
      },
      {
       "name": "Cole Holcomb",
@@ -3574,16 +3575,6 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Nate Wiggins",
-      "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Trey Hendrickson",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
       "name": "Devontez Walker",
       "pos": "WR",
       "status": "Questionable"
@@ -3591,6 +3582,16 @@
      {
       "name": "Zay Flowers",
       "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Nate Wiggins",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Trey Hendrickson",
+      "pos": "LB",
       "status": "Questionable"
      },
      {
@@ -4336,6 +4337,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Solomon Thomas",
+      "pos": "DT",
+      "status": "Questionable"
+     },
+     {
       "name": "Tommy Townsend",
       "pos": "P",
       "status": "Injured Reserve"
@@ -4353,11 +4359,6 @@
      {
       "name": "John Franklin-Myers",
       "pos": "DE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Tony Adams",
-      "pos": "S",
       "status": "Questionable"
      }
     ],
@@ -4447,6 +4448,11 @@
     "qb_reset": "A.Richardson, 63 dropbacks this season",
     "injury_list": [
      {
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
       "name": "Sauce Gardner",
       "pos": "CB",
       "status": "Injured Reserve"
@@ -4464,11 +4470,6 @@
      {
       "name": "Will Mallory",
       "pos": "TE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Ashton Dulin",
-      "pos": "WR",
       "status": "Questionable"
      }
     ],
@@ -5070,9 +5071,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC20ATLWAS",
-    "fav_prob": 0.695,
+    "fav_prob": 0.7,
     "bid": 0.69,
-    "ask": 0.7
+    "ask": 0.71
    },
    "votes": {
     "fav": 7,
@@ -5127,7 +5128,7 @@
    "open_spread": -1.5,
    "total": 43.5,
    "total_open": 41.5,
-   "fav_ml": -241.0,
+   "fav_ml": -240.0,
    "favorite": "away",
    "spread": -5.5,
    "movement": 4.0,
@@ -5564,7 +5565,7 @@
    "open_spread": -5.5,
    "total": 51.5,
    "total_open": 52.5,
-   "fav_ml": -189.0,
+   "fav_ml": -188.0,
    "favorite": "home",
    "spread": -3.5,
    "movement": -2.0,
@@ -6817,8 +6818,8 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC20DETMIN",
-    "fav_prob": 0.66,
-    "bid": 0.65,
+    "fav_prob": 0.665,
+    "bid": 0.66,
     "ask": 0.67
    },
    "votes": {
@@ -6880,7 +6881,7 @@
    "open_spread": -2.5,
    "total": 37.5,
    "total_open": 45.5,
-   "fav_ml": -566.0,
+   "fav_ml": -573.0,
    "favorite": "home",
    "spread": -10.5,
    "movement": 8.0,
@@ -6964,6 +6965,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "status": "Questionable"
+     },
+     {
       "name": "Melvin Smith Jr.",
       "pos": "CB",
       "status": "Injured Reserve"
@@ -6971,11 +6977,6 @@
      {
       "name": "Omarr Norman-Lott",
       "pos": "DT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Patrick Mahomes",
-      "pos": "QB",
       "status": "Questionable"
      },
      {
@@ -7331,6 +7332,6 @@
   "watch": 7,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Thu Dec 17, 9:52 AM PT"
+  "built_label": "Thu Dec 17, 11:01 AM PT"
  }
 }
