@@ -54769,6 +54769,34 @@
    "actual": null
   },
   {
+   "id": "lows:KXLOWTDEN-26DEC17-B24.5",
+   "group": "lows",
+   "series": "KXLOWTDEN",
+   "city": "Denver",
+   "kind": "low",
+   "event": "KXLOWTDEN-26DEC17",
+   "ticker": "KXLOWTDEN-26DEC17-B24.5",
+   "date": "2026-12-17",
+   "bracket": "24\u00b0 to 25\u00b0",
+   "logged_utc": "2026-12-17T00:01:32+00:00",
+   "hours_before": 31.0,
+   "close_utc": "2026-12-18T06:59:00+00:00",
+   "yes_bid": 0.02,
+   "no_price": 0.98,
+   "depth": 25.0,
+   "contracts": 25,
+   "fee": 0.04,
+   "cost": 24.54,
+   "max_win": 0.46,
+   "forecast": null,
+   "volume": 79.61,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
    "id": "lows:KXLOWTEWR-26DEC17-B28.5",
    "group": "lows",
    "series": "KXLOWTEWR",
@@ -55322,6 +55350,62 @@
    "max_win": 0.23,
    "forecast": 34.3,
    "volume": 566.95,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
+   "id": "main:KXHIGHDEN-26DEC17-B47.5",
+   "group": "main",
+   "series": "KXHIGHDEN",
+   "city": "Denver",
+   "kind": "high",
+   "event": "KXHIGHDEN-26DEC17",
+   "ticker": "KXHIGHDEN-26DEC17-B47.5",
+   "date": "2026-12-17",
+   "bracket": "47\u00b0 to 48\u00b0",
+   "logged_utc": "2026-12-17T00:01:32+00:00",
+   "hours_before": 31.0,
+   "close_utc": "2026-12-18T06:59:00+00:00",
+   "yes_bid": 0.03,
+   "no_price": 0.97,
+   "depth": 200.0,
+   "contracts": 25,
+   "fee": 0.06,
+   "cost": 24.31,
+   "max_win": 0.69,
+   "forecast": 49.2,
+   "volume": 995.0,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
+   "id": "main:KXHIGHDEN-26DEC17-T47",
+   "group": "main",
+   "series": "KXHIGHDEN",
+   "city": "Denver",
+   "kind": "high",
+   "event": "KXHIGHDEN-26DEC17",
+   "ticker": "KXHIGHDEN-26DEC17-T47",
+   "date": "2026-12-17",
+   "bracket": "46\u00b0 or below",
+   "logged_utc": "2026-12-17T00:01:32+00:00",
+   "hours_before": 31.0,
+   "close_utc": "2026-12-18T06:59:00+00:00",
+   "yes_bid": 0.01,
+   "no_price": 0.99,
+   "depth": 415.0,
+   "contracts": 25,
+   "fee": 0.02,
+   "cost": 24.77,
+   "max_win": 0.23,
+   "forecast": 49.2,
+   "volume": 794.0,
    "status": "open",
    "result": null,
    "pnl": null,
@@ -55974,16 +56058,6 @@
   }
  ],
  "checked": [
-  [
-   "main",
-   "KXHIGHDEN-26DEC07",
-   "2026-12-07T00:00:47+00:00"
-  ],
-  [
-   "lows",
-   "KXLOWTDEN-26DEC07",
-   "2026-12-07T00:00:47+00:00"
-  ],
   [
    "main",
    "KXHIGHLAX-26DEC07",
@@ -60823,6 +60897,21 @@
    "lows",
    "KXLOWTMIN-26DEC17",
    "2026-12-16T23:45:44+00:00"
+  ],
+  [
+   "main",
+   "KXHIGHDEN-26DEC17",
+   "2026-12-17T00:01:32+00:00"
+  ],
+  [
+   "other_highs",
+   "KXHIGHTPHX-26DEC17",
+   "2026-12-17T00:01:32+00:00"
+  ],
+  [
+   "lows",
+   "KXLOWTDEN-26DEC17",
+   "2026-12-17T00:01:32+00:00"
   ]
  ]
 }
