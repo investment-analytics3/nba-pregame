@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 15,
- "built_at": "2026-12-17T08:01:02-08:00",
- "built_label": "Thu Dec 17, 8:01 AM PT",
+ "built_at": "2026-12-17T08:57:36-08:00",
+ "built_label": "Thu Dec 17, 8:57 AM PT",
  "games": [
   {
    "id": "401873124",
@@ -20,7 +20,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 50.5,
    "total_open": 47.5,
@@ -415,9 +415,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC17SFLAC",
-    "fav_prob": 0.845,
-    "bid": 0.84,
-    "ask": 0.85
+    "fav_prob": 0.835,
+    "bid": 0.83,
+    "ask": 0.84
    },
    "readout": {
     "matchup": "SF @ LAC",
@@ -671,7 +671,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 38.5,
    "total_open": 43.5,
@@ -1085,7 +1085,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 56.5,
    "total_open": 51.5,
@@ -1486,11 +1486,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 55.5,
    "total_open": 47.5,
-   "fav_ml": -194.0,
+   "fav_ml": -197.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 1.0,
@@ -1883,7 +1883,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -10.5,
    "total": 42.5,
    "total_open": 45.5,
@@ -2286,7 +2286,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.0,
    "total": 42.5,
    "total_open": 43.5,
@@ -2691,7 +2691,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 41.5,
    "total_open": 40.5,
@@ -3117,7 +3117,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -3195,20 +3195,23 @@
      "rank": null
     },
     "injuries_known": true,
-    "key_out": [
+    "key_out": [],
+    "key_questionable": [
      "Zach Frazier"
     ],
-    "key_questionable": [],
     "key_long_term": [
      "Mason McCormick"
     ],
-    "interior_ol_out": [
-     "Zach Frazier"
-    ],
+    "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "qb_reset": "M.Rudolph, 81 dropbacks this season",
     "injury_list": [
+     {
+      "name": "Zach Frazier",
+      "pos": "C",
+      "status": "Questionable"
+     },
      {
       "name": "Mason McCormick",
       "pos": "G",
@@ -3218,11 +3221,6 @@
       "name": "Chris Boswell",
       "pos": "PK",
       "status": "Questionable"
-     },
-     {
-      "name": "Zach Frazier",
-      "pos": "C",
-      "status": "Doubtful"
      },
      {
       "name": "Cole Holcomb",
@@ -3358,9 +3356,9 @@
    "dog": "BAL",
    "scoring": {
     "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -3369,7 +3367,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 19 of 40"
+      "detail": "Score 21 of 40"
      },
      {
       "rule": "B",
@@ -3380,8 +3378,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "PIT key starter out: Zach Frazier (on injured reserve, not counted: Mason McCormick)"
+      "pass": true,
+      "detail": "Clear (on injured reserve, not counted: Mason McCormick)"
      },
      {
       "rule": "Power",
@@ -3421,20 +3419,18 @@
      "def_sr"
     ],
     "fails": [
-     "PIT key starter out: Zach Frazier",
-     "Would be on the watch list otherwise (score 19)"
+     "Watch list: score 21 (qualifies at 28)"
     ],
     "failed": [
-     "PIT key starter out: Zach Frazier",
-     "Would be on the watch list otherwise (score 19)"
+     "Watch list: score 21 (qualifies at 28)"
     ],
     "hero": {
-     "score": 19,
+     "score": 21,
      "band": "yellow",
      "parts": {
       "fav_strength": 5,
       "dog_weakness": 10,
-      "health": 2,
+      "health": 4,
       "home": 1,
       "rest": 0,
       "form": 1
@@ -3456,11 +3452,11 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite interior OL out: Zach Frazier"
+      "text": "Line moved +5 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
-      "text": "Line moved +5 toward the favorite (4+): downgrade"
+      "text": "Favorite questionable: Zach Frazier"
      },
      {
       "level": "yellow",
@@ -3476,7 +3472,7 @@
      "total_move": -6.0,
      "note": ""
     },
-    "call": "No track",
+    "call": "Watch list",
     "matchups": [
      {
       "key": "def_def",
@@ -3534,7 +3530,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 42.5,
    "total_open": 45.5,
@@ -3938,7 +3934,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 48.5,
    "total_open": 47.5,
@@ -4338,11 +4334,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 41.5,
    "total_open": 46.5,
-   "fav_ml": -253.0,
+   "fav_ml": -254.0,
    "favorite": "home",
    "spread": -5.5,
    "movement": 2.0,
@@ -4724,9 +4720,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC20ATLWAS",
-    "fav_prob": 0.695,
-    "bid": 0.69,
-    "ask": 0.7
+    "fav_prob": 0.705,
+    "bid": 0.7,
+    "ask": 0.71
    }
   },
   {
@@ -4745,7 +4741,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 43.5,
    "total_open": 41.5,
@@ -5150,7 +5146,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -5.5,
    "total": 51.5,
    "total_open": 52.5,
@@ -5553,7 +5549,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 45.5,
    "total_open": 41.5,
@@ -5953,11 +5949,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 44.5,
    "total_open": 46.5,
-   "fav_ml": -223.0,
+   "fav_ml": -215.0,
    "favorite": "home",
    "spread": -4.5,
    "movement": 6.0,
@@ -6364,7 +6360,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 37.5,
    "total_open": 45.5,
@@ -6781,9 +6777,9 @@
   "upcoming": 16,
   "tracked": 0,
   "qualified": 0,
-  "watch": 6,
+  "watch": 7,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Thu Dec 17, 8:01 AM PT"
+  "built_label": "Thu Dec 17, 8:57 AM PT"
  }
 }
