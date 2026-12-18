@@ -56813,6 +56813,62 @@
    "actual": null
   },
   {
+   "id": "evening:KXHIGHLAX-26DEC18-B81.5",
+   "group": "evening",
+   "series": "KXHIGHLAX",
+   "city": "Los Angeles",
+   "kind": "high",
+   "event": "KXHIGHLAX-26DEC18",
+   "ticker": "KXHIGHLAX-26DEC18-B81.5",
+   "date": "2026-12-18",
+   "bracket": "81\u00b0 to 82\u00b0",
+   "logged_utc": "2026-12-18T06:31:05+00:00",
+   "hours_before": 25.5,
+   "close_utc": "2026-12-19T07:59:00+00:00",
+   "yes_bid": 0.02,
+   "no_price": 0.98,
+   "depth": 58.0,
+   "contracts": 25,
+   "fee": 0.04,
+   "cost": 24.54,
+   "max_win": 0.46,
+   "forecast": null,
+   "volume": 3793.05,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
+   "id": "evening:KXHIGHLAX-26DEC18-T75",
+   "group": "evening",
+   "series": "KXHIGHLAX",
+   "city": "Los Angeles",
+   "kind": "high",
+   "event": "KXHIGHLAX-26DEC18",
+   "ticker": "KXHIGHLAX-26DEC18-T75",
+   "date": "2026-12-18",
+   "bracket": "74\u00b0 or below",
+   "logged_utc": "2026-12-18T06:31:05+00:00",
+   "hours_before": 25.5,
+   "close_utc": "2026-12-19T07:59:00+00:00",
+   "yes_bid": 0.01,
+   "no_price": 0.99,
+   "depth": 904.0,
+   "contracts": 25,
+   "fee": 0.02,
+   "cost": 24.77,
+   "max_win": 0.23,
+   "forecast": null,
+   "volume": 276.21,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
    "id": "evening:KXHIGHMIA-26DEC18-B81.5",
    "group": "evening",
    "series": "KXHIGHMIA",
@@ -58942,11 +58998,6 @@
   }
  ],
  "checked": [
-  [
-   "evening",
-   "KXHIGHLAX-26DEC08",
-   "2026-12-08T06:30:47+00:00"
-  ],
   [
    "main",
    "KXHIGHNY-26DEC09",
@@ -64036,6 +64087,11 @@
    "evening",
    "KXHIGHDEN-26DEC18",
    "2026-12-18T05:31:26+00:00"
+  ],
+  [
+   "evening",
+   "KXHIGHLAX-26DEC18",
+   "2026-12-18T06:31:05+00:00"
   ]
  ]
 }
