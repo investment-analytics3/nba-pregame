@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "built_at": "2026-12-18T01:45:05-05:00",
+ "built_at": "2026-12-18T06:00:37-05:00",
  "games": [
   {
    "id": "401910136",
@@ -40,7 +40,7 @@
    "route": "Score 29",
    "score": 29,
    "band": "green",
-   "spread": "BOS -13.5",
+   "spread": "BOS -12.5",
    "away": {
     "id": "26",
     "abbr": "UTAH",
@@ -54,6 +54,56 @@
     "name": "Celtics",
     "display": "Boston Celtics",
     "record": "19-8"
+   }
+  },
+  {
+   "id": "401910134",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 55.02,
+      "r": 21
+     },
+     "def": {
+      "v": 112.04,
+      "r": 18
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 50.88,
+      "r": 5
+     },
+     "def": {
+      "v": 108.9,
+      "r": 9
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-19T01:00Z",
+   "tip_pt": "5:00 PM PT",
+   "fav": "MIA",
+   "dog": "LAC",
+   "qualifiers": [],
+   "tier": "watch",
+   "route": "",
+   "score": 21,
+   "band": "yellow",
+   "spread": "MIA -10.5",
+   "away": {
+    "id": "12",
+    "abbr": "LAC",
+    "name": "Clippers",
+    "display": "LA Clippers",
+    "record": "5-20"
+   },
+   "home": {
+    "id": "14",
+    "abbr": "MIA",
+    "name": "Heat",
+    "display": "Miami Heat",
+    "record": "17-9"
    }
   },
   {
@@ -93,7 +143,7 @@
    "route": "",
    "score": 20,
    "band": "yellow",
-   "spread": "NY -6.5",
+   "spread": "NY -7.5",
    "away": {
     "id": "18",
     "abbr": "NY",
@@ -108,119 +158,9 @@
     "display": "Washington Wizards",
     "record": "9-18"
    }
-  },
-  {
-   "id": "401910134",
-   "fav_defense": {
-    "season": {
-     "opp_efg": {
-      "v": 55.02,
-      "r": 21
-     },
-     "def": {
-      "v": 112.04,
-      "r": 18
-     }
-    },
-    "last3": {
-     "opp_efg": {
-      "v": 50.88,
-      "r": 5
-     },
-     "def": {
-      "v": 108.9,
-      "r": 9
-     }
-    }
-   },
-   "fav_b2b": false,
-   "tip_utc": "2026-12-19T01:00Z",
-   "tip_pt": "5:00 PM PT",
-   "fav": "MIA",
-   "dog": "LAC",
-   "qualifiers": [],
-   "tier": "watch",
-   "route": "",
-   "score": 20,
-   "band": "yellow",
-   "spread": "MIA -10.5",
-   "away": {
-    "id": "12",
-    "abbr": "LAC",
-    "name": "Clippers",
-    "display": "LA Clippers",
-    "record": "5-20"
-   },
-   "home": {
-    "id": "14",
-    "abbr": "MIA",
-    "name": "Heat",
-    "display": "Miami Heat",
-    "record": "17-9"
-   }
   }
  ],
  "closers": {
-  "NY": {
-   "closers": [
-    "Jalen Brunson",
-    "Karl-Anthony Towns"
-   ],
-   "elite": [],
-   "source": "draft",
-   "season": {
-    "Jalen Brunson": {
-     "ppm": 0.719,
-     "ppg": 25.3,
-     "gp": 27
-    },
-    "Karl-Anthony Towns": {
-     "ppm": 0.649,
-     "ppg": 21.2,
-     "gp": 25
-    }
-   }
-  },
-  "LAC": {
-   "closers": [
-    "Darius Garland",
-    "Rui Hachimura"
-   ],
-   "elite": [],
-   "source": "draft",
-   "season": {
-    "Darius Garland": {
-     "ppm": 0.612,
-     "ppg": 19.7,
-     "gp": 25
-    },
-    "Rui Hachimura": {
-     "ppm": 0.472,
-     "ppg": 14.0,
-     "gp": 22
-    }
-   }
-  },
-  "WSH": {
-   "closers": [
-    "Trae Young",
-    "Kyshawn George"
-   ],
-   "elite": [],
-   "source": "draft",
-   "season": {
-    "Trae Young": {
-     "ppm": 0.514,
-     "ppg": 17.5,
-     "gp": 27
-    },
-    "Kyshawn George": {
-     "ppm": 0.507,
-     "ppg": 17.0,
-     "gp": 27
-    }
-   }
-  },
   "UTAH": {
    "closers": [
     "Keyonte George",
@@ -238,6 +178,26 @@
      "ppm": 0.51,
      "ppg": 15.6,
      "gp": 27
+    }
+   }
+  },
+  "NY": {
+   "closers": [
+    "Jalen Brunson",
+    "Karl-Anthony Towns"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Jalen Brunson": {
+     "ppm": 0.719,
+     "ppg": 25.3,
+     "gp": 27
+    },
+    "Karl-Anthony Towns": {
+     "ppm": 0.649,
+     "ppg": 21.2,
+     "gp": 25
     }
    }
   },
@@ -261,6 +221,26 @@
     }
    }
   },
+  "WSH": {
+   "closers": [
+    "Trae Young",
+    "Kyshawn George"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Trae Young": {
+     "ppm": 0.514,
+     "ppg": 17.5,
+     "gp": 27
+    },
+    "Kyshawn George": {
+     "ppm": 0.507,
+     "ppg": 17.0,
+     "gp": 27
+    }
+   }
+  },
   "BOS": {
    "closers": [
     "Jayson Tatum",
@@ -277,6 +257,26 @@
     "Paul George": {
      "ppm": 0.6,
      "ppg": 18.4,
+     "gp": 22
+    }
+   }
+  },
+  "LAC": {
+   "closers": [
+    "Darius Garland",
+    "Rui Hachimura"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Darius Garland": {
+     "ppm": 0.612,
+     "ppg": 19.7,
+     "gp": 25
+    },
+    "Rui Hachimura": {
+     "ppm": 0.472,
+     "ppg": 14.0,
      "gp": 22
     }
    }
