@@ -1,14 +1,293 @@
 {
- "date": "2026-12-17",
- "built_at": "2026-12-17T17:30:33-05:00",
- "games": [],
- "closers": {},
+ "date": "2026-12-18",
+ "built_at": "2026-12-17T23:30:32-05:00",
+ "games": [
+  {
+   "id": "401910136",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 50.19,
+      "r": 1
+     },
+     "def": {
+      "v": 103.67,
+      "r": 1
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 50.19,
+      "r": 4
+     },
+     "def": {
+      "v": 106.9,
+      "r": 5
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-19T00:30Z",
+   "tip_pt": "4:30 PM PT",
+   "fav": "BOS",
+   "dog": "UTAH",
+   "qualifiers": [
+    "Off Eff",
+    "Opp eFG%",
+    "Def Eff"
+   ],
+   "tier": "qualified",
+   "route": "Score 29",
+   "score": 29,
+   "band": "green",
+   "spread": "BOS -13.5",
+   "away": {
+    "id": "26",
+    "abbr": "UTAH",
+    "name": "Jazz",
+    "display": "Utah Jazz",
+    "record": "7-21"
+   },
+   "home": {
+    "id": "2",
+    "abbr": "BOS",
+    "name": "Celtics",
+    "display": "Boston Celtics",
+    "record": "19-8"
+   }
+  },
+  {
+   "id": "401910135",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 51.94,
+      "r": 6
+     },
+     "def": {
+      "v": 107.87,
+      "r": 6
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 49.24,
+      "r": 3
+     },
+     "def": {
+      "v": 107.46,
+      "r": 6
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-19T00:00Z",
+   "tip_pt": "4:00 PM PT",
+   "fav": "NY",
+   "dog": "WSH",
+   "qualifiers": [
+    "Opp eFG%",
+    "Def Eff"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 20,
+   "band": "yellow",
+   "spread": "NY -6.5",
+   "away": {
+    "id": "18",
+    "abbr": "NY",
+    "name": "Knicks",
+    "display": "New York Knicks",
+    "record": "15-12"
+   },
+   "home": {
+    "id": "27",
+    "abbr": "WSH",
+    "name": "Wizards",
+    "display": "Washington Wizards",
+    "record": "9-18"
+   }
+  },
+  {
+   "id": "401910134",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 55.02,
+      "r": 21
+     },
+     "def": {
+      "v": 112.04,
+      "r": 18
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 50.88,
+      "r": 5
+     },
+     "def": {
+      "v": 108.9,
+      "r": 9
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2026-12-19T01:00Z",
+   "tip_pt": "5:00 PM PT",
+   "fav": "MIA",
+   "dog": "LAC",
+   "qualifiers": [],
+   "tier": "watch",
+   "route": "",
+   "score": 20,
+   "band": "yellow",
+   "spread": "MIA -10.5",
+   "away": {
+    "id": "12",
+    "abbr": "LAC",
+    "name": "Clippers",
+    "display": "LA Clippers",
+    "record": "5-20"
+   },
+   "home": {
+    "id": "14",
+    "abbr": "MIA",
+    "name": "Heat",
+    "display": "Miami Heat",
+    "record": "17-9"
+   }
+  }
+ ],
+ "closers": {
+  "WSH": {
+   "closers": [
+    "Trae Young",
+    "Kyshawn George"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Trae Young": {
+     "ppm": 0.514,
+     "ppg": 17.5,
+     "gp": 27
+    },
+    "Kyshawn George": {
+     "ppm": 0.507,
+     "ppg": 17.0,
+     "gp": 27
+    }
+   }
+  },
+  "BOS": {
+   "closers": [
+    "Jayson Tatum",
+    "Paul George"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Jayson Tatum": {
+     "ppm": 0.751,
+     "ppg": 26.6,
+     "gp": 25
+    },
+    "Paul George": {
+     "ppm": 0.6,
+     "ppg": 18.4,
+     "gp": 22
+    }
+   }
+  },
+  "NY": {
+   "closers": [
+    "Jalen Brunson",
+    "Karl-Anthony Towns"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Jalen Brunson": {
+     "ppm": 0.719,
+     "ppg": 25.3,
+     "gp": 27
+    },
+    "Karl-Anthony Towns": {
+     "ppm": 0.649,
+     "ppg": 21.2,
+     "gp": 25
+    }
+   }
+  },
+  "MIA": {
+   "closers": [
+    "Davion Mitchell",
+    "Giannis Antetokounmpo"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Davion Mitchell": {
+     "ppm": 0.444,
+     "ppg": 15.7,
+     "gp": 26
+    },
+    "Giannis Antetokounmpo": {
+     "ppm": 0.841,
+     "ppg": 27.2,
+     "gp": 24
+    }
+   }
+  },
+  "LAC": {
+   "closers": [
+    "Darius Garland",
+    "Rui Hachimura"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Darius Garland": {
+     "ppm": 0.612,
+     "ppg": 19.7,
+     "gp": 25
+    },
+    "Rui Hachimura": {
+     "ppm": 0.472,
+     "ppg": 14.0,
+     "gp": 22
+    }
+   }
+  },
+  "UTAH": {
+   "closers": [
+    "Keyonte George",
+    "Darryn Peterson"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Keyonte George": {
+     "ppm": 0.611,
+     "ppg": 20.9,
+     "gp": 27
+    },
+    "Darryn Peterson": {
+     "ppm": 0.51,
+     "ppg": 15.6,
+     "gp": 27
+    }
+   }
+  }
+ },
  "league": {
   "opp_efg": [
    50.19,
    50.69,
    50.81,
-   51.04,
+   51.0,
    51.24,
    51.94,
    51.95,
@@ -17,18 +296,18 @@
    52.92,
    53.76,
    53.84,
-   53.92,
-   53.95,
+   54.03,
+   54.03,
    54.03,
    54.11,
    54.22,
-   54.45,
+   54.37,
    54.69,
    54.88,
    55.02,
    55.06,
+   55.08,
    55.13,
-   55.26,
    55.3,
    55.34,
    55.36,
@@ -41,26 +320,26 @@
    104.82,
    104.86,
    107.18,
+   107.86,
    107.87,
-   107.91,
    108.08,
-   108.41,
+   108.21,
    109.17,
    109.66,
    109.7,
-   110.53,
+   110.8,
    110.87,
    111.19,
    111.57,
    111.85,
    111.99,
-   112.03,
    112.04,
+   112.12,
    112.95,
    113.5,
    113.89,
+   114.01,
    114.04,
-   114.05,
    114.67,
    114.78,
    115.14,
