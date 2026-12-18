@@ -1,409 +1,16 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-18T11:30:57-08:00",
- "built_label": "Fri Dec 18, 11:30 AM PT",
+ "built_at": "2026-12-18T12:31:15-08:00",
+ "built_label": "Fri Dec 18, 12:31 PM PT",
  "games": [
-  {
-   "id": "401874405",
-   "kick_utc": "2026-12-18T16:00:00+00:00",
-   "kick_pt": "Fri 8:00 AM PT",
-   "day_et": "2026-12-18",
-   "state": "in",
-   "detail": "0:18 - 4th",
-   "neutral": false,
-   "venue": "Flagler Credit Union Stadium",
-   "favorite": "away",
-   "fav_home": false,
-   "spread": -1.5,
-   "open_spread": -3.0,
-   "line_source": "Draft Kings",
-   "total": 68.5,
-   "fav_ml": -115.0,
-   "movement": -1.5,
-   "home": {
-    "code": 2226,
-    "abbr": "FAU",
-    "name": "FAU",
-    "display": "Florida Atlantic Owls",
-    "season": {
-     "off_epa": 0.1457,
-     "off_sr": 0.4605,
-     "def_epa": 0.188,
-     "def_sr": 0.4457,
-     "games": 12,
-     "ranks": {
-      "off_epa": 27,
-      "off_sr": 37,
-      "def_epa": 131,
-      "def_sr": 91
-     }
-    },
-    "last3": {
-     "off_epa": -0.0104,
-     "off_sr": 0.4035,
-     "def_epa": -0.0122,
-     "def_sr": 0.375,
-     "games": 3,
-     "ranks": {
-      "off_epa": 84,
-      "off_sr": 98,
-      "def_epa": 45,
-      "def_sr": 15
-     }
-    },
-    "net": -0.0423,
-    "net_rank": 95,
-    "record": "8-4",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "L",
-     "W",
-     "W"
-    ],
-    "rest": 19,
-    "qb": {
-     "regular": "Caden Veltkamp",
-     "dropbacks": 482,
-     "epa_db": 0.296,
-     "rank": 12
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 95,
-     "fpi": 87,
-     "own_net": 95
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.572
-   },
-   "away": {
-    "code": 41,
-    "abbr": "CONN",
-    "name": "UConn",
-    "display": "UConn Huskies",
-    "season": {
-     "off_epa": 0.1389,
-     "off_sr": 0.455,
-     "def_epa": 0.0767,
-     "def_sr": 0.4553,
-     "games": 12,
-     "ranks": {
-      "off_epa": 30,
-      "off_sr": 43,
-      "def_epa": 99,
-      "def_sr": 111
-     }
-    },
-    "last3": {
-     "off_epa": 0.1631,
-     "off_sr": 0.525,
-     "def_epa": 0.0539,
-     "def_sr": 0.4844,
-     "games": 3,
-     "ranks": {
-      "off_epa": 20,
-      "off_sr": 8,
-      "def_epa": 75,
-      "def_sr": 122
-     }
-    },
-    "net": 0.0623,
-    "net_rank": 53,
-    "record": "7-5",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 19,
-    "qb": {
-     "regular": "Kalieb Osborne",
-     "dropbacks": 349,
-     "epa_db": 0.1,
-     "rank": 56
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 64,
-     "fpi": 83,
-     "own_net": 53
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.428
-   },
-   "fav": 41,
-   "dog": 2226,
-   "scoring": {
-    "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 18 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 CONN last-3 top 25 in 2 of 4 \u00b7 \u2717 FAU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 CONN season outside 1-69: Def EPA allowed #99, Def success allowed #111 \u00b7 \u2713 FAU season top 25 in none"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "FAU: consensus #95, ESPN FPI #87"
-     }
-    ],
-    "fails": [
-     "Watch list: score 18 (qualifies at 28)"
-    ],
-    "hero": {
-     "score": 18,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 3,
-      "dog_weakness": 8,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "Watch list",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for CONN yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC18CONNFAU",
-    "fav_prob": 0.525,
-    "bid": 0.52,
-    "ask": 0.53
-   },
-   "locked_at": "2026-12-18T07:01:06-08:00",
-   "readout": {
-    "matchup": "CONN @ FAU",
-    "fav": "CONN",
-    "dog": "FAU",
-    "summary": "A true coin flip at FAU's home stadium (UConn -1.5 to -3, total 64.5-69.5), and the experts split 5-4 toward FAU. The FAU side leans on the Owls going 6-0 at home, covering six straight there, and Caden Veltkamp's No. 4 passing offense against a UConn defense VSIN ranks 134th in yards per play. The UConn side points to FAU's coaching exit: Zach Kittley left for UTSA, so DC Brett Dewhurst is interim coach, with staff departures, portal exits and two injured FAU starting linemen. UConn leans on Cyncir Bowers (1,000+ yards) against a soft FAU run defense. FAU receivers Kelby Valsin and Dominique Henry are uncertain; UConn S Braedyn Moore is listed out. Five predicted scores average FAU 33, UConn 30; VSIN takes Over 68 with rain and 20-25 mph gusts forecast.",
-    "picks": [
-     {
-      "source": "Doc's Sports",
-      "side": "fav",
-      "bet": "UConn -2.5",
-      "note": "UConn allows 24.4 points a game vs FAU's 31.9"
-     },
-     {
-      "source": "The RX",
-      "side": "fav",
-      "bet": "UConn -2.5 (-110); Under 65.5",
-      "price": "CONN -135",
-      "note": "UConn run game vs a soft FAU run defense; narrow lean"
-     },
-     {
-      "source": "Sports Gambling Podcast",
-      "side": "fav",
-      "bet": "UConn -2.5 (all three hosts)",
-      "price": "CONN -137",
-      "note": "FAU coach left for UTSA; roster in flux, home bowl motivation doubts"
-     },
-     {
-      "source": "Cappers Picks (AI)",
-      "side": "fav",
-      "bet": "UConn -3",
-      "price": "CONN -151",
-      "note": "Model projects UConn by 3"
-     },
-     {
-      "source": "Pickswise",
-      "side": "dog",
-      "bet": "FAU moneyline",
-      "price": "FAU +105 (BetMGM)",
-      "note": "Variance-rich shootout; FAU needs ~45.5% to pay"
-     },
-     {
-      "source": "SportsGambler",
-      "side": "dog",
-      "bet": "FAU +2.5 (-110)",
-      "price": "FAU +106 (BetMGM)",
-      "note": "FAU covered six straight at home; Veltkamp's No. 4 pass offense"
-     },
-     {
-      "source": "PickDawgz",
-      "side": "dog",
-      "bet": "FAU +3",
-      "price": "CONN -125 / FAU +105",
-      "note": "FAU 6-0 at home; UConn 1-4 in recent December games"
-     },
-     {
-      "source": "Sports Chat Place",
-      "side": "dog",
-      "bet": "FAU +3",
-      "price": "FAU +110",
-      "note": "FAU 6-0 at home, two straight 21+ point wins"
-     },
-     {
-      "source": "A to Z Sports",
-      "side": "dog",
-      "bet": "Straight-up picks: 2 of 3 writers FAU",
-      "note": "Staff score predictions, no bet"
-     }
-    ],
-    "scores": [
-     {
-      "source": "SportsGambler",
-      "fav": 30,
-      "dog": 31
-     },
-     {
-      "source": "Cappers Picks (AI)",
-      "fav": 38,
-      "dog": 35
-     },
-     {
-      "source": "A to Z Sports (Forness)",
-      "fav": 24,
-      "dog": 27
-     },
-     {
-      "source": "A to Z Sports (Roberts)",
-      "fav": 34,
-      "dog": 31
-     },
-     {
-      "source": "A to Z Sports (Gregson)",
-      "fav": 25,
-      "dog": 40
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Braedyn Moore",
-       "status": "Out",
-       "note": "DB (Cappers Picks Dec 9; The RX Dec 14: recent injury absence, bowl status uncertain)"
-      },
-      {
-       "player": "Jake Merklinger",
-       "status": "Questionable",
-       "note": "QB, backup; starter Kalieb Osborne (Cappers Picks Dec 9)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Kelby Valsin",
-       "status": "Questionable",
-       "note": "WR, availability in question, has eligibility left (VSIN Dec 17)"
-      },
-      {
-       "player": "Dominique Henry",
-       "status": "Questionable",
-       "note": "WR, availability in question, has eligibility left (VSIN Dec 17)"
-      },
-      {
-       "player": "Easton Messer",
-       "status": "Probable",
-       "note": "WR, out of eligibility, expected to play (VSIN Dec 17)"
-      }
-     ],
-     "note": "No official availability report found. FAU: coach Zach Kittley left for UTSA; DC Brett Dewhurst is interim coach (CBS12 Dec 6); QB Caden Veltkamp expected to start (VSIN Dec 17); Sports Gambling Podcast (Dec 16) says two unnamed FAU starting OL are injured and a couple of receivers entered the portal. Cappers Picks (Dec 9) lists 12 FAU players questionable. The RX also names CB Renick Dorilas and G Fred Johnson as recent absences without a team. The RX (Dec 14) mentions edge Josh Roberts's reported transfer plans without naming his team; not listed."
-    },
-    "sources": [
-     {
-      "site": "Doc's Sports",
-      "url": "https://www.docsports.com/free-picks/football/2026/connecticut-huskies-vs-florida-atlantic-owls-prediction-12-18-2026-college-football-picks-best-bets-odds.html"
-     },
-     {
-      "site": "The RX",
-      "url": "https://www.therx.com/college-football/uconn-florida-atlantic-prediction-boca-raton-bowl-2026/57260/"
-     },
-     {
-      "site": "Pickswise",
-      "url": "https://www.pickswise.com/college-football/games/florida-atlantic-uconn-college-football-2026-12-18-1100/picks/"
-     },
-     {
-      "site": "VSIN",
-      "url": "https://vsin.com/college-football/uconn-vs-fau-prediction-boca-raton-bowl-december-18-2026/"
-     },
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/16/uconn-vs-florida-atlantic-prediction-bowl-games-2026/"
-     },
-     {
-      "site": "SportsGambler",
-      "url": "https://www.sportsgambler.com/betting-tips/ncaaf/uconn-huskies-vs-florida-atlantic-owls-prediction-odds-2026-12-18/"
-     },
-     {
-      "site": "PickDawgz",
-      "url": "https://pickdawgz.com/college-football-picks/uconn-vs-florida-atlantic-prediction-12-18-2026-todays-college-football-picks/"
-     },
-     {
-      "site": "Sports Chat Place",
-      "url": "https://sportschatplace.com/college-football-picks/uconn-vs-florida-atlantic-prediction/"
-     },
-     {
-      "site": "A to Z Sports",
-      "url": "https://atozsports.com/college-football/boca-raton-bowl-score-predictions-experts-weigh-in-florida-atlantic-owns-uconn-huskies/"
-     },
-     {
-      "site": "Cappers Picks",
-      "url": "https://www.capperspicks.com/free-picks/ai/connecticut-huskies-at-florida-atlantic-owls-pick-ncaa-football-prediction-preview-odds-12-18-2026/"
-     },
-     {
-      "site": "CBS12",
-      "url": "https://cbs12.com/sports/zach-kittley-officially-leaves-fau-for-utsa-owls-turn-to-dewhurst-as-interim-head-coach"
-     }
-    ],
-    "updated": "2026-12-18T05:51-08:00"
-   },
-   "score": {
-    "home": 10,
-    "away": 42
-   }
-  },
   {
    "id": "401874406",
    "kick_utc": "2026-12-18T19:30:00+00:00",
    "kick_pt": "Fri 11:30 AM PT",
    "day_et": "2026-12-18",
-   "state": "pre",
-   "detail": "12/18 - 2:30 PM EST",
+   "state": "in",
+   "detail": "9:51 - 2nd",
    "neutral": true,
    "venue": "Raymond James Stadium",
    "favorite": "home",
@@ -845,7 +452,7 @@
     "updated": "2026-12-18T05:51-08:00"
    },
    "score": {
-    "home": 0,
+    "home": 6,
     "away": 0
    }
   },
@@ -862,7 +469,7 @@
    "fav_home": false,
    "spread": -1.5,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 43.5,
    "fav_ml": -118.0,
    "movement": -1.0,
@@ -1066,9 +673,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC18INDBYU",
-    "fav_prob": 0.525,
-    "bid": 0.52,
-    "ask": 0.53
+    "fav_prob": 0.505,
+    "bid": 0.5,
+    "ask": 0.51
    },
    "readout": {
     "matchup": "IU @ BYU",
@@ -1310,7 +917,7 @@
    "fav_home": true,
    "spread": -4.0,
    "open_spread": -6.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 36.5,
    "fav_ml": -198.0,
    "movement": -2.0,
@@ -1661,7 +1268,7 @@
    "fav_home": true,
    "spread": -17.5,
    "open_spread": -21.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -950.0,
    "movement": -3.5,
@@ -2057,12 +1664,12 @@
    "venue": "Hard Rock Stadium",
    "favorite": "home",
    "fav_home": true,
-   "spread": -7.0,
+   "spread": -7.5,
    "open_spread": -6.5,
-   "line_source": "Draft Kings",
-   "total": 64.5,
-   "fav_ml": -278.0,
-   "movement": 0.5,
+   "line_source": "DraftKings",
+   "total": 63.5,
+   "fav_ml": -290.0,
+   "movement": 1.0,
    "home": {
     "code": 2390,
     "abbr": "MIA",
@@ -2263,9 +1870,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC19TTUMIA",
-    "fav_prob": 0.705,
-    "bid": 0.7,
-    "ask": 0.71
+    "fav_prob": 0.715,
+    "bid": 0.71,
+    "ask": 0.72
    },
    "readout": {
     "matchup": "TTU @ MIA",
@@ -2436,7 +2043,7 @@
    "fav_home": false,
    "spread": -7.0,
    "open_spread": -4.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -258.0,
    "movement": 3.0,
@@ -2643,9 +2250,9 @@
    "fav_home": true,
    "spread": -13.5,
    "open_spread": -7.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 56.5,
-   "fav_ml": -470.0,
+   "fav_ml": -500.0,
    "movement": 6.0,
    "home": {
     "code": 326,
@@ -2856,7 +2463,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 55.5,
    "fav_ml": -148.0,
    "movement": 5.5,
@@ -3069,7 +2676,7 @@
    "fav_home": true,
    "spread": -10.5,
    "open_spread": -7.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 53.5,
    "fav_ml": -425.0,
    "movement": 3.0,
@@ -3282,7 +2889,7 @@
    "fav_home": true,
    "spread": -8.5,
    "open_spread": -4.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -305.0,
    "movement": 4.0,
@@ -3497,7 +3104,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": 1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -155.0,
    "movement": 4.5,
@@ -3710,7 +3317,7 @@
    "fav_home": true,
    "spread": -9.5,
    "open_spread": -7.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 54.5,
    "fav_ml": -340.0,
    "movement": 2.0,
@@ -3909,8 +3516,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC23UTSAAFA",
-    "fav_prob": 0.73,
-    "bid": 0.72,
+    "fav_prob": 0.735,
+    "bid": 0.73,
     "ask": 0.74
    }
   },
@@ -3927,7 +3534,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 66.5,
    "fav_ml": -135.0,
    "movement": 1.0,
@@ -4140,7 +3747,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 43.5,
    "fav_ml": -155.0,
    "movement": 0.5,
@@ -4359,7 +3966,7 @@
    "fav_home": false,
    "spread": -2.5,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 45.5,
    "fav_ml": -130.0,
    "movement": 0.0,
@@ -4572,7 +4179,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -130.0,
    "movement": 1.0,
@@ -4783,12 +4390,12 @@
    "venue": "Yankee Stadium",
    "favorite": "home",
    "fav_home": true,
-   "spread": -1.5,
+   "spread": -2.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 43.5,
-   "fav_ml": -125.0,
-   "movement": 0.0,
+   "fav_ml": -135.0,
+   "movement": 1.0,
    "home": {
     "code": 77,
     "abbr": "NU",
@@ -4980,9 +4587,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC26UVANW",
-    "fav_prob": 0.55,
-    "bid": 0.54,
-    "ask": 0.56
+    "fav_prob": 0.57,
+    "bid": 0.55,
+    "ask": 0.59
    }
   },
   {
@@ -4998,7 +4605,7 @@
    "fav_home": false,
    "spread": -5.5,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -205.0,
    "movement": 3.0,
@@ -5193,8 +4800,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC26JMUPITT",
-    "fav_prob": 0.675,
-    "bid": 0.66,
+    "fav_prob": 0.68,
+    "bid": 0.67,
     "ask": 0.69
    }
   },
@@ -5211,7 +4818,7 @@
    "fav_home": true,
    "spread": -6.5,
    "open_spread": -4.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 47.5,
    "fav_ml": -250.0,
    "movement": 2.5,
@@ -5424,7 +5031,7 @@
    "fav_home": false,
    "spread": -3.5,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 47.5,
    "fav_ml": -166.0,
    "movement": 1.0,
@@ -5637,7 +5244,7 @@
    "fav_home": true,
    "spread": -3.0,
    "open_spread": -3.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 41.5,
    "fav_ml": -162.0,
    "movement": -0.5,
@@ -5850,7 +5457,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": -3.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -155.0,
    "movement": -1.0,
@@ -6063,7 +5670,7 @@
    "fav_home": true,
    "spread": -5.5,
    "open_spread": -5.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -218.0,
    "movement": 0.0,
@@ -6278,7 +5885,7 @@
    "fav_home": true,
    "spread": -14.5,
    "open_spread": -11.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 45.5,
    "fav_ml": -600.0,
    "movement": 3.0,
@@ -6491,7 +6098,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -130.0,
    "movement": 5.0,
@@ -6704,7 +6311,7 @@
    "fav_home": true,
    "spread": -3.5,
    "open_spread": -4.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 56.5,
    "fav_ml": -166.0,
    "movement": -0.5,
@@ -6925,7 +6532,7 @@
    "fav_home": true,
    "spread": -7.5,
    "open_spread": -7.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -270.0,
    "movement": 0.5,
@@ -7144,7 +6751,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": -3.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 45.5,
    "fav_ml": -148.0,
    "movement": -0.5,
@@ -7358,7 +6965,7 @@
    "fav_home": false,
    "spread": -2.5,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 47.5,
    "fav_ml": -142.0,
    "movement": 0.0,
@@ -7577,7 +7184,7 @@
    "fav_home": true,
    "spread": -4.5,
    "open_spread": -4.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -198.0,
    "movement": 0.0,
@@ -7792,7 +7399,7 @@
    "fav_home": false,
    "spread": -1.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 61.5,
    "fav_ml": -118.0,
    "movement": 0.0,
@@ -8013,7 +7620,7 @@
    "fav_home": true,
    "spread": -3.0,
    "open_spread": -7.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 41.5,
    "fav_ml": -155.0,
    "movement": -4.0,
@@ -8226,7 +7833,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": -5.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 37.5,
    "fav_ml": -175.0,
    "movement": -2.5,
@@ -8428,8 +8035,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OKLAWIS",
-    "fav_prob": 0.605,
-    "bid": 0.59,
+    "fav_prob": 0.61,
+    "bid": 0.6,
     "ask": 0.62
    }
   },
@@ -8446,7 +8053,7 @@
    "fav_home": false,
    "spread": -7.5,
    "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 55.5,
    "fav_ml": -298.0,
    "movement": 10.0,
@@ -8659,7 +8266,7 @@
    "fav_home": true,
    "spread": -10.5,
    "open_spread": -10.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 44.5,
    "fav_ml": -395.0,
    "movement": 0.5,
@@ -8872,7 +8479,7 @@
    "fav_home": true,
    "spread": -7.0,
    "open_spread": -6.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 52.5,
    "fav_ml": -270.0,
    "movement": 0.5,
@@ -10223,6 +9830,399 @@
     "home": 38,
     "away": 7
    }
+  },
+  {
+   "id": "401874405",
+   "kick_utc": "2026-12-18T16:00:00+00:00",
+   "kick_pt": "Fri 8:00 AM PT",
+   "day_et": "2026-12-18",
+   "state": "post",
+   "detail": "Final",
+   "neutral": false,
+   "venue": "Flagler Credit Union Stadium",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -1.5,
+   "open_spread": -3.0,
+   "line_source": "Draft Kings",
+   "total": 68.5,
+   "fav_ml": -115.0,
+   "movement": -1.5,
+   "home": {
+    "code": 2226,
+    "abbr": "FAU",
+    "name": "FAU",
+    "display": "Florida Atlantic Owls",
+    "season": {
+     "off_epa": 0.1457,
+     "off_sr": 0.4605,
+     "def_epa": 0.188,
+     "def_sr": 0.4457,
+     "games": 12,
+     "ranks": {
+      "off_epa": 27,
+      "off_sr": 37,
+      "def_epa": 131,
+      "def_sr": 91
+     }
+    },
+    "last3": {
+     "off_epa": -0.0104,
+     "off_sr": 0.4035,
+     "def_epa": -0.0122,
+     "def_sr": 0.375,
+     "games": 3,
+     "ranks": {
+      "off_epa": 84,
+      "off_sr": 98,
+      "def_epa": 45,
+      "def_sr": 15
+     }
+    },
+    "net": -0.0423,
+    "net_rank": 95,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 19,
+    "qb": {
+     "regular": "Caden Veltkamp",
+     "dropbacks": 482,
+     "epa_db": 0.296,
+     "rank": 12
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 95,
+     "fpi": 87,
+     "own_net": 95
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.572
+   },
+   "away": {
+    "code": 41,
+    "abbr": "CONN",
+    "name": "UConn",
+    "display": "UConn Huskies",
+    "season": {
+     "off_epa": 0.1389,
+     "off_sr": 0.455,
+     "def_epa": 0.0767,
+     "def_sr": 0.4553,
+     "games": 12,
+     "ranks": {
+      "off_epa": 30,
+      "off_sr": 43,
+      "def_epa": 99,
+      "def_sr": 111
+     }
+    },
+    "last3": {
+     "off_epa": 0.1631,
+     "off_sr": 0.525,
+     "def_epa": 0.0539,
+     "def_sr": 0.4844,
+     "games": 3,
+     "ranks": {
+      "off_epa": 20,
+      "off_sr": 8,
+      "def_epa": 75,
+      "def_sr": 122
+     }
+    },
+    "net": 0.0623,
+    "net_rank": 53,
+    "record": "7-5",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 19,
+    "qb": {
+     "regular": "Kalieb Osborne",
+     "dropbacks": 349,
+     "epa_db": 0.1,
+     "rank": 56
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 64,
+     "fpi": 83,
+     "own_net": 53
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.428
+   },
+   "fav": 41,
+   "dog": 2226,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 18 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 CONN last-3 top 25 in 2 of 4 \u00b7 \u2717 FAU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 CONN season outside 1-69: Def EPA allowed #99, Def success allowed #111 \u00b7 \u2713 FAU season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "FAU: consensus #95, ESPN FPI #87"
+     }
+    ],
+    "fails": [
+     "Watch list: score 18 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 18,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 3,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for CONN yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC18CONNFAU",
+    "fav_prob": 0.525,
+    "bid": 0.52,
+    "ask": 0.53
+   },
+   "locked_at": "2026-12-18T07:01:06-08:00",
+   "readout": {
+    "matchup": "CONN @ FAU",
+    "fav": "CONN",
+    "dog": "FAU",
+    "summary": "A true coin flip at FAU's home stadium (UConn -1.5 to -3, total 64.5-69.5), and the experts split 5-4 toward FAU. The FAU side leans on the Owls going 6-0 at home, covering six straight there, and Caden Veltkamp's No. 4 passing offense against a UConn defense VSIN ranks 134th in yards per play. The UConn side points to FAU's coaching exit: Zach Kittley left for UTSA, so DC Brett Dewhurst is interim coach, with staff departures, portal exits and two injured FAU starting linemen. UConn leans on Cyncir Bowers (1,000+ yards) against a soft FAU run defense. FAU receivers Kelby Valsin and Dominique Henry are uncertain; UConn S Braedyn Moore is listed out. Five predicted scores average FAU 33, UConn 30; VSIN takes Over 68 with rain and 20-25 mph gusts forecast.",
+    "picks": [
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "UConn -2.5",
+      "note": "UConn allows 24.4 points a game vs FAU's 31.9"
+     },
+     {
+      "source": "The RX",
+      "side": "fav",
+      "bet": "UConn -2.5 (-110); Under 65.5",
+      "price": "CONN -135",
+      "note": "UConn run game vs a soft FAU run defense; narrow lean"
+     },
+     {
+      "source": "Sports Gambling Podcast",
+      "side": "fav",
+      "bet": "UConn -2.5 (all three hosts)",
+      "price": "CONN -137",
+      "note": "FAU coach left for UTSA; roster in flux, home bowl motivation doubts"
+     },
+     {
+      "source": "Cappers Picks (AI)",
+      "side": "fav",
+      "bet": "UConn -3",
+      "price": "CONN -151",
+      "note": "Model projects UConn by 3"
+     },
+     {
+      "source": "Pickswise",
+      "side": "dog",
+      "bet": "FAU moneyline",
+      "price": "FAU +105 (BetMGM)",
+      "note": "Variance-rich shootout; FAU needs ~45.5% to pay"
+     },
+     {
+      "source": "SportsGambler",
+      "side": "dog",
+      "bet": "FAU +2.5 (-110)",
+      "price": "FAU +106 (BetMGM)",
+      "note": "FAU covered six straight at home; Veltkamp's No. 4 pass offense"
+     },
+     {
+      "source": "PickDawgz",
+      "side": "dog",
+      "bet": "FAU +3",
+      "price": "CONN -125 / FAU +105",
+      "note": "FAU 6-0 at home; UConn 1-4 in recent December games"
+     },
+     {
+      "source": "Sports Chat Place",
+      "side": "dog",
+      "bet": "FAU +3",
+      "price": "FAU +110",
+      "note": "FAU 6-0 at home, two straight 21+ point wins"
+     },
+     {
+      "source": "A to Z Sports",
+      "side": "dog",
+      "bet": "Straight-up picks: 2 of 3 writers FAU",
+      "note": "Staff score predictions, no bet"
+     }
+    ],
+    "scores": [
+     {
+      "source": "SportsGambler",
+      "fav": 30,
+      "dog": 31
+     },
+     {
+      "source": "Cappers Picks (AI)",
+      "fav": 38,
+      "dog": 35
+     },
+     {
+      "source": "A to Z Sports (Forness)",
+      "fav": 24,
+      "dog": 27
+     },
+     {
+      "source": "A to Z Sports (Roberts)",
+      "fav": 34,
+      "dog": 31
+     },
+     {
+      "source": "A to Z Sports (Gregson)",
+      "fav": 25,
+      "dog": 40
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Braedyn Moore",
+       "status": "Out",
+       "note": "DB (Cappers Picks Dec 9; The RX Dec 14: recent injury absence, bowl status uncertain)"
+      },
+      {
+       "player": "Jake Merklinger",
+       "status": "Questionable",
+       "note": "QB, backup; starter Kalieb Osborne (Cappers Picks Dec 9)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Kelby Valsin",
+       "status": "Questionable",
+       "note": "WR, availability in question, has eligibility left (VSIN Dec 17)"
+      },
+      {
+       "player": "Dominique Henry",
+       "status": "Questionable",
+       "note": "WR, availability in question, has eligibility left (VSIN Dec 17)"
+      },
+      {
+       "player": "Easton Messer",
+       "status": "Probable",
+       "note": "WR, out of eligibility, expected to play (VSIN Dec 17)"
+      }
+     ],
+     "note": "No official availability report found. FAU: coach Zach Kittley left for UTSA; DC Brett Dewhurst is interim coach (CBS12 Dec 6); QB Caden Veltkamp expected to start (VSIN Dec 17); Sports Gambling Podcast (Dec 16) says two unnamed FAU starting OL are injured and a couple of receivers entered the portal. Cappers Picks (Dec 9) lists 12 FAU players questionable. The RX also names CB Renick Dorilas and G Fred Johnson as recent absences without a team. The RX (Dec 14) mentions edge Josh Roberts's reported transfer plans without naming his team; not listed."
+    },
+    "sources": [
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/connecticut-huskies-vs-florida-atlantic-owls-prediction-12-18-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "The RX",
+      "url": "https://www.therx.com/college-football/uconn-florida-atlantic-prediction-boca-raton-bowl-2026/57260/"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/games/florida-atlantic-uconn-college-football-2026-12-18-1100/picks/"
+     },
+     {
+      "site": "VSIN",
+      "url": "https://vsin.com/college-football/uconn-vs-fau-prediction-boca-raton-bowl-december-18-2026/"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/16/uconn-vs-florida-atlantic-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "SportsGambler",
+      "url": "https://www.sportsgambler.com/betting-tips/ncaaf/uconn-huskies-vs-florida-atlantic-owls-prediction-odds-2026-12-18/"
+     },
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/college-football-picks/uconn-vs-florida-atlantic-prediction-12-18-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "Sports Chat Place",
+      "url": "https://sportschatplace.com/college-football-picks/uconn-vs-florida-atlantic-prediction/"
+     },
+     {
+      "site": "A to Z Sports",
+      "url": "https://atozsports.com/college-football/boca-raton-bowl-score-predictions-experts-weigh-in-florida-atlantic-owns-uconn-huskies/"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/ai/connecticut-huskies-at-florida-atlantic-owls-pick-ncaa-football-prediction-preview-odds-12-18-2026/"
+     },
+     {
+      "site": "CBS12",
+      "url": "https://cbs12.com/sports/zach-kittley-officially-leaves-fau-for-utsa-owls-turn-to-dewhurst-as-interim-head-coach"
+     }
+    ],
+    "updated": "2026-12-18T05:51-08:00"
+   },
+   "score": {
+    "home": 17,
+    "away": 42
+   }
   }
  ],
  "notes": [],
@@ -10242,10 +10242,10 @@
   "week": 21,
   "games": 40,
   "range_short": "FBS games, any spread",
-  "upcoming": 36,
+  "upcoming": 35,
   "qualified": 0,
-  "watch": 11,
+  "watch": 10,
   "other_fbs_games": 0,
-  "built_label": "Fri Dec 18, 11:30 AM PT"
+  "built_label": "Fri Dec 18, 12:31 PM PT"
  }
 }
