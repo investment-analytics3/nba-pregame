@@ -1172,7 +1172,7 @@
    "kick_pt": "Fri 8:00 AM PT",
    "day_et": "2026-12-18",
    "state": "in",
-   "detail": "11:36 - 3rd",
+   "detail": "5:32 - 3rd",
    "neutral": false,
    "venue": "Flagler Credit Union Stadium",
    "favorite": "away",
@@ -1557,6 +1557,458 @@
    "score": {
     "home": 0,
     "away": 28
+   }
+  }
+ },
+ "401874406": {
+  "at": "2026-12-18T10:30:57-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874406",
+   "kick_utc": "2026-12-18T19:30:00+00:00",
+   "kick_pt": "Fri 11:30 AM PT",
+   "day_et": "2026-12-18",
+   "state": "pre",
+   "detail": "12/18 - 2:30 PM EST",
+   "neutral": true,
+   "venue": "Raymond James Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -14.0,
+   "open_spread": -11.5,
+   "line_source": "Draft Kings",
+   "total": 55.5,
+   "fav_ml": -575.0,
+   "movement": 2.5,
+   "home": {
+    "code": 333,
+    "abbr": "ALA",
+    "name": "Alabama",
+    "display": "Alabama Crimson Tide",
+    "season": {
+     "off_epa": 0.1309,
+     "off_sr": 0.4893,
+     "def_epa": -0.0985,
+     "def_sr": 0.4123,
+     "games": 12,
+     "ranks": {
+      "off_epa": 32,
+      "off_sr": 20,
+      "def_epa": 17,
+      "def_sr": 48
+     }
+    },
+    "last3": {
+     "off_epa": 0.051,
+     "off_sr": 0.4806,
+     "def_epa": -0.2274,
+     "def_sr": 0.3667,
+     "games": 3,
+     "ranks": {
+      "off_epa": 68,
+      "off_sr": 24,
+      "def_epa": 4,
+      "def_sr": 14
+     }
+    },
+    "net": 0.2294,
+    "net_rank": 9,
+    "record": "9-3",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 19,
+    "qb": {
+     "regular": "Keelon Russell",
+     "dropbacks": 344,
+     "epa_db": 0.171,
+     "rank": 37
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 7,
+     "fpi": 6,
+     "own_net": 9,
+     "ap": 13,
+     "cfp": 13
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.89
+   },
+   "away": {
+    "code": 2132,
+    "abbr": "CIN",
+    "name": "Cincinnati",
+    "display": "Cincinnati Bearcats",
+    "season": {
+     "off_epa": 0.1561,
+     "off_sr": 0.4931,
+     "def_epa": 0.1539,
+     "def_sr": 0.4783,
+     "games": 12,
+     "ranks": {
+      "off_epa": 23,
+      "off_sr": 17,
+      "def_epa": 128,
+      "def_sr": 130
+     }
+    },
+    "last3": {
+     "off_epa": 0.0278,
+     "off_sr": 0.4877,
+     "def_epa": 0.3009,
+     "def_sr": 0.5,
+     "games": 3,
+     "ranks": {
+      "off_epa": 76,
+      "off_sr": 19,
+      "def_epa": 136,
+      "def_sr": 127
+     }
+    },
+    "net": 0.0022,
+    "net_rank": 80,
+    "record": "6-6",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "L"
+    ],
+    "rest": 19,
+    "qb": {
+     "regular": "JC French IV",
+     "dropbacks": 331,
+     "epa_db": 0.083,
+     "rank": 64
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 67,
+     "fpi": 60,
+     "own_net": 80
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.11
+   },
+   "fav": 333,
+   "dog": 2132,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 21 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2713 ALA last-3 top 25 in 3 of 4 \u00b7 \u2717 CIN last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2713 ALA season top half (1-69) in all four \u00b7 \u2717 CIN season top 25: Off EPA/play #23, Off success #17"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "CIN: consensus #67, ESPN FPI #60"
+     }
+    ],
+    "fails": [
+     "Watch list: score 21 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 21,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 6,
+      "dog_weakness": 9,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for ALA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC18CINALA",
+    "fav_prob": 0.835,
+    "bid": 0.83,
+    "ask": 0.84
+   },
+   "locked_at": "2026-12-18T10:30:57-08:00",
+   "readout": {
+    "matchup": "CIN @ ALA",
+    "fav": "ALA",
+    "dog": "CIN",
+    "summary": "Gasparilla Bowl in Tampa (neutral site). Every analyst picks Alabama to win; the line has moved from -13.5 to -16.5 (Action Network: -800). The case is Cincinnati's defense (122nd in points allowed, 31+ allowed in six of its last eight) and a fired head coach with an interim in charge. Alabama has its own absences: WR Ryan Coleman-Williams and CB Zabien Brown did not travel, TE Josh Ford is hurt, RB EJ Crowell and RT Jayvin James are out, and the head coach said 10 to 12 starter-type players are not in Tampa. Edge rushers Devan Thompkins and Yhonzae Pierre may also opt out, and OC Ryan Grubb was fired. Projected scores run from 35-19 to 45-24. The only contrarians are two Sports Gambling Podcast hosts on Cincinnati +13.5; totals picks are split.",
+    "picks": [
+     {
+      "source": "Action Network (Yahoo Sports)",
+      "side": "fav",
+      "bet": "Alabama team total Over 34.5 (play to 35)",
+      "price": "ALA -800",
+      "note": "Cincinnati secondary and red-zone defense weak; Russell efficient"
+     },
+     {
+      "source": "Covers",
+      "side": "fav",
+      "bet": "Alabama -13.5 (good to -16.5); Over 54.5 (-110)",
+      "price": "ALA -550",
+      "note": "Cincinnati defense 131st in success rate; Alabama defense No. 11 SP+"
+     },
+     {
+      "source": "VSiN",
+      "side": "fav",
+      "bet": "Alabama -14.5 (-116)",
+      "note": "Alabama 11th/15th adj. EPA; Cincinnati defense 122nd"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Alabama to win",
+      "price": "ALA -720 / 90% win prob",
+      "note": "numberFire model; no best bet written"
+     },
+     {
+      "source": "Pickswise",
+      "side": "fav",
+      "bet": "Alabama -13.5 (-120)",
+      "note": "Cincinnati 136th in total defense; projects ~22-point margin"
+     },
+     {
+      "source": "The RX",
+      "side": "fav",
+      "bet": "Alabama -14 (-110); Under 54.5",
+      "price": "ALA -560",
+      "note": "Alabama defense; Cincinnati 0-5 in true road games"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "No bet shown (model only)",
+      "price": "ALA 86.2%",
+      "note": "Projected 35-19"
+     },
+     {
+      "source": "SI Betting",
+      "side": "fav",
+      "bet": "Over 54.5 (-110), total only",
+      "price": "ALA -550",
+      "note": "Both teams trended over; loose defenses in a low-stakes bowl"
+     },
+     {
+      "source": "Pick Dawgz",
+      "side": "fav",
+      "bet": "Alabama to cover (-13.5 to -16.5 listed)",
+      "price": "ALA -650",
+      "note": "Alabama chose this bowl; Cincinnati 122nd in scoring defense"
+     },
+     {
+      "source": "CappersPicks",
+      "side": "fav",
+      "bet": "Alabama -13.5",
+      "price": "ALA -545",
+      "note": "Cincinnati lost three games by 24+; Alabama run defense"
+     },
+     {
+      "source": "Sports Gambling Podcast",
+      "side": "fav",
+      "bet": "Split ATS: 2 of 3 hosts Cincinnati +13.5, 1 Alabama -13.5 (spread only)",
+      "price": "ALA -630",
+      "note": "Faders of Alabama's 'favorable spot' vs. style-points blowout"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Dimers",
+      "fav": 35,
+      "dog": 19
+     },
+     {
+      "source": "CappersPicks",
+      "fav": 38,
+      "dog": 20
+     },
+     {
+      "source": "The Game Haus",
+      "fav": 45,
+      "dog": 24
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Ryan Coleman-Williams",
+       "status": "Opt-out (Out)",
+       "note": "WR, did not travel; NFL Draft prep (SI Dec 16, Covers Dec 17)"
+      },
+      {
+       "player": "Zabien Brown",
+       "status": "Opt-out (Out)",
+       "note": "CB, did not travel; NFL Draft prep (SI Dec 16, Action Network Dec 18)"
+      },
+      {
+       "player": "Josh Ford",
+       "status": "Out",
+       "note": "TE, injured; traveled but unavailable (SI Dec 16)"
+      },
+      {
+       "player": "EJ Crowell",
+       "status": "Out",
+       "note": "RB, will not play (SI Dec 16, The Game Haus Dec 17)"
+      },
+      {
+       "player": "Jayvin James",
+       "status": "Out",
+       "note": "OL, starting RT expected out; Tyrell Miller starts (SI Dec 16)"
+      },
+      {
+       "player": "William Sanders / Michael Carroll",
+       "status": "Questionable",
+       "note": "OL; Nick Brooks starts in place of one of them, which one not stated (SI Dec 16)"
+      },
+      {
+       "player": "Devan Thompkins",
+       "status": "Questionable",
+       "note": "edge/DL, expected to opt out, unconfirmed (Action Network Dec 18, VSiN Dec 16)"
+      },
+      {
+       "player": "Yhonzae Pierre",
+       "status": "Questionable",
+       "note": "edge/LB, expected to opt out, unconfirmed (Action Network Dec 18, VSiN Dec 16)"
+      },
+      {
+       "player": "Austin Mack",
+       "status": "Out",
+       "note": "backup QB, entered the portal; starter Keelon Russell plays (Pickswise Dec 14)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Malachi Henry",
+       "status": "Out",
+       "note": "WR, season-ending knee surgery (The RX Dec 14, The Game Haus Dec 17)"
+      },
+      {
+       "player": "Cole Tabb",
+       "status": "Questionable",
+       "note": "RB, possible opt-out; reportedly practicing as if he'll play (Action Network Dec 18)"
+      },
+      {
+       "player": "JC French IV",
+       "status": "Questionable",
+       "note": "QB, unconfirmed but reportedly practicing as if he'll play (Action Network Dec 18)"
+      },
+      {
+       "player": "Gi'Bran Payne",
+       "status": "Questionable",
+       "note": "RB, missed the last two regular-season games (The RX Dec 14)"
+      },
+      {
+       "player": "Evan Tengesdahl, Joe Cotton, Taran Tyo",
+       "status": "Questionable",
+       "note": "OL, availability concerns (The RX Dec 14)"
+      }
+     ],
+     "note": "No official availability report found. Alabama statuses come from SI's Dec 16 travel report: DeBoer said 10 to 12 starter-type players did not make the trip (unnamed). Cincinnati statuses come from previews only. Covers and VSiN say Cincinnati may have more late opt-outs than Alabama but name none. Alabama fired OC Ryan Grubb (QBs coach Bryan Ellis calls plays). Cincinnati fired HC Scott Satterfield (interim Nic Cardwell; Jay Hill hired)."
+    },
+    "sources": [
+     {
+      "site": "Action Network (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/betting/articles/cincinnati-vs-alabama-prediction-pick-110133939.html"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/cincinnati-vs-alabama-prediction-picks-odds-dec-18-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/cincinnati-vs-alabama-prediction-gasparilla-bowl-december-18-2026/"
+     },
+     {
+      "site": "SI (Alabama)",
+      "url": "https://www.si.com/college/alabama/alabama-without-multiple-starters-gasparilla-bowl"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://fanduel.com/research/alabama-vs-cincinnati-gasparilla-bowl-college-football-odds-picks-best-bets-for-12-18-2026"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/cincinnati-vs-alabama-prediction-odds-and-key-players-for-college-football-gasparilla-bowl-2026"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/games/alabama-cincinnati-college-football-2026-12-18-1430/picks/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_16_ala_cin"
+     },
+     {
+      "site": "The RX",
+      "url": "https://www.therx.com/college-football/cincinnati-alabama-prediction-gasparilla-bowl-2026/57262/"
+     },
+     {
+      "site": "Pick Dawgz",
+      "url": "https://pickdawgz.com/college-football-picks/cincinnati-vs-alabama-prediction-12-18-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "CappersPicks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/cincinnati-bearcats-vs-alabama-crimson-tide-betting-prediction-12-18-2026/"
+     },
+     {
+      "site": "The Game Haus",
+      "url": "https://thegamehaus.com/college-football/2026-union-home-mortgage-gasparilla-bowl-preview/2026/12/09/"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/16/cincinnati-vs-alabama-prediction-bowl-games-2026/"
+     }
+    ],
+    "updated": "2026-12-18T05:51-08:00"
    }
   }
  }
