@@ -2974,7 +2974,7 @@
    "kick_pt": "Sat 12:30 PM PT",
    "day_et": "2026-12-19",
    "state": "in",
-   "detail": "5:58 - 3rd",
+   "detail": "0:32 - 3rd",
    "neutral": false,
    "venue": "DKR-Texas Memorial Stadium",
    "favorite": "home",
@@ -3446,8 +3446,499 @@
     "updated": "2026-12-19T05:48-08:00"
    },
    "score": {
-    "home": 27,
+    "home": 34,
     "away": 12
+   }
+  }
+ },
+ "401874298": {
+  "at": "2026-12-19T15:31:15-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874298",
+   "kick_utc": "2026-12-20T00:30:00+00:00",
+   "kick_pt": "Sat 4:30 PM PT",
+   "day_et": "2026-12-19",
+   "state": "pre",
+   "detail": "12/19 - 7:30 PM EST",
+   "neutral": false,
+   "venue": "Hard Rock Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -8.5,
+   "open_spread": -6.5,
+   "line_source": "DraftKings",
+   "total": 61.5,
+   "fav_ml": -325.0,
+   "movement": 2.0,
+   "home": {
+    "code": 2390,
+    "abbr": "MIA",
+    "name": "Miami",
+    "display": "Miami Hurricanes",
+    "season": {
+     "off_epa": 0.277,
+     "off_sr": 0.5211,
+     "def_epa": 0.0304,
+     "def_sr": 0.3951,
+     "games": 13,
+     "ranks": {
+      "off_epa": 2,
+      "off_sr": 2,
+      "def_epa": 69,
+      "def_sr": 26
+     }
+    },
+    "last3": {
+     "off_epa": 0.2373,
+     "off_sr": 0.5024,
+     "def_epa": 0.0395,
+     "def_sr": 0.3865,
+     "games": 3,
+     "ranks": {
+      "off_epa": 10,
+      "off_sr": 16,
+      "def_epa": 66,
+      "def_sr": 28
+     }
+    },
+    "net": 0.2466,
+    "net_rank": 5,
+    "record": "11-2",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 14,
+    "qb": {
+     "regular": "Darian Mensah",
+     "dropbacks": 443,
+     "epa_db": 0.456,
+     "rank": 1
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 4,
+     "fpi": 5,
+     "own_net": 5,
+     "ap": 6,
+     "cfp": 7
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.728
+   },
+   "away": {
+    "code": 2641,
+    "abbr": "TTU",
+    "name": "Texas Tech",
+    "display": "Texas Tech Red Raiders",
+    "season": {
+     "off_epa": 0.0894,
+     "off_sr": 0.4338,
+     "def_epa": -0.0146,
+     "def_sr": 0.4046,
+     "games": 13,
+     "ranks": {
+      "off_epa": 47,
+      "off_sr": 81,
+      "def_epa": 42,
+      "def_sr": 37
+     }
+    },
+    "last3": {
+     "off_epa": 0.0491,
+     "off_sr": 0.4,
+     "def_epa": 0.004,
+     "def_sr": 0.4202,
+     "games": 3,
+     "ranks": {
+      "off_epa": 69,
+      "off_sr": 102,
+      "def_epa": 49,
+      "def_sr": 60
+     }
+    },
+    "net": 0.104,
+    "net_rank": 36,
+    "record": "11-2",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 14,
+    "qb": {
+     "regular": "Will Hammond",
+     "dropbacks": 214,
+     "epa_db": 0.073,
+     "rank": 70
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 19,
+     "fpi": 14,
+     "own_net": 36,
+     "ap": 9,
+     "cfp": 10
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.272
+   },
+   "fav": 2390,
+   "dog": 2641,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 22 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 MIA last-3 top 25 in 2 of 4 \u00b7 \u2717 TTU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 MIA season top half (1-69) in all four \u00b7 \u2713 TTU season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "TTU ranked: AP Top 25 #9, CFP #10, ESPN FPI #14"
+     }
+    ],
+    "fails": [
+     "TTU ranked: AP Top 25 #9, CFP #10, ESPN FPI #14",
+     "Would be on the watch list otherwise (score 22)"
+    ],
+    "hero": {
+     "score": 22,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 7,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 1,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "TTU ranked: AP Top 25 #9, CFP #10, ESPN FPI #14 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for MIA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC19TTUMIA",
+    "fav_prob": 0.735,
+    "bid": 0.73,
+    "ask": 0.74
+   },
+   "locked_at": "2026-12-19T15:31:15-08:00",
+   "readout": {
+    "matchup": "TTU @ MIA",
+    "fav": "MIA",
+    "dog": "TTU",
+    "summary": "No track: Texas Tech is ranked (AP #9, CFP #10, FPI #14); score 22. Every source that names a winner picks Miami (numberFire 78.2%; ESPN's Rittenberg 42-36), and the line has climbed to -8.5 at Covers (MIA -333) since Thomas Castellanos was cleared to play under a Lubbock TRO. The spread is split: SI Betting, Covers and VSiN take Texas Tech with the points, while TheRX, Pickswise and PredictEm lay it with Miami. The case for Miami is Darian Mensah and the No. 1 offense in adjusted EPA/play, with Malachi Toney back; the case for Tech is 40 points a game under Castellanos and a Miami pass defense around 100th in EPA/dropback. Overs are popular (Covers, Oddspedia, TheRX). Miami K Jake Weinberg's availability is still in some question.",
+    "picks": [
+     {
+      "source": "SI Betting",
+      "side": "dog",
+      "bet": "Texas Tech +7 (-108)",
+      "price": "MIA -278 / TTU +225 (DK)",
+      "note": "Spread pick; Castellanos can exploit Miami's secondary and keep it close"
+     },
+     {
+      "source": "Covers",
+      "side": "dog",
+      "bet": "Texas Tech +8.5 (spread pick, playable to +7.5); Over 61.5",
+      "price": "MIA -333 / TTU +270",
+      "note": "Tech 5-1 ATS, 40 ppg in Castellanos starts; Miami 100th in EPA/dropback (Dec 18)"
+     },
+     {
+      "source": "VSiN",
+      "side": "dog",
+      "bet": "Texas Tech +7.5 (-120) and Texas Tech ML (+250)",
+      "price": "TTU +250",
+      "note": "Castellanos is the difference-maker; Tech 6-0 ATS as a road dog of 7 or fewer"
+     },
+     {
+      "source": "ESPN (Rittenberg)",
+      "side": "fav",
+      "bet": "Miami to win (score prediction)",
+      "note": "Shootout; Toney's return with Mark Fletcher Jr. carries Miami"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Over 64.5 best bet; also lists Texas Tech +7.5 and Miami ML",
+      "price": "MIA -275 / TTU +225",
+      "note": "Both offenses near 40 ppg"
+     },
+     {
+      "source": "TheRX",
+      "side": "fav",
+      "bet": "Miami -7 (-115); Over 64.5 (-110)",
+      "price": "MIA -275",
+      "note": "Mensah's passing efficiency and Miami's run defense"
+     },
+     {
+      "source": "Pickswise",
+      "side": "fav",
+      "bet": "Miami -7.5 (-108)",
+      "note": "Tech pass defense outside the top 60; written while Castellanos's status was unclear"
+     },
+     {
+      "source": "PredictEm",
+      "side": "fav",
+      "bet": "Miami -7.5 (-110)",
+      "note": "Projects a double-digit Miami win"
+     },
+     {
+      "source": "ClutchPoints",
+      "side": "fav",
+      "bet": "Miami to win (straight-up)",
+      "note": "Mensah 375+ yards and 4+ TD"
+     },
+     {
+      "source": "FanDuel Research",
+      "side": "fav",
+      "bet": "No pick (numberFire model)",
+      "price": "MIA 78.2%",
+      "note": "Lists odds and trends only"
+     }
+    ],
+    "scores": [
+     {
+      "source": "ESPN (Rittenberg)",
+      "fav": 42,
+      "dog": 36
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 38,
+      "dog": 31
+     },
+     {
+      "source": "PredictEm",
+      "fav": 34,
+      "dog": 23
+     },
+     {
+      "source": "ClutchPoints",
+      "fav": 42,
+      "dog": 31
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Jake Weinberg",
+       "status": "Uncertain",
+       "note": "K, hurt on a fake FG in the ACC title game; Cristobal called him 'available and fine' but he was seen in a boot (Yahoo Dec 10); 'some question' he plays (Fox via Jammin 99.9, Dec 19); backup Jack Olsen"
+      },
+      {
+       "player": "Malachi Toney",
+       "status": "Returned",
+       "note": "WR, ankle; back for the ACC title game (SI Betting Dec 15, Yahoo Dec 10)"
+      },
+      {
+       "player": "Joshua Moore",
+       "status": "Out (initial report)",
+       "note": "WR, practicing; listed Out Dec 16-17, Fox (Dec 19) expects him back"
+      },
+      {
+       "player": "OJ Frederique Jr.",
+       "status": "Out (initial report)",
+       "note": "DB, practicing; listed Out Dec 16-17, Fox (Dec 19) expects him back"
+      },
+      {
+       "player": "CharMar Brown",
+       "status": "Out",
+       "note": "RB (initial availability report)"
+      },
+      {
+       "player": "Luka Gilbert",
+       "status": "Probable",
+       "note": "TE (initial availability report)"
+      },
+      {
+       "player": "JJ Sparks",
+       "status": "Not on report",
+       "note": "Started practicing, looks good to go (SI Dec 17)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Thomas Castellanos",
+       "status": "Cleared to play",
+       "note": "QB, starter since late October; listed questionable (eligibility, not injury) on the initial report; Lubbock TRO granted Dec 17 (14 days), NCAA emergency motion denied Dec 18; CFP says eligible (Yahoo, Bleacher Report Dec 18; Covers Dec 18)"
+      },
+      {
+       "player": "Jalen Jones",
+       "status": "Out",
+       "note": "WR (initial availability report)"
+      },
+      {
+       "player": "Donte Lee Jr.",
+       "status": "Out",
+       "note": "WR (initial availability report)"
+      },
+      {
+       "player": "Kaegan Ash",
+       "status": "Out",
+       "note": "LB (initial availability report)"
+      },
+      {
+       "player": "Hunter Zambrano",
+       "status": "Out",
+       "note": "OL (initial availability report)"
+      },
+      {
+       "player": "Malcolm Simmons",
+       "status": "Questionable",
+       "note": "WR (initial availability report)"
+      },
+      {
+       "player": "Will Hammond",
+       "status": "Available (backup)",
+       "note": "QB, opening-day starter; plans to transfer after the season but expected to stay through the playoff (NBC Sports Dec 15, TSN Dec 16)"
+      }
+     ],
+     "note": "Initial CFP availability report via SI (Dec 17) and EssentiallySports (Dec 17); Friday-night Miami/Tech report not found. Weinberg from Yahoo (Dec 10) and a Fox News piece republished Dec 19."
+    },
+    "sources": [
+     {
+      "site": "Covers (game day)",
+      "url": "https://www.covers.com/ncaaf/texas-tech-vs-miami-prediction-picks-odds-dec-19-2026"
+     },
+     {
+      "site": "ESPN (via ABC7)",
+      "url": "https://abc7chicago.com/post/2026-27-cfp-bowl-game-picks-predicted-score-every/20127900/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/cfp-first-round-texas-tech-vs-miami-odds"
+     },
+     {
+      "site": "SI (initial availability report)",
+      "url": "https://www.si.com/college/miami/football/first-cfp-availability-report-for-miami-first-round-matchup-against-texas-tech"
+     },
+     {
+      "site": "Fox News via Jammin 99.9 (Dec 19)",
+      "url": "https://www.jammin999fm.com/2026/12/19/miami-hurricanes-welcome-key-reinforcements-as-texas-tech-gets-their-starting-quarterback-back/"
+     },
+     {
+      "site": "Yahoo Sports (Weinberg)",
+      "url": "https://sports.yahoo.com/college-football/articles/everything-texas-tech-football-fans-090524322.html"
+     },
+     {
+      "site": "EssentiallySports (CFP injury reports)",
+      "url": "https://www.essentiallysports.com/ncaa-college-football-news-cfp-injury-report-indiana-byu-miami-texas-tennessee-others-without-key-stars-indiana-texas-tech-iowa/"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-key-players-for-college-football-playoff-first-round-2026"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/texas-tech-vs-miami-prediction-picks-odds-early-leans-cfp-first-round-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/texas-tech-vs-miami-prediction-college-football-playoff-december-19-2026/"
+     },
+     {
+      "site": "TheRX",
+      "url": "https://www.therx.com/college-football/texas-tech-vs-miami-cfp-picks-2026/57320/"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/games/miami-texas-tech-college-football-2026-12-19-1930/picks/"
+     },
+     {
+      "site": "PredictEm",
+      "url": "https://www.predictem.com/college-football/texas-tech-vs-miami-prediction-best-bet-cfp-first-round-football-odds/"
+     },
+     {
+      "site": "ClutchPoints",
+      "url": "https://clutchpoints.com/betting/texas-tech-vs-miami-bold-predictions-for-college-football-playoff-first-round"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://www.fanduel.com/research/miami-fl-vs-texas-tech-college-football-playoff-first-round-odds-picks-best-bets-12-19-2026"
+     },
+     {
+      "site": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos"
+     },
+     {
+      "site": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-tech-qb-thomas-castellanos-121136566.html"
+     },
+     {
+      "site": "TSN",
+      "url": "https://www.tsn.ca/ncaa/article/answering-all-the-questions-around-castellanos-eligibility-texas-tech-and-the-cfp-n1-50800165/"
+     },
+     {
+      "site": "NBC Sports",
+      "url": "https://www.nbcsportsbayarea.com/ncaa/ncaaf/thomas-castellanos-status-cfp-texas-tech-miami/1988869/"
+     },
+     {
+      "site": "Yahoo Sports (appeal denied)",
+      "url": "https://sports.yahoo.com/college-football/breaking-news/article/texas-tech-qb-thomas-castellanos-is-set-to-play-against-miami-after-texas-appeals-court-denies-ncaa-emergency-motion-225011019.html"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25546687-thomas-castellanos-eligibility-upheld-after-court-ruling-ncaa-appeal-ahead-cfp-1st-round"
+     }
+    ],
+    "updated": "2026-12-19T05:48-08:00"
    }
   }
  }
