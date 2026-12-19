@@ -3,8 +3,8 @@
  "date_label": "Saturday, December 19",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-19T11:15:49-08:00",
- "built_label": "Sat Dec 19, 11:15 AM PT",
+ "built_at": "2026-12-19T11:26:19-08:00",
+ "built_label": "Sat Dec 19, 11:26 AM PT",
  "metrics_through": "2026-12-18",
  "metrics_through_label": "Dec 18",
  "max": 40,
@@ -29,7 +29,7 @@
    "tip_pt": "10:00 AM PT",
    "day_et": "2026-12-19",
    "state": "in",
-   "detail": "13:17 - 2nd",
+   "detail": "7:20 - 2nd",
    "neutral": false,
    "venue": "Amerant Bank Arena",
    "favorite": "home",
@@ -912,7 +912,7 @@
       "url": "https://www.bettingnews.com/nhl/matchup/2026-12-19-calgary_flames-florida_panthers-n-1/"
      }
     ],
-    "updated": "2026-12-18T22:45-08:00"
+    "updated": "2026-12-19T11:45-08:00"
    },
    "score": {
     "home": 3,
@@ -1704,7 +1704,7 @@
     "matchup": "STL @ WSH",
     "fav": "WSH",
     "dog": "STL",
-    "summary": "No track: not a top-7 vs bottom-7 game (Washington 11th, St. Louis 15th in the power rank). Coverage is thin the night before: Bang The Book gives Washington a 'narrow nod' on the moneyline, while TheRx rates the Capitals stronger but bets the Blues +1.5 and the Under 6.5. Washington scores more (3.63 a game vs 3.22) with a 25.3% power play and is 4-1-0 in its last five, but lost 4-1 to Detroit Thursday and has dropped 8 of 17 home games. St. Louis (18-14-4) snapped a four-game skid with a 5-3 win in Boston Thursday and travels on short rest; both teams played Thursday. Neither Logan Thompson nor Joel Hofer is confirmed. Washington is without Boone Jenner, Jakob Chychrun is on IR; St. Louis is without Krug, Dube and Tucker, with Buchnevich day-to-day.",
+    "summary": "No track: not a top-7 vs bottom-7 game (Washington 11th, St. Louis 15th in the power rank). Opinion is split and the market has Washington near -175. Bang The Book gives the Capitals a narrow nod on scoring and a 25.3% power play, and the ScoresAndStats model (WSH 59%) sees no edge either way; TheRx bets Blues +1.5 and Doc's Sports takes St. Louis, pointing to the Blues' 5-3 win in Boston against Washington's 4-1 loss to Detroit (1 goal on 24 shots). Logan Thompson starts for Washington, his ninth straight (6-2-0, 1.89 GAA over the last eight); Joel Hofer is projected for St. Louis. Washington is without Boone Jenner and Jakob Chychrun; St. Louis's Pavel Buchnevich is questionable, with Krug, Dube and Tucker out.",
     "picks": [
      {
       "source": "Bang The Book",
@@ -1719,17 +1719,30 @@
       "bet": "Blues +1.5 (puck line, -150 or better); Under 6.5 (-105)",
       "price": "WSH -165 / STL +145",
       "note": "Puck line only; expects a close game, WSH 8 home losses in 17"
+     },
+     {
+      "source": "Doc's Sports (Tony Sink)",
+      "side": "dog",
+      "bet": "St. Louis Blues (bet type and odds not stated)",
+      "note": "STL scored 5 in Boston; WSH scored 1 on 24 shots vs Detroit"
+     },
+     {
+      "source": "ScoresAndStats (model)",
+      "side": "fav",
+      "bet": "No bet (edge under its 5-point threshold)",
+      "price": "WSH 59.1% / STL 40.9% (market STL 39.1%)",
+      "note": "Model agrees with the market"
      }
     ],
     "scores": [],
     "goalies": {
      "fav": {
       "name": "Logan Thompson",
-      "status": "Unknown"
+      "status": "Confirmed"
      },
      "dog": {
       "name": "Joel Hofer",
-      "status": "Unknown"
+      "status": "Expected"
      }
     },
     "injuries": {
@@ -1737,19 +1750,19 @@
       {
        "player": "Boone Jenner",
        "status": "Out",
-       "note": "Out until at least Dec 28 (CBS Sports, Bang The Book, Dec 18)"
+       "note": "Expected back about Jan 12 (Inside The Rink, Dec 19)"
       },
       {
        "player": "Jakob Chychrun",
-       "status": "Injured reserve",
-       "note": "Upper body; listed out until at least Dec 19, status for this game unclear (CBS Sports, Dec 18)"
+       "status": "Out",
+       "note": "Upper body, IR; expected back about Dec 26 (Inside The Rink, The Hockey News, Dec 19)"
       }
      ],
      "dog": [
       {
        "player": "Pavel Buchnevich",
-       "status": "Day-to-day",
-       "note": "Lower body (Bang The Book, CBS Sports, Dec 18)"
+       "status": "Questionable",
+       "note": "Lower body, day-to-day; Otto Stenberg in if he sits (The Hockey News, Dec 19)"
       },
       {
        "player": "Torey Krug",
@@ -1764,15 +1777,15 @@
       {
        "player": "Tyler Tucker",
        "status": "Out",
-       "note": "Knee, IR (Bang The Book, Dec 18)"
+       "note": "Knee, IR; expected back about Dec 27 (Inside The Rink, Dec 19)"
       },
       {
        "player": "Robert Thomas",
        "status": "Playing",
-       "note": "Back in the lineup (TheRx)"
+       "note": "In the projected lineup (The Hockey News, Dec 19)"
       }
      ],
-     "note": "Both starters played Thursday; neither Saturday start confirmed (TheRx). TheRx's line that Jordan Kyrou returned 'for Washington' is left out as unverified."
+     "note": "Thompson starts per Monumental Sports Network (CBS Sports/RotoWire, The Hockey News, Dec 19), his ninth straight start (6-2-0, 1.89 GAA in the last eight). Hofer projected; the Blues skipped the morning skate."
     },
     "sources": [
      {
@@ -1786,9 +1799,29 @@
      {
       "site": "CBS Sports (preview)",
       "url": "https://www.cbssports.com/nhl/gametracker/preview/NHL_20261219_STL@WAS/"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/st-louis-blues-vs-washington-capitals-prediction-12-19-2026-nhl-picks-best-bets-odds.html"
+     },
+     {
+      "site": "ScoresAndStats",
+      "url": "https://www.scoresandstats.com/predictions/hockey/nhl/st-louis-blues-vs-washington-capitals-odds-picks/2026-12-19/"
+     },
+     {
+      "site": "CBS Sports / RotoWire (goalie)",
+      "url": "https://www.cbssports.com/fantasy/hockey/news/capitals-logan-thompson-starting-against-blues/"
+     },
+     {
+      "site": "The Hockey News (Blues lineup)",
+      "url": "https://thehockeynews.com/nhl/st-louis-blues/game-day/12-19-26-blues-capitals-gameday-lineup"
+     },
+     {
+      "site": "Inside The Rink",
+      "url": "https://insidetherink.com/nhl-game-preview-st-louis-blues-at-washington-capitals-with-line-combinations-12-19-2026/"
      }
     ],
-    "updated": "2026-12-18T22:45-08:00"
+    "updated": "2026-12-19T11:45-08:00"
    }
   },
   {
@@ -2609,8 +2642,15 @@
     "matchup": "SJS @ VAN",
     "fav": "SJS",
     "dog": "VAN",
-    "summary": "No track: not a top-7 vs bottom-7 game (San Jose 27th, Vancouver 32nd in the power rank). Picks split 2-2: Bang The Book (Sharks ML) and Pickswise (Sharks -1.5) back San Jose, while iHeart's computer model (Canucks 4-3) and UltimateCapper take Vancouver; Covers shows 95% of public bets on San Jose. Vancouver is 7-28-2, 2-14-0 at home and 1-8-1 in its last 10, with the league's worst goals against (4.38) and penalty kill (57.7%). San Jose has won three straight, is 5-1-1 in its last seven and beat Vancouver 5-2 recently, though its own kill is 31st (69.2%). Askarov vs Leevi Merilainen, both unconfirmed. Vancouver's Elias Pettersson is day-to-day (head), with DeBrusk, Buium and Chytil on IR.",
+    "summary": "No track: not a top-7 vs bottom-7 game (San Jose 27th, Vancouver 32nd in the power rank). Most picks favor San Jose: Action Network's best bet is Sharks ML -170, with Bang The Book and Pickswise (Sharks -1.5) also on the Sharks and the ScoresAndStats model at 61%, while iHeart's model (Canucks 4-3) and UltimateCapper take Vancouver. Vancouver is 7-28-2 with the league's worst penalty kill (57.7%); San Jose (17-18-3) has won three straight, including 5-2 over Vancouver this week, though its kill is 31st (69.2%). Askarov and Merilainen are expected in goal. Vancouver is now without Elias Pettersson (out, no timeline) plus Chytil and DeBrusk; Tom Willander returns.",
     "picks": [
+     {
+      "source": "Action Network (via Yahoo Sports)",
+      "side": "fav",
+      "bet": "Sharks moneyline (-170), best bet",
+      "price": "SJS -170 / VAN +140",
+      "note": "Rested road favorite system; Sharks won last meeting 5-2"
+     },
      {
       "source": "Bang The Book",
       "side": "fav",
@@ -2637,6 +2677,13 @@
       "bet": "Canucks +141",
       "price": "VAN +141",
       "note": "No written reasoning; trends only"
+     },
+     {
+      "source": "ScoresAndStats (model)",
+      "side": "fav",
+      "bet": "No bet on San Jose -155 (edge under 5 points)",
+      "price": "SJS 60.8% (market 58.3%)",
+      "note": "Model close to the market"
      }
     ],
     "scores": [
@@ -2649,11 +2696,11 @@
     "goalies": {
      "fav": {
       "name": "Yaroslav Askarov",
-      "status": "Unknown"
+      "status": "Expected"
      },
      "dog": {
       "name": "Leevi Merilainen",
-      "status": "Unknown"
+      "status": "Expected"
      }
     },
     "injuries": {
@@ -2672,18 +2719,18 @@
      "dog": [
       {
        "player": "Elias Pettersson",
-       "status": "Day-to-day",
-       "note": "Head (Bang The Book, Dec 18)"
+       "status": "Out",
+       "note": "Hurt Wednesday at Anaheim; coach confirmed he misses Saturday, no timeline (The Hockey News, Canucks Army, Dec 19)"
       },
       {
        "player": "Tom Willander",
-       "status": "Day-to-day",
-       "note": "Lower body (Bang The Book, Dec 18)"
+       "status": "Playing",
+       "note": "Returns after missing Wednesday (lower body), full morning skate (Canucks Army, Dec 19)"
       },
       {
        "player": "Jake DeBrusk",
        "status": "Out",
-       "note": "Upper body, IR (Bang The Book, Dec 18)"
+       "note": "Upper body, IR; week-to-week (Bang The Book Dec 18, Canucks Army Dec 19)"
       },
       {
        "player": "Zeev Buium",
@@ -2696,9 +2743,13 @@
        "note": "Upper body, IR (Bang The Book, Dec 18)"
       }
      ],
-     "note": "Only Bang The Book lists injuries. Daily Faceoff lists both goalies as unconfirmed."
+     "note": "Merilainen took the starter's drills at the morning skate and looks set for a second straight start; Askarov expected for a third straight (Canucks Army, Dec 19). Neither confirmed by a coach. Boeser and Gallagher skipped the skate but are healthy."
     },
     "sources": [
+     {
+      "site": "Action Network (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nhl/articles/sharks-vs-canucks-prediction-pick-135238437.html"
+     },
      {
       "site": "Bang The Book",
       "url": "https://bangthebook.com/san-jose-sharks-vs-vancouver-canucks-prediction-2026-12-19/"
@@ -2726,9 +2777,21 @@
      {
       "site": "Daily Faceoff (goalies)",
       "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-19"
+     },
+     {
+      "site": "ScoresAndStats",
+      "url": "https://www.scoresandstats.com/predictions/hockey/nhl/san-jose-sharks-vs-vancouver-canucks-odds-picks/2026-12-19/"
+     },
+     {
+      "site": "Canucks Army (morning skate)",
+      "url": "https://canucksarmy.com/news/scenes-morning-skate-leevi-merilainen-starts-tom-willander-returns-vancouver-canucks-host-san-jose-sharks"
+     },
+     {
+      "site": "The Hockey News (Canucks preview)",
+      "url": "https://thehockeynews.com/nhl/vancouver-canucks/game-day/vancouver-canucks-gameday-preview-38-looking-for-revenge-against-the-san-jose-sharks"
      }
     ],
-    "updated": "2026-12-18T22:45-08:00"
+    "updated": "2026-12-19T11:45-08:00"
    }
   },
   {
@@ -3523,7 +3586,7 @@
     "matchup": "DAL @ WPG",
     "fav": "DAL",
     "dog": "WPG",
-    "summary": "No track: not a top-7 vs bottom-7 game (Dallas 9th, Winnipeg 20th in the power rank). The previews split 2-2: PuckWired's model (Dallas 61.8%) and Bang The Book back the Stars, while iHeart's computer model (Jets 4-3) and UltimateCapper take Winnipeg at plus money. The Dallas case is defense: 2.61 goals allowed (3rd), 23.9 shots allowed (2nd) and an 86.9% penalty kill, against a Winnipeg team allowing 3.11 with a 76.8% kill. Dallas (20-11-2) has lost two straight (at Edmonton, vs Washington); Winnipeg (17-14-5) is 4-5-1 in its last 10 but has three days of rest to Dallas's one. Jake Oettinger vs Stuart Skinner are projected, both unconfirmed. Dallas is missing Faksa, Duchene and Bichsel (IR), Myers is day-to-day; Winnipeg is without DeMelo.",
+    "summary": "No track: not a top-7 vs bottom-7 game (Dallas 9th, Winnipeg 20th in the power rank). The previews split 3-3: PuckWired's model (Dallas 61.8%), Bang The Book and the ScoresAndStats model lean Dallas, while iHeart's model (Jets 4-3), UltimateCapper and Bleacher Nation (Jets +120, Over 5.5) take Winnipeg at plus money. The Dallas case is defense: 2.61 goals allowed (3rd), 23.9 shots allowed (2nd) and an 86.9% kill, but it scores only 3.0 a game (20th) and has lost two straight. Winnipeg (17-14-5) has three days of rest. Jake Oettinger and Stuart Skinner (.891) are confirmed. Dallas is missing Faksa, Duchene, Bichsel and Myers; Winnipeg is without DeMelo and Bjugstad.",
     "picks": [
      {
       "source": "PuckWired",
@@ -3552,6 +3615,20 @@
       "bet": "Jets +122",
       "price": "WPG +122",
       "note": "No written reasoning; trends only"
+     },
+     {
+      "source": "Bleacher Nation",
+      "side": "dog",
+      "bet": "Jets moneyline (+120); Over 5.5",
+      "price": "DAL -145 / WPG +120",
+      "note": "Jets 7-16 as +120 dogs; WPG games over 5.5 in 22 of 36"
+     },
+     {
+      "source": "ScoresAndStats (model)",
+      "side": "fav",
+      "bet": "No bet (edge under 5 points)",
+      "price": "WPG 48.5% (market 45.7%)",
+      "note": "Model leans Winnipeg value but sees DAL as likelier winner"
      }
     ],
     "scores": [
@@ -3564,19 +3641,19 @@
     "goalies": {
      "fav": {
       "name": "Jake Oettinger",
-      "status": "Expected"
+      "status": "Confirmed"
      },
      "dog": {
       "name": "Stuart Skinner",
-      "status": "Expected"
+      "status": "Confirmed"
      }
     },
     "injuries": {
      "fav": [
       {
        "player": "Tyler Myers",
-       "status": "Day-to-day",
-       "note": "Lower body (Bang The Book, Dec 18)"
+       "status": "Out",
+       "note": "Lower body (Bleacher Nation, Dec 19; Bang The Book had day-to-day Dec 18)"
       },
       {
        "player": "Radek Faksa",
@@ -3599,9 +3676,14 @@
        "player": "Dylan DeMelo",
        "status": "Out",
        "note": "Lower body, IR; return 'a ways away' (Bang The Book, PuckWired, Dec 18)"
+      },
+      {
+       "player": "Nick Bjugstad",
+       "status": "Out",
+       "note": "Pectoral (Bleacher Nation, Dec 19)"
       }
      ],
-     "note": "Goalies projected by PuckWired; Daily Faceoff lists both as unconfirmed."
+     "note": "Oettinger starts per Mike Heika (Daily Faceoff, Dec 19); Skinner starts per the Jets' site (CBS Sports/RotoWire, Dec 19; 10-7-5, .891)."
     },
     "sources": [
      {
@@ -3627,9 +3709,25 @@
      {
       "site": "Daily Faceoff (goalies)",
       "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-19"
+     },
+     {
+      "site": "Bleacher Nation",
+      "url": "https://www.bleachernation.com/picks/2026/12/19/stars-vs-jets-prediction-picks-live-odds-and-moneyline-saturday-december-19-2026/"
+     },
+     {
+      "site": "ScoresAndStats",
+      "url": "https://www.scoresandstats.com/predictions/hockey/nhl/dallas-stars-vs-winnipeg-jets-odds-picks/2026-12-19/"
+     },
+     {
+      "site": "CBS Sports / RotoWire (Skinner)",
+      "url": "https://www.cbssports.com/fantasy/hockey/news/jets-stuart-skinner-in-goal-saturday/"
+     },
+     {
+      "site": "Daily Faceoff (Oettinger)",
+      "url": "https://www.dailyfaceoff.com/players/news/jake-oettinger/2813/page1"
      }
     ],
-    "updated": "2026-12-18T22:45-08:00"
+    "updated": "2026-12-19T11:45-08:00"
    }
   },
   {
@@ -5151,7 +5249,7 @@
    "tip_pt": "9:00 AM PT",
    "day_et": "2026-12-19",
    "state": "in",
-   "detail": "14:49 - 3rd",
+   "detail": "9:34 - 3rd",
    "neutral": false,
    "venue": "Prudential Center",
    "favorite": "home",
@@ -6749,9 +6847,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC19UTAEDM",
-    "fav_prob": 0.525,
-    "bid": 0.52,
-    "ask": 0.53
+    "fav_prob": 0.515,
+    "bid": 0.51,
+    "ask": 0.52
    }
   },
   {
@@ -7594,7 +7692,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Sat Dec 19, 11:15 AM PT"
+  "built_label": "Sat Dec 19, 11:26 AM PT"
  },
  "power_table": [
   {
