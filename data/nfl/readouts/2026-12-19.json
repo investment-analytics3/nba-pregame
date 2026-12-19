@@ -1,13 +1,20 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-18T19:58-08:00",
+  "updated": "2026-12-19T05:48-08:00",
   "games": {
     "401873125": {
       "matchup": "SEA @ PHI",
       "fav": "SEA",
       "dog": "PHI",
-      "summary": "No track: Seahawks key starters out (DeMarcus Lawrence, Ty Okada); score 26, Watch list otherwise. Every preview expects Seattle (8-5) to win in Philadelphia, and Dimers gives the Seahawks 83.4%. Covers, Pickswise, SBR and TheRX lay the points (-10.5 to -11.5): Seattle won its last two 36-10 and 38-10, ranks first in DVOA and No. 1 in EPA/play allowed, while the 4-9 Eagles were shut out 27-0 by the Colts and have the league's worst total offense with Joe Milton starting for Jalen Hurts. Under 39.5 is a common second pick. DocSports is the lone contrarian, taking Philadelphia +10.5. Seattle is also without S Ty Okada and CB Nehemiah Pritchett; the Eagles are without TE Dallas Goedert and CBs Riq Woolen and Kelee Ringo. Pickswise notes Seattle hosts the Rams next.",
+      "summary": "No track: Seahawks key starters out (DeMarcus Lawrence, Ty Okada); score 26, Watch list otherwise. Nearly every preview expects Seattle (8-5) to win in Philadelphia: all eight NFL.com, CBS, NBC and Athletic experts pick the Seahawks, and SI Betting, Covers, ClutchPoints, SBR and TheRX lay -10.5 to -11.5. Their case: Seattle won its last two 36-10 and 38-10 behind a top-ranked defense, while the 4-9 Eagles were shut out 27-0 by the Colts, rank 30th in net yards per play and start Joe Milton with Jalen Hurts on injured reserve (blood clots in his lungs). The line moved from -9.5 to -11.5 and the total from 39.5 to 38.5; the Under is a common second pick. DocSports and PickDawgz take Philadelphia +10.5/+11.5, and Opta gives Seattle only 74%.",
       "picks": [
+        {
+          "source": "SI Betting",
+          "side": "fav",
+          "bet": "Seahawks -11.5 (-108); Smith-Njigba over 103.5 rec. yds",
+          "price": "SEA -650 / PHI +474 (DK, Dec 18)",
+          "note": "PHI 30th in net yards per play, no viable QB after Milton"
+        },
         {
           "source": "Covers",
           "side": "fav",
@@ -47,9 +54,92 @@
           "side": "dog",
           "bet": "Eagles +10.5 (spread pick backs PHI)",
           "note": "No reason given beyond the stats comparison"
+        },
+        {
+          "source": "ClutchPoints",
+          "side": "fav",
+          "bet": "Seahawks -11.5 (-108); Under 39.5 (-113)",
+          "price": "SEA -640 / PHI +467",
+          "note": "SEA pass defense and pass rush vs a bottom-ranked offense"
+        },
+        {
+          "source": "Deadspin",
+          "side": "fav",
+          "bet": "Seahawks -10.5 (54c)",
+          "price": "SEA 86c (Kalshi)",
+          "note": "SEA 4th in EPA/play; Darnold threw five TDs last week"
+        },
+        {
+          "source": "Squawka",
+          "side": "fav",
+          "bet": "Seattle to win by 7+; Under 41.5",
+          "price": "SEA 84c (Kalshi, Dec 15)",
+          "note": "SEA allows fewest passing yards; PHI 31st in passing"
+        },
+        {
+          "source": "NBC Sports (Mike Florio)",
+          "side": "fav",
+          "bet": "Straight-up pick: Seahawks",
+          "note": "Via Seahawks.com expert roundup (Dec 17)"
+        },
+        {
+          "source": "CBS Sports (Pete Prisco)",
+          "side": "fav",
+          "bet": "Straight-up pick: Seahawks",
+          "note": "Via Seahawks.com expert roundup (Dec 17)"
+        },
+        {
+          "source": "NFL.com panel (5 analysts)",
+          "side": "fav",
+          "bet": "Straight-up pick: Seahawks (5 of 5)",
+          "note": "Cersosimo, Bergman, Filice, Kownack, Parr (via Seahawks.com)"
+        },
+        {
+          "source": "Opta (The Analyst)",
+          "side": "fav",
+          "bet": "Model projection, no bet",
+          "price": "SEA 74.1%",
+          "note": "Supercomputer win probability (Dec 16)"
+        },
+        {
+          "source": "PickDawgz",
+          "side": "dog",
+          "bet": "Eagles +11.5; small Under 39.5",
+          "price": "SEA -720 / PHI +515",
+          "note": "Double-digit road spread too much; trend system backs PHI's spot"
         }
       ],
       "scores": [
+        {
+          "source": "SI Betting (Ryan Gilbert)",
+          "fav": 27,
+          "dog": 10
+        },
+        {
+          "source": "ClutchPoints",
+          "fav": 24,
+          "dog": 10
+        },
+        {
+          "source": "Squawka",
+          "fav": 27,
+          "dog": 13
+        },
+        {
+          "source": "NBC Sports (Mike Florio)",
+          "fav": 30,
+          "dog": 13
+        },
+        {
+          "source": "CBS Sports (Pete Prisco)",
+          "fav": 30,
+          "dog": 7
+        },
+        {
+          "source": "NFL.com (Dan Parr)",
+          "fav": 27,
+          "dog": 13
+        },
         {
           "source": "Sportsbook Review",
           "fav": 26,
@@ -86,24 +176,34 @@
           {
             "player": "Zach Charbonnet",
             "status": "Questionable",
-            "note": "RB, knee; limited, Macdonald plans on him playing (Dec 17)"
+            "note": "RB, knee; questionable, expected to play per Tacoma News Tribune; final word ~90 min before kickoff (Dec 17)"
           },
           {
             "player": "Jarran Reed",
             "status": "Questionable",
-            "note": "DT, toe; limited, expected to play (Dec 17)"
+            "note": "DT, toe; full practice Thursday, expected to play (Dec 17)"
           },
           {
             "player": "Jadarian Price",
             "status": "Out",
             "note": "RB, out for the season (Pickswise)"
+          },
+          {
+            "player": "Rashid Shaheed",
+            "status": "No designation",
+            "note": "WR, ankle; full practice Thursday, not on the final report (Dec 17)"
+          },
+          {
+            "player": "Quenton Nelson",
+            "status": "No designation",
+            "note": "LG, knee; limited Thursday, will play (PhillyVoice)"
           }
         ],
         "dog": [
           {
             "player": "Jalen Hurts",
-            "status": "Not playing",
-            "note": "QB; Joe Milton makes his sixth start (Inquirer Dec 15, TheRX Dec 16); no injury detail in the previews"
+            "status": "Injured reserve",
+            "note": "QB; season over, blood clots in his lungs (PhillyVoice); Joe Milton starts, Tanner McKee replaced him late in the 27-0 Colts loss (ClutchPoints)"
           },
           {
             "player": "Dallas Goedert",
@@ -146,7 +246,7 @@
             "note": "edge rushers (TheRX Dec 16)"
           }
         ],
-        "note": "Final Thursday (Dec 17) designations from Seahawks.com, which lists both teams. Jeremiah Trotter Jr. is available (Inquirer)."
+        "note": "Final Thursday (Dec 17) designations from Seahawks.com, PhillyVoice and TeamRankings; no Friday/Saturday changes found as of 9 AM ET. Game-day inactives come ~90 min before kickoff. Jeremiah Trotter Jr. is available. Deadspin (Dec 17) still lists Lawrence as questionable and Goedert likely to return; the official report has both Out."
       },
       "sources": [
         {
@@ -184,9 +284,53 @@
         {
           "site": "Philadelphia Inquirer",
           "url": "https://www.inquirer.com/eagles/seahawks-2026-nfl-week-15-joe-milton-jaxon-smith-njigba-20261215.html"
+        },
+        {
+          "site": "SI Betting (best bets, Dec 19)",
+          "url": "https://www.si.com/betting/best-nfl-picks-and-predictions-for-seahawks-vs-eagles-on-saturday-in-nfl-week-15-bet-on-seattle-2026"
+        },
+        {
+          "site": "SI Betting (score prediction, Dec 18)",
+          "url": "https://www.si.com/betting/seahawks-vs-eagles-score-prediction-for-nfl-week-15-can-seattle-cover-big-spread-on-road-2026"
+        },
+        {
+          "site": "ClutchPoints",
+          "url": "https://clutchpoints.com/betting/seahawks-vs-eagles-prediction-odds-pick-for-nfl-week-15-2026"
+        },
+        {
+          "site": "Deadspin",
+          "url": "https://deadspin.com/prediction-markets/trending/nfl/seahawks-vs-eagles-predictions-12-19-2026/"
+        },
+        {
+          "site": "Squawka",
+          "url": "https://www.squawka.com/us/nfl/nfl-news/seahawks-vs-eagles-prediction-picks-week-15/"
+        },
+        {
+          "site": "PickDawgz",
+          "url": "https://pickdawgz.com/nfl-picks/seahawks-vs-eagles-prediction-12-19-2026-todays-nfl-picks/"
+        },
+        {
+          "site": "Seahawks.com (expert picks)",
+          "url": "https://www.seahawks.com/news/seahawks-picks-and-predictions-for-week-15-vs-the-philadelphia-eagles"
+        },
+        {
+          "site": "Opta / The Analyst",
+          "url": "https://theanalyst.com/articles/2026-week-15-nfl-predictions"
+        },
+        {
+          "site": "PhillyVoice (injury report)",
+          "url": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/"
+        },
+        {
+          "site": "TeamRankings (injury report)",
+          "url": "https://www.teamrankings.com/nfl/matchup/seahawks-eagles-week-15-2026/injuries"
+        },
+        {
+          "site": "Fantasy Footballers (Charbonnet)",
+          "url": "https://www.thefantasyfootballers.com/news/653775/zach-charbonnet-expected-to-play-saturday-despite-knee-injury/"
         }
       ]
     }
   },
-  "notes": "Evening night-before pass (Fri Dec 18, 8 PM PT) for Saturday's Week 15 games; the Saturday morning run will refresh it. Only SEA @ PHI is covered (No track: key starters out, score 26); CHI @ BUF scores 14 and isn't covered. No Action Network, SI Betting, FanDuel Research (numberFire), Yahoo/NBC or Sports Betting Dime preview for this 2026 game was found; Fox Sports and CBS results were for the 2023 meeting and were skipped. Lines in articles ran from SEA -10.5 (Covers, DocSports) to -11.5 (board -11.5); SBR's opening -7.5 / -417 is an old number. Dimers' page shows conflicting figures (25-13 vs 25-14, -10.5 vs -11.5); the breakdown's 25-13 is used. No preview gives the reason Jalen Hurts isn't playing (the Inquirer says his status is uncertain); Joe Milton is the expected starter. TheRX (Dec 16) listed WR Rashid Shaheed as not practicing (ankle), but the Thursday report as read didn't list him, so he was left out."
+  "notes": "Morning game-day refresh (Sat Dec 19, ~6:30 AM PT) of the Friday night-before pass. Only SEA @ PHI is covered (No track: key starters out, score 26); CHI @ BUF scores 14 and isn't covered. SEA @ PHI: Dec 19 morning: added SI Betting (Dec 18-19), ClutchPoints, Deadspin, Squawka, PickDawgz (contrarian PHI +11.5), Seahawks.com expert roundup (NBC/CBS/NFL.com, 8 of 8 SEA) and Opta 74.1%; 6 new predicted scores; line move -9.5 to -11.5, total 39.5 to 38.5, ML up to -720; Hurts = IR (blood clots); Shaheed and Nelson no designation; Reed full Thursday. Missing: game-day inactives (not out until ~3:30 PM ET), Action Network article failed to load, no numberFire or Sports Betting Dime preview found; Yahoo had props only."
 }

@@ -1,12 +1,12 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-18T19:55-08:00",
+  "updated": "2026-12-19T05:48-08:00",
   "games": {
     "401874298": {
       "matchup": "TTU @ MIA",
       "fav": "MIA",
       "dog": "TTU",
-      "summary": "No track: Texas Tech is ranked (AP #9, CFP #10, FPI #14); score 22. Every source that names a winner picks Miami (numberFire 78.2%), but the spread is split: SI Betting, Covers and VSiN take Texas Tech +7/+7.5, while TheRX, Pickswise and PredictEm lay it with Miami. The case for Miami is Darian Mensah (3,970 yards, 36 TD, 4 INT) and the No. 1 offense in adjusted EPA/play against a Texas Tech pass defense Pickswise rates outside the top 60. The case for Texas Tech is 40 points a game since Thomas Castellanos took over and a Miami pass defense Covers ranks 97th in EPA/dropback. Key news: Castellanos will play. A Lubbock court granted a TRO on Dec 17, and on Dec 18 a Texas appeals court denied the NCAA's emergency motion; the CFP says he is eligible while the TRO stands. The line had run from -6.5 to -9.5 while he was in doubt; the board shows -7.5.",
+      "summary": "No track: Texas Tech is ranked (AP #9, CFP #10, FPI #14); score 22. Every source that names a winner picks Miami (numberFire 78.2%; ESPN's Rittenberg 42-36), and the line has climbed to -8.5 at Covers (MIA -333) since Thomas Castellanos was cleared to play under a Lubbock TRO. The spread is split: SI Betting, Covers and VSiN take Texas Tech with the points, while TheRX, Pickswise and PredictEm lay it with Miami. The case for Miami is Darian Mensah and the No. 1 offense in adjusted EPA/play, with Malachi Toney back; the case for Tech is 40 points a game under Castellanos and a Miami pass defense around 100th in EPA/dropback. Overs are popular (Covers, Oddspedia, TheRX). Miami K Jake Weinberg's availability is still in some question.",
       "picks": [
         {
           "source": "SI Betting",
@@ -18,9 +18,9 @@
         {
           "source": "Covers",
           "side": "dog",
-          "bet": "Texas Tech +7.5",
-          "price": "MIA 69% implied",
-          "note": "Spread pick; Tech 40 ppg under Castellanos, Miami 97th in EPA/dropback"
+          "bet": "Texas Tech +8.5 (spread pick, playable to +7.5); Over 61.5",
+          "price": "MIA -333 / TTU +270",
+          "note": "Tech 5-1 ATS, 40 ppg in Castellanos starts; Miami 100th in EPA/dropback (Dec 18)"
         },
         {
           "source": "VSiN",
@@ -28,6 +28,19 @@
           "bet": "Texas Tech +7.5 (-120) and Texas Tech ML (+250)",
           "price": "TTU +250",
           "note": "Castellanos is the difference-maker; Tech 6-0 ATS as a road dog of 7 or fewer"
+        },
+        {
+          "source": "ESPN (Rittenberg)",
+          "side": "fav",
+          "bet": "Miami to win (score prediction)",
+          "note": "Shootout; Toney's return with Mark Fletcher Jr. carries Miami"
+        },
+        {
+          "source": "Oddspedia",
+          "side": "fav",
+          "bet": "Over 64.5 best bet; also lists Texas Tech +7.5 and Miami ML",
+          "price": "MIA -275 / TTU +225",
+          "note": "Both offenses near 40 ppg"
         },
         {
           "source": "TheRX",
@@ -64,6 +77,16 @@
       ],
       "scores": [
         {
+          "source": "ESPN (Rittenberg)",
+          "fav": 42,
+          "dog": 36
+        },
+        {
+          "source": "Oddspedia",
+          "fav": 38,
+          "dog": 31
+        },
+        {
           "source": "PredictEm",
           "fav": 34,
           "dog": 23
@@ -77,21 +100,71 @@
       "injuries": {
         "fav": [
           {
-            "player": "Malachi Toney",
-            "status": "Returned",
-            "note": "WR, missed multiple games with an ankle injury, back for the ACC title game (SI Betting Dec 15, TheRX Dec 15)"
+            "player": "Jake Weinberg",
+            "status": "Uncertain",
+            "note": "K, hurt on a fake FG in the ACC title game; Cristobal called him 'available and fine' but he was seen in a boot (Yahoo Dec 10); 'some question' he plays (Fox via Jammin 99.9, Dec 19); backup Jack Olsen"
           },
           {
-            "player": "Jake Weinberg",
-            "status": "Unknown",
-            "note": "K, hurt on a fake field goal in the ACC title game; status not reported (VSiN Dec 17)"
+            "player": "Malachi Toney",
+            "status": "Returned",
+            "note": "WR, ankle; back for the ACC title game (SI Betting Dec 15, Yahoo Dec 10)"
+          },
+          {
+            "player": "Joshua Moore",
+            "status": "Out (initial report)",
+            "note": "WR, practicing; listed Out Dec 16-17, Fox (Dec 19) expects him back"
+          },
+          {
+            "player": "OJ Frederique Jr.",
+            "status": "Out (initial report)",
+            "note": "DB, practicing; listed Out Dec 16-17, Fox (Dec 19) expects him back"
+          },
+          {
+            "player": "CharMar Brown",
+            "status": "Out",
+            "note": "RB (initial availability report)"
+          },
+          {
+            "player": "Luka Gilbert",
+            "status": "Probable",
+            "note": "TE (initial availability report)"
+          },
+          {
+            "player": "JJ Sparks",
+            "status": "Not on report",
+            "note": "Started practicing, looks good to go (SI Dec 17)"
           }
         ],
         "dog": [
           {
             "player": "Thomas Castellanos",
             "status": "Cleared to play",
-            "note": "QB, starter since late October; Lubbock TRO granted Dec 17 (hearing Dec 31); Texas appeals court denied the NCAA's emergency motion Dec 18, CFP says he is eligible while the TRO stands (Yahoo Sports, Bleacher Report Dec 18)"
+            "note": "QB, starter since late October; listed questionable (eligibility, not injury) on the initial report; Lubbock TRO granted Dec 17 (14 days), NCAA emergency motion denied Dec 18; CFP says eligible (Yahoo, Bleacher Report Dec 18; Covers Dec 18)"
+          },
+          {
+            "player": "Jalen Jones",
+            "status": "Out",
+            "note": "WR (initial availability report)"
+          },
+          {
+            "player": "Donte Lee Jr.",
+            "status": "Out",
+            "note": "WR (initial availability report)"
+          },
+          {
+            "player": "Kaegan Ash",
+            "status": "Out",
+            "note": "LB (initial availability report)"
+          },
+          {
+            "player": "Hunter Zambrano",
+            "status": "Out",
+            "note": "OL (initial availability report)"
+          },
+          {
+            "player": "Malcolm Simmons",
+            "status": "Questionable",
+            "note": "WR (initial availability report)"
           },
           {
             "player": "Will Hammond",
@@ -99,9 +172,37 @@
             "note": "QB, opening-day starter; plans to transfer after the season but expected to stay through the playoff (NBC Sports Dec 15, TSN Dec 16)"
           }
         ],
-        "note": "No official CFP availability report or opt-out list found. Statuses come from news reports and previews. Castellanos's eligibility rests on a TRO through Dec 31; the NCAA's emergency appeal was denied Dec 18."
+        "note": "Initial CFP availability report via SI (Dec 17) and EssentiallySports (Dec 17); Friday-night Miami/Tech report not found. Weinberg from Yahoo (Dec 10) and a Fox News piece republished Dec 19."
       },
       "sources": [
+        {
+          "site": "Covers (game day)",
+          "url": "https://www.covers.com/ncaaf/texas-tech-vs-miami-prediction-picks-odds-dec-19-2026"
+        },
+        {
+          "site": "ESPN (via ABC7)",
+          "url": "https://abc7chicago.com/post/2026-27-cfp-bowl-game-picks-predicted-score-every/20127900/"
+        },
+        {
+          "site": "Oddspedia",
+          "url": "https://oddspedia.com/insights/college-football/cfp-first-round-texas-tech-vs-miami-odds"
+        },
+        {
+          "site": "SI (initial availability report)",
+          "url": "https://www.si.com/college/miami/football/first-cfp-availability-report-for-miami-first-round-matchup-against-texas-tech"
+        },
+        {
+          "site": "Fox News via Jammin 99.9 (Dec 19)",
+          "url": "https://www.jammin999fm.com/2026/12/19/miami-hurricanes-welcome-key-reinforcements-as-texas-tech-gets-their-starting-quarterback-back/"
+        },
+        {
+          "site": "Yahoo Sports (Weinberg)",
+          "url": "https://sports.yahoo.com/college-football/articles/everything-texas-tech-football-fans-090524322.html"
+        },
+        {
+          "site": "EssentiallySports (CFP injury reports)",
+          "url": "https://www.essentiallysports.com/ncaa-college-football-news-cfp-injury-report-indiana-byu-miami-texas-tennessee-others-without-key-stars-indiana-texas-tech-iowa/"
+        },
         {
           "site": "SI Betting",
           "url": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026"
@@ -168,7 +269,7 @@
       "matchup": "BOIS @ TEX",
       "fav": "TEX",
       "dog": "BOIS",
-      "summary": "No track: Boise State is ranked (AP #21, CFP #12). Every source expects Texas to win this CFP first-round game in Austin (numberFire 89.4%), but the spread is split: Covers, VSiN and ClutchPoints back Texas to cover big, while Sports Betting Dime, TheRX and PredictEm take Boise State with the points as the line fell from -21 to -18.5. The case for Texas is its defense (4th in success rate per Covers) against a Boise defense ranked 124th in yards per play allowed. The case for Boise is Dylan Riley (1,511 rushing yards) and a 214-yard rushing game that can shorten the game, plus Texas's thin depth and Arch Manning's turnovers. Manning wore a sling after the SEC title game for a minor clavicle issue but said Dec 14 he feels great and practiced. Several Texas regulars are out.",
+      "summary": "No track: Boise State is ranked (AP #21, CFP #12). Every source expects Texas to win in Austin (numberFire 89.4%; ESPN's Rittenberg 34-21), but the spread is split as the line settled near -18.5 (Covers: TEX -1111): Covers, VSiN and ClutchPoints back Texas to cover big, while Sports Betting Dime, TheRX, PredictEm and Oddspedia take Boise State with the points. The case for Texas is a defense No. 2 in points allowed per opportunity against a Boise defense allowing 30 a game since Halloween. The case for Boise is Dylan Riley's ground game shortening the game, plus Texas's thin depth. Arch Manning is off the injury report all week and set to play after last week's sling photo. Texas is without six regulars (LT Goosby, RB Smothers, TE Townsend); Boise is without three.",
       "picks": [
         {
           "source": "FanDuel Research (numberFire)",
@@ -178,10 +279,17 @@
           "note": "numberFire projection: Longhorns win 89.4% of the time"
         },
         {
+          "source": "ESPN (Rittenberg)",
+          "side": "fav",
+          "bet": "Texas to win (score prediction)",
+          "note": "Talent edge, swarming defense, home field; Manning runs for two scores"
+        },
+        {
           "source": "Covers",
           "side": "fav",
-          "bet": "Texas -20.5",
-          "note": "Elite Texas defense; 3-1 ATS, 41.2 ppg vs weaker defenses"
+          "bet": "Texas -18.5 (playable to -23.5); Over 51.5",
+          "note": "Texas D No. 2 in points per opportunity; Boise D allows 30 ppg since Halloween (Dec 18)",
+          "price": "TEX -1111 / BOIS +775"
         },
         {
           "source": "VSiN",
@@ -232,9 +340,26 @@
           "side": "dog",
           "bet": "Boise State +18.5, spread pick",
           "note": "Boise rarely blown out by power-conference teams"
+        },
+        {
+          "source": "Oddspedia",
+          "side": "dog",
+          "bet": "Boise State +18.5 (-107) best bet, spread pick; Texas ML also listed",
+          "price": "TEX -1300 / BOIS +800",
+          "note": "Boise 38 ppg, run game can control pace"
         }
       ],
       "scores": [
+        {
+          "source": "ESPN (Rittenberg)",
+          "fav": 34,
+          "dog": 21
+        },
+        {
+          "source": "Oddspedia",
+          "fav": 34,
+          "dog": 20
+        },
         {
           "source": "PredictEm",
           "fav": 33,
@@ -250,49 +375,104 @@
         "fav": [
           {
             "player": "Arch Manning",
-            "status": "Probable",
-            "note": "QB, minor clavicle issue, sling after SEC title game; says he feels great, Sarkisian: 'looked really good at practice' (Bleacher Report Dec 14; PredictEm Dec 16: expected to play)"
-          },
-          {
-            "player": "Hollywood Smothers",
-            "status": "Out",
-            "note": "RB, knee, not expected back (PredictEm Dec 16)"
+            "status": "Not on report (playing)",
+            "note": "QB, left off Texas's injury reports all week after the sling photo; 'fine, feeling good' (USA TODAY via Yahoo, Dec 19)"
           },
           {
             "player": "Trevor Goosby",
             "status": "Out",
-            "note": "LT, lost for the year in October (PredictEm Dec 16)"
+            "note": "LT, lost for the year in October (availability report)"
+          },
+          {
+            "player": "Hollywood Smothers",
+            "status": "Out",
+            "note": "RB, knee (availability report)"
           },
           {
             "player": "Nick Townsend",
             "status": "Out",
-            "note": "TE (PredictEm Dec 16)"
-          },
-          {
-            "player": "Kobe Black",
-            "status": "Out",
-            "note": "S, season over (PredictEm Dec 16)"
+            "note": "TE (availability report)"
           },
           {
             "player": "Hero Kanu",
             "status": "Out",
-            "note": "DT, season over (PredictEm Dec 16)"
+            "note": "DL (availability report)"
+          },
+          {
+            "player": "Kobe Black",
+            "status": "Out",
+            "note": "DB (availability report)"
+          },
+          {
+            "player": "Laurence Seymore",
+            "status": "Out",
+            "note": "OL (availability report; On3 Dec 18)"
+          },
+          {
+            "player": "Jelani McDonald",
+            "status": "Expected to play",
+            "note": "S, dinged earlier in the week (On3 Dec 18)"
           },
           {
             "player": "Hayward Howard Jr.",
             "status": "Opt-out (transfer portal)",
-            "note": "CB, reported headed to the portal (PredictEm Dec 16)"
+            "note": "CB, reported headed to the portal (PredictEm Dec 16); not on the availability report"
           },
           {
             "player": "Wardell Mack",
             "status": "Opt-out (transfer portal)",
-            "note": "CB, reported headed to the portal (PredictEm Dec 16)"
+            "note": "CB, reported headed to the portal (PredictEm Dec 16); not on the availability report"
           }
         ],
-        "dog": [],
-        "note": "No official CFP availability report found as of Dec 18 morning. Texas statuses from PredictEm (Dec 16) and Bleacher Report (Dec 14); no article lists a Boise State injury or opt-out (RB Sire Gaines was healthy for the Pac-12 title game per theScore)."
+        "dog": [
+          {
+            "player": "Josiah Alanis",
+            "status": "Out",
+            "note": "DB (availability report; On3 Dec 18)"
+          },
+          {
+            "player": "Mikaio Edward",
+            "status": "Out",
+            "note": "DL (availability report)"
+          },
+          {
+            "player": "Carson Rasmussen",
+            "status": "Out",
+            "note": "OL (availability report)"
+          },
+          {
+            "player": "Demetrius Freeney Jr.",
+            "status": "Off report",
+            "note": "DB, questionable Dec 16-17, no longer listed (On3 Dec 18)"
+          }
+        ],
+        "note": "Official CFP availability reports via EssentiallySports (Dec 17) and On3 (Friday report, Dec 18). Dylan Riley is not on Boise's report. Portal opt-outs from PredictEm (Dec 16)."
       },
       "sources": [
+        {
+          "site": "Covers (game day)",
+          "url": "https://www.covers.com/ncaaf/boise-state-vs-texas-prediction-picks-odds-dec-19-2026"
+        },
+        {
+          "site": "ESPN (via ABC7)",
+          "url": "https://abc7chicago.com/post/2026-27-cfp-bowl-game-picks-predicted-score-every/20127900/"
+        },
+        {
+          "site": "Oddspedia",
+          "url": "https://oddspedia.com/insights/college-football/cfp-first-round-boise-state-vs-texas-odds"
+        },
+        {
+          "site": "On3 (Friday availability report)",
+          "url": "https://on3.com/teams/texas-longhorns/news/latest-from-texas-on-fridays-cfb-playoffs-injury-report-vs-boise-state"
+        },
+        {
+          "site": "Yahoo Sports / USA TODAY (Manning)",
+          "url": "https://sports.yahoo.com/college-football/articles/arch-manning-injury-texas-qb-110314375.html"
+        },
+        {
+          "site": "EssentiallySports (CFP injury reports)",
+          "url": "https://www.essentiallysports.com/ncaa-college-football-news-cfp-injury-report-indiana-byu-miami-texas-tennessee-others-without-key-stars-indiana-texas-tech-iowa/"
+        },
         {
           "site": "FanDuel Research (numberFire)",
           "url": "https://www.fanduel.com/research/texas-vs-boise-state-college-football-playoff-first-round-odds-picks-best-bets-12-19-2026"
@@ -343,14 +523,20 @@
       "matchup": "IOWA @ TENN",
       "fav": "TENN",
       "dog": "IOWA",
-      "summary": "No track: Iowa is ranked (AP #11, CFP #11, FPI #15). Most previews of this CFP first-round game at Neyland back Tennessee (-4 to -4.5): Covers, VSiN, Pickswise and DocSports lean on a Vols defense that leads the nation in sacks (51) and ranks near the top in havoc and adjusted efficiency, while numberFire gives Tennessee a 61.5% win chance. The contrarian case (The Rx, ClutchPoints, Sports Gambling Podcast) is Iowa +4.5: the Hawkeyes allow the fewest points in FBS (11.8 per game), shut down the run Tennessee depends on, and have covered five straight. ClutchPoints (17-14) and PredictEm (19-16) still have Tennessee winning, and the Under 36.5 is a common pick. Tennessee starts George MacIntyre with Faizon Brandon out for the season; Iowa is without RB Kamari Moulton and S Tyler Brown.",
+      "summary": "No track: Iowa is ranked (AP #11, CFP #11, FPI #15). Most previews back Tennessee, and the line has dipped from -4.5 to -3.5 (Covers, Dec 18): Covers, VSiN, Pickswise and DocSports lean on a Vols defense that leads the nation in sacks (51), and numberFire gives Tennessee a 61.5% win chance. The contrarian case (The Rx, Sharp Football, SGP) is Iowa with the points: the Hawkeyes allow the fewest points in FBS (11.8 per game) and match up with the Tennessee run game. Covers (20-13) and Oddspedia (20-14) expect a low-scoring Vols win; the Under 36.5 is a common pick. Friday night's availability report: Tennessee without QB Faizon Brandon (George MacIntyre starts), TE Ethan Davis, WR Mike Matthews, RB Justin Baker questionable; Iowa without WR KJ Parker, S Tyler Brown and RB Kamari Moulton.",
       "picks": [
+        {
+          "source": "ESPN (Rittenberg)",
+          "side": "fav",
+          "bet": "Tennessee to win (score prediction)",
+          "note": "Home field and DeSean Bishop run game; Iowa may have the QB edge"
+        },
         {
           "source": "Covers",
           "side": "fav",
-          "bet": "Tennessee -4.5",
-          "price": "63% implied (ML)",
-          "note": "Nation-leading pass rush, top-5 havoc, better run game; Neyland crowd"
+          "bet": "Tennessee -3.5 (playable to -4.5); Under 36.5",
+          "price": "TENN -192 / IOWA +160",
+          "note": "Run game and No. 3 SP+ defense; both QBs weak, low-scoring game (Dec 18)"
         },
         {
           "source": "VSiN",
@@ -371,6 +557,13 @@
           "note": "No reason given beyond team stats"
         },
         {
+          "source": "Oddspedia",
+          "side": "fav",
+          "bet": "Under 36.5 (best bet); also lists Tennessee -4.5 and ML",
+          "price": "TENN -220 / IOWA +180",
+          "note": "Two defense-first teams; Iowa's slow pace limits possessions"
+        },
+        {
           "source": "ClutchPoints",
           "side": "fav",
           "bet": "Iowa +4.5 and Under 36.5 (spread backs Iowa)",
@@ -382,6 +575,12 @@
           "bet": "Iowa +4.5 (-110), spread pick backs Iowa",
           "price": "TENN -225 / IOWA +185",
           "note": "Line fell from -6; Iowa 9-3 ATS, run defense; Tennessee wins by 3"
+        },
+        {
+          "source": "Sharp Football Analysis",
+          "side": "dog",
+          "bet": "Iowa +4.5 (spread pick)",
+          "note": "Iowa run game vs a weak Vols run defense; Iowa line can handle the rush"
         },
         {
           "source": "The Rx",
@@ -400,6 +599,21 @@
       ],
       "scores": [
         {
+          "source": "ESPN (Rittenberg)",
+          "fav": 16,
+          "dog": 13
+        },
+        {
+          "source": "Covers",
+          "fav": 20,
+          "dog": 13
+        },
+        {
+          "source": "Oddspedia",
+          "fav": 20,
+          "dog": 14
+        },
+        {
           "source": "ClutchPoints",
           "fav": 17,
           "dog": 14
@@ -415,29 +629,107 @@
           {
             "player": "Faizon Brandon",
             "status": "Out",
-            "note": "QB, knee, out for the season; George MacIntyre starts (VSiN Dec 16)"
+            "note": "QB, knee, out for the season; George MacIntyre starts (availability report Dec 18 night)"
           },
           {
             "player": "George MacIntyre",
             "status": "Starting",
-            "note": "QB, right leg injury late in the season; Heupel says he is 'feeling his best' (PredictEm Dec 16)"
+            "note": "QB, not on the availability report; Heupel says he is 'feeling his best' (PredictEm Dec 16)"
+          },
+          {
+            "player": "Ethan Davis",
+            "status": "Out",
+            "note": "TE (availability report Dec 18 night)"
+          },
+          {
+            "player": "Mike Matthews",
+            "status": "Out",
+            "note": "WR (availability report)"
+          },
+          {
+            "player": "Nic Moore",
+            "status": "Out",
+            "note": "OL (availability report)"
+          },
+          {
+            "player": "Wendell Moe Jr.",
+            "status": "Out",
+            "note": "OL (availability report)"
+          },
+          {
+            "player": "Tyree Weathersby",
+            "status": "Out",
+            "note": "DL (availability report)"
+          },
+          {
+            "player": "Daune Morris",
+            "status": "Out",
+            "note": "RB (availability report)"
+          },
+          {
+            "player": "Justin Baker",
+            "status": "Questionable",
+            "note": "RB (availability report Dec 18 night)"
           }
         ],
         "dog": [
           {
+            "player": "KJ Parker",
+            "status": "Out",
+            "note": "WR (availability report Dec 18 night)"
+          },
+          {
             "player": "Kamari Moulton",
             "status": "Out",
-            "note": "RB, upper body, out for the season since Oct 27 (ClutchPoints Oct 27; The Rx Dec 15)"
+            "note": "RB, upper body, out for the season since Oct 27 (availability report)"
           },
           {
             "player": "Tyler Brown",
             "status": "Out",
-            "note": "S, Ferentz confirmed he won't play (The Rx Dec 15; BVM Sports Dec 14)"
+            "note": "S/DB (availability report; Ferentz confirmed Dec 14)"
+          },
+          {
+            "player": "Brody Schaffer",
+            "status": "Not listed",
+            "note": "WR, questionable on the Dec 16 initial report, off the Friday night list"
+          },
+          {
+            "player": "Jacob Wallace",
+            "status": "Not listed",
+            "note": "CASH, probable on the initial report, off the Friday night list"
           }
         ],
-        "note": "From previews and coach comments Dec 14-16; no official CFP availability report found yet. No opt-outs reported for either team."
+        "note": "Official CFP availability reports: initial (Dec 16, via SI/Yahoo Dec 17) and Friday night (Yahoo Sports, Dec 19 03:34 UTC). No opt-outs reported for either team."
       },
       "sources": [
+        {
+          "site": "ESPN (via ABC7)",
+          "url": "https://abc7chicago.com/post/2026-27-cfp-bowl-game-picks-predicted-score-every/20127900/"
+        },
+        {
+          "site": "Covers (game day)",
+          "url": "https://www.covers.com/ncaaf/iowa-vs-tennessee-prediction-picks-odds-dec-19-2026"
+        },
+        {
+          "site": "Sharp Football Analysis",
+          "url": "https://www.sharpfootballanalysis.com/betting/iowa-tennessee-college-football-prediction-2026-playoff/amp/"
+        },
+        {
+          "site": "Oddspedia",
+          "url": "https://oddspedia.com/insights/american-football/cfp-first-round-iowa-vs-tennessee-odds"
+        },
+        {
+          "site": "Yahoo Sports (Friday availability report)",
+          "url": "https://sports.yahoo.com/college-football/articles/iowa-vs-tennessee-cfp-friday-033440322.html"
+        },
+        {
+          "site": "SI (initial availability reports)",
+          "url": "https://www.si.com/college/tennessee/football/tennessee-iowa-release-initial-cfp-availability-reports-01ma0vsx0ss8"
+        },
+        {
+          "site": "Yahoo Sports (initial injury update)",
+          "url": "https://sports.yahoo.com/college-football/articles/iowa-vs-tennessee-cfp-injury-130006223.html"
+        },
         {
           "site": "Covers",
           "url": "https://www.covers.com/ncaaf/iowa-vs-tennessee-prediction-picks-odds-early-leans-cfp-first-round-2026"
@@ -489,5 +781,5 @@
       ]
     }
   },
-  "notes": "Evening night-before pass (Fri Dec 18, 7:55 PM PT) refreshing the Friday head-start file; the Saturday morning run will refresh it again. Order by board score: Texas Tech-Miami (22), Boise State-Texas (19), Iowa-Tennessee (18); all three No track (underdog ranked). Changes tonight: Texas Tech-Miami: a Texas appeals court denied the NCAA's emergency motion on Dec 18, so Castellanos is set to play (Yahoo Sports, Bleacher Report); board line now -7.5. Iowa-Tennessee: added PredictEm (Iowa +4.5, Tennessee 19-16) and MacIntyre's status. Boise State-Texas: no new previews or availability news found tonight. Still missing: no official CFP availability reports for any game; no Action Network or Yahoo/NBC previews for these 2026 games (Complex/Matt Burke pages give lines only, no pick, so they were left out). Earlier notes: Iowa-Tennessee lines in articles ran from -3.5 (Dec 7-8) to -4.5 (Dec 9-16); SI Betting (Under 36.5) and FanDuel Research (numberFire: Tennessee 61.5%, no pick) are context only; Sports Gambling Podcast's '17-13 type' named no winner and was left out. Boise State-Texas opened -21 / ML -2100 and was -18.5 by Dec 15-16; SI Betting's and Covers' -20.5 are Dec 8 numbers; SI Betting picked only the Under 51.5; the Texas injury list comes mostly from PredictEm (Dec 16); no article names a Boise State injury or opt-out. Texas Tech-Miami: the board lists Will Hammond as Texas Tech's regular QB (most dropbacks), but Castellanos has started since late October; most previews were written before the rulings; Miami K Jake Weinberg's status is unknown."
+  "notes": "Morning game-day refresh (Sat Dec 19, ~6:30 AM PT) of the Friday evening pass; order by board score: Texas Tech-Miami (22), Boise State-Texas (19), Iowa-Tennessee (18); all three No track (underdog ranked). TTU @ MIA: Dec 19 AM: line up to MIA -8.5 / -333 at Covers (board -7.5); Covers game-day now Tech +8.5 + Over; added ESPN Rittenberg 42-36 and Oddspedia 38-31 (Over); full initial availability lists both teams; Weinberg still uncertain (Fox Dec 19: 'some question'; Cristobal earlier 'available and fine'). Missing: Friday-night availability report for this game, Action Network/Yahoo picks. BOIS @ TEX: Dec 19 AM: Manning off the injury report all week and set to play (USA TODAY Dec 19); added official availability lists both teams (Boise: Alanis, Edward, Rasmussen out; Freeney off report; Texas adds OL Seymore out, S McDonald expected to play); Covers game-day (TEX -18.5, -1111, Over), ESPN Rittenberg 34-21, Oddspedia (Boise +18.5, 34-20). Line ~-18.5 at Covers/Oddspedia vs board -17.5. Missing: Action Network / Yahoo picks. IOWA @ TENN: Dec 19 AM: added Friday-night CFP availability report (full Out/Questionable lists both teams), Covers game-day update (TENN -3.5, -192; 20-13), Sharp Football Analysis (Iowa +4.5), Oddspedia (Under; 20-14). Line now -3.5 at Covers vs board -4. Missing: Action Network / Yahoo / SBD picks not found. Also added ESPN Rittenberg 16-13 Tennessee."
 }
