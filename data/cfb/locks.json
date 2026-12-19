@@ -2481,7 +2481,7 @@
    "kick_pt": "Sat 9:00 AM PT",
    "day_et": "2026-12-19",
    "state": "in",
-   "detail": "11:34 - 3rd",
+   "detail": "4:49 - 3rd",
    "neutral": false,
    "venue": "Neyland Stadium",
    "favorite": "home",
@@ -2960,8 +2960,490 @@
     "updated": "2026-12-19T05:48-08:00"
    },
    "score": {
-    "home": 7,
+    "home": 10,
     "away": 16
+   }
+  }
+ },
+ "401874297": {
+  "at": "2026-12-19T11:30:49-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874297",
+   "kick_utc": "2026-12-19T20:30:00+00:00",
+   "kick_pt": "Sat 12:30 PM PT",
+   "day_et": "2026-12-19",
+   "state": "pre",
+   "detail": "12/19 - 3:30 PM EST",
+   "neutral": false,
+   "venue": "DKR-Texas Memorial Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -18.5,
+   "open_spread": -21.0,
+   "line_source": "DraftKings",
+   "total": 51.5,
+   "fav_ml": -1000.0,
+   "movement": -2.5,
+   "home": {
+    "code": 251,
+    "abbr": "TEX",
+    "name": "Texas",
+    "display": "Texas Longhorns",
+    "season": {
+     "off_epa": -0.0181,
+     "off_sr": 0.4284,
+     "def_epa": -0.1396,
+     "def_sr": 0.3739,
+     "games": 13,
+     "ranks": {
+      "off_epa": 111,
+      "off_sr": 89,
+      "def_epa": 5,
+      "def_sr": 8
+     }
+    },
+    "last3": {
+     "off_epa": -0.0099,
+     "off_sr": 0.4439,
+     "def_epa": -0.1752,
+     "def_sr": 0.3869,
+     "games": 3,
+     "ranks": {
+      "off_epa": 83,
+      "off_sr": 60,
+      "def_epa": 8,
+      "def_sr": 30
+     }
+    },
+    "net": 0.1216,
+    "net_rank": 31,
+    "record": "10-3",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 13,
+    "qb": {
+     "regular": "Arch Manning",
+     "dropbacks": 425,
+     "epa_db": -0.045,
+     "rank": 114
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 14,
+     "fpi": 4,
+     "own_net": 31,
+     "ap": 5,
+     "cfp": 5
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.864
+   },
+   "away": {
+    "code": 68,
+    "abbr": "BOIS",
+    "name": "Boise St",
+    "display": "Boise State Broncos",
+    "season": {
+     "off_epa": 0.2346,
+     "off_sr": 0.5073,
+     "def_epa": 0.1185,
+     "def_sr": 0.4253,
+     "games": 13,
+     "ranks": {
+      "off_epa": 4,
+      "off_sr": 6,
+      "def_epa": 115,
+      "def_sr": 62
+     }
+    },
+    "last3": {
+     "off_epa": 0.1337,
+     "off_sr": 0.4975,
+     "def_epa": 0.0626,
+     "def_sr": 0.4236,
+     "games": 3,
+     "ranks": {
+      "off_epa": 39,
+      "off_sr": 18,
+      "def_epa": 79,
+      "def_sr": 64
+     }
+    },
+    "net": 0.1162,
+    "net_rank": 35,
+    "record": "11-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 14,
+    "qb": {
+     "regular": "Maddux Madsen",
+     "dropbacks": 353,
+     "epa_db": 0.288,
+     "rank": 15
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 33,
+     "fpi": 36,
+     "own_net": 35,
+     "ap": 21,
+     "cfp": 12
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.136
+   },
+   "fav": 251,
+   "dog": 68,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 TEX last-3 top 25 in 1 of 4 \u00b7 \u2717 BOIS last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 TEX season outside 1-69: Off EPA/play #111, Off success #89 \u00b7 \u2717 BOIS season top 25: Off EPA/play #4, Off success #6"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "BOIS ranked: AP Top 25 #21, CFP #12"
+     }
+    ],
+    "fails": [
+     "BOIS ranked: AP Top 25 #21, CFP #12",
+     "Would be on the watch list otherwise (score 19)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 6,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 1,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "BOIS ranked: AP Top 25 #21, CFP #12 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for TEX yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC19BSUTEX",
+    "fav_prob": 0.875,
+    "bid": 0.87,
+    "ask": 0.88
+   },
+   "locked_at": "2026-12-19T11:30:49-08:00",
+   "readout": {
+    "matchup": "BOIS @ TEX",
+    "fav": "TEX",
+    "dog": "BOIS",
+    "summary": "No track: Boise State is ranked (AP #21, CFP #12). Every source expects Texas to win in Austin (numberFire 89.4%; ESPN's Rittenberg 34-21), but the spread is split as the line settled near -18.5 (Covers: TEX -1111): Covers, VSiN and ClutchPoints back Texas to cover big, while Sports Betting Dime, TheRX, PredictEm and Oddspedia take Boise State with the points. The case for Texas is a defense No. 2 in points allowed per opportunity against a Boise defense allowing 30 a game since Halloween. The case for Boise is Dylan Riley's ground game shortening the game, plus Texas's thin depth. Arch Manning is off the injury report all week and set to play after last week's sling photo. Texas is without six regulars (LT Goosby, RB Smothers, TE Townsend); Boise is without three.",
+    "picks": [
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Texas to win (no best bet)",
+      "price": "TEX -1100 / 89.4%",
+      "note": "numberFire projection: Longhorns win 89.4% of the time"
+     },
+     {
+      "source": "ESPN (Rittenberg)",
+      "side": "fav",
+      "bet": "Texas to win (score prediction)",
+      "note": "Talent edge, swarming defense, home field; Manning runs for two scores"
+     },
+     {
+      "source": "Covers",
+      "side": "fav",
+      "bet": "Texas -18.5 (playable to -23.5); Over 51.5",
+      "note": "Texas D No. 2 in points per opportunity; Boise D allows 30 ppg since Halloween (Dec 18)",
+      "price": "TEX -1111 / BOIS +775"
+     },
+     {
+      "source": "VSiN",
+      "side": "fav",
+      "bet": "Texas -19",
+      "note": "Toughest schedule; Boise D 124th in yards per play allowed"
+     },
+     {
+      "source": "ClutchPoints",
+      "side": "fav",
+      "bet": "Texas wins by 20+ (bold prediction)",
+      "note": "Boise close at half, Texas SEC depth pulls away 21-3 after"
+     },
+     {
+      "source": "Sports Gambling Podcast (Kramer)",
+      "side": "fav",
+      "bet": "Texas -18.5",
+      "note": "Weaker Group of 5 rep than past years; blowout potential"
+     },
+     {
+      "source": "Sports Betting Dime",
+      "side": "dog",
+      "bet": "Boise State +21 (-110), spread pick; Texas wins straight up",
+      "price": "TEX -2100 (open)",
+      "note": "Riley's ground game vs Texas's modest 122.8 rush ypg"
+     },
+     {
+      "source": "TheRX",
+      "side": "dog",
+      "bet": "Boise State +19 (-108), spread pick; also Under 51",
+      "price": "TEX -1300",
+      "note": "Boise rushing attack can shorten game and stay inside number"
+     },
+     {
+      "source": "PredictEm",
+      "side": "dog",
+      "bet": "Boise State +18.5 (-110), spread pick",
+      "note": "Texas wins close, thin depth; Boise run game, pass protection"
+     },
+     {
+      "source": "Sports Gambling Podcast (Green)",
+      "side": "dog",
+      "bet": "Boise State +18.5, spread pick",
+      "note": "Expects a Manning mistake or two to keep it close"
+     },
+     {
+      "source": "Sports Gambling Podcast (Dant)",
+      "side": "dog",
+      "bet": "Boise State +18.5, spread pick",
+      "note": "Boise rarely blown out by power-conference teams"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "dog",
+      "bet": "Boise State +18.5 (-107) best bet, spread pick; Texas ML also listed",
+      "price": "TEX -1300 / BOIS +800",
+      "note": "Boise 38 ppg, run game can control pace"
+     }
+    ],
+    "scores": [
+     {
+      "source": "ESPN (Rittenberg)",
+      "fav": 34,
+      "dog": 21
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 34,
+      "dog": 20
+     },
+     {
+      "source": "PredictEm",
+      "fav": 33,
+      "dog": 20
+     },
+     {
+      "source": "ClutchPoints",
+      "fav": 38,
+      "dog": 17
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Arch Manning",
+       "status": "Not on report (playing)",
+       "note": "QB, left off Texas's injury reports all week after the sling photo; 'fine, feeling good' (USA TODAY via Yahoo, Dec 19)"
+      },
+      {
+       "player": "Trevor Goosby",
+       "status": "Out",
+       "note": "LT, lost for the year in October (availability report)"
+      },
+      {
+       "player": "Hollywood Smothers",
+       "status": "Out",
+       "note": "RB, knee (availability report)"
+      },
+      {
+       "player": "Nick Townsend",
+       "status": "Out",
+       "note": "TE (availability report)"
+      },
+      {
+       "player": "Hero Kanu",
+       "status": "Out",
+       "note": "DL (availability report)"
+      },
+      {
+       "player": "Kobe Black",
+       "status": "Out",
+       "note": "DB (availability report)"
+      },
+      {
+       "player": "Laurence Seymore",
+       "status": "Out",
+       "note": "OL (availability report; On3 Dec 18)"
+      },
+      {
+       "player": "Jelani McDonald",
+       "status": "Expected to play",
+       "note": "S, dinged earlier in the week (On3 Dec 18)"
+      },
+      {
+       "player": "Hayward Howard Jr.",
+       "status": "Opt-out (transfer portal)",
+       "note": "CB, reported headed to the portal (PredictEm Dec 16); not on the availability report"
+      },
+      {
+       "player": "Wardell Mack",
+       "status": "Opt-out (transfer portal)",
+       "note": "CB, reported headed to the portal (PredictEm Dec 16); not on the availability report"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Josiah Alanis",
+       "status": "Out",
+       "note": "DB (availability report; On3 Dec 18)"
+      },
+      {
+       "player": "Mikaio Edward",
+       "status": "Out",
+       "note": "DL (availability report)"
+      },
+      {
+       "player": "Carson Rasmussen",
+       "status": "Out",
+       "note": "OL (availability report)"
+      },
+      {
+       "player": "Demetrius Freeney Jr.",
+       "status": "Off report",
+       "note": "DB, questionable Dec 16-17, no longer listed (On3 Dec 18)"
+      }
+     ],
+     "note": "Official CFP availability reports via EssentiallySports (Dec 17) and On3 (Friday report, Dec 18). Dylan Riley is not on Boise's report. Portal opt-outs from PredictEm (Dec 16)."
+    },
+    "sources": [
+     {
+      "site": "Covers (game day)",
+      "url": "https://www.covers.com/ncaaf/boise-state-vs-texas-prediction-picks-odds-dec-19-2026"
+     },
+     {
+      "site": "ESPN (via ABC7)",
+      "url": "https://abc7chicago.com/post/2026-27-cfp-bowl-game-picks-predicted-score-every/20127900/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/cfp-first-round-boise-state-vs-texas-odds"
+     },
+     {
+      "site": "On3 (Friday availability report)",
+      "url": "https://on3.com/teams/texas-longhorns/news/latest-from-texas-on-fridays-cfb-playoffs-injury-report-vs-boise-state"
+     },
+     {
+      "site": "Yahoo Sports / USA TODAY (Manning)",
+      "url": "https://sports.yahoo.com/college-football/articles/arch-manning-injury-texas-qb-110314375.html"
+     },
+     {
+      "site": "EssentiallySports (CFP injury reports)",
+      "url": "https://www.essentiallysports.com/ncaa-college-football-news-cfp-injury-report-indiana-byu-miami-texas-tennessee-others-without-key-stars-indiana-texas-tech-iowa/"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://www.fanduel.com/research/texas-vs-boise-state-college-football-playoff-first-round-odds-picks-best-bets-12-19-2026"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/boise-state-vs-texas-prediction-odds-and-key-players-for-college-football-playoff-first-round"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://www.sportsbettingdime.com/news/college-football/boise-state-vs-texas-opening-odds-spread-cfp-prediction-2026/"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/boise-state-vs-texas-prediction-picks-odds-early-leans-cfp-first-round-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/boise-state-vs-texas-prediction-cfp-first-round-game-december-19-2026/"
+     },
+     {
+      "site": "TheRX",
+      "url": "https://www.therx.com/college-football/boise-state-vs-texas-cfp-picks-2026/57327/"
+     },
+     {
+      "site": "PredictEm",
+      "url": "https://www.predictem.com/college-football/boise-state-at-texas-prediction-cfp-first-round-college-football-best-bet/"
+     },
+     {
+      "site": "ClutchPoints",
+      "url": "https://clutchpoints.com/betting/boise-state-vs-texas-bold-predictions-for-college-football-playoff-first-round"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/16/boise-state-vs-texas-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25545244-arch-manning-provides-injury-update-after-trending-photo-texas-qb-wearing-arm-sling-cfp"
+     },
+     {
+      "site": "theScore",
+      "url": "https://www.thescore.com/ncaaf/news/3685054/boise-state-gets-another-crack-at-cfp-glory-against-texas"
+     }
+    ],
+    "updated": "2026-12-19T05:48-08:00"
    }
   }
  }
