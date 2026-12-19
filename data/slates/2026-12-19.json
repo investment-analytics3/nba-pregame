@@ -1,11 +1,11 @@
 {
  "date": "2026-12-19",
- "built_at": "2026-12-19T10:00:35-08:00",
+ "built_at": "2026-12-19T13:30:49-08:00",
  "retro": false,
  "metrics_through": "2026-12-18",
  "injury_source": "NBA official injury report",
- "injury_report_time": "2026-12-19T13:00:00-05:00",
- "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_00PM.pdf",
+ "injury_report_time": "2026-12-19T16:30:00-05:00",
+ "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_30PM.pdf",
  "first_tip_utc": "2026-12-19T23:00Z",
  "games": [
   {
@@ -132,7 +132,7 @@
      },
      {
       "player": "Jrue Holiday",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Injury: Left Shoulder Strain",
       "is_key": true,
       "key_info": {
@@ -179,7 +179,7 @@
      },
      {
       "player": "Hansen Yang",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Injury: Left Ankle Sprain",
       "is_key": false,
       "key_info": null,
@@ -190,9 +190,7 @@
     "key_out": [
      "Damian Lillard"
     ],
-    "key_questionable": [
-     "Jrue Holiday"
-    ]
+    "key_questionable": []
    },
    "home": {
     "id": "30",
@@ -294,7 +292,71 @@
       "opp_power_rank": 17
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "Brandon Miller",
+      "status": "Available",
+      "reason": "Injury: Concussion-likesymptoms",
+      "is_key": true,
+      "key_info": {
+       "name": "Brandon Miller",
+       "starts": 24,
+       "team_games": 26,
+       "mpg": 31.1,
+       "ppg": 19.2,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Hannes Steinbach",
+      "status": "Out",
+      "reason": "GLeague-On Assignment",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Kon Knueppel",
+      "status": "Out",
+      "reason": "Injury: Left Hamstring Strain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Kylan Boswell",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Liam McNeeley",
+      "status": "Out",
+      "reason": "GLeague-On Assignment",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Michael Ajayi",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "PJ Hall",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     }
+    ],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": []
@@ -304,8 +366,8 @@
     "spread": 4.5,
     "details": "POR -4.5",
     "provider": "Draft Kings",
-    "ml_home": 155,
-    "ml_away": -185
+    "ml_home": 145,
+    "ml_away": -173
    },
    "favorite": "away",
    "scoring": {
@@ -322,9 +384,7 @@
     "fails": [
      "Favorite key player out: Damian Lillard"
     ],
-    "warnings": [
-     "POR key player questionable: Jrue Holiday"
-    ],
+    "warnings": [],
     "rules": [
      {
       "rule": "A",
@@ -848,10 +908,76 @@
       "opp_power_rank": 27
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "Luka Doncic",
+      "status": "Out",
+      "reason": "Injury: Right Calf Contusion",
+      "is_key": true,
+      "key_info": {
+       "name": "Luka Doncic",
+       "starts": 23,
+       "team_games": 27,
+       "mpg": 36.4,
+       "ppg": 36.4,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Matisse Thybulle",
+      "status": "Questionable",
+      "reason": "Injury: Right Knee Contusion/Bone Bruise",
+      "is_key": true,
+      "key_info": {
+       "name": "Matisse Thybulle",
+       "starts": 27,
+       "team_games": 27,
+       "mpg": 23.5,
+       "ppg": 6.7,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Quentin Grimes",
+      "status": "Available",
+      "reason": "Injury: Right Finger Splint",
+      "is_key": true,
+      "key_info": {
+       "name": "Quentin Grimes",
+       "starts": 9,
+       "team_games": 27,
+       "mpg": 29.3,
+       "ppg": 12.6,
+       "why": "top-5 minutes"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Bronny James",
+      "status": "Out",
+      "reason": "Injury: Illness",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Adou Thiero",
+      "status": "Questionable",
+      "reason": "Injury: Left Orbital Contusion",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     }
+    ],
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": []
+    "key_out": [
+     "Luka Doncic"
+    ],
+    "key_questionable": [
+     "Matisse Thybulle"
+    ]
    },
    "home": {
     "id": "7",
@@ -955,9 +1081,25 @@
     ],
     "injuries": [
      {
+      "player": "Bryce Hopkins",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
       "player": "Cam Whitmore",
       "status": "Out",
       "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "DaRon Holmes II",
+      "status": "Out",
+      "reason": "GLeague-On Assignment",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -972,7 +1114,7 @@
      },
      {
       "player": "Derrick Jones Jr.",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Trade Pending",
       "is_key": false,
       "key_info": null,
@@ -980,7 +1122,7 @@
      },
      {
       "player": "Kris Dunn",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Trade Pending",
       "is_key": false,
       "key_info": null,
@@ -988,7 +1130,7 @@
      },
      {
       "player": "Rui Hachimura",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Trade Pending",
       "is_key": false,
       "key_info": null,
@@ -1001,11 +1143,11 @@
    },
    "spread": {
     "favorite_id": "7",
-    "spread": 5.5,
-    "details": "DEN -5.5",
+    "spread": 7.5,
+    "details": "DEN -7.5",
     "provider": "Draft Kings",
-    "ml_home": -215,
-    "ml_away": 179
+    "ml_home": -264,
+    "ml_away": 217
    },
    "favorite": "home",
    "scoring": {
@@ -1022,7 +1164,9 @@
     "fails": [
      "LAL top 10 in power ranking: consensus #5, our net rating #6, ESPN BPI #7, NBA.com #3"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: LAL without Luka Doncic"
+    ],
     "rules": [
      {
       "rule": "A",
@@ -1549,10 +1693,77 @@
       "opp_power_rank": 16
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "Franz Wagner",
+      "status": "Out",
+      "reason": "Injury: Left Ankle Sprain",
+      "is_key": true,
+      "key_info": {
+       "name": "Franz Wagner",
+       "starts": 23,
+       "team_games": 26,
+       "mpg": 35.6,
+       "ppg": 24.7,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Wendell Carter Jr.",
+      "status": "Questionable",
+      "reason": "Injury: Left Ankle Sprain",
+      "is_key": true,
+      "key_info": {
+       "name": "Wendell Carter Jr.",
+       "starts": 25,
+       "team_games": 26,
+       "mpg": 31.5,
+       "ppg": 12.1,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Izaiyah Nelson",
+      "status": "Out",
+      "reason": "Injury: Left Ankleinjuryrecovery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Jonathan Isaac",
+      "status": "Out",
+      "reason": "Injury: Left Knee Injury Management",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Noah Penda",
+      "status": "Out",
+      "reason": "Injury: Right Partiallytornhamstring",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Paolo Banchero",
+      "status": "Out",
+      "reason": "Injury: Right High Ankle Sprain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     }
+    ],
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": []
+    "key_out": [
+     "Franz Wagner"
+    ],
+    "key_questionable": [
+     "Wendell Carter Jr."
+    ]
    },
    "home": {
     "id": "1",
@@ -1688,7 +1899,7 @@
      {
       "player": "Aaron Wiggins",
       "status": "Out",
-      "reason": "Injury: Left Achilles Tendinitis",
+      "reason": "Injury: Left Achilles Tendinitis/Tendinopathy",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -1719,7 +1930,7 @@
      },
      {
       "player": "Rafael Castro",
-      "status": "Doubtful",
+      "status": "Out",
       "reason": "G League two-way",
       "is_key": false,
       "key_info": null,
@@ -1738,8 +1949,8 @@
     "spread": 4.5,
     "details": "ATL -4.5",
     "provider": "Draft Kings",
-    "ml_home": -184,
-    "ml_away": 154
+    "ml_home": -172,
+    "ml_away": 145
    },
    "favorite": "home",
    "scoring": {
@@ -1756,7 +1967,9 @@
     "fails": [
      "Favorite key player out: CJ McCollum, Jalen Johnson"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: ORL without Franz Wagner"
+    ],
     "rules": [
      {
       "rule": "A",
@@ -2280,10 +2493,124 @@
       "opp_power_rank": 9
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "Caleb Wilson",
+      "status": "Out",
+      "reason": "Injury: Right Metacarpal Fracture",
+      "is_key": true,
+      "key_info": {
+       "name": "Caleb Wilson",
+       "starts": 10,
+       "team_games": 27,
+       "mpg": 30.7,
+       "ppg": 18.9,
+       "why": "top-5 minutes"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Jalen Smith",
+      "status": "Doubtful",
+      "reason": "Injury: Left Calf Tightness/Soreness",
+      "is_key": true,
+      "key_info": {
+       "name": "Jalen Smith",
+       "starts": 24,
+       "team_games": 27,
+       "mpg": 25.6,
+       "ppg": 12.8,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Josh Giddey",
+      "status": "Probable",
+      "reason": "Injury: Left Shoulder Inflammation/Soreness",
+      "is_key": true,
+      "key_info": {
+       "name": "Josh Giddey",
+       "starts": 25,
+       "team_games": 27,
+       "mpg": 28.7,
+       "ppg": 10.8,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Norman Powell",
+      "status": "Questionable",
+      "reason": "Injury: Illness",
+      "is_key": true,
+      "key_info": {
+       "name": "Norman Powell",
+       "starts": 17,
+       "team_games": 27,
+       "mpg": 29.4,
+       "ppg": 21.0,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Drew Peterson",
+      "status": "Out",
+      "reason": "GLeague-On Assignment",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Jaylin Sellers",
+      "status": "Out",
+      "reason": "GLeague-On Assignment",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Tobe Awaka",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Noa Essengue",
+      "status": "Questionable",
+      "reason": "Injury: Left Pelvic Contusion",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Patrick Williams",
+      "status": "Probable",
+      "reason": "Injury: Right Hamstring Strain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Tre Jones",
+      "status": "Questionable",
+      "reason": "Injury: Illness",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     }
+    ],
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": []
+    "key_out": [
+     "Caleb Wilson",
+     "Jalen Smith"
+    ],
+    "key_questionable": [
+     "Norman Powell"
+    ]
    },
    "home": {
     "id": "6",
@@ -2448,20 +2775,28 @@
       "counts_as_out": true
      },
      {
-      "player": "Tarik Biberovic",
+      "player": "Sergio deLarrea",
       "status": "Doubtful",
+      "reason": "Injury: Right Knee Sprain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Tarik Biberovic",
+      "status": "Out",
       "reason": "Injury: Right Heel Bursitis",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
      },
      {
-      "player": "Sergio deLarrea",
-      "status": "Questionable",
-      "reason": "Injury: Right Knee Sprain",
+      "player": "Tobi Lawal",
+      "status": "Doubtful",
+      "reason": "G League two-way",
       "is_key": false,
       "key_info": null,
-      "counts_as_out": false
+      "counts_as_out": true
      }
     ],
     "injuries_known": true,
@@ -2476,8 +2811,8 @@
     "spread": 6.5,
     "details": "DAL -6.5",
     "provider": "Draft Kings",
-    "ml_home": -237,
-    "ml_away": 196
+    "ml_home": -238,
+    "ml_away": 197
    },
    "favorite": "home",
    "scoring": {
@@ -2494,7 +2829,9 @@
     "fails": [
      "Favorite key player out: Kyrie Irving, P.J. Washington"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: CHI without Caleb Wilson, Jalen Smith"
+    ],
     "rules": [
      {
       "rule": "A",
