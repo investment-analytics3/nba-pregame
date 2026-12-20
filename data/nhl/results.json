@@ -1043,10 +1043,10 @@
    "period_label": "2026-12-20",
    "date": "2026-12-20",
    "start_utc": "2026-12-20T18:00:00+00:00",
-   "favorite": "PHI",
-   "opponent": "BOS",
-   "fav_site": "away",
-   "fav_side": "away",
+   "favorite": "BOS",
+   "opponent": "PHI",
+   "fav_site": "home",
+   "fav_side": "home",
    "line": "-110",
    "line_num": 0.5238,
    "tier": "out",
@@ -1054,16 +1054,8 @@
    "route": "",
    "score": 17,
    "band": "red",
-   "flag": "Yes",
+   "flag": "No",
    "fav_team": {
-    "record": "14-17-6",
-    "form": "3-0-0",
-    "pr": 30,
-    "rest": "No",
-    "goalie": "Joseph Woll",
-    "goalie_role": "Starter"
-   },
-   "opp_team": {
     "record": "19-15-1",
     "form": "1-2-0",
     "pr": 12,
@@ -1071,68 +1063,20 @@
     "goalie": "Jeremy Swayman",
     "goalie_role": "Starter"
    },
-   "fav_metrics": {
-    "season": {
-     "xgf60": {
-      "v": "2.33",
-      "r": 26,
-      "c": "red"
-     },
-     "xga60": {
-      "v": "2.62",
-      "r": 21,
-      "c": "yellow"
-     },
-     "xgf": {
-      "v": "47.1%",
-      "r": 25,
-      "c": "red"
-     },
-     "gsax": {
-      "v": "-0.20",
-      "r": 22,
-      "c": "yellow"
-     },
-     "st": {
-      "v": "96.0",
-      "r": 23,
-      "c": "red"
-     }
-    },
-    "last5": {
-     "xgf60": {
-      "v": "3.36",
-      "r": 1,
-      "c": "green"
-     },
-     "xga60": {
-      "v": "2.44",
-      "r": 18,
-      "c": "yellow"
-     },
-     "xgf": {
-      "v": "57.9%",
-      "r": 3,
-      "c": "green"
-     },
-     "gsax": {
-      "v": "+0.21",
-      "r": 13,
-      "c": "yellow"
-     },
-     "st": {
-      "v": "70.8",
-      "r": 30,
-      "c": "red"
-     }
-    }
+   "opp_team": {
+    "record": "14-17-6",
+    "form": "3-0-0",
+    "pr": 30,
+    "rest": "No",
+    "goalie": "Joseph Woll",
+    "goalie_role": "Starter"
    },
-   "opp_metrics": {
+   "fav_metrics": {
     "season": {
      "xgf60": {
       "v": "2.61",
       "r": 10,
-      "c": "red"
+      "c": "green"
      },
      "xga60": {
       "v": "2.57",
@@ -1147,12 +1091,12 @@
      "gsax": {
       "v": "+0.15",
       "r": 4,
-      "c": "deep-red"
+      "c": "green"
      },
      "st": {
       "v": "105.2",
       "r": 10,
-      "c": "red"
+      "c": "green"
      }
     },
     "last5": {
@@ -1164,22 +1108,78 @@
      "xga60": {
       "v": "3.07",
       "r": 30,
-      "c": "green"
+      "c": "red"
      },
      "xgf": {
       "v": "43.8%",
       "r": 28,
-      "c": "green"
+      "c": "red"
      },
      "gsax": {
       "v": "-0.62",
       "r": 25,
-      "c": "green"
+      "c": "red"
      },
      "st": {
       "v": "102.0",
       "r": 16,
       "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
+    "season": {
+     "xgf60": {
+      "v": "2.33",
+      "r": 26,
+      "c": "green"
+     },
+     "xga60": {
+      "v": "2.62",
+      "r": 21,
+      "c": "yellow"
+     },
+     "xgf": {
+      "v": "47.1%",
+      "r": 25,
+      "c": "green"
+     },
+     "gsax": {
+      "v": "-0.20",
+      "r": 22,
+      "c": "yellow"
+     },
+     "st": {
+      "v": "96.0",
+      "r": 23,
+      "c": "green"
+     }
+    },
+    "last5": {
+     "xgf60": {
+      "v": "3.36",
+      "r": 1,
+      "c": "deep-red"
+     },
+     "xga60": {
+      "v": "2.44",
+      "r": 18,
+      "c": "yellow"
+     },
+     "xgf": {
+      "v": "57.9%",
+      "r": 3,
+      "c": "deep-red"
+     },
+     "gsax": {
+      "v": "+0.21",
+      "r": 13,
+      "c": "yellow"
+     },
+     "st": {
+      "v": "70.8",
+      "r": 30,
+      "c": "green"
      }
     }
    },
