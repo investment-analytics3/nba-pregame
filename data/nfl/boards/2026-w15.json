@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 15,
- "built_at": "2026-12-19T15:01:13-08:00",
- "built_label": "Sat Dec 19, 3:01 PM PT",
+ "built_at": "2026-12-19T16:00:52-08:00",
+ "built_label": "Sat Dec 19, 4:00 PM PT",
  "games": [
   {
    "id": "401873125",
@@ -11,14 +11,14 @@
    "kick_pt": "Sat 2:00 PM PT",
    "day_et": "2026-12-19",
    "state": "in",
-   "detail": "1:07 - 2nd",
+   "detail": "1:29 - 3rd",
    "neutral": false,
    "venue": "Lincoln Financial Field",
    "home_code": "PHI",
    "away_code": "SEA",
    "score": {
-    "home": 10,
-    "away": 6
+    "home": 17,
+    "away": 15
    },
    "line_source": "Draft Kings",
    "open_spread": 1.5,
@@ -99,7 +99,6 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Dallas Goedert",
      "Riq Woolen"
     ],
     "key_questionable": [
@@ -110,6 +109,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "status": "Out"
+     },
      {
       "name": "Nolan Smith Jr.",
       "pos": "LB",
@@ -128,11 +132,6 @@
      {
       "name": "Kelee Ringo",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Dallas Goedert",
-      "pos": "TE",
       "status": "Out"
      }
     ],
@@ -211,15 +210,21 @@
     },
     "injuries_known": true,
     "key_out": [
-     "DeMarcus Lawrence",
-     "Ty Okada"
+     "DeMarcus Lawrence"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Josh Jobe"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Josh Jobe",
+      "pos": "CB",
+      "status": "Questionable"
+     },
      {
       "name": "Nick Mullens",
       "pos": "QB",
@@ -238,11 +243,6 @@
      {
       "name": "Chase Lundt",
       "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Ty Okada",
-      "pos": "S",
       "status": "Out"
      }
     ],
@@ -279,7 +279,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "SEA key starter out: DeMarcus Lawrence, Ty Okada"
+      "detail": "SEA key starter out: DeMarcus Lawrence"
      },
      {
       "rule": "Power",
@@ -318,11 +318,11 @@
      "def_epa"
     ],
     "fails": [
-     "SEA key starter out: DeMarcus Lawrence, Ty Okada",
+     "SEA key starter out: DeMarcus Lawrence",
      "Would be on the watch list otherwise (score 26)"
     ],
     "failed": [
-     "SEA key starter out: DeMarcus Lawrence, Ty Okada",
+     "SEA key starter out: DeMarcus Lawrence",
      "Would be on the watch list otherwise (score 26)"
     ],
     "hero": {
@@ -354,6 +354,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3, 7, 10"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Josh Jobe"
      },
      {
       "level": "yellow",
@@ -883,7 +887,7 @@
      {
       "name": "Greg Rousseau",
       "pos": "LB",
-      "status": "Questionable"
+      "status": "Out"
      },
      {
       "name": "Keleki Latu",
@@ -981,7 +985,9 @@
      "rank": 11
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Colston Loveland"
+    ],
     "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -989,19 +995,9 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Ozzy Trapilo",
-      "pos": "OT",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Coby Bryant",
-      "pos": "S",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Hayden Large",
-      "pos": "TE",
-      "status": "Questionable"
+      "name": "Jordan van den Berg",
+      "pos": "DT",
+      "status": "Out"
      },
      {
       "name": "Cam Lewis",
@@ -1009,8 +1005,18 @@
       "status": "Out"
      },
      {
+      "name": "Colston Loveland",
+      "pos": "TE",
+      "status": "Out"
+     },
+     {
       "name": "Clark Phillips III",
       "pos": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Case Keenum",
+      "pos": "QB",
       "status": "Out"
      }
     ],
@@ -1685,7 +1691,7 @@
    "open_spread": -10.5,
    "total": 43.5,
    "total_open": 45.5,
-   "fav_ml": -900.0,
+   "fav_ml": -910.0,
    "favorite": "home",
    "spread": -13.5,
    "movement": 3.0,
@@ -2788,7 +2794,7 @@
    "open_spread": -4.5,
    "total": 41.5,
    "total_open": 40.5,
-   "fav_ml": -144.0,
+   "fav_ml": -146.0,
    "favorite": "home",
    "spread": -2.5,
    "movement": -2.0,
@@ -5043,7 +5049,7 @@
    "open_spread": -3.5,
    "total": 41.5,
    "total_open": 46.5,
-   "fav_ml": -253.0,
+   "fav_ml": -252.0,
    "favorite": "home",
    "spread": -5.5,
    "movement": 2.0,
@@ -5481,13 +5487,13 @@
    },
    "line_source": "Draft Kings",
    "open_spread": -1.5,
-   "total": 43.5,
+   "total": 42.5,
    "total_open": 41.5,
-   "fav_ml": -226.0,
+   "fav_ml": -220.0,
    "favorite": "away",
    "spread": -4.5,
    "movement": 3.0,
-   "total_move": 2.0,
+   "total_move": 1.0,
    "fav_home": false,
    "home": {
     "code": "ARI",
@@ -5812,7 +5818,7 @@
       19,
       26
      ],
-     "total_move": 2.0,
+     "total_move": 1.0,
      "note": ""
     },
     "call": "No track",
@@ -5915,7 +5921,7 @@
    "open_spread": -5.5,
    "total": 51.5,
    "total_open": 52.5,
-   "fav_ml": -211.0,
+   "fav_ml": -210.0,
    "favorite": "home",
    "spread": -3.5,
    "movement": -2.0,
@@ -6352,7 +6358,7 @@
    "open_spread": -4.5,
    "total": 45.5,
    "total_open": 41.5,
-   "fav_ml": -297.0,
+   "fav_ml": -296.0,
    "favorite": "away",
    "spread": -7.0,
    "movement": 2.5,
@@ -7189,6 +7195,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "DeAndre Carter",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
       "name": "Giovanni Manu",
       "pos": "OT",
       "status": "Out"
@@ -7207,11 +7218,6 @@
       "name": "Thomas Harper",
       "pos": "S",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "DeAndre Carter",
-      "pos": "WR",
-      "status": "Out"
      }
     ],
     "power": {
@@ -7532,6 +7538,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "L'Jarius Sneed",
+      "pos": "CB",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Bryson Eason",
       "pos": "DT",
       "status": "Questionable"
@@ -7550,11 +7561,6 @@
       "name": "Melvin Smith Jr.",
       "pos": "CB",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Omarr Norman-Lott",
-      "pos": "DT",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -8594,6 +8600,6 @@
   "watch": 4,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sat Dec 19, 3:01 PM PT"
+  "built_label": "Sat Dec 19, 4:00 PM PT"
  }
 }
