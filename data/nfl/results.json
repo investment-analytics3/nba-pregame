@@ -22,7 +22,7 @@
    "fav_team": {
     "record": "9-4",
     "form": "LW",
-    "pr": 5,
+    "pr": 7,
     "rest": "8 days",
     "rest_days": 8
    },
@@ -148,14 +148,14 @@
    "fav_team": {
     "record": "10-3",
     "form": "WW",
-    "pr": 7,
+    "pr": 6,
     "rest": "10 days",
     "rest_days": 10
    },
    "opp_team": {
     "record": "10-3",
     "form": "WW",
-    "pr": 6,
+    "pr": 5,
     "rest": "7 days",
     "rest_days": 7
    },
@@ -263,14 +263,14 @@
    "opponent": "LV",
    "fav_site": "away",
    "fav_side": "away",
-   "line": "-7",
-   "line_num": 7.0,
+   "line": "-6.5",
+   "line_num": 6.5,
    "tier": "watch",
    "tier_label": "Watch list",
    "route": "",
    "score": 27,
    "band": "yellow",
-   "flag": "Yes",
+   "flag": "No",
    "fav_team": {
     "record": "10-3",
     "form": "WW",
@@ -533,7 +533,7 @@
    "opp_team": {
     "record": "4-9",
     "form": "WL",
-    "pr": 30,
+    "pr": 29,
     "rest": "14 days",
     "rest_days": 14
    },
@@ -641,14 +641,14 @@
    "opponent": "NO",
    "fav_site": "home",
    "fav_side": "home",
-   "line": "-7",
-   "line_num": 7.0,
+   "line": "-6.5",
+   "line_num": 6.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
    "score": 24,
    "band": "yellow",
-   "flag": "Yes",
+   "flag": "No",
    "fav_team": {
     "record": "5-8",
     "form": "WW",
@@ -893,8 +893,8 @@
    "opponent": "JAX",
    "fav_site": "home",
    "fav_side": "home",
-   "line": "-4.5",
-   "line_num": 4.5,
+   "line": "-3.5",
+   "line_num": 3.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -1015,43 +1015,89 @@
    "period_label": "Week 15",
    "date": "2026-12-20",
    "start_utc": "2026-12-20T18:00:00+00:00",
-   "favorite": "IND",
-   "opponent": "TEN",
-   "fav_site": "away",
-   "fav_side": "away",
+   "favorite": "TEN",
+   "opponent": "IND",
+   "fav_site": "home",
+   "fav_side": "home",
    "line": "-1.5",
    "line_num": 1.5,
-   "tier": "out",
-   "tier_label": "No track",
+   "tier": "watch",
+   "tier_label": "Watch list",
    "route": "",
-   "score": 15,
-   "band": "red",
+   "score": 19,
+   "band": "yellow",
    "flag": "No",
    "fav_team": {
-    "record": "4-9",
-    "form": "WL",
-    "pr": 22,
-    "rest": "7 days",
-    "rest_days": 7
-   },
-   "opp_team": {
     "record": "2-11",
     "form": "LW",
     "pr": 26,
     "rest": "7 days",
     "rest_days": 7
    },
+   "opp_team": {
+    "record": "4-9",
+    "form": "WL",
+    "pr": 22,
+    "rest": "7 days",
+    "rest_days": 7
+   },
    "fav_metrics": {
+    "season": {
+     "off_epa": {
+      "v": "-0.006",
+      "r": 21,
+      "c": "yellow"
+     },
+     "off_sr": {
+      "v": "46.1%",
+      "r": 9,
+      "c": "green"
+     },
+     "def_epa": {
+      "v": "+0.117",
+      "r": 31,
+      "c": "red"
+     },
+     "def_sr": {
+      "v": "49.3%",
+      "r": 30,
+      "c": "red"
+     }
+    },
+    "last3": {
+     "off_epa": {
+      "v": "+0.082",
+      "r": 9,
+      "c": "green"
+     },
+     "off_sr": {
+      "v": "48.5%",
+      "r": 8,
+      "c": "green"
+     },
+     "def_epa": {
+      "v": "+0.127",
+      "r": 29,
+      "c": "red"
+     },
+     "def_sr": {
+      "v": "48.9%",
+      "r": 25,
+      "c": "red"
+     }
+    }
+   },
+   "opp_metrics": {
     "season": {
      "off_epa": {
       "v": "-0.078",
       "r": 30,
-      "c": "red"
+      "c": "green"
      },
      "off_sr": {
       "v": "41.8%",
       "r": 28,
-      "c": "red"
+      "c": "green"
      },
      "def_epa": {
       "v": "+0.019",
@@ -1073,63 +1119,17 @@
      "off_sr": {
       "v": "39.1%",
       "r": 29,
-      "c": "red"
+      "c": "green"
      },
      "def_epa": {
       "v": "-0.050",
       "r": 8,
-      "c": "green"
+      "c": "red"
      },
      "def_sr": {
       "v": "43.6%",
       "r": 16,
       "c": "yellow"
-     }
-    }
-   },
-   "opp_metrics": {
-    "season": {
-     "off_epa": {
-      "v": "-0.006",
-      "r": 21,
-      "c": "yellow"
-     },
-     "off_sr": {
-      "v": "46.1%",
-      "r": 9,
-      "c": "red"
-     },
-     "def_epa": {
-      "v": "+0.117",
-      "r": 31,
-      "c": "green"
-     },
-     "def_sr": {
-      "v": "49.3%",
-      "r": 30,
-      "c": "green"
-     }
-    },
-    "last3": {
-     "off_epa": {
-      "v": "+0.082",
-      "r": 9,
-      "c": "red"
-     },
-     "off_sr": {
-      "v": "48.5%",
-      "r": 8,
-      "c": "red"
-     },
-     "def_epa": {
-      "v": "+0.127",
-      "r": 29,
-      "c": "green"
-     },
-     "def_sr": {
-      "v": "48.9%",
-      "r": 25,
-      "c": "green"
      }
     }
    },
@@ -1145,8 +1145,8 @@
    "opponent": "CLE",
    "fav_site": "home",
    "fav_side": "home",
-   "line": "-2.5",
-   "line_num": 2.5,
+   "line": "-3",
+   "line_num": 3.0,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -1271,8 +1271,8 @@
    "opponent": "CAR",
    "fav_site": "away",
    "fav_side": "away",
-   "line": "-3",
-   "line_num": 3.0,
+   "line": "-3.5",
+   "line_num": 3.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -1541,7 +1541,7 @@
    "opp_team": {
     "record": "3-10",
     "form": "LL",
-    "pr": 29,
+    "pr": 31,
     "rest": "7 days",
     "rest_days": 7
    },
