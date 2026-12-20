@@ -3,8 +3,8 @@
  "date_label": "Sunday, December 20",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-20T06:01:02-08:00",
- "built_label": "Sun Dec 20, 6:01 AM PT",
+ "built_at": "2026-12-20T07:01:29-08:00",
+ "built_label": "Sun Dec 20, 7:01 AM PT",
  "metrics_through": "2026-12-19",
  "metrics_through_label": "Dec 19",
  "max": 40,
@@ -3321,9 +3321,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC20NSHNJ",
-    "fav_prob": 0.595,
-    "bid": 0.59,
-    "ask": 0.6
+    "fav_prob": 0.585,
+    "bid": 0.58,
+    "ask": 0.59
    }
   },
   {
@@ -3335,20 +3335,20 @@
    "detail": "12/20 - 1:00 PM EST",
    "neutral": false,
    "venue": "TD Garden",
-   "favorite": "home",
+   "favorite": "away",
    "line": {
-    "details": "BOS -110",
+    "details": "PHI -110",
     "provider": "DraftKings",
-    "ml_home": -110,
-    "ml_away": null,
-    "puck_line": -1.5,
+    "ml_home": null,
+    "ml_away": -110,
+    "puck_line": 1.5,
     "total": 6.5,
     "fav_price": 0.5238
    },
    "spread": {
-    "details": "BOS -110",
+    "details": "PHI -110",
     "provider": "DraftKings",
-    "puck_line": -1.5
+    "puck_line": 1.5
    },
    "home": {
     "id": "1",
@@ -3483,7 +3483,7 @@
       }
      }
     ],
-    "is_fav": true,
+    "is_fav": false,
     "b2b": true,
     "power": {
      "rank": 12,
@@ -3560,7 +3560,7 @@
      "Nikita Zadorov",
      "Elias Lindholm"
     ],
-    "spread_text": "-110"
+    "spread_text": ""
    },
    "away": {
     "id": "15",
@@ -3695,7 +3695,7 @@
       }
      }
     ],
-    "is_fav": false,
+    "is_fav": true,
     "b2b": false,
     "power": {
      "rank": 30,
@@ -3752,12 +3752,12 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": ""
+    "spread_text": "-110"
    },
    "scoring": {
     "scored": true,
-    "fav": "BOS",
-    "dog": "PHI",
+    "fav": "PHI",
+    "dog": "BOS",
     "in_range": false,
     "qualified": false,
     "tier": "out",
@@ -3773,7 +3773,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "BOS #12 vs PHI #30"
+      "detail": "PHI #30 vs BOS #12"
      },
      {
       "rule": "A",
@@ -3783,23 +3783,21 @@
      },
      {
       "rule": "Goalie",
-      "name": "BOS's regular goalie starts",
+      "name": "PHI's regular goalie starts",
       "pass": true,
-      "detail": "Jeremy Swayman (probable)"
+      "detail": "Joseph Woll (probable)"
      },
      {
       "rule": "Matchup",
-      "name": "BOS top 7 vs PHI bottom 7 in a matchup (last 5)",
+      "name": "PHI top 7 vs BOS bottom 7 in a matchup (last 5)",
       "pass": false,
       "detail": "None: offense vs offense, defense vs defense or defense vs offense (xGF/60, xGA/60): capped at the Watch list"
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (BOS #12, PHI #30)"
+     "Not a top-7 vs bottom-7 matchup (PHI #30, BOS #12)"
     ],
-    "warnings": [
-     "BOS played yesterday (back-to-back)"
-    ],
+    "warnings": [],
     "flags": [],
     "score": 17,
     "max": 40,
@@ -3808,13 +3806,13 @@
      {
       "key": "fav_metrics",
       "label": "Favorite metrics",
-      "points": 3,
+      "points": 2,
       "max": 16
      },
      {
       "key": "dog_metrics",
       "label": "Underdog metrics",
-      "points": 10,
+      "points": 9,
       "max": 16
      },
      {
@@ -3826,19 +3824,19 @@
      {
       "key": "home",
       "label": "Home ice",
-      "points": 1,
+      "points": 0,
       "max": 1
      },
      {
       "key": "rest",
       "label": "Rest",
-      "points": 0,
+      "points": 1,
       "max": 1
      },
      {
       "key": "form",
       "label": "Last-3 form",
-      "points": 0,
+      "points": 2,
       "max": 2
      }
     ],
@@ -3851,36 +3849,36 @@
       "scored": false,
       "cells": [
        {
-        "team": "BOS",
+        "team": "PHI",
         "role": "fav",
         "window": "season",
         "metric": "xgf60",
-        "rank": 10,
+        "rank": 26,
+        "color": "red"
+       },
+       {
+        "team": "PHI",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 1,
         "color": "green"
        },
        {
         "team": "BOS",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xgf60",
-        "rank": 17,
-        "color": "yellow"
-       },
-       {
-        "team": "PHI",
         "role": "dog",
         "window": "season",
         "metric": "xga60",
-        "rank": 21,
+        "rank": 19,
         "color": "yellow"
        },
        {
-        "team": "PHI",
+        "team": "BOS",
         "role": "dog",
         "window": "last5",
         "metric": "xga60",
-        "rank": 18,
-        "color": "yellow"
+        "rank": 30,
+        "color": "green"
        }
       ]
      },
@@ -3892,36 +3890,36 @@
       "scored": false,
       "cells": [
        {
-        "team": "BOS",
+        "team": "PHI",
         "role": "fav",
         "window": "season",
         "metric": "xga60",
-        "rank": 19,
+        "rank": 21,
+        "color": "yellow"
+       },
+       {
+        "team": "PHI",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 18,
         "color": "yellow"
        },
        {
         "team": "BOS",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xga60",
-        "rank": 30,
-        "color": "red"
-       },
-       {
-        "team": "PHI",
         "role": "dog",
         "window": "season",
         "metric": "xgf60",
-        "rank": 26,
-        "color": "green"
+        "rank": 10,
+        "color": "red"
        },
        {
-        "team": "PHI",
+        "team": "BOS",
         "role": "dog",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 1,
-        "color": "deep-red"
+        "rank": 17,
+        "color": "yellow"
        }
       ]
      },
@@ -3933,8 +3931,24 @@
       "scored": true,
       "cells": [
        {
-        "team": "BOS",
+        "team": "PHI",
         "role": "fav",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 25,
+        "color": "red"
+       },
+       {
+        "team": "PHI",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 3,
+        "color": "green"
+       },
+       {
+        "team": "BOS",
+        "role": "dog",
         "window": "season",
         "metric": "xgf",
         "rank": 14,
@@ -3942,27 +3956,11 @@
        },
        {
         "team": "BOS",
-        "role": "fav",
+        "role": "dog",
         "window": "last5",
         "metric": "xgf",
         "rank": 28,
-        "color": "red"
-       },
-       {
-        "team": "PHI",
-        "role": "dog",
-        "window": "season",
-        "metric": "xgf",
-        "rank": 25,
         "color": "green"
-       },
-       {
-        "team": "PHI",
-        "role": "dog",
-        "window": "last5",
-        "metric": "xgf",
-        "rank": 3,
-        "color": "deep-red"
        }
       ]
      },
@@ -3974,24 +3972,8 @@
       "scored": true,
       "cells": [
        {
-        "team": "BOS",
-        "role": "fav",
-        "window": "season",
-        "metric": "gsax",
-        "rank": 4,
-        "color": "green"
-       },
-       {
-        "team": "BOS",
-        "role": "fav",
-        "window": "last5",
-        "metric": "gsax",
-        "rank": 25,
-        "color": "red"
-       },
-       {
         "team": "PHI",
-        "role": "dog",
+        "role": "fav",
         "window": "season",
         "metric": "gsax",
         "rank": 22,
@@ -3999,11 +3981,27 @@
        },
        {
         "team": "PHI",
-        "role": "dog",
+        "role": "fav",
         "window": "last5",
         "metric": "gsax",
         "rank": 13,
         "color": "yellow"
+       },
+       {
+        "team": "BOS",
+        "role": "dog",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 4,
+        "color": "deep-red"
+       },
+       {
+        "team": "BOS",
+        "role": "dog",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 25,
+        "color": "green"
        }
       ]
      },
@@ -4015,36 +4013,36 @@
       "scored": true,
       "cells": [
        {
-        "team": "BOS",
+        "team": "PHI",
         "role": "fav",
         "window": "season",
         "metric": "st",
-        "rank": 10,
-        "color": "green"
+        "rank": 23,
+        "color": "red"
+       },
+       {
+        "team": "PHI",
+        "role": "fav",
+        "window": "last5",
+        "metric": "st",
+        "rank": 30,
+        "color": "red"
        },
        {
         "team": "BOS",
-        "role": "fav",
+        "role": "dog",
+        "window": "season",
+        "metric": "st",
+        "rank": 10,
+        "color": "red"
+       },
+       {
+        "team": "BOS",
+        "role": "dog",
         "window": "last5",
         "metric": "st",
         "rank": 16,
         "color": "yellow"
-       },
-       {
-        "team": "PHI",
-        "role": "dog",
-        "window": "season",
-        "metric": "st",
-        "rank": 23,
-        "color": "green"
-       },
-       {
-        "team": "PHI",
-        "role": "dog",
-        "window": "last5",
-        "metric": "st",
-        "rank": 30,
-        "color": "green"
        }
       ]
      }
@@ -4055,8 +4053,8 @@
       "label": "Offense vs offense",
       "fav_metric": "xgf60",
       "dog_metric": "xgf60",
-      "fav_rank": 17,
-      "dog_rank": 1,
+      "fav_rank": 1,
+      "dog_rank": 17,
       "counts": true,
       "met": false
      },
@@ -4065,8 +4063,8 @@
       "label": "Defense vs defense",
       "fav_metric": "xga60",
       "dog_metric": "xga60",
-      "fav_rank": 30,
-      "dog_rank": 18,
+      "fav_rank": 18,
+      "dog_rank": 30,
       "counts": true,
       "met": false
      },
@@ -4075,8 +4073,8 @@
       "label": "Defense vs offense",
       "fav_metric": "xga60",
       "dog_metric": "xgf60",
-      "fav_rank": 30,
-      "dog_rank": 1,
+      "fav_rank": 18,
+      "dog_rank": 17,
       "counts": true,
       "met": false
      },
@@ -4085,10 +4083,10 @@
       "label": "Offense vs defense",
       "fav_metric": "xgf60",
       "dog_metric": "xga60",
-      "fav_rank": 17,
-      "dog_rank": 18,
+      "fav_rank": 1,
+      "dog_rank": 30,
       "counts": false,
-      "met": false
+      "met": true
      }
     ],
     "labels": {
@@ -4100,13 +4098,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (BOS #12, PHI #30). Jeremy Swayman in goal for BOS (probable). BOS 1-2-0 in its last 3, PHI 3-0-0; BOS played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (PHI #30, BOS #12). Joseph Woll in goal for PHI (probable). Biggest edge over the last 5: xGF% 5v5 (PHI #3, BOS #28). PHI 3-0-0 in its last 3, BOS 1-2-0; BOS played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC20PHIBOS",
-    "fav_prob": 0.495,
-    "bid": 0.49,
-    "ask": 0.5
+    "fav_prob": 0.505,
+    "bid": 0.5,
+    "ask": 0.51
    }
   },
   {
@@ -5699,7 +5697,7 @@
    "tip_pt": "5:00 AM PT",
    "day_et": "2026-12-20",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "End of 2nd",
    "neutral": true,
    "venue": "PSD Bank Dome",
    "favorite": "home",
@@ -6472,7 +6470,7 @@
    "locked_at": "2026-12-20T04:00:56-08:00",
    "score": {
     "home": 0,
-    "away": 2
+    "away": 3
    }
   },
   {
@@ -7320,7 +7318,7 @@
   "in_range": 1,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Sun Dec 20, 6:01 AM PT"
+  "built_label": "Sun Dec 20, 7:01 AM PT"
  },
  "power_table": [
   {
