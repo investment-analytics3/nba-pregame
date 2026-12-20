@@ -1015,89 +1015,43 @@
    "period_label": "Week 15",
    "date": "2026-12-20",
    "start_utc": "2026-12-20T18:00:00+00:00",
-   "favorite": "TEN",
-   "opponent": "IND",
-   "fav_site": "home",
-   "fav_side": "home",
+   "favorite": "IND",
+   "opponent": "TEN",
+   "fav_site": "away",
+   "fav_side": "away",
    "line": "-1.5",
    "line_num": 1.5,
-   "tier": "watch",
-   "tier_label": "Watch list",
+   "tier": "out",
+   "tier_label": "No track",
    "route": "",
-   "score": 19,
-   "band": "yellow",
+   "score": 15,
+   "band": "red",
    "flag": "No",
    "fav_team": {
-    "record": "2-11",
-    "form": "LW",
-    "pr": 26,
-    "rest": "7 days",
-    "rest_days": 7
-   },
-   "opp_team": {
     "record": "4-9",
     "form": "WL",
     "pr": 22,
     "rest": "7 days",
     "rest_days": 7
    },
-   "fav_metrics": {
-    "season": {
-     "off_epa": {
-      "v": "-0.006",
-      "r": 21,
-      "c": "yellow"
-     },
-     "off_sr": {
-      "v": "46.1%",
-      "r": 9,
-      "c": "green"
-     },
-     "def_epa": {
-      "v": "+0.117",
-      "r": 31,
-      "c": "red"
-     },
-     "def_sr": {
-      "v": "49.3%",
-      "r": 30,
-      "c": "red"
-     }
-    },
-    "last3": {
-     "off_epa": {
-      "v": "+0.082",
-      "r": 9,
-      "c": "green"
-     },
-     "off_sr": {
-      "v": "48.5%",
-      "r": 8,
-      "c": "green"
-     },
-     "def_epa": {
-      "v": "+0.127",
-      "r": 29,
-      "c": "red"
-     },
-     "def_sr": {
-      "v": "48.9%",
-      "r": 25,
-      "c": "red"
-     }
-    }
+   "opp_team": {
+    "record": "2-11",
+    "form": "LW",
+    "pr": 26,
+    "rest": "7 days",
+    "rest_days": 7
    },
-   "opp_metrics": {
+   "fav_metrics": {
     "season": {
      "off_epa": {
       "v": "-0.078",
       "r": 30,
-      "c": "green"
+      "c": "red"
      },
      "off_sr": {
       "v": "41.8%",
       "r": 28,
-      "c": "green"
+      "c": "red"
      },
      "def_epa": {
       "v": "+0.019",
@@ -1119,17 +1073,63 @@
      "off_sr": {
       "v": "39.1%",
       "r": 29,
-      "c": "green"
+      "c": "red"
      },
      "def_epa": {
       "v": "-0.050",
       "r": 8,
-      "c": "red"
+      "c": "green"
      },
      "def_sr": {
       "v": "43.6%",
       "r": 16,
       "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
+    "season": {
+     "off_epa": {
+      "v": "-0.006",
+      "r": 21,
+      "c": "yellow"
+     },
+     "off_sr": {
+      "v": "46.1%",
+      "r": 9,
+      "c": "red"
+     },
+     "def_epa": {
+      "v": "+0.117",
+      "r": 31,
+      "c": "green"
+     },
+     "def_sr": {
+      "v": "49.3%",
+      "r": 30,
+      "c": "green"
+     }
+    },
+    "last3": {
+     "off_epa": {
+      "v": "+0.082",
+      "r": 9,
+      "c": "red"
+     },
+     "off_sr": {
+      "v": "48.5%",
+      "r": 8,
+      "c": "red"
+     },
+     "def_epa": {
+      "v": "+0.127",
+      "r": 29,
+      "c": "green"
+     },
+     "def_sr": {
+      "v": "48.9%",
+      "r": 25,
+      "c": "green"
      }
     }
    },
@@ -1763,7 +1763,13 @@
      }
     }
    },
-   "live_page": "nfl/game.html?g=401873126"
+   "live_page": "nfl/game.html?g=401873126",
+   "fav_pts": 34,
+   "opp_pts": 28,
+   "final": true,
+   "winner": "BUF",
+   "fav_won": "Yes",
+   "covered": "Yes"
   },
   {
    "id": "401873125",
