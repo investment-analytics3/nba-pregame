@@ -3,8 +3,8 @@
  "date_label": "Monday, December 21",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-21T11:26:45-08:00",
- "built_label": "Mon Dec 21, 11:26 AM PT",
+ "built_at": "2026-12-21T12:30:59-08:00",
+ "built_label": "Mon Dec 21, 12:30 PM PT",
  "metrics_through": "2026-12-20",
  "metrics_through_label": "Dec 20",
  "max": 40,
@@ -31,7 +31,7 @@
    "favorite": "away",
    "line": {
     "details": "UTAH -290",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -290,
     "puck_line": 1.5,
@@ -40,7 +40,7 @@
    },
    "spread": {
     "details": "UTAH -290",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -259,6 +259,13 @@
       "status": "Injured Reserve",
       "date": "2026-09-29T17:03Z",
       "comment": "ir-nr"
+     },
+     {
+      "name": "Thatcher Demko",
+      "last": "Demko",
+      "status": "Injured Reserve",
+      "date": "2026-09-28T17:58Z",
+      "comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
      }
     ],
     "injuries_known": true,
@@ -1103,7 +1110,7 @@
    "favorite": "home",
    "line": {
     "details": "FLA -218",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -218,
     "ml_away": null,
     "puck_line": -1.5,
@@ -1112,7 +1119,7 @@
    },
    "spread": {
     "details": "FLA -218",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -1289,7 +1296,15 @@
      "N. Mikkola",
      "C. Verhaeghe"
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "name": "Jonah Gadjovich",
+      "last": "Gadjovich",
+      "status": "Injured Reserve",
+      "date": "2026-11-19T16:20Z",
+      "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+     }
+    ],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [],
@@ -1472,6 +1487,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-07T18:05Z",
       "comment": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
+     },
+     {
+      "name": "Torey Krug",
+      "last": "Krug",
+      "status": "Injured Reserve",
+      "date": "2026-10-13T01:42Z",
+      "comment": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
      }
     ],
     "injuries_known": true,
@@ -2022,7 +2044,7 @@
    "favorite": "away",
    "line": {
     "details": "CAR -162",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -162,
     "puck_line": 1.5,
@@ -2031,7 +2053,7 @@
    },
    "spread": {
     "details": "CAR -162",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -2176,12 +2198,12 @@
      "espn": 7
     },
     "goalie": {
-     "name": "Carter Hart",
-     "last": "Hart",
-     "espn_id": "4064582",
-     "confirmed": false
+     "name": "Adin Hill",
+     "last": "Hill",
+     "espn_id": "3939714",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "C. Hart",
     "goalies": [
      {
@@ -2367,12 +2389,12 @@
      "espn": 1
     },
     "goalie": {
-     "name": "Pyotr Kochetkov",
-     "last": "Kochetkov",
-     "espn_id": "4565259",
+     "name": "Brandon Bussi",
+     "last": "Bussi",
+     "espn_id": "4996097",
      "confirmed": false
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "P. Kochetkov",
     "goalies": [
      {
@@ -2425,14 +2447,14 @@
      {
       "rule": "A",
       "name": "Analysis Score 22+",
-      "pass": true,
-      "detail": "Score 22 of 40"
+      "pass": false,
+      "detail": "Score 21 of 40"
      },
      {
       "rule": "Goalie",
       "name": "CAR's regular goalie starts",
-      "pass": true,
-      "detail": "Pyotr Kochetkov (probable)"
+      "pass": false,
+      "detail": "Brandon Bussi listed instead of P. Kochetkov: capped at the Watch list"
      },
      {
       "rule": "Matchup",
@@ -2444,11 +2466,15 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (CAR #1, VGK #6)"
     ],
-    "warnings": [],
-    "flags": [],
-    "score": 22,
+    "warnings": [
+     "Info: VGK starting its backup goalie (Adin Hill)"
+    ],
+    "flags": [
+     "CAR backup goalie starting (Brandon Bussi)"
+    ],
+    "score": 21,
     "max": 40,
-    "band": "green",
+    "band": "yellow",
     "parts": [
      {
       "key": "fav_metrics",
@@ -2465,7 +2491,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 2,
       "max": 4
      },
      {
@@ -2745,13 +2771,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (CAR #1, VGK #6). Pyotr Kochetkov in goal for CAR (probable). Biggest edge over the last 5: GSAx/gm (CAR #4, VGK #23). CAR 2-1-0 in its last 3, VGK 0-0-3.",
+   "summary": "Not a top-7 vs bottom-7 matchup (CAR #1, VGK #6). CAR start their backup goalie, Brandon Bussi (regular: P. Kochetkov). Biggest edge over the last 5: GSAx/gm (CAR #4, VGK #23). CAR 2-1-0 in its last 3, VGK 0-0-3.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC21CARVGK",
-    "fav_prob": 0.615,
-    "bid": 0.61,
-    "ask": 0.62
+    "fav_prob": 0.605,
+    "bid": 0.6,
+    "ask": 0.61
    },
    "readout": {
     "matchup": "CAR @ VGK",
@@ -2957,7 +2983,7 @@
    "tip_pt": "11:00 AM PT",
    "day_et": "2026-12-21",
    "state": "in",
-   "detail": "8:32 - 1st",
+   "detail": "3:07 - 2nd",
    "neutral": false,
    "venue": "Scotiabank Arena",
    "favorite": "away",
@@ -3756,7 +3782,7 @@
    "locked_at": "2026-12-21T10:01:00-08:00",
    "score": {
     "home": 0,
-    "away": 0
+    "away": 2
    }
   },
   {
@@ -3771,7 +3797,7 @@
    "favorite": "away",
    "line": {
     "details": "CBJ -112",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -112,
     "puck_line": 1.5,
@@ -3780,7 +3806,7 @@
    },
    "spread": {
     "details": "CBJ -112",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -3971,6 +3997,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-07T16:44Z",
       "comment": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday."
+     },
+     {
+      "name": "Nikita Grebenkin",
+      "last": "Grebenkin",
+      "status": "Injured Reserve",
+      "date": "2026-10-10T16:58Z",
+      "comment": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
      }
     ],
     "injuries_known": true,
@@ -4518,7 +4551,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Mon Dec 21, 11:26 AM PT"
+  "built_label": "Mon Dec 21, 12:30 PM PT"
  },
  "power_table": [
   {
