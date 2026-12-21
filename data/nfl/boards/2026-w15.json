@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 15,
- "built_at": "2026-12-20T15:00:58-08:00",
- "built_label": "Sun Dec 20, 3:00 PM PT",
+ "built_at": "2026-12-20T16:00:58-08:00",
+ "built_label": "Sun Dec 20, 4:00 PM PT",
  "games": [
   {
    "id": "401873135",
@@ -11,16 +11,16 @@
    "kick_pt": "Sun 1:05 PM PT",
    "day_et": "2026-12-20",
    "state": "in",
-   "detail": "10:43 - 3rd",
+   "detail": "3:51 - 4th",
    "neutral": false,
    "venue": "State Farm Stadium",
    "home_code": "ARI",
    "away_code": "NYJ",
    "score": {
-    "home": 0,
-    "away": 17
+    "home": 14,
+    "away": 35
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 42.5,
    "total_open": 41.5,
@@ -98,21 +98,27 @@
      "rank": null
     },
     "injuries_known": true,
-    "key_out": [
-     "Josh Johnson"
-    ],
+    "key_out": [],
     "key_questionable": [
      "Hjalte Froholdt",
      "Jayden Williams"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [
-     "Josh Johnson"
-    ],
-    "qb_active": false,
-    "qb_reset": "Josh Johnson out",
+    "qb_out": [],
+    "qb_active": true,
+    "qb_reset": "J.Johnson, 51 dropbacks this season",
     "injury_list": [
+     {
+      "name": "L.J. Collier",
+      "pos": "DE",
+      "status": "Questionable"
+     },
+     {
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "status": "Out"
+     },
      {
       "name": "Jayden Williams",
       "pos": "OT",
@@ -126,16 +132,6 @@
      {
       "name": "Wydett Williams Jr.",
       "pos": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Teagan Quitoriano",
-      "pos": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Josh Johnson",
-      "pos": "QB",
       "status": "Out"
      }
     ],
@@ -347,7 +343,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "Underdog QB change (Josh Johnson out): call capped at Lean"
+      "text": "Underdog QB change (J.Johnson, 51 dropbacks this season): call capped at Lean"
      },
      {
       "level": "yellow",
@@ -452,16 +448,16 @@
    "kick_pt": "Sun 1:25 PM PT",
    "day_et": "2026-12-20",
    "state": "in",
-   "detail": "11:09 - 3rd",
+   "detail": "5:13 - 4th",
    "neutral": false,
    "venue": "SoFi Stadium",
    "home_code": "LA",
    "away_code": "DAL",
    "score": {
-    "home": 7,
-    "away": 13
+    "home": 30,
+    "away": 20
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -5.5,
    "total": 52.5,
    "total_open": 52.5,
@@ -648,15 +644,20 @@
      "rank": 6
     },
     "injuries_known": true,
-    "key_out": [
-     "Jake Ferguson"
+    "key_out": [],
+    "key_questionable": [
+     "Cobie Durant"
     ],
-    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Cobie Durant",
+      "pos": "CB",
+      "status": "Questionable"
+     },
      {
       "name": "Elijah Klein",
       "pos": "G",
@@ -675,11 +676,6 @@
      {
       "name": "Justin Barron",
       "pos": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Jake Ferguson",
-      "pos": "TE",
       "status": "Out"
      }
     ],
@@ -781,7 +777,12 @@
      "adjusted_gap": 0.022,
      "adjusted_recent_gap": 0.016
     },
-    "flags": [],
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Cobie Durant"
+     }
+    ],
     "under": {
      "passes": false,
      "ranks": [
@@ -872,16 +873,16 @@
    "kick_pt": "Sun 1:25 PM PT",
    "day_et": "2026-12-20",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "8:50 - 4th",
    "neutral": false,
    "venue": "Allegiant Stadium",
    "home_code": "LV",
    "away_code": "DEN",
    "score": {
-    "home": 20,
-    "away": 17
+    "home": 30,
+    "away": 24
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 46.5,
    "total_open": 41.5,
@@ -960,12 +961,19 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [],
+    "key_questionable": [
+     "Maxx Crosby"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Maxx Crosby",
+      "pos": "DE",
+      "status": "Questionable"
+     },
      {
       "name": "Trey Zuhn III",
       "pos": "C",
@@ -983,11 +991,6 @@
      },
      {
       "name": "Jack Bech",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Dont'e Thornton Jr.",
       "pos": "WR",
       "status": "Out"
      }
@@ -1205,6 +1208,10 @@
      {
       "level": "yellow",
       "text": "Favorite questionable: Alex Singleton, Mike McGlinchey"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Maxx Crosby"
      }
     ],
     "under": {
@@ -1559,11 +1566,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 46.5,
    "total_open": 46.5,
-   "fav_ml": -182.0,
+   "fav_ml": -183.0,
    "favorite": "home",
    "spread": -3.5,
    "movement": 5.0,
@@ -1638,40 +1645,36 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "T.J. Hockenson"
-    ],
-    "key_long_term": [
-     "Andrew Van Ginkel"
-    ],
+    "key_questionable": [],
+    "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Carson Wentz",
+      "name": "Josh Ross",
+      "pos": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Jakobe Thomas",
+      "pos": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Jeshaun Jones",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Max Brosmer",
       "pos": "QB",
       "status": "Out"
      },
      {
-      "name": "T.J. Hockenson",
-      "pos": "TE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Gavin Bartholomew",
-      "pos": "TE",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Andrew Van Ginkel",
-      "pos": "LB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Josh Oliver",
-      "pos": "TE",
-      "status": "Injured Reserve"
+      "name": "Keshawn Banks",
+      "pos": "DE",
+      "status": "Out"
      }
     ],
     "power": {
@@ -1816,7 +1819,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": true,
-      "detail": "Clear (on injured reserve, not counted: Andrew Van Ginkel)"
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -1895,10 +1898,6 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3"
-     },
-     {
-      "level": "yellow",
-      "text": "Favorite questionable: T.J. Hockenson"
      }
     ],
     "under": {
@@ -2012,15 +2011,15 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -2.5,
-   "total": 36.5,
+   "total": 37.5,
    "total_open": 45.5,
    "fav_ml": -590.0,
    "favorite": "home",
    "spread": -10.5,
    "movement": 8.0,
-   "total_move": -9.0,
+   "total_move": -8.0,
    "fav_home": true,
    "home": {
     "code": "KC",
@@ -2358,7 +2357,7 @@
       6,
       13
      ],
-     "total_move": -9.0,
+     "total_move": -8.0,
      "note": ""
     },
     "call": "Watch list",
@@ -2463,7 +2462,7 @@
     "home": 21,
     "away": 31
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 2.5,
    "total": 50.5,
    "total_open": 47.5,
@@ -3142,7 +3141,7 @@
     "home": 17,
     "away": 25
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 40.5,
    "total_open": 43.5,
@@ -3220,19 +3219,24 @@
      "rank": 37
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Joe Milton III"
+    ],
     "key_questionable": [
      "Nolan Smith"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
+    "qb_out": [
+     "Joe Milton III"
+    ],
+    "qb_active": false,
+    "qb_reset": "Joe Milton III out",
     "injury_list": [
      {
       "name": "Joe Milton III",
       "pos": "QB",
-      "status": "Questionable"
+      "status": "Doubtful"
      },
      {
       "name": "Saquon Barkley",
@@ -3467,6 +3471,10 @@
      "adjusted_recent_gap": 0.171
     },
     "flags": [
+     {
+      "level": "red",
+      "text": "Underdog QB change (Joe Milton III out): call capped at Lean"
+     },
      {
       "level": "yellow",
       "text": "Line moved +13 toward the favorite (4+): downgrade"
@@ -3919,7 +3927,7 @@
     "home": 34,
     "away": 28
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 55.5,
    "total_open": 51.5,
@@ -4360,7 +4368,7 @@
     "home": 45,
     "away": 20
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -2.5,
    "total": 56.5,
    "total_open": 47.5,
@@ -4795,7 +4803,7 @@
     "home": 28,
     "away": 7
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -10.5,
    "total": 45.5,
    "total_open": 45.5,
@@ -5453,7 +5461,7 @@
     "home": 10,
     "away": 16
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.0,
    "total": 40.5,
    "total_open": 43.5,
@@ -5892,7 +5900,7 @@
     "home": 21,
     "away": 13
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -4.5,
    "total": 41.5,
    "total_open": 40.5,
@@ -6343,7 +6351,7 @@
     "home": 13,
     "away": 13
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 2.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -7053,7 +7061,7 @@
     "home": 20,
     "away": 32
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 45.5,
@@ -7740,7 +7748,7 @@
     "home": 20,
     "away": 14
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 1.5,
    "total": 48.5,
    "total_open": 47.5,
@@ -8186,7 +8194,7 @@
     "home": 21,
     "away": 22
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 46.5,
@@ -8637,6 +8645,6 @@
   "watch": 2,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sun Dec 20, 3:00 PM PT"
+  "built_label": "Sun Dec 20, 4:00 PM PT"
  }
 }
