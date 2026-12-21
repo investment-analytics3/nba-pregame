@@ -3,8 +3,8 @@
  "date_label": "Monday, December 21",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-21T08:15:56-08:00",
- "built_label": "Mon Dec 21, 8:15 AM PT",
+ "built_at": "2026-12-21T09:16:00-08:00",
+ "built_label": "Mon Dec 21, 9:16 AM PT",
  "metrics_through": "2026-12-20",
  "metrics_through_label": "Dec 20",
  "max": 40,
@@ -2618,16 +2618,16 @@
    "venue": "Scotiabank Arena",
    "favorite": "away",
    "line": {
-    "details": "WSH -148",
+    "details": "WSH -155",
     "provider": "DraftKings",
     "ml_home": null,
-    "ml_away": -148,
+    "ml_away": -155,
     "puck_line": 1.5,
     "total": 6.5,
-    "fav_price": 0.5968
+    "fav_price": 0.6078
    },
    "spread": {
-    "details": "WSH -148",
+    "details": "WSH -155",
     "provider": "DraftKings",
     "puck_line": 1.5
    },
@@ -2773,12 +2773,12 @@
      "espn": 27
     },
     "goalie": {
-     "name": "Anthony Stolarz",
-     "last": "Stolarz",
-     "espn_id": "3067313",
-     "confirmed": false
+     "name": "Sergei Bobrovsky",
+     "last": "Bobrovsky",
+     "espn_id": "5571",
+     "confirmed": true
     },
-    "goalie_status": "regular",
+    "goalie_status": "backup",
     "regular_goalie_name": "A. Stolarz",
     "goalies": [
      {
@@ -3053,7 +3053,7 @@
     "key_long_term": [
      "Jakob Chychrun"
     ],
-    "spread_text": "-148"
+    "spread_text": "-155"
    },
    "scoring": {
     "scored": true,
@@ -3080,7 +3080,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 17 of 40"
+      "detail": "Score 18 of 40"
      },
      {
       "rule": "Goalie",
@@ -3098,11 +3098,13 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (WSH #12, TOR #29)"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: TOR starting its backup goalie (Sergei Bobrovsky)"
+    ],
     "flags": [],
-    "score": 17,
+    "score": 18,
     "max": 40,
-    "band": "red",
+    "band": "yellow",
     "parts": [
      {
       "key": "fav_metrics",
@@ -3119,7 +3121,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 3,
+      "points": 4,
       "max": 4
      },
      {
@@ -3419,16 +3421,16 @@
    "venue": "Xfinity Mobile Arena",
    "favorite": "away",
    "line": {
-    "details": "CBJ -115",
+    "details": "CBJ -112",
     "provider": "DraftKings",
     "ml_home": null,
-    "ml_away": -115,
+    "ml_away": -112,
     "puck_line": 1.5,
     "total": 5.5,
-    "fav_price": 0.5349
+    "fav_price": 0.5283
    },
    "spread": {
-    "details": "CBJ -115",
+    "details": "CBJ -112",
     "provider": "DraftKings",
     "puck_line": 1.5
    },
@@ -3780,7 +3782,7 @@
      "name": "Cam Talbot",
      "last": "Talbot",
      "espn_id": "5734",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "C. Talbot",
@@ -3809,7 +3811,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-115"
+    "spread_text": "-112"
    },
    "scoring": {
     "scored": true,
@@ -3842,7 +3844,7 @@
       "rule": "Goalie",
       "name": "CBJ's regular goalie starts",
       "pass": true,
-      "detail": "Cam Talbot (probable)"
+      "detail": "Cam Talbot (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -4155,13 +4157,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (CBJ #24, PHI #28). Cam Talbot in goal for CBJ (probable). CBJ 2-1-0 in its last 3, PHI 3-0-0; PHI played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (CBJ #24, PHI #28). Cam Talbot in goal for CBJ (confirmed). CBJ 2-1-0 in its last 3, PHI 3-0-0; PHI played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC21CBJPHI",
-    "fav_prob": 0.505,
+    "fav_prob": 0.51,
     "bid": 0.5,
-    "ask": 0.51
+    "ask": 0.52
    }
   }
  ],
@@ -4174,7 +4176,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Mon Dec 21, 8:15 AM PT"
+  "built_label": "Mon Dec 21, 9:16 AM PT"
  },
  "power_table": [
   {
