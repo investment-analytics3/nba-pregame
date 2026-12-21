@@ -3,8 +3,8 @@
  "date_label": "Monday, December 21",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-21T11:01:02-08:00",
- "built_label": "Mon Dec 21, 11:01 AM PT",
+ "built_at": "2026-12-21T11:26:45-08:00",
+ "built_label": "Mon Dec 21, 11:26 AM PT",
  "metrics_through": "2026-12-20",
  "metrics_through_label": "Dec 20",
  "max": 40,
@@ -829,14 +829,48 @@
     "matchup": "UTA @ VAN",
     "fav": "UTA",
     "dog": "VAN",
-    "summary": "No track: not a top-7 vs bottom-7 game (Utah 10th, Vancouver 32nd in the power rank), but it scores 24, so it gets a readout. Every source that picks a winner has Utah, priced around -270 to -290. The Mammoth are 4-0-2 in their last six and own a 26.4% power play against a Vancouver penalty kill at 58.4%. The Canucks are 1-8-1 in their last 10 and have lost six straight at home. The dissent is about margin: iHeart's model has it 4-3 and, like Ultimate Capper, takes Vancouver +1.5. Vancouver also won 3-2 in Utah on November 16. Logan Cooley, Utah's leading goal scorer, missed Saturday's game and is day-to-day; Vancouver is missing DeBrusk, Buium, Demko and Chytil, with center Elias Pettersson day-to-day. No starting goalie is confirmed.",
+    "summary": "No track: not a top-7 vs bottom-7 game (Utah 10th, Vancouver 32nd in the power rank), but it scores 24. Every source that picks a winner has Utah, about -280 to -310. SI and Action Network go further and lay the puck line: 15 of Vancouver's last 17 losses came by two or more goals. FanDuel and iHeart disagree on margin and take Vancouver +1.5. The Mammoth are 4-0-2 in their last six; the Canucks have two home wins all season and a 58.4% penalty kill against Utah's 26.4% power play. Vancouver did win 3-2 in Utah on November 16. Logan Cooley (18 goals) is expected back for Utah, while center Elias Pettersson is expected to miss. Vejmelka and Merilainen are the expected goalies; Merilainen was first off the ice this morning.",
     "picks": [
      {
-      "source": "Bang The Book",
+      "source": "SI Betting",
+      "bet": "Mammoth -1.5",
+      "note": "Much better, deeper team; Canucks have two home wins",
       "side": "fav",
+      "price": "UTA -1.5 -112"
+     },
+     {
+      "source": "Action Network (via Yahoo Sports)",
+      "bet": "Mammoth -1.5 (play to -120)",
+      "note": "15 of Vancouver's last 17 losses by two or more goals",
+      "side": "fav",
+      "price": "UTA -1.5 -112; moneyline -290"
+     },
+     {
+      "source": "FanDuel Research",
+      "bet": "Canucks +1.5 (puck line only, not a pick to win)",
+      "note": "Sees more value in the puck line than Utah's moneyline",
+      "side": "dog",
+      "price": "VAN +1.5 +100; UTA -310"
+     },
+     {
+      "source": "Covers",
+      "bet": "Mammoth moneyline",
+      "note": "Utah has won 10 of 16; Pettersson may be missing",
+      "side": "fav",
+      "price": "UTA 72% (Novig)"
+     },
+     {
+      "source": "Last Word On Sports",
+      "bet": "Mammoth to win 4-2",
+      "note": "Fourth-ranked power play; revenge for the first meeting",
+      "side": "fav"
+     },
+     {
+      "source": "Bang The Book",
       "bet": "Utah Mammoth moneyline",
-      "price": "UTA -270 (BetOnline, Dec 20 1:01 PM ET)",
-      "note": "Utah power play 26.4% vs Vancouver penalty kill 58.4%"
+      "note": "Power play 26.4% vs penalty kill 58.4%; expects a close game",
+      "side": "fav",
+      "price": "UTA -278 (Dec 21, 9:01 AM ET)"
      },
      {
       "source": "iHeart (550 The Zone)",
@@ -872,24 +906,29 @@
       "source": "iHeart (550 The Zone)",
       "fav": 4,
       "dog": 3
+     },
+     {
+      "source": "Last Word On Sports",
+      "fav": 4,
+      "dog": 2
      }
     ],
     "goalies": {
      "fav": {
-      "name": "Karel Vejmelka (not announced)",
-      "status": "Unknown"
+      "name": "Karel Vejmelka",
+      "status": "Expected"
      },
      "dog": {
-      "name": "Leevi Merilainen or Kevin Lankinen",
-      "status": "Unknown"
+      "name": "Leevi Merilainen",
+      "status": "Expected"
      }
     },
     "injuries": {
      "fav": [
       {
        "player": "Logan Cooley",
-       "status": "Day-to-day",
-       "note": "Lower body; missed Saturday at Edmonton, not thought to be major (AP and Yahoo Sports, Dec 20)"
+       "status": "Probable",
+       "note": "Lower body; practiced Sunday, coach: \"I expect him to play tomorrow\" (NHL.com, Dec 21)"
       },
       {
        "player": "Michael Carcone",
@@ -906,7 +945,17 @@
       {
        "player": "Elias Pettersson (C)",
        "status": "Day-to-day",
-       "note": "Upper body (AP says head) after a Dec 16 collision; missed Saturday (The Hockey Writers, Dec 20)"
+       "note": "Upper body; expected to miss Monday (The Hockey News, Dec 21); still listed day-to-day (Bang The Book, Dec 21)"
+      },
+      {
+       "player": "Brock Boeser",
+       "status": "Probable",
+       "note": "Maintenance day Sunday; expected to play (CanucksArmy, Dec 20), though Vancouver Hockey Daily calls him in doubt (Dec 21)"
+      },
+      {
+       "player": "Filip Hronek",
+       "status": "Probable",
+       "note": "Maintenance day Sunday; expected to play (CanucksArmy, Dec 20), though Vancouver Hockey Daily calls him in doubt (Dec 21)"
       },
       {
        "player": "Jake DeBrusk",
@@ -939,9 +988,29 @@
        "note": "Undisclosed (AP, Dec 20)"
       }
      ],
-     "note": "Mikhail Sergachev returned for Utah on Dec 17 after missing eight games (OG.com). Yahoo listed DeBrusk as lower body; the other reports say upper body."
+     "note": "Most injured-reserve listings were rechecked by Bang The Book and Inside The Rink on Dec 21. Last Word On Sports projected Cossa vs Lankinen in goal and Sportsnaut said Lankinen could start; both were written before the morning skate."
     },
     "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/top-shelf-picks-nhl-best-bets-today-predictions-for-blues-panthers-mammoth-canucks-stanley-cup-rematch-01macw25kfbj"
+     },
+     {
+      "site": "Action Network (Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nhl/articles/mammoth-vs-canucks-prediction-pick-142652326.html"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://www.fanduel.com/research/5-best-bets-and-nhl-player-props-today-with-odds-and-pucklines-for-monday-december-21"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/nhl/moneyline-picks-monday-dec-21-2026"
+     },
+     {
+      "site": "Last Word On Sports",
+      "url": "https://lastwordonsports.com/hockey/2026/12/21/nhl-predictions-uta-van-mon/"
+     },
      {
       "site": "Bang The Book",
       "url": "https://bangthebook.com/utah-mammoth-vs-vancouver-canucks-prediction-2026-12-21/"
@@ -981,9 +1050,45 @@
      {
       "site": "The Hockey Writers",
       "url": "https://thehockeywriters.com/canucks-week-ahead-schedule-storylines-petterssons-injury-kudryavtsevs-emergence-mancini-traded-more/"
+     },
+     {
+      "site": "NHL.com (status report)",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-21-2026"
+     },
+     {
+      "site": "NHL.com (NHL On Tap)",
+      "url": "https://nhl.com/news/nhl-on-tap-news-and-notes-december-21-2026"
+     },
+     {
+      "site": "Vancouver Hockey Daily",
+      "url": "https://www.vancouverhockeydaily.com/nhl-team/vancouver-canucks/canucks-confirm-their-starting-goaltender-tonight-against-utah"
+     },
+     {
+      "site": "The Hockey News",
+      "url": "https://thehockeynews.com/nhl/vancouver-canucks/game-day/vancouver-canucks-gameday-preview-39-a-battle-with-the-mammoth-ahead-of-the-holiday-break"
+     },
+     {
+      "site": "CanucksArmy",
+      "url": "https://canucksarmy.com/news/scenes-vancouver-canucks-practice-brock-boeser-filip-hronek-maintenance-monday-utah-mammoth"
+     },
+     {
+      "site": "Sportsnaut",
+      "url": "https://sportsnaut.com/nhl/vancouver-canucks/canucks-rundown-lineup-notes-vs-mammoth-caleb-malhotra-dominates-trade-talk"
+     },
+     {
+      "site": "Inside The Rink",
+      "url": "https://insidetherink.com/nhl-game-preview-utah-mammoth-at-vancouver-canucks-with-line-combinations-12-21-2026/"
+     },
+     {
+      "site": "Daily Faceoff (goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies"
+     },
+     {
+      "site": "Kalshi (goalies)",
+      "url": "https://kalshi.com/nhl/starting-goalies"
      }
     ],
-    "updated": "2026-12-20T22:25-08:00"
+    "updated": "2026-12-21T11:25-08:00"
    }
   },
   {
@@ -1728,6 +1833,181 @@
     "fav_prob": 0.675,
     "bid": 0.67,
     "ask": 0.68
+   },
+   "readout": {
+    "matchup": "STL @ FLA",
+    "fav": "FLA",
+    "dog": "STL",
+    "summary": "No track: not a top-7 vs bottom-7 game (Florida 11th, St. Louis 15th in the power rank), but it scores 22. Every source that picks a winner has Florida, about -190 to -230. The Panthers have points in six straight (4-0-2), are 10-4 at home and have won 11 of Jacob Markstrom's last 13 starts; they also won 4-1 in St. Louis on November 14. The goalie matchup is the swing point: NHL.com and The Hockey News have Jordan Binnington (4-5-1, .848) starting for St. Louis, while other previews assumed Joel Hofer (.918). SI plays the over because of Binnington, but CappersPicks and Bleacher Nation prefer the under. FanDuel takes the Blues +1.5, and St. Louis has won two straight on the road. Pavel Buchnevich returns for the Blues.",
+    "picks": [
+     {
+      "source": "SI Betting",
+      "bet": "Over 6.5 (total only, no side picked)",
+      "note": "Binnington 4-5-1 with a 4.85 GAA; Blues 8-2 to the over when he plays",
+      "price": "Over -118"
+     },
+     {
+      "source": "FanDuel Research",
+      "bet": "Blues +1.5 (puck line only, not a pick to win)",
+      "note": "A one-goal Florida win still cashes",
+      "side": "dog",
+      "price": "STL +1.5 -130; FLA -230"
+     },
+     {
+      "source": "Covers",
+      "bet": "Panthers moneyline",
+      "note": "10-4 at home; won 11 of Markstrom's last 13 starts",
+      "side": "fav",
+      "price": "FLA 65% (Novig)"
+     },
+     {
+      "source": "Bang The Book",
+      "bet": "Panthers moneyline",
+      "note": "Defensive edge and stronger home record",
+      "side": "fav",
+      "price": "FLA -198 (Dec 21, 9:01 AM ET)"
+     },
+     {
+      "source": "Pick Dawgz",
+      "bet": "Panthers moneyline",
+      "note": "Better defense and penalty kill; Blues 7 wins in 17 road games",
+      "side": "fav",
+      "price": "FLA -205"
+     },
+     {
+      "source": "CappersPicks",
+      "bet": "Under 6.5; predicts Florida 3-2",
+      "note": "Florida allows 26.1 shots a game with an 84% penalty kill",
+      "side": "fav",
+      "price": "Under -125; FLA -205"
+     },
+     {
+      "source": "Bleacher Nation",
+      "bet": "Panthers to win; prefers Under 6.5",
+      "note": "Florida 18-9 as a moneyline favorite",
+      "side": "fav",
+      "price": "FLA -201"
+     },
+     {
+      "source": "iHeart (1230 The Gambler)",
+      "bet": "Panthers moneyline; also Blues +1.5",
+      "note": "Computer model",
+      "side": "fav",
+      "price": "FLA -203"
+     }
+    ],
+    "scores": [
+     {
+      "source": "iHeart (1230 The Gambler)",
+      "fav": 4,
+      "dog": 2
+     },
+     {
+      "source": "CappersPicks",
+      "fav": 3,
+      "dog": 2
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Jacob Markstrom",
+      "status": "Expected"
+     },
+     "dog": {
+      "name": "Jordan Binnington",
+      "status": "Expected"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Jonah Gadjovich",
+       "status": "Out",
+       "note": "Injured reserve, neck (The Hockey News and Inside The Rink, Dec 21)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Pavel Buchnevich",
+       "status": "Probable",
+       "note": "Lower body; missed Saturday, returns tonight (The Hockey News, Dec 21)"
+      },
+      {
+       "player": "Dillon Dube",
+       "status": "Out",
+       "note": "Injured reserve, neck (The Hockey News, Dec 21)"
+      },
+      {
+       "player": "Torey Krug",
+       "status": "Out",
+       "note": "Ankle, out for the season (Bleacher Nation, Dec 21)"
+      }
+     ],
+     "note": "Matthew Tkachuk returned Saturday after missing two games (CappersPicks). Tyler Tucker (knee) is on injured reserve in several reports, but The Hockey News lists him as recalled and a healthy scratch."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/top-shelf-picks-nhl-best-bets-today-predictions-for-blues-panthers-mammoth-canucks-stanley-cup-rematch-01macw25kfbj"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://www.fanduel.com/research/5-best-bets-and-nhl-player-props-today-with-odds-and-pucklines-for-monday-december-21"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/nhl/moneyline-picks-monday-dec-21-2026"
+     },
+     {
+      "site": "Bang The Book",
+      "url": "https://bangthebook.com/st-louis-blues-vs-florida-panthers-prediction-2026-12-21/"
+     },
+     {
+      "site": "Pick Dawgz",
+      "url": "https://pickdawgz.com/nhl-picks/blues-vs-panthers-prediction-12-21-2026-todays-nhl-picks/"
+     },
+     {
+      "site": "CappersPicks",
+      "url": "https://www.capperspicks.com/free-picks/nhl-hockey/st-louis-blues-vs-florida-panthers-betting-prediction-12-21-2026/"
+     },
+     {
+      "site": "Bleacher Nation",
+      "url": "https://www.bleachernation.com/picks/2026/12/21/panthers-vs-blues-prediction-live-odds-stats-history-and-picks-monday-december-21-2026/"
+     },
+     {
+      "site": "iHeart (1230 The Gambler)",
+      "url": "https://1230thegambler.iheart.com/content/2026-12-20-blues-vs-panthers-prediction-picks-dec-21/"
+     },
+     {
+      "site": "NHL.com (Panthers preview)",
+      "url": "https://www.nhl.com/panthers/news/preview-panthers-host-blues-in-final-game-before-holiday-break"
+     },
+     {
+      "site": "The Hockey News (Blues lineup)",
+      "url": "https://thehockeynews.com/nhl/st-louis-blues/game-day/12-21-26-blues-panthers-gameday-lineup"
+     },
+     {
+      "site": "Florida Hockey Now",
+      "url": "https://floridahockeynow.com/st-louis-blues-at-florida-panthers-game-preview-dec-21-2026-how-to-watch-stream-lines-goalies-betting-odds/"
+     },
+     {
+      "site": "Inside The Rink",
+      "url": "https://insidetherink.com/nhl-game-preview-st-louis-blues-at-florida-panthers-with-line-combinations-12-21-2026"
+     },
+     {
+      "site": "NHL.com (NHL On Tap)",
+      "url": "https://nhl.com/news/nhl-on-tap-news-and-notes-december-21-2026"
+     },
+     {
+      "site": "Daily Faceoff (goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies"
+     },
+     {
+      "site": "Kalshi (goalies)",
+      "url": "https://kalshi.com/nhl/starting-goalies"
+     }
+    ],
+    "updated": "2026-12-21T11:25-08:00"
    }
   },
   {
@@ -2477,8 +2757,50 @@
     "matchup": "CAR @ VGK",
     "fav": "CAR",
     "dog": "VGK",
-    "summary": "No track: not a top-7 vs bottom-7 game (Carolina 1st, Vegas 6th in the power rank), but it scores 23, so it gets a readout. It is a rematch of June's Stanley Cup Final, which Carolina won 4-2. Analysts lean Carolina: the Hurricanes are 27-5-3, 14-3-1 on the road and 8-2-0 in their last 10, while Vegas has lost four straight. The case for Vegas is that three of those losses came past regulation, it has a seven-game point streak at home, and its power play ranks second at 29.4%. Scores24 backs Vegas to avoid a regulation loss, and Ultimate Capper takes Vegas at +145. In goal, NHL.com's Hurricanes preview thinks Brandon Bussi is more likely than Pyotr Kochetkov, who started two games on this trip; the board lists Kochetkov. Vegas is without Howden, and Olofsson is day-to-day.",
+    "summary": "No track: not a top-7 vs bottom-7 game (Carolina 1st, Vegas 6th in the power rank), but it scores 22. It is a rematch of June's Stanley Cup Final, which Carolina won. Most sources take the Hurricanes, about -160 to -178: they are 27-5-3, 14-3-1 on the road, fully healthy, and lead the league in goals for (4.06) and against (2.06) per game. Vegas has lost four straight, but three of those came in overtime, it has points in seven straight home games, and its power play ranks second at 29.4%. CappersPicks expects a 3-2 Carolina win and takes Vegas +1.5; Ultimate Capper has the only Vegas moneyline pick. Both nets are unsettled: sources split between Bussi and Kochetkov for Carolina and between Hill and Hart for Vegas. Vegas is without Brett Howden.",
     "picks": [
+     {
+      "source": "SI Betting",
+      "bet": "Hurricanes moneyline",
+      "note": "No Cup hangover, fully healthy; Vegas on a four-game skid",
+      "side": "fav",
+      "price": "CAR -162"
+     },
+     {
+      "source": "Action Network (via Yahoo Sports)",
+      "bet": "Hurricanes moneyline (play to -170)",
+      "note": "Better in goals and shots, for and against",
+      "side": "fav",
+      "price": "CAR -160"
+     },
+     {
+      "source": "FanDuel Research",
+      "bet": "Hurricanes -1.5",
+      "note": "Road-favorite status points to long stretches of control",
+      "side": "fav",
+      "price": "CAR -1.5 +152; moneyline -178"
+     },
+     {
+      "source": "Covers",
+      "bet": "Hurricanes moneyline",
+      "note": "12-2-1 recently and healthy; Vegas has lost four straight",
+      "side": "fav",
+      "price": "CAR 62% (Novig)"
+     },
+     {
+      "source": "Bang The Book",
+      "bet": "Hurricanes moneyline",
+      "note": "Scoring and shot prevention; allows 22.9 shots a game",
+      "side": "fav",
+      "price": "CAR -162"
+     },
+     {
+      "source": "CappersPicks",
+      "bet": "Golden Knights +1.5; predicts Carolina 3-2",
+      "note": "Three of Vegas' four losses were by one goal",
+      "side": "fav",
+      "price": "VGK +1.5 -187; CAR -164"
+     },
      {
       "source": "RG.org",
       "side": "fav",
@@ -2519,12 +2841,17 @@
       "source": "iHeart (1049 Fox Sports)",
       "fav": 4,
       "dog": 3
+     },
+     {
+      "source": "CappersPicks",
+      "fav": 3,
+      "dog": 2
      }
     ],
     "goalies": {
      "fav": {
-      "name": "Brandon Bussi (or Pyotr Kochetkov)",
-      "status": "Expected"
+      "name": "Brandon Bussi or Pyotr Kochetkov",
+      "status": "Unknown"
      },
      "dog": {
       "name": "Adin Hill or Carter Hart",
@@ -2535,19 +2862,43 @@
      "fav": [],
      "dog": [
       {
-       "player": "Victor Olofsson",
-       "status": "Day-to-day",
-       "note": "Undisclosed; missed the last two games (RG.org, Dec 19); AP lists him out (Dec 20)"
-      },
-      {
        "player": "Brett Howden",
        "status": "Out",
-       "note": "Injured reserve, arm; expected back around January 7 (OG.com)"
+       "note": "Injured reserve, arm; expected back around January 7 (Inside The Rink, Dec 21)"
+      },
+      {
+       "player": "Victor Olofsson",
+       "status": "Out",
+       "note": "Undisclosed (AP, Dec 20); RG.org had him day-to-day (Dec 19)"
       }
      ],
-     "note": "Carolina has no injuries to report (NHL.com Hurricanes preview)."
+     "note": "Carolina has no injuries to report (NHL.com Hurricanes preview; SI also says fully healthy). Goalies: NHL.com and the Yahoo Sports lineup notes lean Bussi, as does Daily Faceoff (unconfirmed); Action Network and Kalshi list Kochetkov. For Vegas, Daily Faceoff and Yahoo have Hill; Action Network and Kalshi have Hart."
     },
     "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/top-shelf-picks-nhl-best-bets-today-predictions-for-blues-panthers-mammoth-canucks-stanley-cup-rematch-01macw25kfbj"
+     },
+     {
+      "site": "Action Network (Yahoo Sports)",
+      "url": "https://sports.yahoo.com/betting/articles/hurricanes-vs-golden-knights-prediction-143422395.html"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://www.fanduel.com/research/5-best-bets-and-nhl-player-props-today-with-odds-and-pucklines-for-monday-december-21"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/nhl/moneyline-picks-monday-dec-21-2026"
+     },
+     {
+      "site": "Bang The Book",
+      "url": "https://bangthebook.com/carolina-hurricanes-vs-vegas-golden-knights-prediction-2026-12-21/"
+     },
+     {
+      "site": "CappersPicks",
+      "url": "https://www.capperspicks.com/free-picks/nhl-hockey/carolina-hurricanes-vs-vegas-golden-knights-betting-prediction-12-21-2026/"
+     },
      {
       "site": "RG.org",
       "url": "https://rg.org/en-ca/news/hockey/hurricanes-vs-golden-knights-odds-stanley-cup-final-rematch-picks-december-21-2026"
@@ -2575,9 +2926,29 @@
      {
       "site": "AP (Canucks World)",
       "url": "https://www.canucksworld.com/2026/12/20/golden-knights-bring-4-game-losing-streak-into-matchup-against-the-hurricanes/"
+     },
+     {
+      "site": "Yahoo Sports (Hurricanes lineup)",
+      "url": "https://sports.yahoo.com/nhl/articles/carolina-hurricanes-game-36-lines-080000500.html"
+     },
+     {
+      "site": "Inside The Rink",
+      "url": "https://insidetherink.com/nhl-game-preview-carolina-hurricanes-at-vegas-golden-knights-with-line-combinations-12-21-2026/"
+     },
+     {
+      "site": "NHL.com (NHL On Tap)",
+      "url": "https://nhl.com/news/nhl-on-tap-news-and-notes-december-21-2026"
+     },
+     {
+      "site": "Daily Faceoff (goalies)",
+      "url": "https://www.dailyfaceoff.com/starting-goalies"
+     },
+     {
+      "site": "Kalshi (goalies)",
+      "url": "https://kalshi.com/nhl/starting-goalies"
      }
     ],
-    "updated": "2026-12-20T22:25-08:00"
+    "updated": "2026-12-21T11:25-08:00"
    }
   },
   {
@@ -2585,8 +2956,8 @@
    "tip_utc": "2026-12-21T19:00:00+00:00",
    "tip_pt": "11:00 AM PT",
    "day_et": "2026-12-21",
-   "state": "pre",
-   "detail": "12/21 - 2:00 PM EST",
+   "state": "in",
+   "detail": "8:32 - 1st",
    "neutral": false,
    "venue": "Scotiabank Arena",
    "favorite": "away",
@@ -3382,7 +3753,11 @@
     "bid": 0.57,
     "ask": 0.58
    },
-   "locked_at": "2026-12-21T10:01:00-08:00"
+   "locked_at": "2026-12-21T10:01:00-08:00",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
   },
   {
    "id": "401892980",
@@ -4143,7 +4518,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Mon Dec 21, 11:01 AM PT"
+  "built_label": "Mon Dec 21, 11:26 AM PT"
  },
  "power_table": [
   {
