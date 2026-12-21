@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 15,
- "built_at": "2026-12-21T12:01:42-08:00",
- "built_label": "Mon Dec 21, 12:01 PM PT",
+ "built_at": "2026-12-21T13:01:11-08:00",
+ "built_label": "Mon Dec 21, 1:01 PM PT",
  "games": [
   {
    "id": "401873139",
@@ -20,7 +20,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 36.5,
    "total_open": 45.5,
@@ -775,7 +775,7 @@
     "home": 21,
     "away": 31
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 50.5,
    "total_open": 47.5,
@@ -1455,7 +1455,7 @@
     "home": 17,
     "away": 25
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 40.5,
    "total_open": 43.5,
@@ -2239,7 +2239,7 @@
     "home": 34,
     "away": 28
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 55.5,
    "total_open": 51.5,
@@ -2675,7 +2675,7 @@
     "home": 45,
     "away": 20
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 56.5,
    "total_open": 47.5,
@@ -3111,7 +3111,7 @@
     "home": 28,
     "away": 7
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -10.5,
    "total": 45.5,
    "total_open": 45.5,
@@ -3313,6 +3313,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Jalen Reagor",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
       "name": "Dante Trader Jr.",
       "pos": "S",
       "status": "Out"
@@ -3325,11 +3330,6 @@
      {
       "name": "Jaylen Wright",
       "pos": "RB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Jalen Reagor",
-      "pos": "WR",
       "status": "Questionable"
      },
      {
@@ -3776,7 +3776,7 @@
     "home": 10,
     "away": 16
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.0,
    "total": 40.5,
    "total_open": 43.5,
@@ -3868,6 +3868,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Dominique Robinson",
+      "pos": "DE",
+      "status": "Out"
+     },
+     {
       "name": "Marlin Klein",
       "pos": "TE",
       "status": "Out"
@@ -3880,11 +3885,6 @@
      {
       "name": "Henry To'oTo'o",
       "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Dominique Robinson",
-      "pos": "DE",
       "status": "Questionable"
      },
      {
@@ -4225,7 +4225,7 @@
     "home": 21,
     "away": 13
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 41.5,
    "total_open": 40.5,
@@ -4431,6 +4431,11 @@
     "qb_reset": "S.Sanders, 97 dropbacks this season",
     "injury_list": [
      {
+      "name": "Tyson Campbell",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
       "name": "Quincy Williams",
       "pos": "LB",
       "status": "Questionable"
@@ -4448,11 +4453,6 @@
      {
       "name": "Tytus Howard",
       "pos": "OT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Tyson Campbell",
-      "pos": "CB",
       "status": "Questionable"
      }
     ],
@@ -4681,7 +4681,7 @@
     "home": 13,
     "away": 13
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -4759,16 +4759,25 @@
      "rank": null
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Mason Rudolph"
+    ],
     "key_questionable": [
      "Keeanu Benton"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
-    "qb_reset": "M.Rudolph, 81 dropbacks this season",
+    "qb_out": [
+     "Mason Rudolph"
+    ],
+    "qb_active": false,
+    "qb_reset": "Mason Rudolph out",
     "injury_list": [
+     {
+      "name": "Mason Rudolph",
+      "pos": "QB",
+      "status": "Out"
+     },
      {
       "name": "Keeanu Benton",
       "pos": "DT",
@@ -4788,11 +4797,6 @@
       "name": "Chris Boswell",
       "pos": "PK",
       "status": "Out"
-     },
-     {
-      "name": "Mason Rudolph",
-      "pos": "QB",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -4918,9 +4922,9 @@
    "dog": "BAL",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -4929,7 +4933,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 21 of 40"
+      "detail": "Score 19 of 40"
      },
      {
       "rule": "B",
@@ -4940,8 +4944,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "PIT key starter out: Mason Rudolph"
      },
      {
       "rule": "Power",
@@ -4981,18 +4985,20 @@
      "def_sr"
     ],
     "fails": [
-     "Watch list: score 21 (qualifies at 28)"
+     "PIT key starter out: Mason Rudolph",
+     "Would be on the watch list otherwise (score 19)"
     ],
     "failed": [
-     "Watch list: score 21 (qualifies at 28)"
+     "PIT key starter out: Mason Rudolph",
+     "Would be on the watch list otherwise (score 19)"
     ],
     "hero": {
-     "score": 21,
+     "score": 19,
      "band": "yellow",
      "parts": {
       "fav_strength": 5,
       "dog_weakness": 10,
-      "health": 4,
+      "health": 2,
       "home": 1,
       "rest": 0,
       "form": 1
@@ -5010,7 +5016,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "Favorite QB change (M.Rudolph, 81 dropbacks this season): call capped at Lean"
+      "text": "Favorite QB change (Mason Rudolph out): call capped at Lean"
      },
      {
       "level": "yellow",
@@ -5034,7 +5040,7 @@
      "total_move": -6.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -5112,281 +5118,6 @@
      }
     ],
     "notes": "Sullivan Steelers -2.5. BR Ravens: Sobleski only. Covers Logan Ravens +2.5. SI pick is the Under 39.5 (total only): not counted. Yahoo Schwab Steelers -2.5. Not counted anywhere: Prisco (CBS) and Breech (CBS) score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces (LA Times Farmer, SB Nation Hart) and the syndicated Vikings Territory (Frey) ATS column (not Yahoo staff). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Sat Dec 19 update: Covers every-game ATS article now readable, Vasile Steelers -2.5 counted (Logan's underdog pick, where listed, is a separate expert); SI now counted from MacMillan's every-game ATS article (Ravens +2.5), replacing his Road to 272 entry so he counts once (no ATS pick in Road to 272 for this game). CBS, Bleacher Report and Yahoo: no new week 15 ATS articles found; Thursday counts kept."
-   },
-   "readout": {
-    "matchup": "BAL @ PIT",
-    "fav": "PIT",
-    "dog": "BAL",
-    "summary": "Week 15 backup-QB game: Pittsburgh (8-5) benched Aaron Rodgers in late November after a loss to the Eagles and then waived him (Nov 25), so Mason Rudolph makes another start (2-1 since). Baltimore (4-9, eight straight losses) starts Jacoby Brissett because Lamar Jackson is on injured reserve after thumb surgery. Most previews take the Steelers at -2.5 because they are 6-0 straight up and against the spread at home, have the league's best run defense, and Baltimore keeps turning the ball over. The Under (38.5-39.5) is the most common best bet, and every predicted score is close (17-16 to 24-20). Line note: early lookaheads had Baltimore favored by 3, and Pittsburgh is on a short week after a 27-9 Monday loss at Jacksonville. Ravens OLB Trey Hendrickson and CB Nate Wiggins are out, and Mike Green is questionable. DocSports is the lone betting contrarian (Baltimore +2.5); national pundits split 40-11 for Pittsburgh in the Ravens' own roundup.",
-    "picks": [
-     {
-      "source": "SI Betting",
-      "side": "fav",
-      "bet": "Under 39.5 (-110) best bet; also likes the Steelers",
-      "price": "PIT -136 / BAL +115 (DK)",
-      "note": "PIT defense top 10 in EPA/play allowed; BAL will run and drain clock"
-     },
-     {
-      "source": "TheRX",
-      "side": "fav",
-      "bet": "Steelers -2.5 (-115); Under 39.5 (-115)",
-      "price": "PIT -142 / BAL +122",
-      "note": "PIT 6-0 at home, allows 84.5 rushing yards a game"
-     },
-     {
-      "source": "Pickswise",
-      "side": "fav",
-      "bet": "Steelers -2.5 (-112); Under 39.5 (-105)",
-      "note": "Steelers 6-0 at home; Ravens on eight-game skid"
-     },
-     {
-      "source": "Predictem",
-      "side": "fav",
-      "bet": "Steelers -2.5 (-115)",
-      "note": "PIT 6-0 SU/ATS at home; BAL 20 giveaways vs 11 takeaways"
-     },
-     {
-      "source": "WagerTalk (GoldSheet)",
-      "side": "fav",
-      "bet": "Steelers -2.5 (-115), Steelers ML; best bet Under 39.5 (-105)",
-      "note": "Henry averaging 53 rush yds over last eight; PIT 6 of 7 unders"
-     },
-     {
-      "source": "VegasOdds",
-      "side": "fav",
-      "bet": "Steelers -2.5 (-110); leans Under 39",
-      "note": "NFL's top run defense; BAL beats itself with turnovers"
-     },
-     {
-      "source": "Sports Gambling Podcast",
-      "side": "fav",
-      "bet": "Steelers -2.5 (both hosts)",
-      "note": "Home field; rivalry games close, PIT won 9 of last 13"
-     },
-     {
-      "source": "Squawka",
-      "side": "fav",
-      "bet": "Under 42.5; Ravens under 110 rush yds (no side pick; predicted score backs PIT)",
-      "price": "Kalshi PIT 57c (-135), Dec 15",
-      "note": "PIT allows 18.7 ppg (5th) and fewest rush yards"
-     },
-     {
-      "source": "CappersPicks",
-      "side": "fav",
-      "bet": "Under 39 (no side pick; predicted score backs PIT)",
-      "price": "PIT -148 / BAL +122",
-      "note": "Both offenses stall; field goals keep total in mid-30s"
-     },
-     {
-      "source": "DocSports",
-      "side": "dog",
-      "bet": "Ravens +2.5 (spread pick backs BAL)",
-      "note": "PIT offense 25th in scoring (20.2 ppg)"
-     },
-     {
-      "source": "Statz",
-      "side": "fav",
-      "bet": "Model leans Steelers -2.5 (1.88) and Over 39.5 (1.88); no formal pick",
-      "price": "PIT 62% / BAL 38%",
-      "note": "PIT allows 18.7 ppg (5th) and 84.5 rush ypg (2nd)"
-     },
-     {
-      "source": "Pundit roundup (BaltimoreRavens.com)",
-      "side": "fav",
-      "bet": "Steelers to win: 40 of 51 national picks (ESPN 10-1, CBS 6-1, NFL Network 6-2)",
-      "note": "Tally of ESPN, USA Today, NFL.com, CBS, SI, Banner and others (Dec 18)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "SI Betting",
-      "fav": 20,
-      "dog": 13
-     },
-     {
-      "source": "Predictem",
-      "fav": 23,
-      "dog": 17
-     },
-     {
-      "source": "Squawka",
-      "fav": 20,
-      "dog": 17
-     },
-     {
-      "source": "CappersPicks",
-      "fav": 17,
-      "dog": 16
-     },
-     {
-      "source": "Statz",
-      "fav": 24,
-      "dog": 20
-     },
-     {
-      "source": "TheRX",
-      "fav": 20,
-      "dog": 17
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Aaron Rodgers",
-       "status": "Not on team",
-       "note": "QB; benched after the Eagles loss, waived Nov 25 (Rotowire); Mason Rudolph starts (2-1 since, Predictem Dec 16)"
-      },
-      {
-       "player": "Chris Boswell",
-       "status": "Questionable",
-       "note": "K, back; limited all week (Friday report, Dec 18)"
-      },
-      {
-       "player": "Jack Sawyer",
-       "status": "Out",
-       "note": "LB, knee (Dec 18)"
-      },
-      {
-       "player": "Sean Murphy-Bunting",
-       "status": "Out",
-       "note": "CB, quad; no practice all week (Dec 18)"
-      },
-      {
-       "player": "Donte Kent",
-       "status": "Out",
-       "note": "CB, knee (Dec 18)"
-      },
-      {
-       "player": "Mason McCormick",
-       "status": "Unavailable",
-       "note": "G; per CappersPicks (Dec 16), not on the Friday report"
-      },
-      {
-       "player": "Zach Frazier",
-       "status": "No designation",
-       "note": "C, knee; full practice Friday (Dec 18)"
-      },
-      {
-       "player": "Rico Dowdle",
-       "status": "Questionable",
-       "note": "RB (Statz, updated Dec 19)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Lamar Jackson",
-       "status": "Injured reserve",
-       "note": "QB, right thumb surgery; Jacoby Brissett starts (TSN Dec 15, Predictem Dec 16)"
-      },
-      {
-       "player": "Trey Hendrickson",
-       "status": "Out",
-       "note": "OLB, elbow; no practice all week (Dec 18)"
-      },
-      {
-       "player": "Mike Green",
-       "status": "Questionable",
-       "note": "OLB, foot; DNP Thu, limited Fri (Dec 18)"
-      },
-      {
-       "player": "Nate Wiggins",
-       "status": "Out",
-       "note": "CB, concussion (Dec 18)"
-      },
-      {
-       "player": "Keyon Martin",
-       "status": "Out",
-       "note": "CB, concussion (Dec 18)"
-      },
-      {
-       "player": "Devontez Walker",
-       "status": "Out",
-       "note": "WR, knee (Dec 18)"
-      },
-      {
-       "player": "Bilhal Kone",
-       "status": "Questionable",
-       "note": "CB, quadriceps; full practice all week (Dec 18)"
-      },
-      {
-       "player": "Tyler Loop",
-       "status": "Questionable",
-       "note": "K, right groin; full practice all week (Dec 18)"
-      }
-     ],
-     "note": "Friday (Dec 18) final designations from the Ravens' official injury report page, which lists both teams. Zay Flowers, Rashod Bateman, Nnamdi Madubuike and Ronnie Stanley carry no game designation."
-    },
-    "sources": [
-     {
-      "site": "SI Betting (score prediction)",
-      "url": "https://www.si.com/betting/ravens-vs-steelers-score-prediction-for-nfl-week-15-can-pittsburgh-get-back-on-track-2026"
-     },
-     {
-      "site": "SI Betting (preview)",
-      "url": "https://www.si.com/betting/ravens-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
-     },
-     {
-      "site": "Pickswise",
-      "url": "https://www.pickswise.com/nfl/games/pittsburgh-steelers-baltimore-ravens-nfl-2026-12-20-1300/picks/"
-     },
-     {
-      "site": "Predictem",
-      "url": "https://www.predictem.com/nfl/ravens-vs-steelers-prediction-best-bet-nfl-week-15/"
-     },
-     {
-      "site": "WagerTalk",
-      "url": "https://www.wagertalk.com/news/nfl/ravens-vs-steelers-predictions-picks-and-odds-december-20-2026/"
-     },
-     {
-      "site": "VegasOdds",
-      "url": "https://www.vegasodds.com/nfl/picks/ravens-vs-steelers-prediction-week-15/"
-     },
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/17/ravens-vs-steelers-prediction-week-15-2026/"
-     },
-     {
-      "site": "Squawka",
-      "url": "https://www.squawka.com/us/nfl/nfl-news/ravens-vs-steelers-prediction-picks-week-15/"
-     },
-     {
-      "site": "CappersPicks",
-      "url": "https://www.capperspicks.com/free-picks/nfl-football/baltimore-ravens-vs-pittsburgh-steelers-betting-prediction-12-20-2026/"
-     },
-     {
-      "site": "DocSports",
-      "url": "https://www.docsports.com/free-picks/nfl/2026/baltimore-ravens-vs-pittsburgh-steelers-prediction-12-20-2026-nfl-picks-best-bets-odds-week-15.html"
-     },
-     {
-      "site": "Baltimore Ravens (injury report)",
-      "url": "https://www.baltimoreravens.com/team/injury-report/"
-     },
-     {
-      "site": "Rotowire (Rudolph / Rodgers news)",
-      "url": "https://www.rotowire.com/football/headlines/mason-rudolph-news-likely-to-start-beyond-week-12-649758"
-     },
-     {
-      "site": "WPXI (Rodgers benched)",
-      "url": "https://www.wpxi.com/news/trending/steelers-bench-aaron-rodgers-will-start-mason-rudolph-qb/HUSF5T4EMZFRBHT3YFDHNHXX5I/?outputType=amp"
-     },
-     {
-      "site": "TSN (Lamar Jackson status)",
-      "url": "https://www.tsn.ca/nfl/article/ravens-not-ruling-qb-jackson-out-despite-long-playoff-odds-n1-50783520/"
-     },
-     {
-      "site": "Statz",
-      "url": "https://statz.ai/nfl/news/ravens-vs-steelers-prediction-picks-odds-december-20-2026"
-     },
-     {
-      "site": "TheRX",
-      "url": "https://www.therx.com/nfl/ravens-steelers-nfl-week-15-picks-2026/57774/"
-     },
-     {
-      "site": "BaltimoreRavens.com (pundit picks)",
-      "url": "https://www.baltimoreravens.com/news/ravens-steelers-picks-pundit-week-15-2026"
-     }
-    ],
-    "updated": "2026-12-20T06:15-08:00"
    }
   },
   {
@@ -5405,7 +5136,7 @@
     "home": 20,
     "away": 32
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 45.5,
@@ -5495,6 +5226,16 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Tristan Wirfs",
+      "pos": "OT",
+      "status": "Questionable"
+     },
+     {
+      "name": "Kameron Johnson",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
       "name": "Bucky Irving",
       "pos": "RB",
       "status": "Out"
@@ -5507,16 +5248,6 @@
      {
       "name": "Justin Skule",
       "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Tristan Wirfs",
-      "pos": "OT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Kameron Johnson",
-      "pos": "WR",
       "status": "Out"
      }
     ],
@@ -6102,7 +5833,7 @@
     "home": 20,
     "away": 14
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 48.5,
    "total_open": 47.5,
@@ -6549,7 +6280,7 @@
     "home": 21,
     "away": 22
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 46.5,
@@ -6628,7 +6359,9 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Charles Omenihu"
+     "Charles Omenihu",
+     "Quan Martin",
+     "Treylon Burks"
     ],
     "key_questionable": [],
     "key_long_term": [],
@@ -6637,6 +6370,21 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Treylon Burks",
+      "pos": "WR",
+      "status": "Doubtful"
+     },
+     {
+      "name": "Quan Martin",
+      "pos": "S",
+      "status": "Doubtful"
+     },
+     {
+      "name": "Drew Stevens",
+      "pos": "PK",
+      "status": "Out"
+     },
+     {
       "name": "Charles Omenihu",
       "pos": "DE",
       "status": "Out"
@@ -6644,21 +6392,6 @@
      {
       "name": "Dyami Brown",
       "pos": "WR",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Luke McCaffrey",
-      "pos": "WR",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Laremy Tunsil",
-      "pos": "OT",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Ale Kaho",
-      "pos": "LB",
       "status": "Injured Reserve"
      }
     ],
@@ -6809,7 +6542,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "WSH key starter out: Charles Omenihu"
+      "detail": "WSH key starter out: Charles Omenihu, Quan Martin, Treylon Burks"
      },
      {
       "rule": "Power",
@@ -6846,11 +6579,11 @@
     ],
     "qualifiers": [],
     "fails": [
-     "WSH key starter out: Charles Omenihu",
+     "WSH key starter out: Charles Omenihu, Quan Martin, Treylon Burks",
      "Would be on the watch list otherwise (score 19)"
     ],
     "failed": [
-     "WSH key starter out: Charles Omenihu",
+     "WSH key starter out: Charles Omenihu, Quan Martin, Treylon Burks",
      "Would be on the watch list otherwise (score 19)"
     ],
     "hero": {
@@ -6983,7 +6716,7 @@
     "home": 14,
     "away": 35
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 42.5,
    "total_open": 41.5,
@@ -7420,7 +7153,7 @@
     "home": 30,
     "away": 23
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -5.5,
    "total": 52.5,
    "total_open": 52.5,
@@ -7852,7 +7585,7 @@
     "home": 30,
     "away": 31
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 46.5,
    "total_open": 41.5,
@@ -8536,7 +8269,7 @@
     "home": 24,
     "away": 27
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 47.5,
    "total_open": 46.5,
@@ -8624,6 +8357,16 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Kyle Van Noy",
+      "pos": "LB",
+      "status": "Doubtful"
+     },
+     {
+      "name": "James Pierre",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
       "name": "Carson Wentz",
       "pos": "QB",
       "status": "Out"
@@ -8635,16 +8378,6 @@
      },
      {
       "name": "Andrew Van Ginkel",
-      "pos": "LB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Josh Oliver",
-      "pos": "TE",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Bo Richter",
       "pos": "LB",
       "status": "Injured Reserve"
      }
@@ -8997,6 +8730,6 @@
   "watch": 1,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 21, 12:01 PM PT"
+  "built_label": "Mon Dec 21, 1:01 PM PT"
  }
 }
