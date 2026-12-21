@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 15,
- "built_at": "2026-12-21T05:56:19-08:00",
- "built_label": "Mon Dec 21, 5:56 AM PT",
+ "built_at": "2026-12-21T07:01:03-08:00",
+ "built_label": "Mon Dec 21, 7:01 AM PT",
  "games": [
   {
    "id": "401873139",
@@ -20,7 +20,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 37.5,
    "total_open": 45.5,
@@ -218,6 +218,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "status": "Questionable"
+     },
+     {
       "name": "TreVeyon Henderson",
       "pos": "RB",
       "status": "Injured Reserve"
@@ -230,11 +235,6 @@
      {
       "name": "DeMario Douglas",
       "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Tommy DeVito",
-      "pos": "QB",
       "status": "Questionable"
      },
      {
@@ -775,7 +775,7 @@
     "home": 21,
     "away": 31
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 50.5,
    "total_open": 47.5,
@@ -1454,7 +1454,7 @@
     "home": 17,
     "away": 25
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 40.5,
    "total_open": 43.5,
@@ -2240,7 +2240,7 @@
     "home": 34,
     "away": 28
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 55.5,
    "total_open": 51.5,
@@ -2681,7 +2681,7 @@
     "home": 45,
     "away": 20
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 56.5,
    "total_open": 47.5,
@@ -3116,7 +3116,7 @@
     "home": 28,
     "away": 7
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -10.5,
    "total": 45.5,
    "total_open": 45.5,
@@ -3774,7 +3774,7 @@
     "home": 10,
     "away": 16
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.0,
    "total": 40.5,
    "total_open": 43.5,
@@ -4213,7 +4213,7 @@
     "home": 21,
     "away": 13
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 41.5,
    "total_open": 40.5,
@@ -4291,17 +4291,21 @@
      "rank": 16
     },
     "injuries_known": true,
-    "key_out": [
-     "Francis Mauigoa"
-    ],
+    "key_out": [],
     "key_questionable": [
-     "Deonte Banks"
+     "Deonte Banks",
+     "Jon Runyan Jr."
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Jon Runyan",
+      "pos": "G",
+      "status": "Questionable"
+     },
      {
       "name": "Deonte Banks",
       "pos": "CB",
@@ -4320,11 +4324,6 @@
      {
       "name": "Tavierre Thomas",
       "pos": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Francis Mauigoa",
-      "pos": "OT",
       "status": "Out"
      }
     ],
@@ -4460,7 +4459,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 6 of 40"
+      "detail": "Score 7 of 40"
      },
      {
       "rule": "B",
@@ -4471,8 +4470,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "NYG key starter out: Francis Mauigoa"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -4509,20 +4508,18 @@
     ],
     "qualifiers": [],
     "fails": [
-     "CLE top 10 in power ranking: NFL.com #9",
-     "NYG key starter out: Francis Mauigoa"
+     "CLE top 10 in power ranking: NFL.com #9"
     ],
     "failed": [
-     "CLE top 10 in power ranking: NFL.com #9",
-     "NYG key starter out: Francis Mauigoa"
+     "CLE top 10 in power ranking: NFL.com #9"
     ],
     "hero": {
-     "score": 6,
+     "score": 7,
      "band": "red",
      "parts": {
       "fav_strength": 0,
       "dog_weakness": 2,
-      "health": 3,
+      "health": 4,
       "home": 1,
       "rest": 0,
       "form": 0
@@ -4552,7 +4549,7 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Deonte Banks"
+      "text": "Favorite questionable: Deonte Banks, Jon Runyan Jr."
      },
      {
       "level": "yellow",
@@ -4664,7 +4661,7 @@
     "home": 13,
     "away": 13
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -5374,7 +5371,7 @@
     "home": 20,
     "away": 32
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 45.5,
@@ -6061,7 +6058,7 @@
     "home": 20,
     "away": 14
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 48.5,
    "total_open": 47.5,
@@ -6507,7 +6504,7 @@
     "home": 21,
     "away": 22
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 46.5,
@@ -6938,7 +6935,7 @@
     "home": 14,
     "away": 35
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 42.5,
    "total_open": 41.5,
@@ -7375,7 +7372,7 @@
     "home": 30,
     "away": 23
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -5.5,
    "total": 52.5,
    "total_open": 52.5,
@@ -7800,7 +7797,7 @@
     "home": 30,
     "away": 31
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 46.5,
    "total_open": 41.5,
@@ -8478,7 +8475,7 @@
     "home": 24,
     "away": 27
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 47.5,
    "total_open": 46.5,
@@ -8941,6 +8938,6 @@
   "watch": 1,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 21, 5:56 AM PT"
+  "built_label": "Mon Dec 21, 7:01 AM PT"
  }
 }
