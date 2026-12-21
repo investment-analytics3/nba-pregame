@@ -3955,7 +3955,7 @@
    "kick_pt": "Mon 8:00 AM PT",
    "day_et": "2026-12-21",
    "state": "in",
-   "detail": "3:56 - 3rd",
+   "detail": "13:40 - 4th",
    "neutral": true,
    "venue": "Brooks Stadium (SC)",
    "favorite": "away",
@@ -4415,6 +4415,539 @@
    "score": {
     "home": 7,
     "away": 38
+   }
+  }
+ },
+ "401874408": {
+  "at": "2026-12-21T10:31:01-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874408",
+   "kick_utc": "2026-12-21T19:30:00+00:00",
+   "kick_pt": "Mon 11:30 AM PT",
+   "day_et": "2026-12-21",
+   "state": "pre",
+   "detail": "12/21 - 2:30 PM EST",
+   "neutral": true,
+   "venue": "Albertsons Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -13.5,
+   "open_spread": -7.5,
+   "line_source": "Draft Kings",
+   "total": 58.5,
+   "fav_ml": -535.0,
+   "movement": 6.0,
+   "home": {
+    "code": 326,
+    "abbr": "TXST",
+    "name": "Texas St",
+    "display": "Texas State Bobcats",
+    "season": {
+     "off_epa": 0.1896,
+     "off_sr": 0.4972,
+     "def_epa": 0.0982,
+     "def_sr": 0.4442,
+     "games": 12,
+     "ranks": {
+      "off_epa": 13,
+      "off_sr": 13,
+      "def_epa": 108,
+      "def_sr": 86
+     }
+    },
+    "last3": {
+     "off_epa": 0.2957,
+     "off_sr": 0.5327,
+     "def_epa": 0.0826,
+     "def_sr": 0.4084,
+     "games": 3,
+     "ranks": {
+      "off_epa": 3,
+      "off_sr": 6,
+      "def_epa": 89,
+      "def_sr": 49
+     }
+    },
+    "net": 0.0914,
+    "net_rank": 42,
+    "record": "7-5",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 22,
+    "qb": {
+     "regular": "Brad Jackson",
+     "dropbacks": 364,
+     "epa_db": 0.313,
+     "rank": 10
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 44,
+     "fpi": 51,
+     "own_net": 42
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.698
+   },
+   "away": {
+    "code": 2711,
+    "abbr": "WMU",
+    "name": "W Michigan",
+    "display": "Western Michigan Broncos",
+    "season": {
+     "off_epa": 0.0759,
+     "off_sr": 0.4555,
+     "def_epa": 0.0475,
+     "def_sr": 0.4487,
+     "games": 12,
+     "ranks": {
+      "off_epa": 56,
+      "off_sr": 42,
+      "def_epa": 80,
+      "def_sr": 98
+     }
+    },
+    "last3": {
+     "off_epa": 0.1563,
+     "off_sr": 0.4789,
+     "def_epa": 0.1389,
+     "def_sr": 0.4383,
+     "games": 3,
+     "ranks": {
+      "off_epa": 24,
+      "off_sr": 26,
+      "def_epa": 118,
+      "def_sr": 78
+     }
+    },
+    "net": 0.0284,
+    "net_rank": 67,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 26,
+    "qb": {
+     "regular": "Broc Lowry",
+     "dropbacks": 267,
+     "epa_db": -0.059,
+     "rank": 118
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 79,
+     "fpi": 86,
+     "own_net": 67
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.302
+   },
+   "fav": 326,
+   "dog": 2711,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 20 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 TXST last-3 top 25 in 2 of 4 \u00b7 \u2717 WMU last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2717 TXST season outside 1-69: Def EPA allowed #108, Def success allowed #86 \u00b7 \u2713 WMU season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "WMU: consensus #79, ESPN FPI #86"
+     }
+    ],
+    "fails": [
+     "Watch list: score 20 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 20,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 6,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for TXST yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC21WMUTXST",
+    "fav_prob": 0.825,
+    "bid": 0.82,
+    "ask": 0.83
+   },
+   "locked_at": "2026-12-21T10:31:01-08:00",
+   "readout": {
+    "matchup": "WMU @ TXST",
+    "fav": "TXST",
+    "dog": "WMU",
+    "summary": "Every source that names a winner takes Texas State, with predicted margins of 11 to 17 points. The Bobcats average 38.1 points behind quarterback Brad Jackson and 1,428-yard back Torrance Burgess Jr., and they have won three straight bowls under GJ Kinne. Western Michigan (8-4) had the MAC's stingiest scoring defense but loses both starting safeties, nickel Josh Franklin and edge Austin Alexander to the portal, and coach Lance Taylor left for Maryland; Walt Bell is the interim. The contrarian view: Covers takes the points because the line moved too far, and CBS's Matt Severance expects a run-heavy game short of a blowout. Texas State allows 30.3 points a game, fired its coordinator and lost two starting linemen plus top receiver Chris Dawn Jr.",
+    "picks": [
+     {
+      "source": "SI Betting",
+      "side": "fav",
+      "bet": "Texas State -13.5 (-110)",
+      "price": "TXST -440 / WMU +340",
+      "note": "WMU roster losses longer and more impactful; WMU 4-8 ATS (Dec 21)"
+     },
+     {
+      "source": "ESPN Betting (Zinno)",
+      "side": "fav",
+      "bet": "Texas State -12.5",
+      "price": "TXST -470 / WMU +360",
+      "note": "Fast, high-scoring offenses beat WMU; coach leaving (line now -13.5)"
+     },
+     {
+      "source": "ESPN (Rittenberg)",
+      "side": "fav",
+      "bet": "Texas State to win (score prediction)",
+      "note": "Kinne's offense too much for a team in a coaching change"
+     },
+     {
+      "source": "VSiN",
+      "side": "fav",
+      "bet": "Texas State -14",
+      "note": "Line movement points to a blowout; motivated after the 46-45 loss at Boise State"
+     },
+     {
+      "source": "WagerTalk (GoldSheet)",
+      "side": "fav",
+      "bet": "Over 56.5 (-112) best bet; Texas State -13.5 (-112)",
+      "note": "WMU defense depleted; Texas State has won three straight bowls"
+     },
+     {
+      "source": "College Football News",
+      "side": "fav",
+      "bet": "Texas State to win",
+      "note": "Passing game should exploit a secondary missing several starters; low ATS confidence (2/5)"
+     },
+     {
+      "source": "Bleacher Nation",
+      "side": "fav",
+      "bet": "Texas State ML; Over 56.5",
+      "price": "TXST -500 / WMU +380",
+      "note": "No. 5 rushing offense and No. 2 third-down rate"
+     },
+     {
+      "source": "Yahoo Sports / SB Nation",
+      "side": "fav",
+      "bet": "Texas State to win",
+      "note": "Jackson and Burgess expected to play; WMU missing five defensive starters"
+     },
+     {
+      "source": "CBS Sports (Severance)",
+      "side": "fav",
+      "bet": "Parlay: WMU +17.5 and Under 63.5 (+110)",
+      "note": "Expects a run-heavy game, not a blowout; thinking similar to the 34-22 model score"
+     },
+     {
+      "source": "Covers",
+      "side": "dog",
+      "bet": "Western Michigan +13.5 (playable to +10.5); Over 56.5",
+      "price": "TXST -500 / WMU +400",
+      "note": "Spread pick only: the adjustment for WMU absences is out of hand"
+     },
+     {
+      "source": "CBS Sports / SportsLine model",
+      "bet": "Over 56.5",
+      "price": "TXST -526 / WMU +400",
+      "note": "Total only: over hits 51% of simulations, 57 points projected (Dec 21)"
+     },
+     {
+      "source": "CapnPen",
+      "side": "fav",
+      "bet": "Texas State to win (score prediction)",
+      "note": "Independent blog; 13.5-point spread (Dec 20)"
+     },
+     {
+      "source": "BettingPros",
+      "bet": "Over 56.5 (-112)",
+      "note": "Total only: Texas State No. 3 in total yards but allows 279.5 passing yards (Dec 21)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "ESPN (Rittenberg)",
+      "fav": 35,
+      "dog": 24
+     },
+     {
+      "source": "WagerTalk (GoldSheet)",
+      "fav": 41,
+      "dog": 24
+     },
+     {
+      "source": "College Football News",
+      "fav": 40,
+      "dog": 27
+     },
+     {
+      "source": "SportsLine model (via CBS)",
+      "fav": 34,
+      "dog": 22
+     },
+     {
+      "source": "CapnPen",
+      "fav": 38,
+      "dog": 21
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Brad Jackson",
+       "status": "Expected to play",
+       "note": "QB; reported transfer candidate, but Kinne expects him to play (Covers Dec 19, CBS Dec 20)"
+      },
+      {
+       "player": "Chris Dawn Jr.",
+       "status": "Out (portal)",
+       "note": "WR, leading receiver, 59 catches (CBS, Yahoo Dec 20)"
+      },
+      {
+       "player": "Sully Burns",
+       "status": "Transfer portal",
+       "note": "LT (SBR Dec 19)"
+      },
+      {
+       "player": "Justin DeLeon",
+       "status": "Transfer portal",
+       "note": "RG (SBR Dec 19)"
+      },
+      {
+       "player": "Jayden Bradley",
+       "status": "Transfer portal",
+       "note": "S, leads the secondary in snaps (SBR, Covers Dec 19)"
+      },
+      {
+       "player": "Jo'Laison Landry",
+       "status": "Transfer portal",
+       "note": "DE (SBR, Covers Dec 19)"
+      },
+      {
+       "player": "Mekhi Buchanan",
+       "status": "Out",
+       "note": "DE, season-ending injury (SBR Dec 19)"
+      },
+      {
+       "player": "Jayden Lawton",
+       "status": "Questionable",
+       "note": "S, sidelined since Week 10 (SBR Dec 19)"
+      },
+      {
+       "player": "J.P. Deeter",
+       "status": "Questionable",
+       "note": "DT, missed the final 3 games (SBR Dec 19)"
+      },
+      {
+       "player": "Javante Mackey",
+       "status": "Questionable",
+       "note": "LB, missed the final 3 games (SBR Dec 19)"
+      },
+      {
+       "player": "Ta'Derius Collins",
+       "status": "Questionable",
+       "note": "EDGE, missed the final 2 games (SBR Dec 19)"
+      },
+      {
+       "player": "Amarion Atwood",
+       "status": "Questionable",
+       "note": "CB, missed the final 2 games (SBR Dec 19)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Broc Lowry",
+       "status": "Expected to play",
+       "note": "QB (College Football News Dec 17)"
+      },
+      {
+       "player": "Jalen Buckley",
+       "status": "Expected to play",
+       "note": "RB, 1,098 yards and 14 TD; could change (College Football News Dec 17)"
+      },
+      {
+       "player": "Josh Franklin",
+       "status": "Out (portal)",
+       "note": "CB, two-time All-MAC (Dec 20)"
+      },
+      {
+       "player": "Joey Pope",
+       "status": "Out (portal)",
+       "note": "S (Dec 20)"
+      },
+      {
+       "player": "Daeh McCullough",
+       "status": "Out (portal)",
+       "note": "S (Dec 20)"
+      },
+      {
+       "player": "Micah Davis",
+       "status": "Out (portal)",
+       "note": "DB (Dec 20)"
+      },
+      {
+       "player": "Austin Alexander",
+       "status": "Out (portal)",
+       "note": "EDGE, 6 sacks (Dec 20)"
+      },
+      {
+       "player": "Dieter Kelly",
+       "status": "Out (portal)",
+       "note": "K, 93.3% on field goals (Dec 18-20)"
+      },
+      {
+       "player": "Alex Poholik",
+       "status": "Transfer portal",
+       "note": "C (SBR Dec 19)"
+      },
+      {
+       "player": "Lolo Mataele",
+       "status": "Out",
+       "note": "RB, portal and hurt since Week 9 (SBR Dec 19)"
+      },
+      {
+       "player": "Trey Petty",
+       "status": "Out",
+       "note": "QB, sidelined since Week 9 (SBR Dec 19)"
+      },
+      {
+       "player": "Harper Hughes",
+       "status": "Questionable",
+       "note": "WR, missed the final 3 games (SBR Dec 19)"
+      },
+      {
+       "player": "Emazon Littlejohn",
+       "status": "Questionable",
+       "note": "WR, missed the final 2 games (SBR Dec 19)"
+      }
+     ],
+     "note": "From bowl opt-out trackers (SportsbookReview, Covers, Dec 19) and Dec 17-20 previews; no official availability report found. Coaches: WMU interim Walt Bell; Texas State interim DC Matthew Gregg."
+    },
+    "sources": [
+     {
+      "site": "ESPN Betting",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make"
+     },
+     {
+      "site": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/western-michigan-vs-texas-state-prediction-potato-bowl-december-21-2026/"
+     },
+     {
+      "site": "WagerTalk",
+      "url": "https://www.wagertalk.com/news/college-football/western-michigan-vs-texas-state-predictions-picks-odds-december-21-2026/"
+     },
+     {
+      "site": "College Football News",
+      "url": "https://collegefootballnews.com/college-football/western-michigan-vs-texas-state-prediction-famous-idaho-potato-bowl-2026"
+     },
+     {
+      "site": "Bleacher Nation",
+      "url": "https://www.bleachernation.com/picks/2026/12/07/texas-state-vs-western-michigan-famous-idaho-potato-bowl-prediction-odds-picks-best-bets-december-21-2026/"
+     },
+     {
+      "site": "Yahoo Sports / SB Nation",
+      "url": "https://sports.yahoo.com/college-football/articles/famous-idaho-potato-bowl-preview-233752818.html"
+     },
+     {
+      "site": "CBS Sports (Severance)",
+      "url": "https://www.cbssports.com/betting/news/western-michigan-vs-texas-state-cfb-picks-could-be-run-heavy-potato-bowl-matinee-with-two-stellar-tailbacks/"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/western-michigan-vs-texas-state-prediction-picks-odds-dec-21-2026"
+     },
+     {
+      "site": "CBS Sports (model)",
+      "url": "https://www.cbssports.com/betting/news/western-michigan-texas-state-odds-prediction-time-2026-famous-idaho-potato-bowl-picks-bets/"
+     },
+     {
+      "site": "Game preview (Sports Radio Harrisburg)",
+      "url": "https://www.sportsradioharrisburg.com/2026/12/20/portal-depleted-western-michigan-braces-for-texas-state-in-famous-idaho-potato-bowl/"
+     },
+     {
+      "site": "SportsbookReview opt-out tracker",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     },
+     {
+      "site": "Covers opt-out tracker",
+      "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/western-michigan-vs-texas-state-prediction-odds-and-key-players-for-college-football-famous-idaho-potato-bowl-2026"
+     },
+     {
+      "site": "BettingPros",
+      "url": "https://www.bettingpros.com/articles/western-michigan-vs-texas-state-picks-predictions-famous-idaho-potato-bowl-monday-december-21-2026/"
+     },
+     {
+      "site": "CapnPen",
+      "url": "https://capnpen.com/2026/12/20/famous-idaho-potato-bowl-preview-and-prediction-2/"
+     }
+    ],
+    "updated": "2026-12-21T05:55-08:00"
    }
   }
  }
