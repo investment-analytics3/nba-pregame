@@ -3,8 +3,8 @@
  "date_label": "Tuesday, December 22",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-22T10:01:18-08:00",
- "built_label": "Tue Dec 22, 10:01 AM PT",
+ "built_at": "2026-12-22T10:48:52-08:00",
+ "built_label": "Tue Dec 22, 10:48 AM PT",
  "metrics_through": "2026-12-21",
  "metrics_through_label": "Dec 21",
  "max": 40,
@@ -12,7 +12,16 @@
  "bottom_from": 26,
  "match_top": 7,
  "match_bottom_from": 26,
- "power_sources": {},
+ "power_sources": {
+  "espn": {
+   "date": "2026-12-18",
+   "url": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections"
+  },
+  "nhl_com": {
+   "date": "2026-12-17",
+   "url": "https://www.nhl.com/news/super-16-nhl-power-rankings-december-17-2026"
+  }
+ },
  "games": [
   {
    "id": "401892990",
@@ -91,7 +100,7 @@
       "pts": 5,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 23
+      "opp_power_rank": 20
      },
      {
       "game_id": 2026020574,
@@ -101,7 +110,7 @@
       "pts": 2,
       "opp_pts": 4,
       "extra": false,
-      "opp_power_rank": 23
+      "opp_power_rank": 20
      },
      {
       "game_id": 2026020557,
@@ -111,7 +120,7 @@
       "pts": 1,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 12
+      "opp_power_rank": 6
      }
     ],
     "trend_games": [
@@ -174,9 +183,11 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 9,
+     "rank": 8,
      "own": 9,
-     "avg": 9.0
+     "avg": 8.0,
+     "espn": 8,
+     "nhl_com": 7
     },
     "goalie": {
      "name": "Jake Oettinger",
@@ -297,7 +308,7 @@
       "pts": 1,
       "opp_pts": 4,
       "extra": false,
-      "opp_power_rank": 13
+      "opp_power_rank": 11
      },
      {
       "game_id": 2026020552,
@@ -307,7 +318,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 8
+      "opp_power_rank": 9
      },
      {
       "game_id": 2026020537,
@@ -317,7 +328,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 14
+      "opp_power_rank": 16
      }
     ],
     "trend_games": [
@@ -382,13 +393,15 @@
     "power": {
      "rank": 30,
      "own": 30,
-     "avg": 30.0
+     "avg": 29.5,
+     "espn": 29,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Dustin Wolf",
      "last": "Wolf",
      "espn_id": "4587952",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "D. Wolf",
@@ -467,7 +480,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "DAL #9 vs CGY #30"
+      "detail": "DAL #8 vs CGY #30"
      },
      {
       "rule": "A",
@@ -489,7 +502,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (DAL #9, CGY #30)"
+     "Not a top-7 vs bottom-7 matchup (DAL #8, CGY #30)"
     ],
     "warnings": [],
     "flags": [],
@@ -792,7 +805,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (DAL #9, CGY #30). Jake Oettinger in goal for DAL (confirmed). Biggest edge over the last 5: xGF% 5v5 (DAL #7, CGY #32). DAL 1-2-0 in its last 3, CGY 0-1-2.",
+   "summary": "Not a top-7 vs bottom-7 matchup (DAL #8, CGY #30). Jake Oettinger in goal for DAL (confirmed). Biggest edge over the last 5: xGF% 5v5 (DAL #7, CGY #32). DAL 1-2-0 in its last 3, CGY 0-1-2.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22CGYDAL",
@@ -972,7 +985,7 @@
       "pts": 4,
       "opp_pts": 3,
       "extra": true,
-      "opp_power_rank": 25
+      "opp_power_rank": 27
      },
      {
       "game_id": 2026020572,
@@ -982,7 +995,7 @@
       "pts": 6,
       "opp_pts": 5,
       "extra": true,
-      "opp_power_rank": 21
+      "opp_power_rank": 22
      },
      {
       "game_id": 2026020556,
@@ -992,7 +1005,7 @@
       "pts": 4,
       "opp_pts": 3,
       "extra": true,
-      "opp_power_rank": 26
+      "opp_power_rank": 24
      }
     ],
     "trend_games": [
@@ -1055,9 +1068,11 @@
     "is_fav": false,
     "b2b": true,
     "power": {
-     "rank": 22,
+     "rank": 23,
      "own": 22,
-     "avg": 22.0
+     "avg": 24.0,
+     "espn": 26,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Jet Greaves",
@@ -1157,7 +1172,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 14
+      "opp_power_rank": 16
      },
      {
       "game_id": 2026020533,
@@ -1167,7 +1182,7 @@
       "pts": 4,
       "opp_pts": 1,
       "extra": false,
-      "opp_power_rank": 12
+      "opp_power_rank": 6
      }
     ],
     "trend_games": [
@@ -1230,9 +1245,11 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 11,
+     "rank": 13,
      "own": 11,
-     "avg": 11.0
+     "avg": 13.67,
+     "espn": 15,
+     "nhl_com": 15
     },
     "goalie": {
      "name": "Jacob Fowler",
@@ -1305,7 +1322,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "MTL #11 vs CBJ #22"
+      "detail": "MTL #13 vs CBJ #23"
      },
      {
       "rule": "A",
@@ -1327,7 +1344,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (MTL #11, CBJ #22)"
+     "Not a top-7 vs bottom-7 matchup (MTL #13, CBJ #23)"
     ],
     "warnings": [
      "Info: CBJ starting its backup goalie (Jet Greaves)"
@@ -1632,7 +1649,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (MTL #11, CBJ #22). Jacob Fowler in goal for MTL (confirmed). Biggest edge over the last 5: PP%+PK% (MTL #2, CBJ #29). MTL 2-0-1 in its last 3, CBJ 3-0-0; CBJ played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (MTL #13, CBJ #23). Jacob Fowler in goal for MTL (confirmed). Biggest edge over the last 5: PP%+PK% (MTL #2, CBJ #29). MTL 2-0-1 in its last 3, CBJ 3-0-0; CBJ played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22MTLCBJ",
@@ -1733,16 +1750,16 @@
    "venue": "Grand Casino Arena",
    "favorite": "home",
    "line": {
-    "details": "MIN -192",
+    "details": "MIN -205",
     "provider": "Draft Kings",
-    "ml_home": -192,
+    "ml_home": -205,
     "ml_away": null,
     "puck_line": -1.5,
-    "total": 5.5,
-    "fav_price": 0.6575
+    "total": 6.5,
+    "fav_price": 0.6721
    },
    "spread": {
-    "details": "MIN -192",
+    "details": "MIN -205",
     "provider": "Draft Kings",
     "puck_line": -1.5
    },
@@ -1799,7 +1816,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 11
+      "opp_power_rank": 13
      },
      {
       "game_id": 2026020564,
@@ -1809,7 +1826,7 @@
       "pts": 3,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 27
+      "opp_power_rank": 25
      },
      {
       "game_id": 2026020544,
@@ -1884,7 +1901,9 @@
     "power": {
      "rank": 3,
      "own": 3,
-     "avg": 3.0
+     "avg": 3.33,
+     "espn": 3,
+     "nhl_com": 4
     },
     "goalie": {
      "name": "Jesper Wallstedt",
@@ -1932,7 +1951,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-192"
+    "spread_text": "-205"
    },
    "away": {
     "id": "8",
@@ -1987,7 +2006,7 @@
       "pts": 2,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 14
+      "opp_power_rank": 16
      },
      {
       "game_id": 2026020572,
@@ -1997,7 +2016,7 @@
       "pts": 5,
       "opp_pts": 6,
       "extra": true,
-      "opp_power_rank": 22
+      "opp_power_rank": 23
      },
      {
       "game_id": 2026020554,
@@ -2007,7 +2026,7 @@
       "pts": 3,
       "opp_pts": 2,
       "extra": true,
-      "opp_power_rank": 20
+      "opp_power_rank": 21
      }
     ],
     "trend_games": [
@@ -2070,15 +2089,17 @@
     "is_fav": false,
     "b2b": false,
     "power": {
-     "rank": 21,
+     "rank": 22,
      "own": 21,
-     "avg": 21.0
+     "avg": 23.0,
+     "espn": 25,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Anton Forsberg",
      "last": "Forsberg",
      "espn_id": "3036851",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "backup",
     "regular_goalie_name": "D. Kuemper",
@@ -2108,6 +2129,13 @@
      "A. Laferriere"
     ],
     "injuries": [
+     {
+      "name": "Kevin Fiala",
+      "last": "Fiala",
+      "status": "Out",
+      "date": "2026-12-22T17:51Z",
+      "comment": "out"
+     },
      {
       "name": "Darcy Kuemper",
       "last": "Kuemper",
@@ -2141,7 +2169,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "MIN #3 vs LAK #21"
+      "detail": "MIN #3 vs LAK #22"
      },
      {
       "rule": "A",
@@ -2163,7 +2191,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (MIN #3, LAK #21)"
+     "Not a top-7 vs bottom-7 matchup (MIN #3, LAK #22)"
     ],
     "warnings": [
      "Info: LAK starting its backup goalie (Anton Forsberg)"
@@ -2468,13 +2496,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (MIN #3, LAK #21). Jesper Wallstedt in goal for MIN (confirmed). Biggest edge over the last 5: xGA/60 5v5 (MIN #1, LAK #25). MIN 2-0-1 in its last 3, LAK 1-1-1.",
+   "summary": "Not a top-7 vs bottom-7 matchup (MIN #3, LAK #22). Jesper Wallstedt in goal for MIN (confirmed). Biggest edge over the last 5: xGA/60 5v5 (MIN #1, LAK #25). MIN 2-0-1 in its last 3, LAK 1-1-1.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22LAMIN",
-    "fav_prob": 0.645,
-    "bid": 0.64,
-    "ask": 0.65
+    "fav_prob": 0.655,
+    "bid": 0.65,
+    "ask": 0.66
    },
    "readout": {
     "matchup": "LAK @ MIN",
@@ -2633,7 +2661,7 @@
       "pts": 2,
       "opp_pts": 8,
       "extra": false,
-      "opp_power_rank": 26
+      "opp_power_rank": 24
      }
     ],
     "trend_games": [
@@ -2696,9 +2724,11 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 15,
+     "rank": 14,
      "own": 15,
-     "avg": 15.0
+     "avg": 13.67,
+     "espn": 14,
+     "nhl_com": 12
     },
     "goalie": {
      "name": "Juuse Saros",
@@ -2793,7 +2823,7 @@
       "pts": 3,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 9
+      "opp_power_rank": 8
      },
      {
       "game_id": 2026020574,
@@ -2803,7 +2833,7 @@
       "pts": 4,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 9
+      "opp_power_rank": 8
      },
      {
       "game_id": 2026020542,
@@ -2813,7 +2843,7 @@
       "pts": 2,
       "opp_pts": 1,
       "extra": true,
-      "opp_power_rank": 16
+      "opp_power_rank": 18
      }
     ],
     "trend_games": [
@@ -2876,9 +2906,11 @@
     "is_fav": false,
     "b2b": false,
     "power": {
-     "rank": 23,
+     "rank": 20,
      "own": 23,
-     "avg": 23.0
+     "avg": 20.5,
+     "espn": 18,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Stuart Skinner",
@@ -2915,18 +2947,18 @@
     ],
     "injuries": [
      {
-      "name": "Elias Salomonsson",
-      "last": "Salomonsson",
-      "status": "Day-To-Day",
-      "date": "2026-12-21T02:00Z",
-      "comment": "day-to-day"
+      "name": "Tyrel Bauer",
+      "last": "Bauer",
+      "status": "Injured Reserve",
+      "date": "2026-12-22T18:40Z",
+      "comment": "Bauer (personal) was granted non-roster status and won't play against Nashville on Tuesday, Ken Wiebe of The Winnipeg Free Press reports."
      },
      {
-      "name": "Kyle Connor",
-      "last": "Connor",
-      "status": "Day-To-Day",
-      "date": "2026-12-21T01:55Z",
-      "comment": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press."
+      "name": "Elias Salomonsson",
+      "last": "Salomonsson",
+      "status": "Out",
+      "date": "2026-12-22T18:16Z",
+      "comment": "Salomonsson (undisclosed) is not expected to be in the lineup against the Predators on Tuesday."
      },
      {
       "name": "Nico Daws",
@@ -2945,9 +2977,7 @@
     ],
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "Kyle Connor"
-    ],
+    "key_questionable": [],
     "key_long_term": [
      "Dylan DeMelo"
     ],
@@ -2972,7 +3002,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "NSH #15 vs WPG #23"
+      "detail": "NSH #14 vs WPG #20"
      },
      {
       "rule": "A",
@@ -2994,7 +3024,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (NSH #15, WPG #23)"
+     "Not a top-7 vs bottom-7 matchup (NSH #14, WPG #20)"
     ],
     "warnings": [],
     "flags": [],
@@ -3297,7 +3327,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (NSH #15, WPG #23). Juuse Saros in goal for NSH (confirmed). Biggest edge over the last 5: xGA/60 5v5 (NSH #3, WPG #22). NSH 2-1-0 in its last 3, WPG 2-1-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (NSH #14, WPG #20). Juuse Saros in goal for NSH (confirmed). Biggest edge over the last 5: xGA/60 5v5 (NSH #3, WPG #22). NSH 2-1-0 in its last 3, WPG 2-1-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22WPGNSH",
@@ -3457,7 +3487,7 @@
       "pts": 2,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 12
+      "opp_power_rank": 6
      },
      {
       "game_id": 2026020564,
@@ -3540,15 +3570,17 @@
     "is_fav": false,
     "b2b": false,
     "power": {
-     "rank": 27,
+     "rank": 25,
      "own": 27,
-     "avg": 27.0
+     "avg": 24.0,
+     "espn": 21,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Ville Husso",
      "last": "Husso",
      "espn_id": "3151137",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "backup",
     "regular_goalie_name": "L. Dostal",
@@ -3676,7 +3708,7 @@
       "pts": 2,
       "opp_pts": 3,
       "extra": true,
-      "opp_power_rank": 18
+      "opp_power_rank": 17
      },
      {
       "game_id": 2026020550,
@@ -3686,7 +3718,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 28
+      "opp_power_rank": 26
      }
     ],
     "trend_games": [
@@ -3749,9 +3781,11 @@
     "is_fav": true,
     "b2b": true,
     "power": {
-     "rank": 6,
+     "rank": 7,
      "own": 6,
-     "avg": 6.0
+     "avg": 7.0,
+     "espn": 7,
+     "nhl_com": 8
     },
     "goalie": {
      "name": "Carter Hart",
@@ -3807,7 +3841,7 @@
     "scored": true,
     "fav": "VGK",
     "dog": "ANA",
-    "in_range": true,
+    "in_range": false,
     "qualified": false,
     "tier": "out",
     "tier_label": "No track",
@@ -3821,8 +3855,8 @@
      {
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
-      "pass": true,
-      "detail": "VGK #6 vs ANA #27"
+      "pass": false,
+      "detail": "VGK #7 vs ANA #25"
      },
      {
       "rule": "A",
@@ -3844,7 +3878,7 @@
      }
     ],
     "fails": [
-     "Score 21 (qualifies at 22)"
+     "Not a top-7 vs bottom-7 matchup (VGK #7, ANA #25)"
     ],
     "warnings": [
      "Info: ANA starting its backup goalie (Ville Husso)",
@@ -4150,7 +4184,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Score 21 (qualifies at 22). Carter Hart in goal for VGK (probable). Biggest edge over the last 5: xGA/60 5v5 (VGK #2, ANA #28). VGK 1-0-2 in its last 3, ANA 1-2-0; VGK played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (VGK #7, ANA #25). Carter Hart in goal for VGK (probable). Biggest edge over the last 5: xGA/60 5v5 (VGK #2, ANA #28). VGK 1-0-2 in its last 3, ANA 1-2-0; VGK played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22VGKANA",
@@ -4329,7 +4363,7 @@
       "pts": 1,
       "opp_pts": 4,
       "extra": false,
-      "opp_power_rank": 24
+      "opp_power_rank": 28
      },
      {
       "game_id": 2026020570,
@@ -4412,9 +4446,11 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 8,
+     "rank": 9,
      "own": 8,
-     "avg": 8.0
+     "avg": 9.33,
+     "espn": 10,
+     "nhl_com": 10
     },
     "goalie": {
      "name": "Andrei Vasilevskiy",
@@ -4547,7 +4583,7 @@
       "pts": 7,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 13
+      "opp_power_rank": 11
      },
      {
       "game_id": 2026020571,
@@ -4557,7 +4593,7 @@
       "pts": 5,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 10
+      "opp_power_rank": 12
      },
      {
       "game_id": 2026020551,
@@ -4567,7 +4603,7 @@
       "pts": 5,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 17
+      "opp_power_rank": 15
      }
     ],
     "trend_games": [
@@ -4630,9 +4666,11 @@
     "is_fav": false,
     "b2b": true,
     "power": {
-     "rank": 16,
+     "rank": 18,
      "own": 16,
-     "avg": 16.0
+     "avg": 18.0,
+     "espn": 20,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Joel Hofer",
@@ -4696,7 +4734,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "TBL #8 vs STL #16"
+      "detail": "TBL #9 vs STL #18"
      },
      {
       "rule": "A",
@@ -4718,7 +4756,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (TBL #8, STL #16)"
+     "Not a top-7 vs bottom-7 matchup (TBL #9, STL #18)"
     ],
     "warnings": [],
     "flags": [],
@@ -5021,7 +5059,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (TBL #8, STL #16). Andrei Vasilevskiy in goal for TBL (confirmed). TBL 2-1-0 in its last 3, STL 3-0-0; STL played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (TBL #9, STL #18). Andrei Vasilevskiy in goal for TBL (confirmed). TBL 2-1-0 in its last 3, STL 3-0-0; STL played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22STLTB",
@@ -5117,7 +5155,7 @@
       "pts": 4,
       "opp_pts": 5,
       "extra": true,
-      "opp_power_rank": 20
+      "opp_power_rank": 21
      },
      {
       "game_id": 2026020556,
@@ -5127,7 +5165,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 22
+      "opp_power_rank": 23
      }
     ],
     "trend_games": [
@@ -5190,9 +5228,11 @@
     "is_fav": false,
     "b2b": false,
     "power": {
-     "rank": 26,
+     "rank": 24,
      "own": 26,
-     "avg": 26.0
+     "avg": 24.0,
+     "espn": 22,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Philipp Grubauer",
@@ -5312,7 +5352,7 @@
       "pts": 4,
       "opp_pts": 3,
       "extra": true,
-      "opp_power_rank": 6
+      "opp_power_rank": 7
      },
      {
       "game_id": 2026020535,
@@ -5385,9 +5425,11 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 28,
+     "rank": 26,
      "own": 28,
-     "avg": 28.0
+     "avg": 25.5,
+     "espn": 23,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Alex Nedeljkovic",
@@ -5465,7 +5507,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "SJS #28 vs SEA #26"
+      "detail": "SJS #26 vs SEA #24"
      },
      {
       "rule": "A",
@@ -5487,7 +5529,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (SJS #28, SEA #26)"
+     "Not a top-7 vs bottom-7 matchup (SJS #26, SEA #24)"
     ],
     "warnings": [],
     "flags": [
@@ -5792,7 +5834,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (SJS #28, SEA #26). SJS start their backup goalie, Alex Nedeljkovic (regular: Y. Askarov). Biggest edge over the last 5: xGA/60 5v5 (SJS #11, SEA #29). SJS 3-0-0 in its last 3, SEA 0-0-3.",
+   "summary": "Not a top-7 vs bottom-7 matchup (SJS #26, SEA #24). SJS start their backup goalie, Alex Nedeljkovic (regular: Y. Askarov). Biggest edge over the last 5: xGA/60 5v5 (SJS #11, SEA #29). SJS 3-0-0 in its last 3, SEA 0-0-3.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22SJSEA",
@@ -5878,7 +5920,7 @@
       "pts": 5,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 26
+      "opp_power_rank": 24
      },
      {
       "game_id": 2026020554,
@@ -5888,7 +5930,7 @@
       "pts": 2,
       "opp_pts": 3,
       "extra": true,
-      "opp_power_rank": 21
+      "opp_power_rank": 22
      },
      {
       "game_id": 2026020540,
@@ -5898,7 +5940,7 @@
       "pts": 6,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 8
+      "opp_power_rank": 9
      }
     ],
     "trend_games": [
@@ -5961,9 +6003,11 @@
     "is_fav": false,
     "b2b": false,
     "power": {
-     "rank": 20,
+     "rank": 21,
      "own": 20,
-     "avg": 20.0
+     "avg": 22.0,
+     "espn": 24,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Sergei Murashov",
@@ -6107,7 +6151,7 @@
       "pts": 5,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 21
+      "opp_power_rank": 22
      },
      {
       "game_id": 2026020559,
@@ -6117,7 +6161,7 @@
       "pts": 4,
       "opp_pts": 3,
       "extra": true,
-      "opp_power_rank": 11
+      "opp_power_rank": 13
      },
      {
       "game_id": 2026020537,
@@ -6190,9 +6234,11 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 14,
+     "rank": 16,
      "own": 14,
-     "avg": 14.0
+     "avg": 15.5,
+     "espn": 17,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Colten Ellis",
@@ -6298,7 +6344,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "BUF #14 vs PIT #20"
+      "detail": "BUF #16 vs PIT #21"
      },
      {
       "rule": "A",
@@ -6320,7 +6366,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (BUF #14, PIT #20)"
+     "Not a top-7 vs bottom-7 matchup (BUF #16, PIT #21)"
     ],
     "warnings": [
      "Info: PIT starting its backup goalie (Sergei Murashov)"
@@ -6627,7 +6673,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (BUF #14, PIT #20). BUF start their backup goalie, Colten Ellis (regular: U. Luukkonen). Biggest edge over the last 5: xGF% 5v5 (BUF #5, PIT #24). BUF 3-0-0 in its last 3, PIT 2-0-1.",
+   "summary": "Not a top-7 vs bottom-7 matchup (BUF #16, PIT #21). BUF start their backup goalie, Colten Ellis (regular: U. Luukkonen). Biggest edge over the last 5: xGF% 5v5 (BUF #5, PIT #24). BUF 3-0-0 in its last 3, PIT 2-0-1.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22BUFPIT",
@@ -6713,7 +6759,7 @@
       "pts": 3,
       "opp_pts": 4,
       "extra": true,
-      "opp_power_rank": 18
+      "opp_power_rank": 17
      },
      {
       "game_id": 2026020561,
@@ -6723,7 +6769,7 @@
       "pts": 1,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 15
+      "opp_power_rank": 14
      },
      {
       "game_id": 2026020547,
@@ -6733,7 +6779,7 @@
       "pts": 2,
       "opp_pts": 4,
       "extra": false,
-      "opp_power_rank": 25
+      "opp_power_rank": 27
      }
     ],
     "trend_games": [
@@ -6798,7 +6844,9 @@
     "power": {
      "rank": 19,
      "own": 19,
-     "avg": 19.0
+     "avg": 19.0,
+     "espn": 19,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Joonas Korpisalo",
@@ -6915,7 +6963,7 @@
       "pts": 2,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 15
+      "opp_power_rank": 14
      },
      {
       "game_id": 2026020567,
@@ -6925,7 +6973,7 @@
       "pts": 5,
       "opp_pts": 2,
       "extra": false,
-      "opp_power_rank": 17
+      "opp_power_rank": 15
      },
      {
       "game_id": 2026020553,
@@ -7000,7 +7048,9 @@
     "power": {
      "rank": 2,
      "own": 2,
-     "avg": 2.0
+     "avg": 2.0,
+     "espn": 2,
+     "nhl_com": 2
     },
     "goalie": {
      "name": "Connor Hellebuyck",
@@ -7491,7 +7541,7 @@
       "pts": 4,
       "opp_pts": 1,
       "extra": false,
-      "opp_power_rank": 8
+      "opp_power_rank": 9
      },
      {
       "game_id": 2026020562,
@@ -7501,7 +7551,7 @@
       "pts": 2,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 25
+      "opp_power_rank": 27
      },
      {
       "game_id": 2026020555,
@@ -7511,7 +7561,7 @@
       "pts": 4,
       "opp_pts": 1,
       "extra": false,
-      "opp_power_rank": 10
+      "opp_power_rank": 12
      }
     ],
     "trend_games": [
@@ -7574,9 +7624,11 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 24,
+     "rank": 28,
      "own": 24,
-     "avg": 24.0
+     "avg": 27.0,
+     "espn": 30,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Michal Postava",
@@ -7615,9 +7667,9 @@
      {
       "name": "Ben Chiarot",
       "last": "Chiarot",
-      "status": "Day-To-Day",
-      "date": "2026-12-21T17:08Z",
-      "comment": "Chiarot (upper body) is considered questionable heading into Tuesday's matchup with Toronto, Ansar Khan of MLive.com reports."
+      "status": "Out",
+      "date": "2026-12-22T18:31Z",
+      "comment": "out"
      },
      {
       "name": "Sam Montembeault",
@@ -7635,10 +7687,10 @@
      }
     ],
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
+    "key_out": [
      "Ben Chiarot"
     ],
+    "key_questionable": [],
     "key_long_term": [],
     "spread_text": "-155"
    },
@@ -7695,7 +7747,7 @@
       "pts": 0,
       "opp_pts": 3,
       "extra": false,
-      "opp_power_rank": 10
+      "opp_power_rank": 12
      },
      {
       "game_id": 2026020570,
@@ -7705,7 +7757,7 @@
       "pts": 1,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 8
+      "opp_power_rank": 9
      },
      {
       "game_id": 2026020553,
@@ -7780,7 +7832,9 @@
     "power": {
      "rank": 29,
      "own": 29,
-     "avg": 29.0
+     "avg": 28.5,
+     "espn": 28,
+     "nhl_com": null
     },
     "goalie": {
      "name": "Anthony Stolarz",
@@ -7872,13 +7926,13 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "DET #24 vs TOR #29"
+      "detail": "DET #28 vs TOR #29"
      },
      {
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 16 of 40"
+      "detail": "Score 15 of 40"
      },
      {
       "rule": "Goalie",
@@ -7894,15 +7948,16 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (DET #24, TOR #29)"
+     "Not a top-7 vs bottom-7 matchup (DET #28, TOR #29)"
     ],
     "warnings": [
-     "Info: TOR starting its backup goalie (Anthony Stolarz)"
+     "Info: TOR starting its backup goalie (Anthony Stolarz)",
+     "DET key skater out: Ben Chiarot"
     ],
     "flags": [
      "DET backup goalie starting (Michal Postava)"
     ],
-    "score": 16,
+    "score": 15,
     "max": 40,
     "band": "red",
     "parts": [
@@ -7921,7 +7976,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 2,
+      "points": 1,
       "max": 4
      },
      {
@@ -8201,7 +8256,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (DET #24, TOR #29). DET start their backup goalie, Michal Postava (regular: J. Gibson). Biggest edge over the last 5: PP%+PK% (DET #1, TOR #28). DET 2-1-0 in its last 3, TOR 0-3-0; TOR played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (DET #28, TOR #29). DET start their backup goalie, Michal Postava (regular: J. Gibson). Biggest edge over the last 5: PP%+PK% (DET #1, TOR #28). DET 2-1-0 in its last 3, TOR 0-3-0; TOR played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22TORDET",
@@ -8297,7 +8352,7 @@
       "pts": 3,
       "opp_pts": 2,
       "extra": true,
-      "opp_power_rank": 6
+      "opp_power_rank": 7
      },
      {
       "game_id": 2026020548,
@@ -8370,9 +8425,11 @@
     "is_fav": false,
     "b2b": false,
     "power": {
-     "rank": 18,
+     "rank": 17,
      "own": 18,
-     "avg": 18.0
+     "avg": 16.67,
+     "espn": 16,
+     "nhl_com": 16
     },
     "goalie": {
      "name": "Semyon Varlamov",
@@ -8507,7 +8564,7 @@
       "pts": 1,
       "opp_pts": 4,
       "extra": false,
-      "opp_power_rank": 25
+      "opp_power_rank": 27
      },
      {
       "game_id": 2026020567,
@@ -8527,7 +8584,7 @@
       "pts": 3,
       "opp_pts": 5,
       "extra": false,
-      "opp_power_rank": 16
+      "opp_power_rank": 18
      }
     ],
     "trend_games": [
@@ -8590,9 +8647,11 @@
     "is_fav": true,
     "b2b": false,
     "power": {
-     "rank": 17,
+     "rank": 15,
      "own": 17,
-     "avg": 17.0
+     "avg": 14.33,
+     "espn": 13,
+     "nhl_com": 13
     },
     "goalie": {
      "name": "Jeremy Swayman",
@@ -8683,7 +8742,7 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "BOS #17 vs NYI #18"
+      "detail": "BOS #15 vs NYI #17"
      },
      {
       "rule": "A",
@@ -8705,7 +8764,7 @@
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (BOS #17, NYI #18)"
+     "Not a top-7 vs bottom-7 matchup (BOS #15, NYI #17)"
     ],
     "warnings": [
      "Info: NYI starting its backup goalie (Semyon Varlamov)",
@@ -9011,7 +9070,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (BOS #17, NYI #18). Jeremy Swayman in goal for BOS (probable). Biggest edge over the last 5: PP%+PK% (BOS #14, NYI #31). BOS 0-3-0 in its last 3, NYI 2-1-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (BOS #15, NYI #17). Jeremy Swayman in goal for BOS (probable). Biggest edge over the last 5: PP%+PK% (BOS #14, NYI #31). BOS 0-3-0 in its last 3, NYI 2-1-0.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC22BOSNYI",
@@ -9021,211 +9080,273 @@
    }
   }
  ],
- "notes": [
-  "No published power rankings saved yet: the consensus is our own rank only."
- ],
+ "notes": [],
  "summary": {
   "date": "2026-12-22",
   "date_label": "Tuesday, December 22",
   "kind": "board",
   "games": 11,
-  "in_range": 1,
+  "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Tue Dec 22, 10:01 AM PT"
+  "built_label": "Tue Dec 22, 10:48 AM PT"
  },
  "power_table": [
   {
    "abbr": "CAR",
    "rank": 1,
    "own": 1,
-   "avg": 1.0
+   "avg": 1.0,
+   "espn": 1,
+   "nhl_com": 1
   },
   {
    "abbr": "NJD",
    "rank": 2,
    "own": 2,
-   "avg": 2.0
+   "avg": 2.0,
+   "espn": 2,
+   "nhl_com": 2
   },
   {
    "abbr": "MIN",
    "rank": 3,
    "own": 3,
-   "avg": 3.0
+   "avg": 3.33,
+   "espn": 3,
+   "nhl_com": 4
   },
   {
    "abbr": "COL",
    "rank": 4,
    "own": 4,
-   "avg": 4.0
+   "avg": 4.67,
+   "espn": 4,
+   "nhl_com": 6
   },
   {
    "abbr": "OTT",
    "rank": 5,
    "own": 5,
-   "avg": 5.0
-  },
-  {
-   "abbr": "VGK",
-   "rank": 6,
-   "own": 6,
-   "avg": 6.0
-  },
-  {
-   "abbr": "UTA",
-   "rank": 7,
-   "own": 7,
-   "avg": 7.0
-  },
-  {
-   "abbr": "TBL",
-   "rank": 8,
-   "own": 8,
-   "avg": 8.0
-  },
-  {
-   "abbr": "DAL",
-   "rank": 9,
-   "own": 9,
-   "avg": 9.0
-  },
-  {
-   "abbr": "WSH",
-   "rank": 10,
-   "own": 10,
-   "avg": 10.0
-  },
-  {
-   "abbr": "MTL",
-   "rank": 11,
-   "own": 11,
-   "avg": 11.0
+   "avg": 5.33,
+   "espn": 6,
+   "nhl_com": 5
   },
   {
    "abbr": "EDM",
-   "rank": 12,
+   "rank": 6,
    "own": 12,
-   "avg": 12.0
+   "avg": 6.67,
+   "espn": 5,
+   "nhl_com": 3
+  },
+  {
+   "abbr": "VGK",
+   "rank": 7,
+   "own": 6,
+   "avg": 7.0,
+   "espn": 7,
+   "nhl_com": 8
+  },
+  {
+   "abbr": "DAL",
+   "rank": 8,
+   "own": 9,
+   "avg": 8.0,
+   "espn": 8,
+   "nhl_com": 7
+  },
+  {
+   "abbr": "TBL",
+   "rank": 9,
+   "own": 8,
+   "avg": 9.33,
+   "espn": 10,
+   "nhl_com": 10
+  },
+  {
+   "abbr": "UTA",
+   "rank": 10,
+   "own": 7,
+   "avg": 9.67,
+   "espn": 11,
+   "nhl_com": 11
   },
   {
    "abbr": "FLA",
-   "rank": 13,
+   "rank": 11,
    "own": 13,
-   "avg": 13.0
+   "avg": 10.33,
+   "espn": 9,
+   "nhl_com": 9
   },
   {
-   "abbr": "BUF",
-   "rank": 14,
-   "own": 14,
-   "avg": 14.0
+   "abbr": "WSH",
+   "rank": 12,
+   "own": 10,
+   "avg": 12.0,
+   "espn": 12,
+   "nhl_com": 14
+  },
+  {
+   "abbr": "MTL",
+   "rank": 13,
+   "own": 11,
+   "avg": 13.67,
+   "espn": 15,
+   "nhl_com": 15
   },
   {
    "abbr": "NSH",
-   "rank": 15,
+   "rank": 14,
    "own": 15,
-   "avg": 15.0
-  },
-  {
-   "abbr": "STL",
-   "rank": 16,
-   "own": 16,
-   "avg": 16.0
+   "avg": 13.67,
+   "espn": 14,
+   "nhl_com": 12
   },
   {
    "abbr": "BOS",
-   "rank": 17,
+   "rank": 15,
    "own": 17,
-   "avg": 17.0
+   "avg": 14.33,
+   "espn": 13,
+   "nhl_com": 13
+  },
+  {
+   "abbr": "BUF",
+   "rank": 16,
+   "own": 14,
+   "avg": 15.5,
+   "espn": 17,
+   "nhl_com": null
   },
   {
    "abbr": "NYI",
-   "rank": 18,
+   "rank": 17,
    "own": 18,
-   "avg": 18.0
+   "avg": 16.67,
+   "espn": 16,
+   "nhl_com": 16
+  },
+  {
+   "abbr": "STL",
+   "rank": 18,
+   "own": 16,
+   "avg": 18.0,
+   "espn": 20,
+   "nhl_com": null
   },
   {
    "abbr": "NYR",
    "rank": 19,
    "own": 19,
-   "avg": 19.0
-  },
-  {
-   "abbr": "PIT",
-   "rank": 20,
-   "own": 20,
-   "avg": 20.0
-  },
-  {
-   "abbr": "LAK",
-   "rank": 21,
-   "own": 21,
-   "avg": 21.0
-  },
-  {
-   "abbr": "CBJ",
-   "rank": 22,
-   "own": 22,
-   "avg": 22.0
+   "avg": 19.0,
+   "espn": 19,
+   "nhl_com": null
   },
   {
    "abbr": "WPG",
-   "rank": 23,
+   "rank": 20,
    "own": 23,
-   "avg": 23.0
+   "avg": 20.5,
+   "espn": 18,
+   "nhl_com": null
   },
   {
-   "abbr": "DET",
-   "rank": 24,
-   "own": 24,
-   "avg": 24.0
+   "abbr": "PIT",
+   "rank": 21,
+   "own": 20,
+   "avg": 22.0,
+   "espn": 24,
+   "nhl_com": null
   },
   {
-   "abbr": "PHI",
-   "rank": 25,
-   "own": 25,
-   "avg": 25.0
+   "abbr": "LAK",
+   "rank": 22,
+   "own": 21,
+   "avg": 23.0,
+   "espn": 25,
+   "nhl_com": null
+  },
+  {
+   "abbr": "CBJ",
+   "rank": 23,
+   "own": 22,
+   "avg": 24.0,
+   "espn": 26,
+   "nhl_com": null
   },
   {
    "abbr": "SEA",
-   "rank": 26,
+   "rank": 24,
    "own": 26,
-   "avg": 26.0
+   "avg": 24.0,
+   "espn": 22,
+   "nhl_com": null
   },
   {
    "abbr": "ANA",
-   "rank": 27,
+   "rank": 25,
    "own": 27,
-   "avg": 27.0
+   "avg": 24.0,
+   "espn": 21,
+   "nhl_com": null
   },
   {
    "abbr": "SJS",
-   "rank": 28,
+   "rank": 26,
    "own": 28,
-   "avg": 28.0
+   "avg": 25.5,
+   "espn": 23,
+   "nhl_com": null
+  },
+  {
+   "abbr": "PHI",
+   "rank": 27,
+   "own": 25,
+   "avg": 26.0,
+   "espn": 27,
+   "nhl_com": null
+  },
+  {
+   "abbr": "DET",
+   "rank": 28,
+   "own": 24,
+   "avg": 27.0,
+   "espn": 30,
+   "nhl_com": null
   },
   {
    "abbr": "TOR",
    "rank": 29,
    "own": 29,
-   "avg": 29.0
+   "avg": 28.5,
+   "espn": 28,
+   "nhl_com": null
   },
   {
    "abbr": "CGY",
    "rank": 30,
    "own": 30,
-   "avg": 30.0
+   "avg": 29.5,
+   "espn": 29,
+   "nhl_com": null
   },
   {
    "abbr": "CHI",
    "rank": 31,
    "own": 31,
-   "avg": 31.0
+   "avg": 31.0,
+   "espn": 31,
+   "nhl_com": null
   },
   {
    "abbr": "VAN",
    "rank": 32,
    "own": 32,
-   "avg": 32.0
+   "avg": 32.0,
+   "espn": 32,
+   "nhl_com": null
   }
  ]
 }
