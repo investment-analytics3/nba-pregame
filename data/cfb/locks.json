@@ -4964,7 +4964,7 @@
    "kick_pt": "Tue 10:30 AM PT",
    "day_et": "2026-12-22",
    "state": "in",
-   "detail": "6:12 - 3rd",
+   "detail": "0:43 - 3rd",
    "neutral": true,
    "venue": "Juan Ram\u00f3n Loubriel Stadium",
    "favorite": "away",
@@ -5353,6 +5353,394 @@
    "score": {
     "home": 7,
     "away": 3
+   }
+  }
+ },
+ "401874410": {
+  "at": "2026-12-22T13:01:01-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874410",
+   "kick_utc": "2026-12-22T22:00:00+00:00",
+   "kick_pt": "Tue 2:00 PM PT",
+   "day_et": "2026-12-22",
+   "state": "pre",
+   "detail": "12/22 - 5:00 PM EST",
+   "neutral": true,
+   "venue": "Acrisure Bounce House",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -10.5,
+   "open_spread": -7.5,
+   "line_source": "DraftKings",
+   "total": 50.5,
+   "fav_ml": -440.0,
+   "movement": 3.0,
+   "home": {
+    "code": 290,
+    "abbr": "GASO",
+    "name": "GA Southern",
+    "display": "Georgia Southern Eagles",
+    "season": {
+     "off_epa": 0.1187,
+     "off_sr": 0.46,
+     "def_epa": -0.1005,
+     "def_sr": 0.4068,
+     "games": 13,
+     "ranks": {
+      "off_epa": 35,
+      "off_sr": 38,
+      "def_epa": 16,
+      "def_sr": 41
+     }
+    },
+    "last3": {
+     "off_epa": 0.1879,
+     "off_sr": 0.4716,
+     "def_epa": -0.2599,
+     "def_sr": 0.3908,
+     "games": 3,
+     "ranks": {
+      "off_epa": 15,
+      "off_sr": 31,
+      "def_epa": 2,
+      "def_sr": 33
+     }
+    },
+    "net": 0.2192,
+    "net_rank": 11,
+    "record": "9-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 17,
+    "qb": {
+     "regular": "Max Johnson",
+     "dropbacks": 417,
+     "epa_db": 0.184,
+     "rank": 33
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 28,
+     "fpi": 51,
+     "own_net": 11
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.692
+   },
+   "away": {
+    "code": 2649,
+    "abbr": "TOL",
+    "name": "Toledo",
+    "display": "Toledo Rockets",
+    "season": {
+     "off_epa": 0.0715,
+     "off_sr": 0.4459,
+     "def_epa": -0.1066,
+     "def_sr": 0.3608,
+     "games": 13,
+     "ranks": {
+      "off_epa": 59,
+      "off_sr": 58,
+      "def_epa": 13,
+      "def_sr": 3
+     }
+    },
+    "last3": {
+     "off_epa": -0.0305,
+     "off_sr": 0.4245,
+     "def_epa": -0.135,
+     "def_sr": 0.358,
+     "games": 3,
+     "ranks": {
+      "off_epa": 93,
+      "off_sr": 82,
+      "def_epa": 14,
+      "def_sr": 9
+     }
+    },
+    "net": 0.1781,
+    "net_rank": 17,
+    "record": "11-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 17,
+    "qb": {
+     "regular": "John Alan Richter",
+     "dropbacks": 408,
+     "epa_db": 0.167,
+     "rank": 40
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 49,
+     "fpi": 82,
+     "own_net": 17
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.308
+   },
+   "fav": 290,
+   "dog": 2649,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 15 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 GASO last-3 top 25 in 2 of 4 \u00b7 \u2717 TOL last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 GASO season top half (1-69) in all four \u00b7 \u2717 TOL season top 25: Def EPA allowed #13, Def success allowed #3"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "TOL: consensus #49, ESPN FPI #82"
+     }
+    ],
+    "fails": [
+     "Score 15 (watch list from 18, qualifies at 28)"
+    ],
+    "hero": {
+     "score": 15,
+     "band": "red",
+     "parts": {
+      "fav_strength": 4,
+      "dog_weakness": 4,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for GASO yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC22TOLGASO",
+    "fav_prob": 0.795,
+    "bid": 0.79,
+    "ask": 0.8
+   },
+   "locked_at": "2026-12-22T13:01:01-08:00",
+   "readout": {
+    "matchup": "TOL @ GASO",
+    "fav": "GASO",
+    "dog": "TOL",
+    "summary": "No track: Analysis Score 15 (under 18), shown because every bowl gets a readout (Cure Bowl, Orlando). Straight-up, most previews take Georgia Southern (9-4, Sun Belt champion): Dimers 80.7% (32-21), TheRx Eagles -11 (31-14), Oddspedia Eagles to win. The spread leans Toledo: Covers (+11, says the market overreacts to opt-outs; Toledo's defense is 2nd in success rate allowed), Oddspedia (+10.5), two of three Sports Gambling Podcast hosts, and GameHaus and SportsGrid pick a Toledo upset. Toledo is without QB John Alan Richter (portal); Khamoni Robinson or Walter Moses starts, and OC Cris Reisert left for Georgia Tech. Georgia Southern lost ILB Rashon Myles Jr. for the season, with three starters questionable. Totals: Covers, VSiN, TheRx and Oddspedia all take the Under (52.5-54).",
+    "picks": [
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Georgia Southern (model win probability; best bets paywalled)",
+      "price": "GASO -292 / 80.7%",
+      "note": "Model projects Georgia Southern 32-21"
+     },
+     {
+      "source": "TheRx",
+      "side": "fav",
+      "bet": "Georgia Southern -11 (-115); Under 54 (-112)",
+      "price": "GASO ML -440 (Bovada)",
+      "note": "Toledo without its starting QB, will struggle to sustain drives"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Best bet Toledo +10.5 (-113); Georgia Southern ML; Under 52.5",
+      "price": "GASO ML -400",
+      "note": "Eagles win, Toledo defense keeps it within 10.5"
+     },
+     {
+      "source": "Covers (JD Yonke)",
+      "side": "dog",
+      "bet": "Under 53.5 (-110, top pick); Toledo +11 (to +10)",
+      "price": "GASO -450 / TOL +340",
+      "note": "Toledo roster mostly intact; elite Toledo defense; slow GASO pace"
+     },
+     {
+      "source": "GameHaus",
+      "side": "dog",
+      "bet": "Toledo to win (straight-up pick)",
+      "note": "Toledo defense and Zock's pass rush slow the Eagles"
+     },
+     {
+      "source": "SportsGrid",
+      "side": "dog",
+      "bet": "Listed among the 10 biggest bowl upsets (no bet)",
+      "note": "Eagles' scoring surge should regress vs elite Toledo D"
+     },
+     {
+      "source": "Sports Gambling Podcast",
+      "side": "dog",
+      "bet": "Spread only: Toledo +7.5 (2 of 3 hosts); one host Georgia Southern -7.5",
+      "note": "Hosts say 7.5 is too many points (taped Dec 15)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Dimers",
+      "fav": 32,
+      "dog": 21
+     },
+     {
+      "source": "TheRx",
+      "fav": 31,
+      "dog": 14
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 27,
+      "dog": 20
+     },
+     {
+      "source": "GameHaus",
+      "fav": 24,
+      "dog": 27
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Rashon Myles Jr. (ILB)",
+       "status": "Out",
+       "note": "Season-ending injury (SBR tracker, Dec 18 table)"
+      },
+      {
+       "player": "Colin Alexander (RT)",
+       "status": "Questionable",
+       "note": "SBR tracker (Dec 18 table)"
+      },
+      {
+       "player": "Jeremiah Ware (WR)",
+       "status": "Questionable",
+       "note": "SBR tracker (Dec 18 table)"
+      },
+      {
+       "player": "Jaylen Bentley (S)",
+       "status": "Questionable",
+       "note": "SBR tracker (Dec 18 table)"
+      },
+      {
+       "player": "Max Johnson (QB)",
+       "status": "Expected to play",
+       "note": "Final college game (VSiN, Dec 20)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "John Alan Richter (QB)",
+       "status": "Out",
+       "note": "Transferring; portal Jan 4 (Sports Betting Dime, Dec 22). Khamoni Robinson or Walter Moses starts (Covers Dec 21, VSiN Dec 20)"
+      },
+      {
+       "player": "CJ Miller (RB)",
+       "status": "Questionable",
+       "note": "Hurt in the MAC title game (SBR; TheRx Dec 19)"
+      },
+      {
+       "player": "Ibrahim Traore (LT)",
+       "status": "Questionable",
+       "note": "SBR tracker (Dec 18 table)"
+      }
+     ],
+     "note": "No official injury report. From Sports Betting Dime (Dec 22), SBR (Dec 18 table), Covers (Dec 21), VSiN (Dec 20), TheRx (Dec 19). Toledo OC Cris Reisert has left for Georgia Tech. Sports Betting Dime lists no Georgia Southern updates."
+    },
+    "sources": [
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_17_gaso_tol"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/college-football/toledo-georgia-southern-cure-bowl-2026/57927/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/cure-bowl-odds"
+     },
+     {
+      "site": "GameHaus",
+      "url": "https://thegamehaus.com/college-football/2026-staffdna-cure-bowl-preview/2026/12/11/"
+     },
+     {
+      "site": "SportsGrid",
+      "url": "https://www.sportsgrid.com/ncaaf/article/predicting-the-10-biggest-upsets-of-college-football-bowl-season"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/16/toledo-vs-georgia-southern-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "WTOC",
+      "url": "https://www.wtoc.com/2026/12/06/georgia-southern-head-orlando-staffdna-cure-bowl/"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/toledo-vs-georgia-southern-prediction-picks-dec-22-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/toledo-vs-georgia-southern-prediction-cure-bowl-december-22-2026/"
+     },
+     {
+      "site": "Sports Betting Dime (bowl opt-out tracker)",
+      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+     },
+     {
+      "site": "Sportsbook Review (opt-out tracker)",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     }
+    ],
+    "updated": "2026-12-22T06:10-08:00"
    }
   }
  }
