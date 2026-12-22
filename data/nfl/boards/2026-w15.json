@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 15,
- "built_at": "2026-12-21T15:15:49-08:00",
- "built_label": "Mon Dec 21, 3:15 PM PT",
+ "built_at": "2026-12-21T16:15:52-08:00",
+ "built_label": "Mon Dec 21, 4:15 PM PT",
  "games": [
   {
    "id": "401873139",
@@ -20,11 +20,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 36.5,
    "total_open": 45.5,
-   "fav_ml": -620.0,
+   "fav_ml": -640.0,
    "favorite": "home",
    "spread": -10.5,
    "movement": 8.0,
@@ -98,39 +98,39 @@
      "rank": 5
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
+    "key_out": [
      "Jaylon Moore"
     ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "L'Jarius Sneed",
-      "pos": "CB",
-      "status": "Questionable"
+      "name": "Harrison Butker",
+      "pos": "PK",
+      "status": "Out"
+     },
+     {
+      "name": "Diego Pounds",
+      "pos": "OT",
+      "status": "Out"
      },
      {
       "name": "Jaylon Moore",
       "pos": "OT",
-      "status": "Questionable"
+      "status": "Out"
      },
      {
-      "name": "Bryson Eason",
+      "name": "Omarr Norman-Lott",
       "pos": "DT",
-      "status": "Questionable"
+      "status": "Out"
      },
      {
-      "name": "Jeffrey Bassa",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Melvin Smith Jr.",
-      "pos": "CB",
-      "status": "Injured Reserve"
+      "name": "Garrett Nussmeier",
+      "pos": "QB",
+      "status": "Out"
      }
     ],
     "power": {
@@ -208,38 +208,38 @@
      "rank": 35
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
-     "DeMario Douglas"
+    "key_out": [
+     "Drake Maye"
     ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Karon Prunty",
+      "pos": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Drake Maye",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Channing Canada",
+      "pos": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Dametrious Crownover",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
       "name": "Caleb Lomu",
       "pos": "OT",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "status": "Questionable"
-     },
-     {
-      "name": "TreVeyon Henderson",
-      "pos": "RB",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "DeMario Douglas",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "A.J. Brown",
-      "pos": "WR",
       "status": "Injured Reserve"
      }
     ],
@@ -254,9 +254,9 @@
    "dog": "NE",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -265,7 +265,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 18 of 40"
+      "detail": "Score 17 of 40"
      },
      {
       "rule": "B",
@@ -276,8 +276,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "KC key starter out: Jaylon Moore"
      },
      {
       "rule": "Power",
@@ -316,18 +316,18 @@
      "def_epa"
     ],
     "fails": [
-     "Watch list: score 18 (qualifies at 28)"
+     "KC key starter out: Jaylon Moore"
     ],
     "failed": [
-     "Watch list: score 18 (qualifies at 28)"
+     "KC key starter out: Jaylon Moore"
     ],
     "hero": {
-     "score": 18,
-     "band": "yellow",
+     "score": 17,
+     "band": "red",
      "parts": {
       "fav_strength": 6,
       "dog_weakness": 6,
-      "health": 4,
+      "health": 3,
       "home": 1,
       "rest": 0,
       "form": 1
@@ -350,14 +350,6 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3, 7, 10"
-     },
-     {
-      "level": "yellow",
-      "text": "Favorite questionable: Jaylon Moore"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: DeMario Douglas"
      }
     ],
     "under": {
@@ -369,7 +361,7 @@
      "total_move": -9.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -453,310 +445,6 @@
      }
     ],
     "notes": "CBS Dajani + Dubin Chiefs -10.5; Sullivan Chiefs -10.5. BR Patriots: Sobleski only. SI pick is the Under 39 (total only): not counted. Yahoo Schwab Patriots +10.5. Not counted anywhere: Prisco (CBS) and Breech (CBS) score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces (LA Times Farmer, SB Nation Hart) and the syndicated Vikings Territory (Frey) ATS column (not Yahoo staff). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Sat Dec 19 update: Covers every-game ATS article now readable, Vasile Patriots +10.5 counted (Logan's underdog pick, where listed, is a separate expert); SI now counted from MacMillan's every-game ATS article (Chiefs -10.5), replacing his Road to 272 entry so he counts once (no ATS pick in Road to 272 for this game). CBS, Bleacher Report and Yahoo: no new week 15 ATS articles found; Thursday counts kept."
-   },
-   "readout": {
-    "matchup": "NE @ KC",
-    "fav": "KC",
-    "dog": "NE",
-    "summary": "Every source that names a winner takes Kansas City, with predicted margins from 3 to 17 points. The case is quarterback play and defense: Drake Maye is out, Tommy DeVito (chest/ribs) is questionable but still expected to start as of Monday morning, and New England managed nine points against Minnesota. Kansas City allows 16.6 points a game and is 5-0 at home. The caution is the Chiefs' own offense, which scored 10, 17 and 20 in its last three games and lost two of them; Patrick Mahomes has a hamstring strain but is set to play. VSiN takes the points on New England's strong run defense and Mahomes's recent interceptions, and Evan Lazar sees a 20-17 game. Totals split: SI and Sports Betting Dime like the under; Lineups, ClutchPoints and the CBS model the over. Wind is forecast.",
-    "picks": [
-     {
-      "source": "SI Betting",
-      "bet": "Under 38.5 (-115)",
-      "price": "KC -590 / NE +440",
-      "note": "Total only: KC defense strong, Chiefs struggle when forced to throw (Dec 16)"
-     },
-     {
-      "source": "FanDuel Research",
-      "side": "fav",
-      "bet": "Chiefs to win (numberFire model)",
-      "price": "KC 69.5%; KC -671 / NE +490",
-      "note": "Lists odds and trends only (Dec 17)"
-     },
-     {
-      "source": "Sports Betting Dime",
-      "side": "fav",
-      "bet": "Chiefs -10.5; Under 36.5",
-      "price": "KC -525",
-      "note": "Patriots limited without Maye; Chiefs better on efficiency and ball security"
-     },
-     {
-      "source": "Covers",
-      "side": "fav",
-      "bet": "Chiefs -10.5",
-      "price": "KC -600 / NE +450",
-      "note": "Bounce-back spot for the KC defense; wind and shaky Patriots QB play"
-     },
-     {
-      "source": "PredictEm",
-      "side": "fav",
-      "bet": "Chiefs -10.5",
-      "note": "KC 5-0 at home, four of those wins by 16 or more"
-     },
-     {
-      "source": "VSiN",
-      "side": "fav",
-      "bet": "Patriots +11 (-110); DeVito over 159.5 pass yards",
-      "price": "KC -630 / NE +475",
-      "note": "Expects a Chiefs win but takes the points: NE run defense, Mahomes INTs"
-     },
-     {
-      "source": "Lineups",
-      "side": "fav",
-      "bet": "Over 36.5 (-115)",
-      "note": "Over is the best bet; projects a Chiefs win"
-     },
-     {
-      "source": "ClutchPoints",
-      "side": "fav",
-      "bet": "Chiefs -10.5 (-115); Over 37 (-110)",
-      "note": "Shorthanded Patriots; Chiefs bounce back after losses to Bills and Bengals (Dec 21)"
-     },
-     {
-      "source": "Bleacher Nation",
-      "side": "fav",
-      "bet": "Chiefs to win; Patriots +10.5; Over 37.5",
-      "price": "KC -592 / NE +441",
-      "note": "Expects a Chiefs win but takes the points; cites betting records only (Dec 20)"
-     },
-     {
-      "source": "CBS Sports / SportsLine model",
-      "bet": "Over 36.5",
-      "price": "KC -621 / NE +457",
-      "note": "Total only: model projects 40 points; side pick is paywalled"
-     },
-     {
-      "source": "ESPN (12 experts)",
-      "side": "fav",
-      "bet": "Chiefs to win, 12 of 12",
-      "note": "Reiss 27-13; via Patriots.com roundup"
-     },
-     {
-      "source": "NFL.com (5 experts)",
-      "side": "fav",
-      "bet": "Chiefs to win, 5 of 5",
-      "note": "Kownack: DeVito's offense not explosive enough; via Patriots.com roundup"
-     },
-     {
-      "source": "CBS Sports (7 experts)",
-      "side": "fav",
-      "bet": "Chiefs to win, 7 of 7",
-      "note": "Prisco: Spagnuolo will confuse DeVito or Morton; via Patriots.com roundup"
-     },
-     {
-      "source": "Pro Football Talk (Florio)",
-      "side": "fav",
-      "bet": "Chiefs to win",
-      "note": "Cincinnati loss should motivate the Chiefs; via Patriots.com roundup"
-     },
-     {
-      "source": "Patriots.com (3 writers)",
-      "side": "fav",
-      "bet": "Chiefs to win, 3 of 3",
-      "note": "Mahomes likely to bounce back at home; Lazar sees it close"
-     }
-    ],
-    "scores": [
-     {
-      "source": "PredictEm",
-      "fav": 24,
-      "dog": 10
-     },
-     {
-      "source": "Lineups",
-      "fav": 24,
-      "dog": 13
-     },
-     {
-      "source": "ESPN (Reiss)",
-      "fav": 27,
-      "dog": 13
-     },
-     {
-      "source": "NFL.com (Bergman)",
-      "fav": 23,
-      "dog": 14
-     },
-     {
-      "source": "NFL.com (Cersosimo)",
-      "fav": 23,
-      "dog": 10
-     },
-     {
-      "source": "NFL.com (Filice)",
-      "fav": 30,
-      "dog": 13
-     },
-     {
-      "source": "NFL.com (Kownack)",
-      "fav": 27,
-      "dog": 16
-     },
-     {
-      "source": "NFL.com (Parr)",
-      "fav": 23,
-      "dog": 14
-     },
-     {
-      "source": "CBS Sports (Prisco)",
-      "fav": 26,
-      "dog": 13
-     },
-     {
-      "source": "Pro Football Talk (Florio)",
-      "fav": 24,
-      "dog": 10
-     },
-     {
-      "source": "Patriots.com (Perillo)",
-      "fav": 27,
-      "dog": 13
-     },
-     {
-      "source": "Patriots.com (Dussault)",
-      "fav": 27,
-      "dog": 13
-     },
-     {
-      "source": "Patriots.com (Lazar)",
-      "fav": 20,
-      "dog": 17
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Patrick Mahomes",
-       "status": "No designation",
-       "note": "QB, knee/hamstring; full practice (Dec 19 report), will play"
-      },
-      {
-       "player": "Jaylon Moore",
-       "status": "Questionable",
-       "note": "OL, ankle; limited, called precautionary (Dec 19)"
-      },
-      {
-       "player": "L'Jarius Sneed",
-       "status": "Questionable",
-       "note": "CB, knee; full practice, designated to return from IR (Dec 19)"
-      },
-      {
-       "player": "Omarr Norman-Lott",
-       "status": "Questionable",
-       "note": "DT, knee; limited (Dec 19)"
-      },
-      {
-       "player": "Bryson Eason",
-       "status": "Questionable",
-       "note": "DT, illness; missed Saturday (Dec 19)"
-      },
-      {
-       "player": "Jeff Bassa",
-       "status": "Questionable",
-       "note": "LB, ankle/shoulder; limited (Dec 19)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Drake Maye",
-       "status": "Out",
-       "note": "QB, fibula (Dec 19)"
-      },
-      {
-       "player": "Tommy DeVito",
-       "status": "Questionable",
-       "note": "QB, chest/ribs; limited (Dec 19 report); expected to start, Vrabel \"expecting him to go\" (SI Dec 21)"
-      },
-      {
-       "player": "TreVeyon Henderson",
-       "status": "Out",
-       "note": "RB, on injured reserve; downgraded Sunday (Dec 20)"
-      },
-      {
-       "player": "Caleb Lomu",
-       "status": "Out",
-       "note": "T, knee; did not practice (Dec 19)"
-      },
-      {
-       "player": "DeMario Douglas",
-       "status": "Questionable",
-       "note": "WR, ankle/hip; limited (Dec 19)"
-      },
-      {
-       "player": "A.J. Brown",
-       "status": "Out (IR)",
-       "note": "WR; regular season over (Dec 19-20)"
-      }
-     ],
-     "note": "Final injury report Saturday Dec 19 (Patriots.com, Yahoo Sports); Henderson downgraded Dec 20; DeVito update Dec 21 (SI). Official inactives come about 90 minutes before kickoff. If DeVito cannot start, rookie Behren Morton is next."
-    },
-    "sources": [
-     {
-      "site": "SI Betting",
-      "url": "https://www.si.com/betting/patriots-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
-     },
-     {
-      "site": "FanDuel Research",
-      "url": "https://www.fanduel.com/research/chiefs-vs-patriots-predictions-odds-picks-best-bets-for-nfl-week-15-monday-night-football-2026"
-     },
-     {
-      "site": "Sports Betting Dime",
-      "url": "https://www.sportsbettingdime.com/news/nfl/patriots-chiefs-predictions-picks-forecast-mnf-week-15/"
-     },
-     {
-      "site": "Covers",
-      "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026"
-     },
-     {
-      "site": "PredictEm",
-      "url": "https://www.predictem.com/nfl/patriots-at-chiefs-odds-nfl-pick-for-mnf-week-15/"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/nfl/patriots-vs-chiefs-predictions-week-15-monday-night-football-odds-picks-and-player-props/"
-     },
-     {
-      "site": "Lineups",
-      "url": "https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/"
-     },
-     {
-      "site": "CBS Sports",
-      "url": "https://www.cbssports.com/betting/news/patriots-chiefs-prediction-odds-time-week-15-monday-night-football-picks/"
-     },
-     {
-      "site": "Patriots.com expert roundup",
-      "url": "https://www.patriots.com/news/expert-predictions-week-15-picks-for-patriots-at-chiefs"
-     },
-     {
-      "site": "Patriots.com injury report",
-      "url": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs"
-     },
-     {
-      "site": "Yahoo Sports injury report",
-      "url": "https://sports.yahoo.com/nfl/articles/chiefs-patriots-week-15-final-203000095.html"
-     },
-     {
-      "site": "Yahoo Sports (Henderson)",
-      "url": "https://sports.yahoo.com/nfl/articles/patriots-downgrade-rb-treveyon-henderson-192906919.html"
-     },
-     {
-      "site": "Boston.com",
-      "url": "https://www.boston.com/sports/new-england-patriots/2026/12/19/patriots-chiefs-injury-report-week-15-tommy-devito/"
-     },
-     {
-      "site": "SI Betting (DeVito update)",
-      "url": "https://www.si.com/betting/tommy-devito-injury-update-betting-impact-for-patriots-vs-chiefs-in-nfl-week-15-2026"
-     },
-     {
-      "site": "ClutchPoints",
-      "url": "https://clutchpoints.com/betting/patriots-vs-chiefs-prediction-odds-pick-2026-week-15-monday-night-football"
-     },
-     {
-      "site": "Bleacher Nation",
-      "url": "https://www.bleachernation.com/picks/2026/12/20/chiefs-vs-patriots-prediction-week-15-odds-picks-moneyline-december-21-2026/"
-     }
-    ],
-    "updated": "2026-12-21T05:55-08:00"
    }
   },
   {
@@ -775,7 +463,7 @@
     "home": 21,
     "away": 31
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 50.5,
    "total_open": 47.5,
@@ -1455,7 +1143,7 @@
     "home": 17,
     "away": 25
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 40.5,
    "total_open": 43.5,
@@ -1549,6 +1237,11 @@
     "qb_reset": "Joe Milton III out",
     "injury_list": [
      {
+      "name": "Joe Milton III",
+      "pos": "QB",
+      "status": "Doubtful"
+     },
+     {
       "name": "Riq Woolen",
       "pos": "CB",
       "status": "Out"
@@ -1567,11 +1260,6 @@
       "name": "Darius Cooper",
       "pos": "WR",
       "status": "Out"
-     },
-     {
-      "name": "Joe Milton III",
-      "pos": "QB",
-      "status": "Doubtful"
      }
     ],
     "power": {
@@ -2239,7 +1927,7 @@
     "home": 34,
     "away": 28
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 55.5,
    "total_open": 51.5,
@@ -2675,7 +2363,7 @@
     "home": 45,
     "away": 20
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 56.5,
    "total_open": 47.5,
@@ -3111,7 +2799,7 @@
     "home": 28,
     "away": 7
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -10.5,
    "total": 45.5,
    "total_open": 45.5,
@@ -3776,7 +3464,7 @@
     "home": 10,
     "away": 16
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.0,
    "total": 40.5,
    "total_open": 43.5,
@@ -4225,7 +3913,7 @@
     "home": 21,
     "away": 13
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 41.5,
    "total_open": 40.5,
@@ -4681,7 +4369,7 @@
     "home": 13,
     "away": 13
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 39.5,
    "total_open": 45.5,
@@ -5136,7 +4824,7 @@
     "home": 20,
     "away": 32
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 45.5,
@@ -5833,7 +5521,7 @@
     "home": 20,
     "away": 14
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 48.5,
    "total_open": 47.5,
@@ -6280,7 +5968,7 @@
     "home": 21,
     "away": 22
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 46.5,
@@ -6716,7 +6404,7 @@
     "home": 14,
     "away": 35
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 42.5,
    "total_open": 41.5,
@@ -7156,7 +6844,7 @@
     "home": 30,
     "away": 23
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -5.5,
    "total": 52.5,
    "total_open": 52.5,
@@ -7588,7 +7276,7 @@
     "home": 30,
     "away": 31
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 46.5,
    "total_open": 41.5,
@@ -8272,7 +7960,7 @@
     "home": 24,
     "away": 27
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 47.5,
    "total_open": 46.5,
@@ -8736,9 +8424,9 @@
   "upcoming": 1,
   "tracked": 0,
   "qualified": 0,
-  "watch": 1,
+  "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 21, 3:15 PM PT"
+  "built_label": "Mon Dec 21, 4:15 PM PT"
  }
 }
