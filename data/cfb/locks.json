@@ -5365,7 +5365,7 @@
    "kick_pt": "Tue 2:00 PM PT",
    "day_et": "2026-12-22",
    "state": "in",
-   "detail": "10:38 - 3rd",
+   "detail": "5:53 - 3rd",
    "neutral": true,
    "venue": "Acrisure Bounce House",
    "favorite": "home",
@@ -5744,7 +5744,456 @@
    },
    "score": {
     "home": 14,
-    "away": 6
+    "away": 13
+   }
+  }
+ },
+ "401874411": {
+  "at": "2026-12-22T16:30:57-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874411",
+   "kick_utc": "2026-12-23T01:30:00+00:00",
+   "kick_pt": "Tue 5:30 PM PT",
+   "day_et": "2026-12-22",
+   "state": "pre",
+   "detail": "12/22 - 8:30 PM EST",
+   "neutral": true,
+   "venue": "Independence Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -9.5,
+   "open_spread": -4.5,
+   "line_source": "DraftKings",
+   "total": 47.5,
+   "fav_ml": -360.0,
+   "movement": 5.0,
+   "home": {
+    "code": 264,
+    "abbr": "WASH",
+    "name": "Washington",
+    "display": "Washington Huskies",
+    "season": {
+     "off_epa": 0.0663,
+     "off_sr": 0.4388,
+     "def_epa": -0.0549,
+     "def_sr": 0.3962,
+     "games": 12,
+     "ranks": {
+      "off_epa": 63,
+      "off_sr": 72,
+      "def_epa": 27,
+      "def_sr": 28
+     }
+    },
+    "last3": {
+     "off_epa": 0.0769,
+     "off_sr": 0.4286,
+     "def_epa": -0.0065,
+     "def_sr": 0.399,
+     "games": 3,
+     "ranks": {
+      "off_epa": 57,
+      "off_sr": 77,
+      "def_epa": 46,
+      "def_sr": 38
+     }
+    },
+    "net": 0.1212,
+    "net_rank": 32,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 24,
+    "qb": {
+     "regular": "Demond Williams Jr.",
+     "dropbacks": 365,
+     "epa_db": 0.057,
+     "rank": 74
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 31,
+     "fpi": 35,
+     "own_net": 32,
+     "ap": 19,
+     "cfp": 22
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.621
+   },
+   "away": {
+    "code": 9,
+    "abbr": "ASU",
+    "name": "Arizona St",
+    "display": "Arizona State Sun Devils",
+    "season": {
+     "off_epa": 0.0127,
+     "off_sr": 0.4414,
+     "def_epa": -0.0345,
+     "def_sr": 0.4212,
+     "games": 12,
+     "ranks": {
+      "off_epa": 91,
+      "off_sr": 67,
+      "def_epa": 35,
+      "def_sr": 57
+     }
+    },
+    "last3": {
+     "off_epa": -0.0196,
+     "off_sr": 0.443,
+     "def_epa": 0.0919,
+     "def_sr": 0.4815,
+     "games": 3,
+     "ranks": {
+      "off_epa": 89,
+      "off_sr": 61,
+      "def_epa": 93,
+      "def_sr": 120
+     }
+    },
+    "net": 0.0471,
+    "net_rank": 59,
+    "record": "6-6",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "L"
+    ],
+    "rest": 23,
+    "qb": {
+     "regular": "Jake Fette",
+     "dropbacks": 203,
+     "epa_db": -0.068,
+     "rank": 119
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 54,
+     "fpi": 54,
+     "own_net": 59
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.379
+   },
+   "fav": 264,
+   "dog": 9,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 16 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 WASH last-3 top 25 in 0 of 4 \u00b7 \u2717 ASU last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2717 WASH season outside 1-69: Off success #72 \u00b7 \u2713 ASU season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "ASU: consensus #54, ESPN FPI #54"
+     }
+    ],
+    "fails": [
+     "Score 16 (watch list from 18, qualifies at 28)"
+    ],
+    "hero": {
+     "score": 16,
+     "band": "red",
+     "parts": {
+      "fav_strength": 0,
+      "dog_weakness": 9,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for WASH yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC22ASUWASH",
+    "fav_prob": 0.775,
+    "bid": 0.77,
+    "ask": 0.78
+   },
+   "locked_at": "2026-12-22T16:30:57-08:00",
+   "readout": {
+    "matchup": "ASU @ WASH",
+    "fav": "WASH",
+    "dog": "ASU",
+    "summary": "No track: Analysis Score 16 (under 18), shown because every bowl gets a readout (Independence Bowl, Shreveport). Most previews expect Washington (8-4, 5-1 in its last six, including Indiana and Oregon) to win: numberFire 67%, predicted margins 6-11, with TheRx and PickDawgz laying -9.5. The case is Demond Williams Jr. against an ASU offense with true freshman Jake Fette and without WRs Omarion Miller and Reed Harris (131 catches between them). The contrarian side: VSiN takes ASU +9.5 and a small ASU moneyline (+275), citing its top-20 run defense and 4-1-1 ATS finish; Oddspedia and two Sports Gambling Podcast hosts also take ASU +6.5. Washington is shorter-handed than its 'full strength' label suggests: captain LB Jacob Manu, DT Derek Colman-Brusa and RBs Quaid Carr and Trey Cooley are out.",
+    "picks": [
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Prediction: Huskies win (67%)",
+      "price": "WASH -330 / ASU +260 (Dec 7)",
+      "note": "Model only; no written rationale"
+     },
+     {
+      "source": "TheRx",
+      "side": "fav",
+      "bet": "Washington -9.5 (-108); Under 49.5 (-110)",
+      "price": "WASH ML -340 (Bovada)",
+      "note": "Fette without usual targets; UW third-down defense 31.9%"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Best bet Arizona State +6.5 (-114); also Washington ML and Under 50.5",
+      "price": "WASH ML -230",
+      "note": "UW wins, ASU run defense keeps it within the number"
+     },
+     {
+      "source": "Bleacher Report",
+      "side": "fav",
+      "bet": "Washington -5.5 (spread pick, FanDuel line)",
+      "note": "QB edge: Williams led late upsets of Indiana, Oregon"
+     },
+     {
+      "source": "The GameHaus",
+      "side": "fav",
+      "bet": "Prediction: Washington 34, Arizona State 28",
+      "note": "ASU freshman QB, top receivers likely missing"
+     },
+     {
+      "source": "PickDawgz (Andrew Jett)",
+      "side": "fav",
+      "bet": "Washington -9.5 (-112)",
+      "note": "UW 5-1 last six; ASU 2-3 last five"
+     },
+     {
+      "source": "Sports Gambling Podcast",
+      "side": "dog",
+      "bet": "Spread only, panel 2-1: Green and Dant ASU +6.5, Kramer Washington -6.5",
+      "note": "Likes ASU's coach as an underdog"
+     },
+     {
+      "source": "VSiN (Zachary Cohen)",
+      "side": "dog",
+      "bet": "Arizona State +9.5 (-110, 1.5u); ASU ML +275 (0.5u)",
+      "price": "ASU +275",
+      "note": "Top-20 ASU run D, pressure; 4-1-1 ATS last six"
+     }
+    ],
+    "scores": [
+     {
+      "source": "TheRx",
+      "fav": 27,
+      "dog": 16
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 27,
+      "dog": 20
+     },
+     {
+      "source": "The GameHaus",
+      "fav": 34,
+      "dog": 28
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Demond Williams Jr. (QB)",
+       "status": "Expected to play",
+       "note": "Reaffirmed return for 2027 (Fox13, Dec 17)"
+      },
+      {
+       "player": "Jacob Manu (LB)",
+       "status": "Out",
+       "note": "Captain; injury (Sports Betting Dime, Dec 22)"
+      },
+      {
+       "player": "Derek Colman-Brusa (DT)",
+       "status": "Out",
+       "note": "Ankle surgery (Sports Betting Dime Dec 22; SBR)"
+      },
+      {
+       "player": "Quaid Carr (RB/KR)",
+       "status": "Out",
+       "note": "Wrist; ruled out Dec 14 (Sports Betting Dime)"
+      },
+      {
+       "player": "Trey Cooley (RB)",
+       "status": "Out",
+       "note": "Concussion vs Penn State (Sports Betting Dime, Dec 22)"
+      },
+      {
+       "player": "Julian McMahan (RB)",
+       "status": "Out for season",
+       "note": "Foot (Sports Betting Dime, Dec 22)"
+      },
+      {
+       "player": "Devin Hyde (EDGE)",
+       "status": "Transfer portal",
+       "note": "SBR tracker (Dec 18 table)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Jake Fette (QB)",
+       "status": "Expected to start",
+       "note": "True freshman, started the last five games (TheRx, Dec 19)"
+      },
+      {
+       "player": "Omarion Miller (WR)",
+       "status": "Out",
+       "note": "Confirmed by Dillingham (Sports Betting Dime Dec 22; SBR: hamstring)"
+      },
+      {
+       "player": "Reed Harris (WR)",
+       "status": "Declared for draft; expected to sit",
+       "note": "VSiN Dec 20; Arizona Sports Dec 19-20"
+      },
+      {
+       "player": "Jaren Hamilton (WR/KR)",
+       "status": "Out",
+       "note": "Knee (SBR tracker, Dec 18 table)"
+      },
+      {
+       "player": "Rodney Bimage Jr. (CB)",
+       "status": "Out for season",
+       "note": "Hurt Nov 7 vs Colorado (Sports Betting Dime, Dec 22)"
+      },
+      {
+       "player": "Lyrik Rawls (S)",
+       "status": "Out",
+       "note": "Shoulder (SBR tracker)"
+      },
+      {
+       "player": "Khamari Anderson (TE)",
+       "status": "Out for season",
+       "note": "SBR tracker"
+      },
+      {
+       "player": "Wade Helton (C/RG), Jarmaine Mitchell (OT), Zeth Thues (S)",
+       "status": "Questionable",
+       "note": "SBR tracker (Dec 18 table)"
+      },
+      {
+       "player": "Jalen Thompson (DL)",
+       "status": "Plans to play",
+       "note": "Sports Betting Dime, Dec 22"
+      },
+      {
+       "player": "Cutter Boley (QB), Adrian Wilson (S), AJ Ia (TE), Albert Smith (DE)",
+       "status": "Transfer portal",
+       "note": "SBR tracker"
+      },
+      {
+       "player": "CJ Fite (DT)",
+       "status": "Opt-out watch",
+       "note": "SBR tracker"
+      }
+     ],
+     "note": "No official injury report. From Sports Betting Dime (updated Dec 22, 1:17 AM ET), SBR (table Dec 18), VSiN (Dec 20), Arizona Sports (Dec 19-20), Fox13 (Dec 17), TheRx (Dec 19). VSiN calls Washington 'very close to full strength'; the trackers list the Manu, Colman-Brusa and RB absences. ASU's new OC Sean Brophy won't install his offense for the bowl."
+    },
+    "sources": [
+     {
+      "site": "FanDuel Research",
+      "url": "https://www.fanduel.com/research/washington-vs-arizona-state-independence-bowl-college-football-odds-picks-best-bets-for-12-22-2026"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/college-football/arizona-state-washington-independence-bowl-2026/57933/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/independence-bowl-odds"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25545116-college-football-bowl-2026-odds-picks-predictions-underrated-games-schedule"
+     },
+     {
+      "site": "The GameHaus",
+      "url": "https://thegamehaus.com/college-football/2026-radiance-technologies-independence-bowl-preview/2026/12/11/"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/16/arizona-state-vs-washington-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Arizona Sports",
+      "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/independence-bowl-jake-fette-demond-williams-washington"
+     },
+     {
+      "site": "Arizona Sports",
+      "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/raiden-vines-bright-reed-harris-bowl"
+     },
+     {
+      "site": "Fox13 Seattle",
+      "url": "https://www.fox13seattle.com/sports/demond-williams-returning-washington-2027"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/arizona-state-vs-washington-prediction-independence-bowl-december-22-2026/"
+     },
+     {
+      "site": "PickDawgz",
+      "url": "https://pickdawgz.com/college-football-picks/arizona-state-vs-washington-prediction-12-22-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "Sports Betting Dime (bowl opt-out tracker)",
+      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+     },
+     {
+      "site": "Sportsbook Review (opt-out tracker)",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     }
+    ],
+    "updated": "2026-12-22T06:10-08:00"
    }
   }
  }
