@@ -1,11 +1,11 @@
 {
  "date": "2026-12-23",
- "built_at": "2026-12-23T03:00:39-08:00",
+ "built_at": "2026-12-23T09:43:32-08:00",
  "retro": false,
  "metrics_through": "2026-12-22",
  "injury_source": "NBA official injury report",
- "injury_report_time": "2026-12-23T06:00:00-05:00",
- "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_00AM.pdf",
+ "injury_report_time": "2026-12-23T12:30:00-05:00",
+ "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_30PM.pdf",
  "first_tip_utc": "2026-12-24T00:00Z",
  "games": [
   {
@@ -117,7 +117,7 @@
     "injuries": [
      {
       "player": "Caleb Wilson",
-      "status": "Doubtful",
+      "status": "Out",
       "reason": "Injury: Right Metacarpal Fracture",
       "is_key": true,
       "key_info": {
@@ -147,8 +147,16 @@
      },
      {
       "player": "Noa Essengue",
-      "status": "Questionable",
+      "status": "Doubtful",
       "reason": "Injury: Left Hip Contusion",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Patrick Williams",
+      "status": "Questionable",
+      "reason": "Injury: Right Hamstring",
       "is_key": false,
       "key_info": null,
       "counts_as_out": false
@@ -272,7 +280,7 @@
      },
      {
       "player": "Keshad Johnson",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "G League two-way",
       "is_key": false,
       "key_info": null,
@@ -280,7 +288,7 @@
      },
      {
       "player": "Tre Donaldson",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "G League two-way",
       "is_key": false,
       "key_info": null,
@@ -288,7 +296,7 @@
      },
      {
       "player": "Vladislav Goldin",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "G League two-way",
       "is_key": false,
       "key_info": null,
@@ -873,17 +881,17 @@
       "counts_as_out": true
      },
      {
-      "player": "Isaiah Evans",
+      "player": "Joan Beringer",
       "status": "Out",
-      "reason": "GLeague-On Assignment",
+      "reason": "Injury: Left Knee Sprain",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
      },
      {
-      "player": "Joan Beringer",
+      "player": "Terrence ShannonJr",
       "status": "Out",
-      "reason": "Injury: Left Knee Sprain",
+      "reason": "Injury: Left Wrist Contusion",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -897,9 +905,9 @@
       "counts_as_out": false
      },
      {
-      "player": "Terrence ShannonJr",
-      "status": "Questionable",
-      "reason": "Injury: Left Wrist Contusion",
+      "player": "Isaiah Evans",
+      "status": "Available",
+      "reason": "GLeague-On Assignment",
       "is_key": false,
       "key_info": null,
       "counts_as_out": false
@@ -1088,8 +1096,8 @@
     "spread": 10.5,
     "details": "MIN -10.5",
     "provider": "DraftKings",
-    "ml_home": 348,
-    "ml_away": -449
+    "ml_home": 330,
+    "ml_away": -421
    },
    "favorite": "away",
    "scoring": {
@@ -1815,11 +1823,11 @@
      },
      {
       "player": "Rayan Rupert",
-      "status": "Doubtful",
+      "status": "Probable",
       "reason": "Personal Reasons",
       "is_key": false,
       "key_info": null,
-      "counts_as_out": true
+      "counts_as_out": false
      }
     ],
     "injuries_known": true,
@@ -1831,11 +1839,11 @@
    },
    "spread": {
     "favorite_id": "10",
-    "spread": 6.5,
-    "details": "HOU -6.5",
+    "spread": 5.5,
+    "details": "HOU -5.5",
     "provider": "DraftKings",
-    "ml_home": 206,
-    "ml_away": -250
+    "ml_home": 181,
+    "ml_away": -218
    },
    "favorite": "away",
    "scoring": {
@@ -2576,11 +2584,11 @@
      },
      {
       "player": "Amari Williams",
-      "status": "Questionable",
-      "reason": "G League two-way",
+      "status": "Out",
+      "reason": "Injury: Wisdom Teeth Extraction",
       "is_key": false,
       "key_info": null,
-      "counts_as_out": false
+      "counts_as_out": true
      },
      {
       "player": "Christopher Cenac Jr.",
@@ -2613,11 +2621,11 @@
    },
    "spread": {
     "favorite_id": "2",
-    "spread": 9.5,
-    "details": "BOS -9.5",
+    "spread": 10.5,
+    "details": "BOS -10.5",
     "provider": "DraftKings",
-    "ml_home": -403,
-    "ml_away": 317
+    "ml_home": -434,
+    "ml_away": 339
    },
    "favorite": "home",
    "scoring": {
@@ -3307,7 +3315,7 @@
     "injuries": [
      {
       "player": "Day'Ron Sharpe",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Injury: Right Hip Impingement",
       "is_key": true,
       "key_info": {
@@ -3331,17 +3339,15 @@
     ],
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [
-     "Day'Ron Sharpe"
-    ]
+    "key_questionable": []
    },
    "spread": {
     "favorite_id": "24",
     "spread": 11.5,
     "details": "SA -11.5",
     "provider": "DraftKings",
-    "ml_home": 398,
-    "ml_away": -524
+    "ml_home": 404,
+    "ml_away": -534
    },
    "favorite": "away",
    "scoring": {
@@ -4756,7 +4762,7 @@
      {
       "player": "Domantas Sabonis",
       "status": "Questionable",
-      "reason": "Injury: Left Left Thigh Soreness",
+      "reason": "Injury: Left Thigh Soreness",
       "is_key": true,
       "key_info": {
        "name": "Domantas Sabonis",
@@ -4803,11 +4809,11 @@
    },
    "spread": {
     "favorite_id": "6",
-    "spread": 5.5,
-    "details": "DAL -5.5",
+    "spread": 7.5,
+    "details": "DAL -7.5",
     "provider": "DraftKings",
-    "ml_home": 180,
-    "ml_away": -217
+    "ml_home": 242,
+    "ml_away": -297
    },
    "favorite": "away",
    "scoring": {
@@ -5497,11 +5503,11 @@
    },
    "spread": {
     "favorite_id": "9",
-    "spread": 5.5,
-    "details": "GS -5.5",
+    "spread": 4.5,
+    "details": "GS -4.5",
     "provider": "DraftKings",
-    "ml_home": 151,
-    "ml_away": -181
+    "ml_home": 146,
+    "ml_away": -174
    },
    "favorite": "away",
    "scoring": {
@@ -6206,6 +6212,14 @@
       "counts_as_out": true
      },
      {
+      "player": "Jase Richardson",
+      "status": "Out",
+      "reason": "Injury: Concussion",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
       "player": "Jonathan Isaac",
       "status": "Out",
       "reason": "Injury: Left Knee Injury Management",
@@ -6241,8 +6255,8 @@
     "spread": 3.5,
     "details": "ORL -3.5",
     "provider": "DraftKings",
-    "ml_home": -154,
-    "ml_away": 129
+    "ml_home": -161,
+    "ml_away": 135
    },
    "favorite": "home",
    "scoring": {
@@ -7000,11 +7014,11 @@
    },
    "spread": {
     "favorite_id": "18",
-    "spread": 7.5,
-    "details": "NY -7.5",
+    "spread": 6.5,
+    "details": "NY -6.5",
     "provider": "DraftKings",
-    "ml_home": -304,
-    "ml_away": 247
+    "ml_home": -250,
+    "ml_away": 206
    },
    "favorite": "home",
    "scoring": {
@@ -7701,11 +7715,11 @@
    },
    "spread": {
     "favorite_id": "13",
-    "spread": 4.5,
-    "details": "LAL -4.5",
+    "spread": 3.5,
+    "details": "LAL -3.5",
     "provider": "DraftKings",
-    "ml_home": -185,
-    "ml_away": 155
+    "ml_home": -173,
+    "ml_away": 145
    },
    "favorite": "home",
    "scoring": {
@@ -8300,7 +8314,7 @@
      {
       "player": "Jaylon Tyson",
       "status": "Questionable",
-      "reason": "Injury: Right Ankle Injury Management",
+      "reason": "Injury: Right Ankle Injury",
       "is_key": false,
       "key_info": null,
       "counts_as_out": false
@@ -8412,18 +8426,60 @@
       "opp_power_rank": 8
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "Anthony Davis",
+      "status": "Questionable",
+      "reason": "Injury: Midback Soreness",
+      "is_key": true,
+      "key_info": {
+       "name": "Anthony Davis",
+       "starts": 26,
+       "team_games": 30,
+       "mpg": 34.6,
+       "ppg": 24.3,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Jamir Watkins",
+      "status": "Out",
+      "reason": "Injury: Left ACLRepair/Surgery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Justin Champagnie",
+      "status": "Out",
+      "reason": "Injury: Right Foot Surgery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Tristan Vukcevic",
+      "status": "Out",
+      "reason": "Injury: Left Hip Impingement",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     }
+    ],
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": []
+    "key_questionable": [
+     "Anthony Davis"
+    ]
    },
    "spread": {
     "favorite_id": "5",
-    "spread": 7.5,
-    "details": "CLE -7.5",
+    "spread": 8.5,
+    "details": "CLE -8.5",
     "provider": "DraftKings",
-    "ml_home": 258,
-    "ml_away": -319
+    "ml_home": 270,
+    "ml_away": -336
    },
    "favorite": "away",
    "scoring": {
@@ -9154,11 +9210,11 @@
    },
    "spread": {
     "favorite_id": "1",
-    "spread": 1.5,
-    "details": "ATL -1.5",
+    "spread": 2.5,
+    "details": "ATL -2.5",
     "provider": "DraftKings",
-    "ml_home": -121,
-    "ml_away": 102
+    "ml_home": -134,
+    "ml_away": 114
    },
    "favorite": "home",
    "scoring": {
@@ -9766,7 +9822,7 @@
      {
       "player": "T.J. McConnell",
       "status": "Questionable",
-      "reason": "Injury: Left Hamstring Injury Management",
+      "reason": "Injury: Left Hamstring Injury",
       "is_key": false,
       "key_info": null,
       "counts_as_out": false
@@ -9954,11 +10010,11 @@
    },
    "spread": {
     "favorite_id": "21",
-    "spread": 3.5,
-    "details": "PHX -3.5",
+    "spread": 2.5,
+    "details": "PHX -2.5",
     "provider": "DraftKings",
-    "ml_home": -143,
-    "ml_away": 120
+    "ml_home": -135,
+    "ml_away": 114
    },
    "favorite": "home",
    "scoring": {
