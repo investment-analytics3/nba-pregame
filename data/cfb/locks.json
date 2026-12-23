@@ -6210,7 +6210,7 @@
    "kick_pt": "Wed 11:00 AM PT",
    "day_et": "2026-12-23",
    "state": "in",
-   "detail": "3:08 - 3rd",
+   "detail": "14:52 - 4th",
    "neutral": true,
    "venue": "Caesars Superdome",
    "favorite": "away",
@@ -6599,7 +6599,395 @@
    },
    "score": {
     "home": 10,
-    "away": 24
+    "away": 31
+   }
+  }
+ },
+ "401874413": {
+  "at": "2026-12-23T13:30:54-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874413",
+   "kick_utc": "2026-12-23T22:30:00+00:00",
+   "kick_pt": "Wed 2:30 PM PT",
+   "day_et": "2026-12-23",
+   "state": "pre",
+   "detail": "12/23 - 5:30 PM EST",
+   "neutral": true,
+   "venue": "Amon G. Carter Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -9.5,
+   "open_spread": -7.5,
+   "line_source": "DraftKings",
+   "total": 53.5,
+   "fav_ml": -345.0,
+   "movement": 2.0,
+   "home": {
+    "code": 2005,
+    "abbr": "AFA",
+    "name": "Air Force",
+    "display": "Air Force Falcons",
+    "season": {
+     "off_epa": 0.18,
+     "off_sr": 0.5146,
+     "def_epa": 0.0317,
+     "def_sr": 0.4283,
+     "games": 12,
+     "ranks": {
+      "off_epa": 17,
+      "off_sr": 4,
+      "def_epa": 70,
+      "def_sr": 68
+     }
+    },
+    "last3": {
+     "off_epa": 0.1525,
+     "off_sr": 0.4679,
+     "def_epa": -0.08,
+     "def_sr": 0.3916,
+     "games": 3,
+     "ranks": {
+      "off_epa": 27,
+      "off_sr": 34,
+      "def_epa": 27,
+      "def_sr": 34
+     }
+    },
+    "net": 0.1482,
+    "net_rank": 23,
+    "record": "9-3",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 26,
+    "qb": {
+     "regular": "Evan Medders",
+     "dropbacks": 53,
+     "epa_db": 0.48
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 47,
+     "fpi": 74,
+     "own_net": 23
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "qb_reset": "Evan Medders, 53 dropbacks this season",
+    "injury_list": [],
+    "fpi_win": 0.5
+   },
+   "away": {
+    "code": 2636,
+    "abbr": "UTSA",
+    "name": "UTSA",
+    "display": "UTSA Roadrunners",
+    "season": {
+     "off_epa": 0.1116,
+     "off_sr": 0.4515,
+     "def_epa": 0.0436,
+     "def_sr": 0.4247,
+     "games": 13,
+     "ranks": {
+      "off_epa": 38,
+      "off_sr": 48,
+      "def_epa": 79,
+      "def_sr": 60
+     }
+    },
+    "last3": {
+     "off_epa": -0.0551,
+     "off_sr": 0.3816,
+     "def_epa": 0.0272,
+     "def_sr": 0.3966,
+     "games": 3,
+     "ranks": {
+      "off_epa": 98,
+      "off_sr": 114,
+      "def_epa": 59,
+      "def_sr": 36
+     }
+    },
+    "net": 0.068,
+    "net_rank": 49,
+    "record": "11-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 17,
+    "qb": {
+     "regular": "Owen McCown",
+     "dropbacks": 411,
+     "epa_db": 0.061,
+     "rank": 73
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 60,
+     "fpi": 76,
+     "own_net": 49
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.5
+   },
+   "fav": 2005,
+   "dog": 2636,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 18 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 AFA last-3 top 25 in 0 of 4 \u00b7 \u2717 UTSA last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2717 AFA season outside 1-69: Def EPA allowed #70 \u00b7 \u2713 UTSA season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "UTSA: consensus #60, ESPN FPI #76"
+     }
+    ],
+    "fails": [
+     "Watch list: score 18 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 18,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 3,
+      "dog_weakness": 9,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "red",
+      "text": "Favorite QB change (Evan Medders, 53 dropbacks this season): call capped at Lean"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for AFA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC23UTSAAFA",
+    "fav_prob": 0.755,
+    "bid": 0.75,
+    "ask": 0.76
+   },
+   "locked_at": "2026-12-23T13:30:54-08:00",
+   "readout": {
+    "matchup": "UTSA @ AFA",
+    "fav": "AFA",
+    "dog": "UTSA",
+    "summary": "Most Armed Forces Bowl previews favor Air Force. Oddspedia, VSiN, The Game Haus and Covers' moneyline column take the Falcons, and the Dimers model gives them 78%. The key matchup is Air Force's nation-leading run game (335.9 yds/g) against a UTSA run defense ranked 104th; VSiN adds that service academies are 19-3 straight up in their last 22 bowls. UTSA (11-2, AAC champion) lost coach Jeff Traylor to Baylor, so DC Jess Loepp is the interim coach, and two starting offensive linemen are in the portal. Air Force has started QB Evan Medders since Liam Szarka's season-ending injury and is without FB Kemper Hodges and LB Blake Fletcher. The dissent is Covers' JD Yonke, who takes UTSA +9.5 and the Under 54.5.",
+    "picks": [
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Air Force -8.5 (-112) best bet; also AFA ML, lean Under 53.5",
+      "price": "AFA ML -320",
+      "note": "No. 1 rushing attack vs UTSA allowing 27.8 ppg"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "fav",
+      "bet": "Air Force -10",
+      "note": "Academies 19-3 SU in last 22 bowls"
+     },
+     {
+      "source": "The Game Haus",
+      "side": "fav",
+      "bet": "Air Force to win (score prediction)",
+      "note": "Run game controls clock vs 104th-ranked run defense"
+     },
+     {
+      "source": "Covers moneyline picks (Chris Vasile)",
+      "side": "fav",
+      "bet": "Air Force ML",
+      "price": "-270 (BetMGM)",
+      "note": "Interim UTSA staff vs the option"
+     },
+     {
+      "source": "Covers (JD Yonke)",
+      "side": "dog",
+      "bet": "UTSA +9.5 (spread pick); top pick Under 54.5",
+      "note": "Spread overinflated after Traylor's departure"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Air Force (model projection)",
+      "price": "78.0% win probability",
+      "note": "Projects about an 11-point AFA win"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 31,
+      "dog": 20
+     },
+     {
+      "source": "The Game Haus",
+      "fav": 28,
+      "dog": 23
+     },
+     {
+      "source": "Dimers",
+      "fav": 33,
+      "dog": 22
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Liam Szarka (QB)",
+       "status": "Out",
+       "note": "season-ending; Evan Medders starting (SBR Dec 22, Game Haus Dec 12)"
+      },
+      {
+       "player": "Rocco Conti (RB)",
+       "status": "Injured (ankle)",
+       "note": "listed as projected starter on the Dec 11 depth chart (SBD Dec 23)"
+      },
+      {
+       "player": "Kemper Hodges (FB)",
+       "status": "Out",
+       "note": "foot; off the bowl depth chart; second-leading rusher (SBR Dec 22, VSiN Dec 21)"
+      },
+      {
+       "player": "Blake Fletcher (LB)",
+       "status": "Out",
+       "note": "knee; off the bowl depth chart (SBR Dec 22)"
+      },
+      {
+       "player": "Noah Daniels (DT)",
+       "status": "Out",
+       "note": "season-ending (SBR Dec 22)"
+      },
+      {
+       "player": "Jon Ashford (OG)",
+       "status": "Out",
+       "note": "off the bowl depth chart (SBR Dec 22)"
+      },
+      {
+       "player": "Mike Thiessen (OC)",
+       "status": "Leaving for San Jose State",
+       "note": "still calling plays in the bowl (SBR Dec 22)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Jeff Traylor (HC)",
+       "status": "Left for Baylor",
+       "note": "DC Jess Loepp interim HC (SBR Dec 22, VSiN Dec 21)"
+      },
+      {
+       "player": "A'Marion Breland (LT), Davion Hurth (RG)",
+       "status": "Out",
+       "note": "transfer portal (SBR, Covers Dec 22)"
+      },
+      {
+       "player": "Cameron Upshaw Jr. (S), Eddy Smith (DE)",
+       "status": "Out",
+       "note": "transfer portal (SBR Dec 22)"
+      },
+      {
+       "player": "David Amador II (WR), DJ Allen Jr. (WR)",
+       "status": "Questionable",
+       "note": "SBR Dec 22"
+      },
+      {
+       "player": "Owen McCown (QB)",
+       "status": "Playing",
+       "note": "no opt-out reported"
+      }
+     ],
+     "note": "From the Sportsbook Review (Dec 22) and Sports Betting Dime (updated Dec 23) opt-out trackers and the Covers, VSiN and Game Haus previews; no official availability report. SBD lists Kemper Hodges as a QB; other sources call him a fullback."
+    },
+    "sources": [
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/armed-forces-bowl-odds"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/utsa-vs-air-force-prediction-armed-forces-bowl-december-23-2026/"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/utsa-vs-air-force-prediction-picks-odds-dec-23-2026"
+     },
+     {
+      "site": "Covers (moneyline picks)",
+      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-21-to-26-2026"
+     },
+     {
+      "site": "The Game Haus",
+      "url": "https://thegamehaus.com/college-football/2026-lockheed-martin-armed-forces-bowl-preview/2026/12/12/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_17_afa_utsa"
+     },
+     {
+      "site": "Sportsbook Review opt-out tracker",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     },
+     {
+      "site": "Sports Betting Dime opt-out tracker",
+      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+     }
+    ],
+    "updated": "2026-12-23T06:05-08:00"
    }
   }
  }
