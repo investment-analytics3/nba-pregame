@@ -1,407 +1,9 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-23T13:30:54-08:00",
- "built_label": "Wed Dec 23, 1:30 PM PT",
+ "built_at": "2026-12-23T14:31:03-08:00",
+ "built_label": "Wed Dec 23, 2:31 PM PT",
  "games": [
-  {
-   "id": "401874412",
-   "kick_utc": "2026-12-23T19:00:00+00:00",
-   "kick_pt": "Wed 11:00 AM PT",
-   "day_et": "2026-12-23",
-   "state": "in",
-   "detail": "14:52 - 4th",
-   "neutral": true,
-   "venue": "Caesars Superdome",
-   "favorite": "away",
-   "fav_home": false,
-   "spread": -6.0,
-   "open_spread": 1.5,
-   "line_source": "DraftKings",
-   "total": 48.5,
-   "fav_ml": -230.0,
-   "movement": 7.5,
-   "home": {
-    "code": 55,
-    "abbr": "JXST",
-    "name": "Jax State",
-    "display": "Jacksonville State Gamecocks",
-    "season": {
-     "off_epa": 0.0953,
-     "off_sr": 0.4728,
-     "def_epa": 0.0219,
-     "def_sr": 0.443,
-     "games": 13,
-     "ranks": {
-      "off_epa": 42,
-      "off_sr": 30,
-      "def_epa": 64,
-      "def_sr": 84
-     }
-    },
-    "last3": {
-     "off_epa": 0.1335,
-     "off_sr": 0.4635,
-     "def_epa": -0.0232,
-     "def_sr": 0.4492,
-     "games": 3,
-     "ranks": {
-      "off_epa": 40,
-      "off_sr": 38,
-      "def_epa": 40,
-      "def_sr": 84
-     }
-    },
-    "net": 0.0733,
-    "net_rank": 46,
-    "record": "10-3",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 18,
-    "qb": {
-     "regular": "Caden Creel",
-     "dropbacks": 370,
-     "epa_db": 0.192,
-     "rank": 31
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 63,
-     "fpi": 85,
-     "own_net": 46
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.469
-   },
-   "away": {
-    "code": 309,
-    "abbr": "UL",
-    "name": "Louisiana",
-    "display": "Louisiana Ragin' Cajuns",
-    "season": {
-     "off_epa": 0.1099,
-     "off_sr": 0.4734,
-     "def_epa": 0.016,
-     "def_sr": 0.4487,
-     "games": 12,
-     "ranks": {
-      "off_epa": 39,
-      "off_sr": 29,
-      "def_epa": 58,
-      "def_sr": 97
-     }
-    },
-    "last3": {
-     "off_epa": 0.2673,
-     "off_sr": 0.5497,
-     "def_epa": 0.0959,
-     "def_sr": 0.4735,
-     "games": 3,
-     "ranks": {
-      "off_epa": 6,
-      "off_sr": 2,
-      "def_epa": 96,
-      "def_sr": 112
-     }
-    },
-    "net": 0.094,
-    "net_rank": 40,
-    "record": "9-3",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 25,
-    "qb": {
-     "regular": "Lunch Winfield",
-     "dropbacks": 280,
-     "epa_db": 0.062,
-     "rank": 72
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 59,
-     "fpi": 82,
-     "own_net": 40
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.531
-   },
-   "fav": 309,
-   "dog": 55,
-   "scoring": {
-    "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 19 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 UL last-3 top 25 in 2 of 4 \u00b7 \u2717 JXST last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 UL season outside 1-69: Def success allowed #97 \u00b7 \u2713 JXST season top 25 in none"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "JXST: consensus #63, ESPN FPI #85"
-     }
-    ],
-    "fails": [
-     "Watch list: score 19 (qualifies at 28)"
-    ],
-    "hero": {
-     "score": 19,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 4,
-      "dog_weakness": 8,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "Watch list",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for UL yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC23ULLJVST",
-    "fav_prob": 0.675,
-    "bid": 0.67,
-    "ask": 0.68
-   },
-   "locked_at": "2026-12-23T10:01:02-08:00",
-   "readout": {
-    "matchup": "UL @ JXST",
-    "fav": "UL",
-    "dog": "JXST",
-    "summary": "Most New Orleans Bowl previews favor Louisiana by about a field goal. Oddspedia, TheRx and VSiN back UL against the spread, and Bleacher Report picks UL 26-21. They point to UL's run game (205.3 yds/g) and red-zone finishing (35 TDs on 46 trips) against a Jacksonville State run defense allowing 147.6 yds/g. The biggest absence is JXST QB Caden Creel (opted out, confirmed by his coach), so Jack Moran is expected to start. UL is missing leading rusher JJ Garner, TE Caden Jensen, CB Brent Gordon Jr. and DT Ashton Wright (all portal). The contrarian view is GameHaus, which picks JXST 23-17 behind its defense, but that was written before Creel's exit. numberFire also makes JXST a 50.2% coin-flip winner.",
-    "picks": [
-     {
-      "source": "Oddspedia",
-      "side": "fav",
-      "bet": "Louisiana -2.5 (-117) best bet; also UL ML, Under 50.5",
-      "price": "UL ML -146",
-      "note": "UL run game controls pace"
-     },
-     {
-      "source": "TheRx",
-      "side": "fav",
-      "bet": "Louisiana -3 (-110); Under 49",
-      "note": "Red-zone TD edge; Moran at QB for JXST"
-     },
-     {
-      "source": "VSiN (Adam Burke)",
-      "side": "fav",
-      "bet": "Louisiana -3",
-      "price": "Circa UL -3, total 49",
-      "note": "Creel out; JXST has no adequate QB replacement"
-     },
-     {
-      "source": "Bleacher Report (David Kenyon)",
-      "side": "fav",
-      "bet": "Louisiana to win (score prediction)",
-      "note": "Prediction only, Dec 9"
-     },
-     {
-      "source": "The GameHaus",
-      "side": "dog",
-      "bet": "Jacksonville State to win (score prediction)",
-      "note": "JXST held 6 of last 7 to 20 or fewer; written Dec 12"
-     },
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "dog",
-      "bet": "Projection only: JXST wins",
-      "price": "JXST 50.2% win probability; UL -150 / JXST +125",
-      "note": "Near coin flip"
-     },
-     {
-      "source": "Capper's Picks",
-      "bet": "Over 51.5",
-      "note": "Total only: UL's last five averaged 64.6 combined points"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Oddspedia",
-      "fav": 27,
-      "dog": 23
-     },
-     {
-      "source": "TheRx",
-      "fav": 24,
-      "dog": 20
-     },
-     {
-      "source": "Bleacher Report",
-      "fav": 26,
-      "dog": 21
-     },
-     {
-      "source": "The GameHaus",
-      "fav": 17,
-      "dog": 23
-     },
-     {
-      "source": "Capper's Picks",
-      "fav": 34,
-      "dog": 27
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "JJ Garner (RB)",
-       "status": "Out",
-       "note": "transfer portal; leading rusher 699 yds, 9 TD (TheRx Dec 19, SBR Dec 22)"
-      },
-      {
-       "player": "Brent Gordon Jr. (CB)",
-       "status": "Out",
-       "note": "transfer portal (TheRx Dec 19, SBR Dec 22)"
-      },
-      {
-       "player": "Caden Jensen (TE)",
-       "status": "Out",
-       "note": "transfer portal (SBR Dec 22)"
-      },
-      {
-       "player": "Ashton Wright (DT)",
-       "status": "Out",
-       "note": "transfer portal (SBR Dec 22)"
-      },
-      {
-       "player": "Lunch Winfield (QB)",
-       "status": "Expected to play",
-       "note": "full go after nearly a month off (VSiN Dec 21)"
-      },
-      {
-       "player": "Lake Bates (S)",
-       "status": "Questionable",
-       "note": "missed the finale (SBR Dec 22)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Caden Creel (QB)",
-       "status": "Out",
-       "note": "opted out, confirmed by coach Charles Kelly; 2,852 pass yds, 1,003 rush yds; Jack Moran expected to start (TheRx Dec 19, VSiN Dec 21, SBD Dec 23)"
-      },
-      {
-       "player": "Deondre Johnson (WR)",
-       "status": "Uncertain",
-       "note": "leading receiver; availability not guaranteed (VSiN Dec 21)"
-      },
-      {
-       "player": "Mac Sanders (LB)",
-       "status": "Out",
-       "note": "season-ending (SBR Dec 22)"
-      },
-      {
-       "player": "Tre'Quon Fegans (CB), Nii Addy (DT)",
-       "status": "Questionable",
-       "note": "missed the C-USA title game (SBR Dec 22)"
-      },
-      {
-       "player": "Several OL (Stancil, Johnson, Witt, Holmes, Bragg)",
-       "status": "Questionable",
-       "note": "SBR Dec 22"
-      }
-     ],
-     "note": "From the Sportsbook Review (Dec 22) and Sports Betting Dime (updated Dec 23) opt-out trackers, VSiN (Dec 21) and TheRx (Dec 19); no official availability report."
-    },
-    "sources": [
-     {
-      "site": "Oddspedia",
-      "url": "https://oddspedia.com/insights/college-football/new-orleans-bowl-odds"
-     },
-     {
-      "site": "TheRx",
-      "url": "https://www.therx.com/college-football/louisiana-jacksonville-state-new-orleans-bowl-2026/57943/"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/louisiana-vs-jacksonville-state-prediction-new-orleans-bowl-december-23-2026/"
-     },
-     {
-      "site": "Bleacher Report",
-      "url": "https://bleacherreport.com/articles/25542761-2026-non-playoff-college-football-bowl-predictions"
-     },
-     {
-      "site": "The GameHaus",
-      "url": "https://thegamehaus.com/college-football/2026-awm-new-orleans-bowl-preview/2026/12/12/"
-     },
-     {
-      "site": "FanDuel Research (numberFire)",
-      "url": "https://fanduel.com/research/louisiana-vs-jacksonville-state-new-orleans-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
-     },
-     {
-      "site": "Capper's Picks",
-      "url": "https://www.capperspicks.com/free-picks/college-football/louisiana-lafayette-ragin-cajuns-vs-jacksonville-state-gamecocks-betting-prediction-12-23-2026/"
-     },
-     {
-      "site": "Sportsbook Review opt-out tracker",
-      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
-     },
-     {
-      "site": "Sports Betting Dime opt-out tracker",
-      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
-     }
-    ],
-    "updated": "2026-12-23T06:05-08:00"
-   },
-   "score": {
-    "home": 10,
-    "away": 31
-   }
-  },
   {
    "id": "401874413",
    "kick_utc": "2026-12-23T22:30:00+00:00",
@@ -784,6 +386,10 @@
      }
     ],
     "updated": "2026-12-23T06:05-08:00"
+   },
+   "score": {
+    "home": 0,
+    "away": 0
    }
   },
   {
@@ -801,7 +407,7 @@
    "open_spread": -1.5,
    "line_source": "DraftKings",
    "total": 64.5,
-   "fav_ml": -115.0,
+   "fav_ml": -118.0,
    "movement": 0.0,
    "home": {
     "code": 204,
@@ -1770,9 +1376,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC24WYOTULN",
-    "fav_prob": 0.525,
+    "fav_prob": 0.53,
     "bid": 0.52,
-    "ask": 0.53
+    "ask": 0.54
    }
   },
   {
@@ -2003,7 +1609,7 @@
    "open_spread": -1.5,
    "line_source": "DraftKings",
    "total": 42.5,
-   "fav_ml": -135.0,
+   "fav_ml": -142.0,
    "movement": 1.0,
    "home": {
     "code": 77,
@@ -2641,7 +2247,7 @@
    "spread": -3.5,
    "open_spread": -2.5,
    "line_source": "DraftKings",
-   "total": 45.5,
+   "total": 46.5,
    "fav_ml": -175.0,
    "movement": 1.0,
    "home": {
@@ -3476,8 +3082,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC28DUKEARIZ",
-    "fav_prob": 0.655,
-    "bid": 0.65,
+    "fav_prob": 0.65,
+    "bid": 0.64,
     "ask": 0.66
    }
   },
@@ -3689,8 +3295,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC29ECUSCAR",
-    "fav_prob": 0.855,
-    "bid": 0.85,
+    "fav_prob": 0.85,
+    "bid": 0.84,
     "ask": 0.86
    }
   },
@@ -5432,9 +5038,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC31USCMISS",
-    "fav_prob": 0.52,
+    "fav_prob": 0.515,
     "bid": 0.51,
-    "ask": 0.53
+    "ask": 0.52
    }
   },
   {
@@ -6310,8 +5916,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN01TEXWAKE",
-    "fav_prob": 0.61,
-    "bid": 0.6,
+    "fav_prob": 0.615,
+    "bid": 0.61,
     "ask": 0.62
    }
   },
@@ -6956,8 +6562,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OHIONDSU",
-    "fav_prob": 0.775,
-    "bid": 0.77,
+    "fav_prob": 0.77,
+    "bid": 0.76,
     "ask": 0.78
    }
   },
@@ -13319,6 +12925,404 @@
     "home": 41,
     "away": 23
    }
+  },
+  {
+   "id": "401874412",
+   "kick_utc": "2026-12-23T19:00:00+00:00",
+   "kick_pt": "Wed 11:00 AM PT",
+   "day_et": "2026-12-23",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Caesars Superdome",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -6.0,
+   "open_spread": 1.5,
+   "line_source": "DraftKings",
+   "total": 48.5,
+   "fav_ml": -230.0,
+   "movement": 7.5,
+   "home": {
+    "code": 55,
+    "abbr": "JXST",
+    "name": "Jax State",
+    "display": "Jacksonville State Gamecocks",
+    "season": {
+     "off_epa": 0.0953,
+     "off_sr": 0.4728,
+     "def_epa": 0.0219,
+     "def_sr": 0.443,
+     "games": 13,
+     "ranks": {
+      "off_epa": 42,
+      "off_sr": 30,
+      "def_epa": 64,
+      "def_sr": 84
+     }
+    },
+    "last3": {
+     "off_epa": 0.1335,
+     "off_sr": 0.4635,
+     "def_epa": -0.0232,
+     "def_sr": 0.4492,
+     "games": 3,
+     "ranks": {
+      "off_epa": 40,
+      "off_sr": 38,
+      "def_epa": 40,
+      "def_sr": 84
+     }
+    },
+    "net": 0.0733,
+    "net_rank": 46,
+    "record": "10-3",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 18,
+    "qb": {
+     "regular": "Caden Creel",
+     "dropbacks": 370,
+     "epa_db": 0.192,
+     "rank": 31
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 63,
+     "fpi": 85,
+     "own_net": 46
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.469
+   },
+   "away": {
+    "code": 309,
+    "abbr": "UL",
+    "name": "Louisiana",
+    "display": "Louisiana Ragin' Cajuns",
+    "season": {
+     "off_epa": 0.1099,
+     "off_sr": 0.4734,
+     "def_epa": 0.016,
+     "def_sr": 0.4487,
+     "games": 12,
+     "ranks": {
+      "off_epa": 39,
+      "off_sr": 29,
+      "def_epa": 58,
+      "def_sr": 97
+     }
+    },
+    "last3": {
+     "off_epa": 0.2673,
+     "off_sr": 0.5497,
+     "def_epa": 0.0959,
+     "def_sr": 0.4735,
+     "games": 3,
+     "ranks": {
+      "off_epa": 6,
+      "off_sr": 2,
+      "def_epa": 96,
+      "def_sr": 112
+     }
+    },
+    "net": 0.094,
+    "net_rank": 40,
+    "record": "9-3",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 25,
+    "qb": {
+     "regular": "Lunch Winfield",
+     "dropbacks": 280,
+     "epa_db": 0.062,
+     "rank": 72
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 59,
+     "fpi": 82,
+     "own_net": 40
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.531
+   },
+   "fav": 309,
+   "dog": 55,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UL last-3 top 25 in 2 of 4 \u00b7 \u2717 JXST last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 UL season outside 1-69: Def success allowed #97 \u00b7 \u2713 JXST season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "JXST: consensus #63, ESPN FPI #85"
+     }
+    ],
+    "fails": [
+     "Watch list: score 19 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 4,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for UL yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC23ULLJVST",
+    "fav_prob": 0.675,
+    "bid": 0.67,
+    "ask": 0.68
+   },
+   "locked_at": "2026-12-23T10:01:02-08:00",
+   "readout": {
+    "matchup": "UL @ JXST",
+    "fav": "UL",
+    "dog": "JXST",
+    "summary": "Most New Orleans Bowl previews favor Louisiana by about a field goal. Oddspedia, TheRx and VSiN back UL against the spread, and Bleacher Report picks UL 26-21. They point to UL's run game (205.3 yds/g) and red-zone finishing (35 TDs on 46 trips) against a Jacksonville State run defense allowing 147.6 yds/g. The biggest absence is JXST QB Caden Creel (opted out, confirmed by his coach), so Jack Moran is expected to start. UL is missing leading rusher JJ Garner, TE Caden Jensen, CB Brent Gordon Jr. and DT Ashton Wright (all portal). The contrarian view is GameHaus, which picks JXST 23-17 behind its defense, but that was written before Creel's exit. numberFire also makes JXST a 50.2% coin-flip winner.",
+    "picks": [
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Louisiana -2.5 (-117) best bet; also UL ML, Under 50.5",
+      "price": "UL ML -146",
+      "note": "UL run game controls pace"
+     },
+     {
+      "source": "TheRx",
+      "side": "fav",
+      "bet": "Louisiana -3 (-110); Under 49",
+      "note": "Red-zone TD edge; Moran at QB for JXST"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "fav",
+      "bet": "Louisiana -3",
+      "price": "Circa UL -3, total 49",
+      "note": "Creel out; JXST has no adequate QB replacement"
+     },
+     {
+      "source": "Bleacher Report (David Kenyon)",
+      "side": "fav",
+      "bet": "Louisiana to win (score prediction)",
+      "note": "Prediction only, Dec 9"
+     },
+     {
+      "source": "The GameHaus",
+      "side": "dog",
+      "bet": "Jacksonville State to win (score prediction)",
+      "note": "JXST held 6 of last 7 to 20 or fewer; written Dec 12"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "dog",
+      "bet": "Projection only: JXST wins",
+      "price": "JXST 50.2% win probability; UL -150 / JXST +125",
+      "note": "Near coin flip"
+     },
+     {
+      "source": "Capper's Picks",
+      "bet": "Over 51.5",
+      "note": "Total only: UL's last five averaged 64.6 combined points"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 27,
+      "dog": 23
+     },
+     {
+      "source": "TheRx",
+      "fav": 24,
+      "dog": 20
+     },
+     {
+      "source": "Bleacher Report",
+      "fav": 26,
+      "dog": 21
+     },
+     {
+      "source": "The GameHaus",
+      "fav": 17,
+      "dog": 23
+     },
+     {
+      "source": "Capper's Picks",
+      "fav": 34,
+      "dog": 27
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "JJ Garner (RB)",
+       "status": "Out",
+       "note": "transfer portal; leading rusher 699 yds, 9 TD (TheRx Dec 19, SBR Dec 22)"
+      },
+      {
+       "player": "Brent Gordon Jr. (CB)",
+       "status": "Out",
+       "note": "transfer portal (TheRx Dec 19, SBR Dec 22)"
+      },
+      {
+       "player": "Caden Jensen (TE)",
+       "status": "Out",
+       "note": "transfer portal (SBR Dec 22)"
+      },
+      {
+       "player": "Ashton Wright (DT)",
+       "status": "Out",
+       "note": "transfer portal (SBR Dec 22)"
+      },
+      {
+       "player": "Lunch Winfield (QB)",
+       "status": "Expected to play",
+       "note": "full go after nearly a month off (VSiN Dec 21)"
+      },
+      {
+       "player": "Lake Bates (S)",
+       "status": "Questionable",
+       "note": "missed the finale (SBR Dec 22)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Caden Creel (QB)",
+       "status": "Out",
+       "note": "opted out, confirmed by coach Charles Kelly; 2,852 pass yds, 1,003 rush yds; Jack Moran expected to start (TheRx Dec 19, VSiN Dec 21, SBD Dec 23)"
+      },
+      {
+       "player": "Deondre Johnson (WR)",
+       "status": "Uncertain",
+       "note": "leading receiver; availability not guaranteed (VSiN Dec 21)"
+      },
+      {
+       "player": "Mac Sanders (LB)",
+       "status": "Out",
+       "note": "season-ending (SBR Dec 22)"
+      },
+      {
+       "player": "Tre'Quon Fegans (CB), Nii Addy (DT)",
+       "status": "Questionable",
+       "note": "missed the C-USA title game (SBR Dec 22)"
+      },
+      {
+       "player": "Several OL (Stancil, Johnson, Witt, Holmes, Bragg)",
+       "status": "Questionable",
+       "note": "SBR Dec 22"
+      }
+     ],
+     "note": "From the Sportsbook Review (Dec 22) and Sports Betting Dime (updated Dec 23) opt-out trackers, VSiN (Dec 21) and TheRx (Dec 19); no official availability report."
+    },
+    "sources": [
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/new-orleans-bowl-odds"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/college-football/louisiana-jacksonville-state-new-orleans-bowl-2026/57943/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/louisiana-vs-jacksonville-state-prediction-new-orleans-bowl-december-23-2026/"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25542761-2026-non-playoff-college-football-bowl-predictions"
+     },
+     {
+      "site": "The GameHaus",
+      "url": "https://thegamehaus.com/college-football/2026-awm-new-orleans-bowl-preview/2026/12/12/"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://fanduel.com/research/louisiana-vs-jacksonville-state-new-orleans-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
+     },
+     {
+      "site": "Capper's Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/louisiana-lafayette-ragin-cajuns-vs-jacksonville-state-gamecocks-betting-prediction-12-23-2026/"
+     },
+     {
+      "site": "Sportsbook Review opt-out tracker",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     },
+     {
+      "site": "Sports Betting Dime opt-out tracker",
+      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+     }
+    ],
+    "updated": "2026-12-23T06:05-08:00"
+   },
+   "score": {
+    "home": 25,
+    "away": 31
+   }
   }
  ],
  "notes": [],
@@ -13340,8 +13344,8 @@
   "range_short": "FBS games, any spread",
   "upcoming": 29,
   "qualified": 0,
-  "watch": 8,
+  "watch": 7,
   "other_fbs_games": 0,
-  "built_label": "Wed Dec 23, 1:30 PM PT"
+  "built_label": "Wed Dec 23, 2:31 PM PT"
  }
 }
