@@ -7797,8 +7797,8 @@
    "kick_utc": "2026-12-24T19:30:00+00:00",
    "kick_pt": "Thu 11:30 AM PT",
    "day_et": "2026-12-24",
-   "state": "in",
-   "detail": "2:10 - 4th",
+   "state": "post",
+   "detail": "Final",
    "neutral": true,
    "venue": "University Stadium (NM)",
    "favorite": "away",
@@ -8222,6 +8222,393 @@
    "score": {
     "home": 26,
     "away": 34
+   }
+  }
+ },
+ "401874416": {
+  "at": "2026-12-24T15:00:53-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874416",
+   "kick_utc": "2026-12-25T00:00:00+00:00",
+   "kick_pt": "Thu 4:00 PM PT",
+   "day_et": "2026-12-24",
+   "state": "pre",
+   "detail": "12/24 - 7:00 PM EST",
+   "neutral": true,
+   "venue": "Clarence T.C. Ching Athletics Complex",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -6.5,
+   "open_spread": -1.5,
+   "line_source": "DraftKings",
+   "total": 50.5,
+   "fav_ml": -238.0,
+   "movement": 5.0,
+   "home": {
+    "code": 2439,
+    "abbr": "UNLV",
+    "name": "UNLV",
+    "display": "UNLV Rebels",
+    "season": {
+     "off_epa": 0.0613,
+     "off_sr": 0.4218,
+     "def_epa": 0.0142,
+     "def_sr": 0.4213,
+     "games": 12,
+     "ranks": {
+      "off_epa": 65,
+      "off_sr": 100,
+      "def_epa": 57,
+      "def_sr": 58
+     }
+    },
+    "last3": {
+     "off_epa": 0.1162,
+     "off_sr": 0.4511,
+     "def_epa": -0.079,
+     "def_sr": 0.3842,
+     "games": 3,
+     "ranks": {
+      "off_epa": 44,
+      "off_sr": 49,
+      "def_epa": 28,
+      "def_sr": 25
+     }
+    },
+    "net": 0.047,
+    "net_rank": 60,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 25,
+    "qb": {
+     "regular": "Jackson Arnold",
+     "dropbacks": 332,
+     "epa_db": 0.076,
+     "rank": 69
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 69,
+     "fpi": 81,
+     "own_net": 60
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.568
+   },
+   "away": {
+    "code": 21,
+    "abbr": "SDSU",
+    "name": "San Diego St",
+    "display": "San Diego State Aztecs",
+    "season": {
+     "off_epa": -0.0157,
+     "off_sr": 0.3921,
+     "def_epa": 0.0546,
+     "def_sr": 0.4854,
+     "games": 13,
+     "ranks": {
+      "off_epa": 110,
+      "off_sr": 129,
+      "def_epa": 87,
+      "def_sr": 133
+     }
+    },
+    "last3": {
+     "off_epa": -0.0231,
+     "off_sr": 0.3687,
+     "def_epa": 0.0133,
+     "def_sr": 0.4348,
+     "games": 3,
+     "ranks": {
+      "off_epa": 91,
+      "off_sr": 121,
+      "def_epa": 54,
+      "def_sr": 76
+     }
+    },
+    "net": -0.0703,
+    "net_rank": 108,
+    "record": "6-7",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "L"
+    ],
+    "rest": 19,
+    "qb": {
+     "regular": "Stone Saunders",
+     "dropbacks": 186,
+     "epa_db": -0.09,
+     "rank": 124
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 104,
+     "fpi": 93,
+     "own_net": 108
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.432
+   },
+   "fav": 2439,
+   "dog": 21,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UNLV last-3 top 25 in 1 of 4 \u00b7 \u2717 SDSU last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2717 UNLV season outside 1-69: Off success #100 \u00b7 \u2713 SDSU season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "SDSU: consensus #104, ESPN FPI #93"
+     }
+    ],
+    "fails": [
+     "Watch list: score 19 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 1,
+      "dog_weakness": 11,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for UNLV yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC24SDSUUNLV",
+    "fav_prob": 0.695,
+    "bid": 0.69,
+    "ask": 0.7
+   },
+   "locked_at": "2026-12-24T15:00:53-08:00",
+   "readout": {
+    "matchup": "SDSU @ UNLV",
+    "fav": "UNLV",
+    "dog": "SDSU",
+    "summary": "Hawai'i Bowl. Seven of eight sources take UNLV, with predicted margins of 2 to 4 points. The Rebels (8-4, 6-2 MWC) have won three straight behind QB Jackson Arnold, the Mountain West Offensive Player of the Year (20 TD passes, 9 rushing TDs), and RB Jai'Den Thomas, the league's leading rusher. San Diego State (6-7) lost the Pac-12 title game and is missing receivers Jaylon Hawkins (portal) and Jordan Napier, TE Jackson Ford, LG Kalan Ellis and S Josh Hunter; Covers' Rob Paul notes the Aztecs rank outside the top 125 in offensive and defensive success rate. UNLV loses LB Elias Rudolph to an opt-out. The dissent: Predictem picks SDSU 24-23 behind its run game against UNLV's 118th-ranked run defense, and Statz's model, while picking UNLV, leans SDSU +2.5. Lines run UNLV -2.5 to -3, about -127 to -152.",
+    "picks": [
+     {
+      "source": "Covers (Geoff Clark)",
+      "side": "fav",
+      "bet": "UNLV -2.5 (playable to -4)",
+      "note": "Arnold and Thomas both expected; SDSU down two WRs and a TE"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "fav",
+      "bet": "UNLV -2.5; UNLV ML",
+      "price": "UNLV -127 (BetMGM)",
+      "note": "SDSU starters hurt or in the portal; outside top 125 in success rate"
+     },
+     {
+      "source": "Covers (Chris Vasile)",
+      "side": "fav",
+      "bet": "UNLV ML",
+      "price": "UNLV -127 (BetMGM)",
+      "note": "SDSU off a title-game loss; UNLV's steadier offense the narrow edge"
+     },
+     {
+      "source": "Pickswise (Aaron Taylor)",
+      "side": "fav",
+      "bet": "UNLV -2.5 (-110), playable to -4.5",
+      "note": "Three straight wins; SDSU bottom-five pass defense and portal losses"
+     },
+     {
+      "source": "Oddspedia (Chris Roberts)",
+      "side": "fav",
+      "bet": "UNLV -2.5 (-110); lean Over 50.5",
+      "price": "UNLV -130 / SDSU +110",
+      "note": "UNLV offense vs a defense allowing 30 ppg; beat Hawaii 21-6 at the venue"
+     },
+     {
+      "source": "Statz model",
+      "side": "fav",
+      "bet": "UNLV to win (54%); spread lean SDSU +2.5; Under 51.5",
+      "price": "UNLV 54%",
+      "note": "Model line UNLV -2"
+     },
+     {
+      "source": "Dimers model",
+      "side": "fav",
+      "bet": "UNLV to win (no free bet listed)",
+      "price": "UNLV -152 (61.4%)",
+      "note": "Model win probability"
+     },
+     {
+      "source": "Predictem (Rich Crew)",
+      "side": "dog",
+      "bet": "San Diego State +2.5",
+      "note": "SDSU run game vs UNLV run D 118th (186.5 ypg)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 28,
+      "dog": 24
+     },
+     {
+      "source": "Statz",
+      "fav": 26,
+      "dog": 24
+     },
+     {
+      "source": "Dimers",
+      "fav": 28,
+      "dog": 24
+     },
+     {
+      "source": "Predictem",
+      "fav": 23,
+      "dog": 24
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Elias Rudolph",
+       "status": "Out",
+       "note": "LB/DE, opt-out, plans to transfer (SBD Dec 23; Predictem Dec 22 lists him as DE)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Bert Emanuel Jr.",
+       "status": "Out",
+       "note": "WR, injury, will miss the game (Predictem, Dec 22)"
+      },
+      {
+       "player": "Jaylon Hawkins",
+       "status": "Out",
+       "note": "WR/KR, transfer portal; school confirmed (SBD, Dec 23)"
+      },
+      {
+       "player": "Jordan Napier",
+       "status": "Out",
+       "note": "WR, left the team ahead of entering the portal (Predictem Dec 22; SBD Dec 23)"
+      },
+      {
+       "player": "Jackson Ford",
+       "status": "Out",
+       "note": "TE, left the team ahead of entering the portal (Predictem Dec 22; SBD Dec 23)"
+      },
+      {
+       "player": "Kalan Ellis",
+       "status": "Out",
+       "note": "LG, expected to miss per school's Dec 16 notes (SBD, Dec 23)"
+      },
+      {
+       "player": "Josh Hunter",
+       "status": "Out",
+       "note": "S, upper-body injury, out for the season (SBD, Dec 23)"
+      },
+      {
+       "player": "Mike Lindsey",
+       "status": "Out",
+       "note": "DB, no longer on the roster (Predictem, Dec 22)"
+      }
+     ],
+     "note": "From the Sports Betting Dime opt-out tracker (updated Dec 23) and Covers. No official availability report. UNLV QB Jackson Arnold and RB Jai'Den Thomas expected to play (Covers, Dec 23)."
+    },
+    "sources": [
+     {
+      "site": "Covers (ATS picks)",
+      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-21-to-26-2026"
+     },
+     {
+      "site": "Covers (moneyline picks)",
+      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-21-to-26-2026"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/games/unlv-san-diego-state-college-football-2026-12-24-1900/picks/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/hawaii-bowl-odds"
+     },
+     {
+      "site": "Statz",
+      "url": "https://statz.ai/college-football/news/san-diego-state-vs-unlv-prediction-picks-odds-december-24-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_17_unlv_sdsu"
+     },
+     {
+      "site": "Guaranteed Sport Picks (records, QB stats)",
+      "url": "https://guaranteedsportpicks.com/insights/hawaii-bowl-2026"
+     },
+     {
+      "site": "Sports Betting Dime (opt-out tracker)",
+      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/college-football/san-diego-state-vs-unlv-hawaii-bowl-preview-christmas-eve/"
+     }
+    ],
+    "updated": "2026-12-24T06:05-08:00"
    }
   }
  }
