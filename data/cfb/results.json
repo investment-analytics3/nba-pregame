@@ -2783,8 +2783,8 @@
    "opponent": "PITT",
    "fav_site": "neutral",
    "fav_side": "away",
-   "line": "-4.5",
-   "line_num": 4.5,
+   "line": "-5.5",
+   "line_num": 5.5,
    "tier": "watch",
    "tier_label": "Watch list",
    "route": "",
@@ -3157,10 +3157,10 @@
    "period_label": "Bowls & CFP",
    "date": "2026-12-24",
    "start_utc": "2026-12-24T19:30:00+00:00",
-   "favorite": "WYO",
-   "opponent": "TULN",
+   "favorite": "TULN",
+   "opponent": "WYO",
    "fav_site": "neutral",
-   "fav_side": "away",
+   "fav_side": "home",
    "line": "-1.5",
    "line_num": 1.5,
    "tier": "out",
@@ -3170,66 +3170,20 @@
    "band": "red",
    "flag": "No",
    "fav_team": {
-    "record": "7-5",
-    "form": "LL",
-    "pr": 101,
-    "rest": "26 days",
-    "rest_days": 26
-   },
-   "opp_team": {
     "record": "6-6",
     "form": "WL",
     "pr": 107,
     "rest": "25 days",
     "rest_days": 25
    },
-   "fav_metrics": {
-    "season": {
-     "off_epa": {
-      "v": "+0.040",
-      "r": 81,
-      "c": "yellow"
-     },
-     "off_sr": {
-      "v": "45.8%",
-      "r": 39,
-      "c": "yellow"
-     },
-     "def_epa": {
-      "v": "+0.064",
-      "r": 95,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "46.0%",
-      "r": 114,
-      "c": "red"
-     }
-    },
-    "last3": {
-     "off_epa": {
-      "v": "-0.023",
-      "r": 90,
-      "c": "yellow"
-     },
-     "off_sr": {
-      "v": "43.3%",
-      "r": 76,
-      "c": "yellow"
-     },
-     "def_epa": {
-      "v": "+0.060",
-      "r": 77,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "45.7%",
-      "r": 95,
-      "c": "yellow"
-     }
-    }
+   "opp_team": {
+    "record": "7-5",
+    "form": "LL",
+    "pr": 101,
+    "rest": "26 days",
+    "rest_days": 26
    },
-   "opp_metrics": {
+   "fav_metrics": {
     "season": {
      "off_epa": {
       "v": "+0.009",
@@ -3239,7 +3193,7 @@
      "off_sr": {
       "v": "39.8%",
       "r": 119,
-      "c": "green"
+      "c": "red"
      },
      "def_epa": {
       "v": "+0.080",
@@ -3249,7 +3203,7 @@
      "def_sr": {
       "v": "46.5%",
       "r": 120,
-      "c": "green"
+      "c": "red"
      }
     },
     "last3": {
@@ -3271,6 +3225,52 @@
      "def_sr": {
       "v": "45.6%",
       "r": 93,
+      "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
+    "season": {
+     "off_epa": {
+      "v": "+0.040",
+      "r": 81,
+      "c": "yellow"
+     },
+     "off_sr": {
+      "v": "45.8%",
+      "r": 39,
+      "c": "yellow"
+     },
+     "def_epa": {
+      "v": "+0.064",
+      "r": 95,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "46.0%",
+      "r": 114,
+      "c": "green"
+     }
+    },
+    "last3": {
+     "off_epa": {
+      "v": "-0.023",
+      "r": 90,
+      "c": "yellow"
+     },
+     "off_sr": {
+      "v": "43.3%",
+      "r": 76,
+      "c": "yellow"
+     },
+     "def_epa": {
+      "v": "+0.060",
+      "r": 77,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "45.7%",
+      "r": 95,
       "c": "yellow"
      }
     }
