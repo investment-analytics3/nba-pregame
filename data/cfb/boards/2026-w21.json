@@ -1,390 +1,16 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-23T19:46:15-08:00",
- "built_label": "Wed Dec 23, 7:46 PM PT",
+ "built_at": "2026-12-23T21:01:01-08:00",
+ "built_label": "Wed Dec 23, 9:01 PM PT",
  "games": [
-  {
-   "id": "401915245",
-   "kick_utc": "2026-12-24T00:30:00+00:00",
-   "kick_pt": "Wed 4:30 PM PT",
-   "day_et": "2026-12-23",
-   "state": "in",
-   "detail": "5:58 - 4th",
-   "neutral": true,
-   "venue": "Snapdragon Stadium",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -1.5,
-   "open_spread": -1.5,
-   "line_source": "DraftKings",
-   "total": 65.5,
-   "fav_ml": -118.0,
-   "movement": 0.0,
-   "home": {
-    "code": 204,
-    "abbr": "ORST",
-    "name": "Oregon St",
-    "display": "Oregon State Beavers",
-    "season": {
-     "off_epa": 0.225,
-     "off_sr": 0.5066,
-     "def_epa": 0.091,
-     "def_sr": 0.4454,
-     "games": 12,
-     "ranks": {
-      "off_epa": 8,
-      "off_sr": 8,
-      "def_epa": 106,
-      "def_sr": 89
-     }
-    },
-    "last3": {
-     "off_epa": 0.2898,
-     "off_sr": 0.5341,
-     "def_epa": 0.0813,
-     "def_sr": 0.4194,
-     "games": 3,
-     "ranks": {
-      "off_epa": 4,
-      "off_sr": 5,
-      "def_epa": 87,
-      "def_sr": 57
-     }
-    },
-    "net": 0.1339,
-    "net_rank": 27,
-    "record": "7-5",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "L",
-     "W",
-     "W"
-    ],
-    "rest": 24,
-    "qb": {
-     "regular": "Braden Atkinson",
-     "dropbacks": 383,
-     "epa_db": 0.262,
-     "rank": 19
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 35,
-     "fpi": 50,
-     "own_net": 27
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.697
-   },
-   "away": {
-    "code": 24,
-    "abbr": "STAN",
-    "name": "Stanford",
-    "display": "Stanford Cardinal",
-    "season": {
-     "off_epa": 0.0618,
-     "off_sr": 0.4255,
-     "def_epa": 0.2193,
-     "def_sr": 0.4914,
-     "games": 12,
-     "ranks": {
-      "off_epa": 64,
-      "off_sr": 94,
-      "def_epa": 136,
-      "def_sr": 134
-     }
-    },
-    "last3": {
-     "off_epa": 0.2077,
-     "off_sr": 0.5024,
-     "def_epa": 0.1202,
-     "def_sr": 0.4673,
-     "games": 3,
-     "ranks": {
-      "off_epa": 14,
-      "off_sr": 15,
-      "def_epa": 110,
-      "def_sr": 105
-     }
-    },
-    "net": -0.1575,
-    "net_rank": 134,
-    "record": "7-5",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 25,
-    "qb": {
-     "regular": "Davis Warren",
-     "dropbacks": 423,
-     "epa_db": 0.13,
-     "rank": 49
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 117,
-     "fpi": 89,
-     "own_net": 134
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.303
-   },
-   "fav": 204,
-   "dog": 24,
-   "scoring": {
-    "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 23 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 ORST last-3 top 25 in 2 of 4 \u00b7 \u2717 STAN last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 ORST season outside 1-69: Def EPA allowed #106, Def success allowed #89 \u00b7 \u2713 STAN season top 25 in none"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "STAN: consensus #117, ESPN FPI #89"
-     }
-    ],
-    "fails": [
-     "Watch list: score 23 (qualifies at 28)"
-    ],
-    "hero": {
-     "score": 23,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 8,
-      "dog_weakness": 8,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "Watch list",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for ORST yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC23STANORST",
-    "fav_prob": 0.525,
-    "bid": 0.52,
-    "ask": 0.53
-   },
-   "locked_at": "2026-12-23T15:30:56-08:00",
-   "readout": {
-    "matchup": "STAN @ ORST",
-    "fav": "ORST",
-    "dog": "STAN",
-    "summary": "Picks on the Poinsettia Bowl are split. Covers, VSIN and PredictEm take Stanford with the points, while FanDuel/numberFire (76.2% Oregon State), Bleacher Nation and Oddspedia take Oregon State. The key issue is Oregon State's quarterback. Previews say Braden Atkinson (hand injury Nov 7, now in the transfer portal) is unlikely to play, so Maalik Murphy is expected to start, though Sports Betting Dime (Dec 23) says Atkinson has practiced and no decision is made. The Stanford backers note the line never moved on that news. Both defenses are poor: Stanford allows 35.0 points a game, and most sources lean Over 64.5, though Bleacher Nation takes the Under. VSIN reports that Stanford RB Micah Ford (1,142 yards) is expected to miss the game, but Covers and Sports Betting Dime report no Stanford absences.",
-    "picks": [
-     {
-      "source": "Covers (JD Yonke)",
-      "side": "dog",
-      "bet": "Stanford +1 (spread pick; top pick Over 64.5)",
-      "price": "ORST -118 / STAN +102",
-      "note": "Tougher schedule, 34.7 ppg over last six, Atkinson out"
-     },
-     {
-      "source": "VSIN (Zachary Cohen)",
-      "side": "dog",
-      "bet": "Stanford +2.5 (-115) (spread pick; lean Over)",
-      "price": "Circa ORST -1",
-      "note": "Warren playing well late; Atkinson out; OC leaving"
-     },
-     {
-      "source": "PredictEm (Joe Jensen)",
-      "side": "dog",
-      "bet": "Stanford +1.5 (spread pick)",
-      "price": "ORST -1.5",
-      "note": "Line unmoved despite QB and OC news"
-     },
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "Oregon State to win (model projection)",
-      "price": "ORST -118; 76.2% win probability",
-      "note": "ORST scores 37.7 ppg, STAN allows 35.0"
-     },
-     {
-      "source": "Bleacher Nation (Data Skrive)",
-      "side": "fav",
-      "bet": "Oregon State ML; Under 64.5",
-      "price": "ORST -125",
-      "note": "ORST leads FBS in passing yards; STAN 135th in points allowed"
-     },
-     {
-      "source": "Oddspedia",
-      "side": "fav",
-      "bet": "Oregon State -2.5 and to win outright; best bet Over",
-      "price": "ORST ML -132",
-      "note": "Written Dec 17-18, before Atkinson was ruled unlikely"
-     },
-     {
-      "source": "Dimers (model)",
-      "side": "fav",
-      "bet": "Oregon State (model projection)",
-      "price": "ORST 54.2% win probability",
-      "note": "Close, high-scoring game projected"
-     }
-    ],
-    "scores": [
-     {
-      "source": "PredictEm",
-      "fav": 30,
-      "dog": 31
-     },
-     {
-      "source": "Oddspedia",
-      "fav": 38,
-      "dog": 31
-     },
-     {
-      "source": "Dimers",
-      "fav": 33,
-      "dog": 30
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Braden Atkinson (QB)",
-       "status": "Unlikely / undecided",
-       "note": "hand injury Nov 7; in the transfer portal; previews (PredictEm, Covers Dec 22, VSIN Dec 21) say unlikely, but SBD (Dec 23) says he has practiced and no decision is made"
-      },
-      {
-       "player": "Maalik Murphy (QB)",
-       "status": "Expected starter",
-       "note": "930 yds, 6 TD, 1 INT in three full games (PredictEm Dec 22)"
-      },
-      {
-       "player": "Mitch Dahlen (OC)",
-       "status": "Leaving for Miami",
-       "note": "still calling plays in the bowl (Covers, VSIN Dec 21-22)"
-      },
-      {
-       "player": "Dylan Layne (LB)",
-       "status": "Game-time decision",
-       "note": "shoulder; awaiting clearance (SBD Dec 23)"
-      },
-      {
-       "player": "Sailasa Vadrawale III (S)",
-       "status": "Expected to play",
-       "note": "broken right leg; back after missing four games (SBD Dec 23)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Micah Ford (RB)",
-       "status": "Expected to miss",
-       "note": "1,142 rush yds, 14 TD; out per VSIN Dec 21, but Covers Dec 22 says both teams near full strength"
-      },
-      {
-       "player": "Kris Richard (DC)",
-       "status": "Fired",
-       "note": "LB coach Andy Thompson and S coach Kodi Whitfield share DC duties (VSIN Dec 21, PredictEm Dec 22, SBD Dec 23)"
-      },
-      {
-       "player": "Davis Warren (QB)",
-       "status": "Playing",
-       "note": "VSIN Dec 21, Covers Dec 22"
-      }
-     ],
-     "note": "From previews (Covers, VSIN, PredictEm, Dec 21-22) and the Sports Betting Dime tracker (Dec 23, which lists no Stanford player absences); no official availability report."
-    },
-    "sources": [
-     {
-      "site": "Covers",
-      "url": "https://www.covers.com/ncaaf/stanford-vs-oregon-state-prediction-picks-odds-dec-23-2026"
-     },
-     {
-      "site": "VSIN",
-      "url": "https://vsin.com/college-football/stanford-vs-oregon-state-prediction-poinsettia-bowl-december-23-2026/"
-     },
-     {
-      "site": "PredictEm",
-      "url": "https://www.predictem.com/college-football/stanford-at-oregon-state-poinsettia-bowl-preview-dec-23/"
-     },
-     {
-      "site": "FanDuel Research (numberFire)",
-      "url": "https://www.fanduel.com/research/oregon-state-vs-stanford-poinsettia-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
-     },
-     {
-      "site": "Bleacher Nation",
-      "url": "https://www.bleachernation.com/picks/2026/12/07/oregon-state-vs-stanford-poinsettia-bowl-prediction-odds-picks-best-bets-december-23-2026/"
-     },
-     {
-      "site": "Oddspedia",
-      "url": "https://oddspedia.com/insights/college-football/poinsettia-bowl-odds"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/cfb/predictions/2026_17_orst_stan"
-     },
-     {
-      "site": "Sports Betting Dime opt-out tracker",
-      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
-     }
-    ],
-    "updated": "2026-12-23T06:05-08:00"
-   },
-   "score": {
-    "home": 28,
-    "away": 43
-   }
-  },
   {
    "id": "401874414",
    "kick_utc": "2026-12-24T02:00:00+00:00",
    "kick_pt": "Wed 6:00 PM PT",
    "day_et": "2026-12-23",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "8:24 - 4th",
    "neutral": true,
    "venue": "Ford Center At The Star",
    "favorite": "away",
@@ -786,8 +412,8 @@
     "updated": "2026-12-23T06:05-08:00"
    },
    "score": {
-    "home": 16,
-    "away": 3
+    "home": 27,
+    "away": 10
    }
   },
   {
@@ -805,7 +431,7 @@
    "open_spread": -2.5,
    "line_source": "DraftKings",
    "total": 46.5,
-   "fav_ml": -122.0,
+   "fav_ml": -118.0,
    "movement": -1.0,
    "home": {
     "code": 2655,
@@ -998,9 +624,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC24WYOTULN",
-    "fav_prob": 0.53,
-    "bid": 0.52,
-    "ask": 0.54
+    "fav_prob": 0.515,
+    "bid": 0.51,
+    "ask": 0.52
    },
    "readout": {
     "matchup": "WYO @ TULN",
@@ -1768,7 +1394,7 @@
    "open_spread": -2.5,
    "line_source": "DraftKings",
    "total": 51.5,
-   "fav_ml": -198.0,
+   "fav_ml": -205.0,
    "movement": 2.0,
    "home": {
     "code": 221,
@@ -2600,9 +2226,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC26MINNUCF",
-    "fav_prob": 0.595,
-    "bid": 0.59,
-    "ask": 0.6
+    "fav_prob": 0.585,
+    "bid": 0.58,
+    "ask": 0.59
    }
   },
   {
@@ -3675,8 +3301,8 @@
    "fav_defense_top25": true,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC29HOUORE",
-    "fav_prob": 0.6,
-    "bid": 0.59,
+    "fav_prob": 0.605,
+    "bid": 0.6,
     "ask": 0.61
    }
   },
@@ -4548,8 +4174,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC31FLANEB",
-    "fav_prob": 0.585,
-    "bid": 0.58,
+    "fav_prob": 0.58,
+    "bid": 0.57,
     "ask": 0.59
    }
   },
@@ -4984,9 +4610,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC31USCMISS",
-    "fav_prob": 0.515,
+    "fav_prob": 0.52,
     "bid": 0.51,
-    "ask": 0.52
+    "ask": 0.53
    }
   },
   {
@@ -5197,9 +4823,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC31BAYMIZZ",
-    "fav_prob": 0.595,
+    "fav_prob": 0.6,
     "bid": 0.59,
-    "ask": 0.6
+    "ask": 0.61
    }
   },
   {
@@ -5419,8 +5045,8 @@
    "fav_defense_top25": true,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN01IOWAND",
-    "fav_prob": 0.765,
-    "bid": 0.76,
+    "fav_prob": 0.76,
+    "bid": 0.75,
     "ask": 0.77
    }
   },
@@ -5862,9 +5488,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN01TEXWAKE",
-    "fav_prob": 0.605,
-    "bid": 0.6,
-    "ask": 0.61
+    "fav_prob": 0.615,
+    "bid": 0.61,
+    "ask": 0.62
    }
   },
   {
@@ -6082,8 +5708,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OKLAWIS",
-    "fav_prob": 0.595,
-    "bid": 0.59,
+    "fav_prob": 0.59,
+    "bid": 0.58,
     "ask": 0.6
    }
   },
@@ -13657,6 +13283,380 @@
     "home": 31,
     "away": 7
    }
+  },
+  {
+   "id": "401915245",
+   "kick_utc": "2026-12-24T00:30:00+00:00",
+   "kick_pt": "Wed 4:30 PM PT",
+   "day_et": "2026-12-23",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Snapdragon Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -1.5,
+   "open_spread": -1.5,
+   "line_source": "DraftKings",
+   "total": 65.5,
+   "fav_ml": -118.0,
+   "movement": 0.0,
+   "home": {
+    "code": 204,
+    "abbr": "ORST",
+    "name": "Oregon St",
+    "display": "Oregon State Beavers",
+    "season": {
+     "off_epa": 0.225,
+     "off_sr": 0.5066,
+     "def_epa": 0.091,
+     "def_sr": 0.4454,
+     "games": 12,
+     "ranks": {
+      "off_epa": 8,
+      "off_sr": 8,
+      "def_epa": 106,
+      "def_sr": 89
+     }
+    },
+    "last3": {
+     "off_epa": 0.2898,
+     "off_sr": 0.5341,
+     "def_epa": 0.0813,
+     "def_sr": 0.4194,
+     "games": 3,
+     "ranks": {
+      "off_epa": 4,
+      "off_sr": 5,
+      "def_epa": 87,
+      "def_sr": 57
+     }
+    },
+    "net": 0.1339,
+    "net_rank": 27,
+    "record": "7-5",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 24,
+    "qb": {
+     "regular": "Braden Atkinson",
+     "dropbacks": 383,
+     "epa_db": 0.262,
+     "rank": 19
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 35,
+     "fpi": 50,
+     "own_net": 27
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.697
+   },
+   "away": {
+    "code": 24,
+    "abbr": "STAN",
+    "name": "Stanford",
+    "display": "Stanford Cardinal",
+    "season": {
+     "off_epa": 0.0618,
+     "off_sr": 0.4255,
+     "def_epa": 0.2193,
+     "def_sr": 0.4914,
+     "games": 12,
+     "ranks": {
+      "off_epa": 64,
+      "off_sr": 94,
+      "def_epa": 136,
+      "def_sr": 134
+     }
+    },
+    "last3": {
+     "off_epa": 0.2077,
+     "off_sr": 0.5024,
+     "def_epa": 0.1202,
+     "def_sr": 0.4673,
+     "games": 3,
+     "ranks": {
+      "off_epa": 14,
+      "off_sr": 15,
+      "def_epa": 110,
+      "def_sr": 105
+     }
+    },
+    "net": -0.1575,
+    "net_rank": 134,
+    "record": "7-5",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 25,
+    "qb": {
+     "regular": "Davis Warren",
+     "dropbacks": 423,
+     "epa_db": 0.13,
+     "rank": 49
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 117,
+     "fpi": 89,
+     "own_net": 134
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.303
+   },
+   "fav": 204,
+   "dog": 24,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 23 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 ORST last-3 top 25 in 2 of 4 \u00b7 \u2717 STAN last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 ORST season outside 1-69: Def EPA allowed #106, Def success allowed #89 \u00b7 \u2713 STAN season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "STAN: consensus #117, ESPN FPI #89"
+     }
+    ],
+    "fails": [
+     "Watch list: score 23 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 23,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 8,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for ORST yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC23STANORST",
+    "fav_prob": 0.525,
+    "bid": 0.52,
+    "ask": 0.53
+   },
+   "locked_at": "2026-12-23T15:30:56-08:00",
+   "readout": {
+    "matchup": "STAN @ ORST",
+    "fav": "ORST",
+    "dog": "STAN",
+    "summary": "Picks on the Poinsettia Bowl are split. Covers, VSIN and PredictEm take Stanford with the points, while FanDuel/numberFire (76.2% Oregon State), Bleacher Nation and Oddspedia take Oregon State. The key issue is Oregon State's quarterback. Previews say Braden Atkinson (hand injury Nov 7, now in the transfer portal) is unlikely to play, so Maalik Murphy is expected to start, though Sports Betting Dime (Dec 23) says Atkinson has practiced and no decision is made. The Stanford backers note the line never moved on that news. Both defenses are poor: Stanford allows 35.0 points a game, and most sources lean Over 64.5, though Bleacher Nation takes the Under. VSIN reports that Stanford RB Micah Ford (1,142 yards) is expected to miss the game, but Covers and Sports Betting Dime report no Stanford absences.",
+    "picks": [
+     {
+      "source": "Covers (JD Yonke)",
+      "side": "dog",
+      "bet": "Stanford +1 (spread pick; top pick Over 64.5)",
+      "price": "ORST -118 / STAN +102",
+      "note": "Tougher schedule, 34.7 ppg over last six, Atkinson out"
+     },
+     {
+      "source": "VSIN (Zachary Cohen)",
+      "side": "dog",
+      "bet": "Stanford +2.5 (-115) (spread pick; lean Over)",
+      "price": "Circa ORST -1",
+      "note": "Warren playing well late; Atkinson out; OC leaving"
+     },
+     {
+      "source": "PredictEm (Joe Jensen)",
+      "side": "dog",
+      "bet": "Stanford +1.5 (spread pick)",
+      "price": "ORST -1.5",
+      "note": "Line unmoved despite QB and OC news"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Oregon State to win (model projection)",
+      "price": "ORST -118; 76.2% win probability",
+      "note": "ORST scores 37.7 ppg, STAN allows 35.0"
+     },
+     {
+      "source": "Bleacher Nation (Data Skrive)",
+      "side": "fav",
+      "bet": "Oregon State ML; Under 64.5",
+      "price": "ORST -125",
+      "note": "ORST leads FBS in passing yards; STAN 135th in points allowed"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Oregon State -2.5 and to win outright; best bet Over",
+      "price": "ORST ML -132",
+      "note": "Written Dec 17-18, before Atkinson was ruled unlikely"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Oregon State (model projection)",
+      "price": "ORST 54.2% win probability",
+      "note": "Close, high-scoring game projected"
+     }
+    ],
+    "scores": [
+     {
+      "source": "PredictEm",
+      "fav": 30,
+      "dog": 31
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 38,
+      "dog": 31
+     },
+     {
+      "source": "Dimers",
+      "fav": 33,
+      "dog": 30
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Braden Atkinson (QB)",
+       "status": "Unlikely / undecided",
+       "note": "hand injury Nov 7; in the transfer portal; previews (PredictEm, Covers Dec 22, VSIN Dec 21) say unlikely, but SBD (Dec 23) says he has practiced and no decision is made"
+      },
+      {
+       "player": "Maalik Murphy (QB)",
+       "status": "Expected starter",
+       "note": "930 yds, 6 TD, 1 INT in three full games (PredictEm Dec 22)"
+      },
+      {
+       "player": "Mitch Dahlen (OC)",
+       "status": "Leaving for Miami",
+       "note": "still calling plays in the bowl (Covers, VSIN Dec 21-22)"
+      },
+      {
+       "player": "Dylan Layne (LB)",
+       "status": "Game-time decision",
+       "note": "shoulder; awaiting clearance (SBD Dec 23)"
+      },
+      {
+       "player": "Sailasa Vadrawale III (S)",
+       "status": "Expected to play",
+       "note": "broken right leg; back after missing four games (SBD Dec 23)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Micah Ford (RB)",
+       "status": "Expected to miss",
+       "note": "1,142 rush yds, 14 TD; out per VSIN Dec 21, but Covers Dec 22 says both teams near full strength"
+      },
+      {
+       "player": "Kris Richard (DC)",
+       "status": "Fired",
+       "note": "LB coach Andy Thompson and S coach Kodi Whitfield share DC duties (VSIN Dec 21, PredictEm Dec 22, SBD Dec 23)"
+      },
+      {
+       "player": "Davis Warren (QB)",
+       "status": "Playing",
+       "note": "VSIN Dec 21, Covers Dec 22"
+      }
+     ],
+     "note": "From previews (Covers, VSIN, PredictEm, Dec 21-22) and the Sports Betting Dime tracker (Dec 23, which lists no Stanford player absences); no official availability report."
+    },
+    "sources": [
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/stanford-vs-oregon-state-prediction-picks-odds-dec-23-2026"
+     },
+     {
+      "site": "VSIN",
+      "url": "https://vsin.com/college-football/stanford-vs-oregon-state-prediction-poinsettia-bowl-december-23-2026/"
+     },
+     {
+      "site": "PredictEm",
+      "url": "https://www.predictem.com/college-football/stanford-at-oregon-state-poinsettia-bowl-preview-dec-23/"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://www.fanduel.com/research/oregon-state-vs-stanford-poinsettia-bowl-college-football-odds-picks-best-bets-for-12-23-2026"
+     },
+     {
+      "site": "Bleacher Nation",
+      "url": "https://www.bleachernation.com/picks/2026/12/07/oregon-state-vs-stanford-poinsettia-bowl-prediction-odds-picks-best-bets-december-23-2026/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/poinsettia-bowl-odds"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_17_orst_stan"
+     },
+     {
+      "site": "Sports Betting Dime opt-out tracker",
+      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+     }
+    ],
+    "updated": "2026-12-23T06:05-08:00"
+   },
+   "score": {
+    "home": 35,
+    "away": 50
+   }
   }
  ],
  "notes": [],
@@ -13678,8 +13678,8 @@
   "range_short": "FBS games, any spread",
   "upcoming": 26,
   "qualified": 0,
-  "watch": 6,
+  "watch": 5,
   "other_fbs_games": 0,
-  "built_label": "Wed Dec 23, 7:46 PM PT"
+  "built_label": "Wed Dec 23, 9:01 PM PT"
  }
 }
