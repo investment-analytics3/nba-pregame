@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-25T10:45:53-08:00",
- "built_label": "Fri Dec 25, 10:45 AM PT",
+ "built_at": "2026-12-25T11:46:07-08:00",
+ "built_label": "Fri Dec 25, 11:46 AM PT",
  "games": [
   {
    "id": "401873141",
@@ -11,14 +11,14 @@
    "kick_pt": "Fri 10:00 AM PT",
    "day_et": "2026-12-25",
    "state": "in",
-   "detail": "15:00 - 2nd",
+   "detail": "12:10 - 3rd",
    "neutral": false,
    "venue": "Soldier Field",
    "home_code": "CHI",
    "away_code": "GB",
    "score": {
     "home": 7,
-    "away": 0
+    "away": 10
    },
    "line_source": "Draft Kings",
    "open_spread": -1.5,
@@ -838,9 +838,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC25BUFDEN",
-    "fav_prob": 0.625,
-    "bid": 0.62,
-    "ask": 0.63
+    "fav_prob": 0.615,
+    "bid": 0.61,
+    "ask": 0.62
    },
    "votes": {
     "fav": 8,
@@ -901,7 +901,7 @@
    "open_spread": -1.5,
    "total": 38.5,
    "total_open": 47.5,
-   "fav_ml": -197.0,
+   "fav_ml": -196.0,
    "favorite": "home",
    "spread": -3.5,
    "movement": 2.0,
@@ -1553,7 +1553,7 @@
    "open_spread": -1.5,
    "total": 53.5,
    "total_open": 52.5,
-   "fav_ml": -407.0,
+   "fav_ml": -405.0,
    "favorite": "away",
    "spread": -8.5,
    "movement": 7.0,
@@ -1938,9 +1938,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC26CININD",
-    "fav_prob": 0.775,
+    "fav_prob": 0.78,
     "bid": 0.77,
-    "ask": 0.78
+    "ask": 0.79
    },
    "votes": {
     "fav": 11,
@@ -3086,20 +3086,15 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
+     "Emmanuel McNeil-Warren",
      "Jared Verse",
-     "Myles Harden",
-     "Quinshon Judkins"
+     "Myles Harden"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
-     {
-      "name": "Quinshon Judkins",
-      "pos": "RB",
-      "status": "Questionable"
-     },
      {
       "name": "Malachi Corley",
       "pos": "WR",
@@ -3118,6 +3113,11 @@
      {
       "name": "Myles Harden",
       "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Emmanuel McNeil-Warren",
+      "pos": "S",
       "status": "Questionable"
      }
     ],
@@ -3229,7 +3229,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Jared Verse, Myles Harden, Quinshon Judkins"
+      "text": "Underdog questionable: Emmanuel McNeil-Warren, Jared Verse, Myles Harden"
      }
     ],
     "under": {
@@ -3782,7 +3782,7 @@
    "open_spread": -5.5,
    "total": 44.5,
    "total_open": 44.5,
-   "fav_ml": -285.0,
+   "fav_ml": -286.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 1.0,
@@ -3966,17 +3966,30 @@
      "rank": null
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Kedon Slovis"
+    ],
     "key_questionable": [],
     "key_long_term": [
-     "Hjalte Froholdt",
      "Jayden Williams"
     ],
     "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
-    "qb_reset": "K.Slovis, 59 dropbacks this season",
+    "qb_out": [
+     "Kedon Slovis"
+    ],
+    "qb_active": false,
+    "qb_reset": "Kedon Slovis out",
     "injury_list": [
+     {
+      "name": "Karson Sharar",
+      "pos": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "status": "Out"
+     },
      {
       "name": "Jeremiyah Love",
       "pos": "RB",
@@ -3991,16 +4004,6 @@
       "name": "L.J. Collier",
       "pos": "DE",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Hjalte Froholdt",
-      "pos": "C",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Ke'Shawn Williams",
-      "pos": "WR",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -4103,7 +4106,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "Underdog QB change (K.Slovis, 59 dropbacks this season): call capped at Lean"
+      "text": "Underdog QB change (Kedon Slovis out): call capped at Lean"
      },
      {
       "level": "yellow",
@@ -4219,7 +4222,7 @@
    "open_spread": 6.5,
    "total": 41.5,
    "total_open": 41.5,
-   "fav_ml": -156.0,
+   "fav_ml": -152.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": 9.5,
@@ -7384,6 +7387,6 @@
   "watch": 5,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Fri Dec 25, 10:45 AM PT"
+  "built_label": "Fri Dec 25, 11:46 AM PT"
  }
 }
