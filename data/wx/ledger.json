@@ -71569,6 +71569,34 @@
    "actual": null
   },
   {
+   "id": "lows:KXLOWTDEN-26DEC25-B23.5",
+   "group": "lows",
+   "series": "KXLOWTDEN",
+   "city": "Denver",
+   "kind": "low",
+   "event": "KXLOWTDEN-26DEC25",
+   "ticker": "KXLOWTDEN-26DEC25-B23.5",
+   "date": "2026-12-25",
+   "bracket": "23\u00b0 to 24\u00b0",
+   "logged_utc": "2026-12-25T00:00:50+00:00",
+   "hours_before": 31.0,
+   "close_utc": "2026-12-26T06:59:00+00:00",
+   "yes_bid": 0.03,
+   "no_price": 0.97,
+   "depth": 13.0,
+   "contracts": 13,
+   "fee": 0.03,
+   "cost": 12.64,
+   "max_win": 0.36,
+   "forecast": null,
+   "volume": 0.0,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
    "id": "lows:KXLOWTEWR-26DEC25-B29.5",
    "group": "lows",
    "series": "KXLOWTEWR",
@@ -72150,6 +72178,34 @@
    "max_win": 0.46,
    "forecast": 33.3,
    "volume": 308.67,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
+   "id": "main:KXHIGHDEN-26DEC25-T50",
+   "group": "main",
+   "series": "KXHIGHDEN",
+   "city": "Denver",
+   "kind": "high",
+   "event": "KXHIGHDEN-26DEC25",
+   "ticker": "KXHIGHDEN-26DEC25-T50",
+   "date": "2026-12-25",
+   "bracket": "49\u00b0 or below",
+   "logged_utc": "2026-12-25T00:00:50+00:00",
+   "hours_before": 31.0,
+   "close_utc": "2026-12-26T06:59:00+00:00",
+   "yes_bid": 0.03,
+   "no_price": 0.97,
+   "depth": 119.0,
+   "contracts": 25,
+   "fee": 0.06,
+   "cost": 24.31,
+   "max_win": 0.69,
+   "forecast": 54.7,
+   "volume": 266.99,
    "status": "open",
    "result": null,
    "pnl": null,
@@ -72886,21 +72942,6 @@
   }
  ],
  "checked": [
-  [
-   "main",
-   "KXHIGHMIA-26DEC15",
-   "2026-12-14T23:45:48+00:00"
-  ],
-  [
-   "main",
-   "KXHIGHDEN-26DEC15",
-   "2026-12-15T00:00:48+00:00"
-  ],
-  [
-   "lows",
-   "KXLOWTDEN-26DEC15",
-   "2026-12-15T00:00:48+00:00"
-  ],
   [
    "main",
    "KXHIGHLAX-26DEC15",
@@ -77760,6 +77801,21 @@
    "other_highs",
    "KXHIGHTMIN-26DEC25",
    "2026-12-24T23:45:42+00:00"
+  ],
+  [
+   "main",
+   "KXHIGHDEN-26DEC25",
+   "2026-12-25T00:00:50+00:00"
+  ],
+  [
+   "other_highs",
+   "KXHIGHTMIN-26DEC25",
+   "2026-12-25T00:00:50+00:00"
+  ],
+  [
+   "lows",
+   "KXLOWTDEN-26DEC25",
+   "2026-12-25T00:00:50+00:00"
   ]
  ]
 }
