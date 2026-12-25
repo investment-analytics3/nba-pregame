@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-24T15:45:48-08:00",
- "built_label": "Thu Dec 24, 3:45 PM PT",
+ "built_at": "2026-12-24T16:45:49-08:00",
+ "built_label": "Thu Dec 24, 4:45 PM PT",
  "games": [
   {
    "id": "401873140",
@@ -24,10 +24,10 @@
    "open_spread": 2.5,
    "total": 35.5,
    "total_open": 41.5,
-   "fav_ml": -294.0,
+   "fav_ml": -287.0,
    "favorite": "away",
-   "spread": -6.0,
-   "movement": 8.5,
+   "spread": -6.5,
+   "movement": 9.0,
    "total_move": -6.0,
    "fav_home": false,
    "home": {
@@ -102,36 +102,31 @@
      "Darius Cooper",
      "Riq Woolen"
     ],
-    "key_questionable": [
-     "Jalen Carter"
-    ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
-    "qb_out": [
-     "Joe Milton III"
-    ],
-    "qb_active": false,
-    "qb_reset": "Joe Milton III out",
+    "qb_out": [],
+    "qb_active": true,
     "injury_list": [
+     {
+      "name": "Jonathan Jones",
+      "pos": "CB",
+      "status": "Out"
+     },
      {
       "name": "Riq Woolen",
       "pos": "CB",
       "status": "Out"
      },
      {
-      "name": "Jalen Carter",
-      "pos": "DT",
-      "status": "Questionable"
+      "name": "Will Shipley",
+      "pos": "RB",
+      "status": "Out"
      },
      {
-      "name": "Byron Young",
-      "pos": "DT",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Joe Milton III",
-      "pos": "QB",
-      "status": "Injured Reserve"
+      "name": "Grant Calcaterra",
+      "pos": "TE",
+      "status": "Out"
      },
      {
       "name": "Darius Cooper",
@@ -216,7 +211,6 @@
     "injuries_known": true,
     "key_out": [
      "Ed Ingram",
-     "Henry To'oTo'o",
      "Tommy Togiai"
     ],
     "key_questionable": [],
@@ -228,6 +222,21 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Tank Dell",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Wyatt Teller",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Jaden Crumedy",
+      "pos": "DT",
+      "status": "Out"
+     },
+     {
       "name": "Ed Ingram",
       "pos": "G",
       "status": "Out"
@@ -236,21 +245,6 @@
       "name": "Tommy Togiai",
       "pos": "DT",
       "status": "Out"
-     },
-     {
-      "name": "Henry To'oTo'o",
-      "pos": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Marlin Klein",
-      "pos": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Tank Dell",
-      "pos": "WR",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -287,7 +281,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "HOU key starter out: Ed Ingram, Henry To'oTo'o, Tommy Togiai"
+      "detail": "HOU key starter out: Ed Ingram, Tommy Togiai"
      },
      {
       "rule": "Power",
@@ -326,11 +320,11 @@
      "def_sr"
     ],
     "fails": [
-     "HOU key starter out: Ed Ingram, Henry To'oTo'o, Tommy Togiai",
+     "HOU key starter out: Ed Ingram, Tommy Togiai",
      "Would be on the watch list otherwise (score 20)"
     ],
     "failed": [
-     "HOU key starter out: Ed Ingram, Henry To'oTo'o, Tommy Togiai",
+     "HOU key starter out: Ed Ingram, Tommy Togiai",
      "Would be on the watch list otherwise (score 20)"
     ],
     "hero": {
@@ -356,24 +350,16 @@
     },
     "flags": [
      {
-      "level": "red",
-      "text": "Underdog QB change (Joe Milton III out): call capped at Lean"
-     },
-     {
       "level": "yellow",
       "text": "Favorite interior OL out: Ed Ingram"
      },
      {
       "level": "yellow",
-      "text": "Line moved +8.5 toward the favorite (4+): downgrade"
+      "text": "Line moved +9 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
       "text": "Line crossed key number 3"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Jalen Carter"
      }
     ],
     "under": {
@@ -937,7 +923,7 @@
    "open_spread": -1.5,
    "total": 52.5,
    "total_open": 46.5,
-   "fav_ml": -176.0,
+   "fav_ml": -182.0,
    "favorite": "away",
    "spread": -3.0,
    "movement": 1.5,
@@ -1828,7 +1814,7 @@
    "open_spread": -1.5,
    "total": 53.5,
    "total_open": 52.5,
-   "fav_ml": -398.0,
+   "fav_ml": -397.0,
    "favorite": "away",
    "spread": -7.5,
    "movement": 6.0,
@@ -3173,7 +3159,7 @@
    "open_spread": -9.5,
    "total": 41.5,
    "total_open": 43.5,
-   "fav_ml": -161.0,
+   "fav_ml": -160.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": -6.5,
@@ -4939,7 +4925,7 @@
    "open_spread": 3.5,
    "total": 42.5,
    "total_open": 41.5,
-   "fav_ml": -150.0,
+   "fav_ml": -149.0,
    "favorite": "away",
    "spread": -3.0,
    "movement": 6.5,
@@ -7217,6 +7203,6 @@
   "watch": 5,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Thu Dec 24, 3:45 PM PT"
+  "built_label": "Thu Dec 24, 4:45 PM PT"
  }
 }
