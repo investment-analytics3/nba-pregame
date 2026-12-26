@@ -9554,7 +9554,7 @@
    "kick_pt": "Sat 12:30 PM PT",
    "day_et": "2026-12-26",
    "state": "in",
-   "detail": "8:55 - 4th",
+   "detail": "3:57 - 4th",
    "neutral": true,
    "venue": "Bank of America Stadium",
    "favorite": "home",
@@ -10007,7 +10007,7 @@
    },
    "score": {
     "home": 7,
-    "away": 28
+    "away": 35
    }
   }
  },
@@ -10020,7 +10020,7 @@
    "kick_pt": "Sat 2:30 PM PT",
    "day_et": "2026-12-26",
    "state": "in",
-   "detail": "15:00 - 2nd",
+   "detail": "10:48 - 2nd",
    "neutral": true,
    "venue": "Hancock Whitney Stadium",
    "favorite": "away",
@@ -10438,8 +10438,466 @@
     "updated": "2026-12-26T06:40-08:00"
    },
    "score": {
-    "home": 7,
-    "away": 7
+    "home": 10,
+    "away": 14
+   }
+  }
+ },
+ "401874422": {
+  "at": "2026-12-26T15:30:57-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874422",
+   "kick_utc": "2026-12-27T00:30:00+00:00",
+   "kick_pt": "Sat 4:30 PM PT",
+   "day_et": "2026-12-26",
+   "state": "pre",
+   "detail": "12/26 - 7:30 PM EST",
+   "neutral": true,
+   "venue": "Mountain America Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -3.0,
+   "open_spread": -3.5,
+   "line_source": "Draft Kings",
+   "total": 41.5,
+   "fav_ml": -166.0,
+   "movement": -0.5,
+   "home": {
+    "code": 2116,
+    "abbr": "UCF",
+    "name": "UCF",
+    "display": "UCF Knights",
+    "season": {
+     "off_epa": 0.0573,
+     "off_sr": 0.4411,
+     "def_epa": 0.0429,
+     "def_sr": 0.4305,
+     "games": 12,
+     "ranks": {
+      "off_epa": 69,
+      "off_sr": 69,
+      "def_epa": 78,
+      "def_sr": 70
+     }
+    },
+    "last3": {
+     "off_epa": 0.1749,
+     "off_sr": 0.4598,
+     "def_epa": 0.0516,
+     "def_sr": 0.4213,
+     "games": 3,
+     "ranks": {
+      "off_epa": 19,
+      "off_sr": 42,
+      "def_epa": 74,
+      "def_sr": 61
+     }
+    },
+    "net": 0.0143,
+    "net_rank": 73,
+    "record": "6-6",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "L"
+    ],
+    "rest": 28,
+    "qb": {
+     "regular": "Keyone Jenkins",
+     "dropbacks": 195,
+     "epa_db": 0.125,
+     "rank": 51
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 61,
+     "fpi": 53,
+     "own_net": 73
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.546
+   },
+   "away": {
+    "code": 135,
+    "abbr": "MINN",
+    "name": "Minnesota",
+    "display": "Minnesota Golden Gophers",
+    "season": {
+     "off_epa": -0.0873,
+     "off_sr": 0.3779,
+     "def_epa": -0.0042,
+     "def_sr": 0.4059,
+     "games": 12,
+     "ranks": {
+      "off_epa": 129,
+      "off_sr": 135,
+      "def_epa": 50,
+      "def_sr": 39
+     }
+    },
+    "last3": {
+     "off_epa": -0.0837,
+     "off_sr": 0.3455,
+     "def_epa": 0.151,
+     "def_sr": 0.4225,
+     "games": 3,
+     "ranks": {
+      "off_epa": 109,
+      "off_sr": 127,
+      "def_epa": 120,
+      "def_sr": 63
+     }
+    },
+    "net": -0.083,
+    "net_rank": 111,
+    "record": "6-6",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "L"
+    ],
+    "rest": 29,
+    "qb": {
+     "regular": "Drake Lindsey",
+     "dropbacks": 405,
+     "epa_db": -0.039,
+     "rank": 110
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 94,
+     "fpi": 72,
+     "own_net": 111
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.454
+   },
+   "fav": 2116,
+   "dog": 135,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UCF last-3 top 25 in 1 of 4 \u00b7 \u2717 MINN last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2717 UCF season outside 1-69: Def EPA allowed #78, Def success allowed #70 \u00b7 \u2713 MINN season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "MINN: consensus #94, ESPN FPI #72"
+     }
+    ],
+    "fails": [
+     "Watch list: score 19 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 1,
+      "dog_weakness": 12,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for UCF yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC26MINNUCF",
+    "fav_prob": 0.615,
+    "bid": 0.61,
+    "ask": 0.62
+   },
+   "locked_at": "2026-12-26T15:30:57-08:00",
+   "readout": {
+    "matchup": "MINN @ UCF",
+    "fav": "UCF",
+    "dog": "MINN",
+    "summary": "Cactus Bowl (Tempe). Most previews back UCF at -2.5 to -3.5 (moneyline about -150 to -162, total 41.5); Dimers gives the Knights 61.7%. The main reason is Minnesota's quarterback: Drake Lindsey entered the transfer portal Dec 1, so Max Shikenjanski or Brady Palmer starts, two other Gophers QBs are also in the portal and the offensive coordinator was fired in November. Both teams are 6-6; UCF scores 30.0 a game to Minnesota's 21.8, and Minnesota ranks 133rd in rushing and lost 28-5 at Wisconsin. UCF expects to start Alonza Barnett III (back from a rib injury) with Keyone Jenkins mixed in. The contrarian case is P.J. Fleck's 7-0 bowl record at Minnesota: College Football News picks Minnesota 23-20 and the three Sports Gambling Podcast hosts took Minnesota +2.5.",
+    "picks": [
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "UCF -2.5; also Under 41.5",
+      "price": "-120",
+      "note": "UCF ~30 ppg; Minnesota QB uncertainty (Dec 18)"
+     },
+     {
+      "source": "College Football News (Yardbarker)",
+      "side": "dog",
+      "bet": "Minnesota straight up (line UCF -3.5)",
+      "note": "Fleck 7-0 in bowls; ground game controls tempo (Dec 23)"
+     },
+     {
+      "source": "Pick Dawgz",
+      "side": "fav",
+      "bet": "UCF -3",
+      "note": "Lindsey gone; Minnesota outgained 482-115 at Wisconsin (Dec 23)"
+     },
+     {
+      "source": "CappersPicks",
+      "side": "fav",
+      "bet": "UCF -3.5",
+      "price": "-106",
+      "note": "Minnesota 3.3 yards per carry, under 30% on third down (Dec 22)"
+     },
+     {
+      "source": "Sports Gambling Podcast (Justin Mark, pick of the day)",
+      "side": "fav",
+      "bet": "UCF -2.5",
+      "note": "Walk-on QB starts for Minnesota; OL/secondary opt-outs (Dec 23)"
+     },
+     {
+      "source": "Sports Gambling Podcast (Kramer, Green, Dant)",
+      "side": "dog",
+      "bet": "Minnesota +2.5 (spread pick, all three hosts)",
+      "note": "Fleck's bowl preparation; better defense (Dec 22)"
+     },
+     {
+      "source": "Statz.ai (model)",
+      "side": "fav",
+      "bet": "Lean Minnesota +3 and Over 41.5 (model has UCF winning)",
+      "price": "UCF 53%",
+      "note": "Model spread UCF -1.5 (Dec 25)"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "UCF to win (no free bet listed)",
+      "price": "UCF 61.7%; UCF -150 / MINN +142",
+      "note": "Model win probability"
+     },
+     {
+      "source": "GameHaus",
+      "side": "fav",
+      "bet": "UCF straight up",
+      "note": "Minnesota offense struggles without its starting QB (Dec 23)"
+     },
+     {
+      "source": "Covers (Rob Paul, Chris Vasile)",
+      "side": "fav",
+      "bet": "UCF ML (both); Paul also UCF -3.5",
+      "price": "-163",
+      "note": "Lindsey in portal, C Greg Johnson to NFL; MINN 134th success rate (Dec 23)"
+     },
+     {
+      "source": "Predictem",
+      "side": "fav",
+      "bet": "Under 41.5 (projects UCF 20-14)",
+      "note": "Minnesota 16.1 ppg vs FBS; new QB, center and play-caller (Dec 23)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 24,
+      "dog": 17
+     },
+     {
+      "source": "College Football News",
+      "fav": 20,
+      "dog": 23
+     },
+     {
+      "source": "CappersPicks",
+      "fav": 28,
+      "dog": 21
+     },
+     {
+      "source": "Statz.ai",
+      "fav": 26,
+      "dog": 25
+     },
+     {
+      "source": "Dimers",
+      "fav": 24,
+      "dog": 20
+     },
+     {
+      "source": "GameHaus",
+      "fav": 35,
+      "dog": 23
+     },
+     {
+      "source": "Predictem",
+      "fav": 20,
+      "dog": 14
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Alonza Barnett III (QB)",
+       "status": "Expected to start",
+       "note": "Back from a rib injury; Frost plans to start him (Roundtable, Dec 16)"
+      },
+      {
+       "player": "Keyone Jenkins (QB)",
+       "status": "Available",
+       "note": "No injury; may be mixed in (Roundtable, Dec 16)"
+      },
+      {
+       "player": "Top cornerback (not named)",
+       "status": "Out",
+       "note": "Sports Gambling Podcast, Dec 23"
+      },
+      {
+       "player": "Anione Jackson (DB)",
+       "status": "Transfer portal",
+       "note": "GameHaus, Dec 23"
+      },
+      {
+       "player": "Isaiah Nixon (EDGE)",
+       "status": "Suspended",
+       "note": "Predictem, Dec 23"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Drake Lindsey (QB)",
+       "status": "Out (transfer portal)",
+       "note": "Entered the portal Nov 30 (MPR, Dec 1); Shikenjanski or Palmer starts (FOX 9, Dec 22)"
+      },
+      {
+       "player": "John Nestor (CB)",
+       "status": "Opt-out watch",
+       "note": "Declared for the NFL draft (Pick Dawgz, Dec 23)"
+      },
+      {
+       "player": "Greg Johnson (C)",
+       "status": "Opt-out watch",
+       "note": "Declared for the NFL draft (Pick Dawgz, Dec 23)"
+      },
+      {
+       "player": "Two other QBs (not named)",
+       "status": "Transfer portal",
+       "note": "Oddspedia / GameHaus"
+      },
+      {
+       "player": "Greg Johnson (C)",
+       "status": "Out (declared for draft)",
+       "note": "Predictem, Dec 23; Anthony Smith and John Nestor also likely to sit"
+      }
+     ],
+     "note": "No official availability report. From previews dated Dec 16-25 plus MPR News (Dec 1), FOX 9 (Dec 21-22) and Roundtable (Dec 16). Sports Gambling Podcast (Dec 23) mentions unnamed Minnesota OL and secondary opt-outs. Minnesota OC Greg Harbaugh was fired in November."
+    },
+    "sources": [
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/cactus-bowl-odds"
+     },
+     {
+      "site": "College Football News via Yardbarker",
+      "url": "https://www.yardbarker.com/college_football/articles/minnesota_vs_ucf_prediction_cactus_bowl/s1_17620_44751132"
+     },
+     {
+      "site": "Pick Dawgz",
+      "url": "https://pickdawgz.com/college-football-picks/minnesota-vs-ucf-prediction-12-26-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "CappersPicks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/minnesota-golden-gophers-vs-ucf-knights-betting-prediction-12-26-2026/"
+     },
+     {
+      "site": "Sports Gambling Podcast (pick of the day)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/23/college-football-pick-of-the-day-december-23rd-cactus-bowl/"
+     },
+     {
+      "site": "Sports Gambling Podcast (bowl show)",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/22/minnesota-vs-ucf-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Statz.ai",
+      "url": "https://statz.ai/college-football/news/minnesota-vs-ucf-prediction-picks-odds-december-26-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_17_ucf_minn"
+     },
+     {
+      "site": "GameHaus",
+      "url": "https://thegamehaus.com/college-football/2026-cactus-bowl-preview/2026/12/16/"
+     },
+     {
+      "site": "MPR News",
+      "url": "https://www.mprnews.org/story/2026/12/01/minnesota-quarterback-drake-lindsey-enters-the-transfer-portal-after-disappointing-season"
+     },
+     {
+      "site": "FOX 9",
+      "url": "https://www.fox9.com/sports/minnesota-gophers-vs-central-florida-cactus-bowl-how-watch"
+     },
+     {
+      "site": "Roundtable (UCF)",
+      "url": "https://roundtable.io/sports/ncaa/ucf/football/ucf-qb-alonza-barnett-iii-expected-to-start-in-cactus-bowl"
+     },
+     {
+      "site": "Covers (moneyline picks)",
+      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-21-to-26-2026"
+     },
+     {
+      "site": "Covers (ATS picks)",
+      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-21-to-26-2026"
+     },
+     {
+      "site": "VSiN (Under 42, no side)",
+      "url": "https://vsin.com/college-football/minnesota-vs-ucf-prediction-cactus-bowl-december-26-2026/"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/college-football/minnesota-vs-ucf-cactus-bowl-prediction-picks-dec-26/"
+     }
+    ],
+    "updated": "2026-12-26T06:40-08:00"
    }
   }
  }
