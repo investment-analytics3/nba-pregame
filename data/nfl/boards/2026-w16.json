@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-26T12:01:00-08:00",
- "built_label": "Sat Dec 26, 12:01 PM PT",
+ "built_at": "2026-12-26T13:00:57-08:00",
+ "built_label": "Sat Dec 26, 1:00 PM PT",
  "games": [
   {
    "id": "401873145",
@@ -24,7 +24,7 @@
    "open_spread": -1.5,
    "total": 53.5,
    "total_open": 52.5,
-   "fav_ml": -474.0,
+   "fav_ml": -444.0,
    "favorite": "away",
    "spread": -9.5,
    "movement": 8.0,
@@ -102,38 +102,36 @@
      "Justin Walley"
     ],
     "key_questionable": [],
-    "key_long_term": [
-     "Grover Stewart"
-    ],
+    "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "qb_reset": "A.Richardson, 97 dropbacks this season",
     "injury_list": [
      {
+      "name": "Shane Buechele",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
       "name": "Justin Walley",
       "pos": "CB",
       "status": "Out"
      },
      {
-      "name": "CJ Allen",
-      "pos": "LB",
-      "status": "Injured Reserve"
+      "name": "C.J. Ravenell",
+      "pos": "DE",
+      "status": "Out"
      },
      {
-      "name": "Grover Stewart",
-      "pos": "DT",
-      "status": "Injured Reserve"
+      "name": "Easton Kilty",
+      "pos": "G",
+      "status": "Out"
      },
      {
-      "name": "Alec Pierce",
-      "pos": "WR",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Will Mallory",
-      "pos": "TE",
-      "status": "Injured Reserve"
+      "name": "Wanya Morris",
+      "pos": "OT",
+      "status": "Out"
      }
     ],
     "power": {
@@ -211,40 +209,39 @@
      "rank": 4
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
-     "Chase Brown",
-     "Jonathan Allen"
+    "key_out": [
+     "Chase Brown"
     ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Chase Brown",
-      "pos": "RB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Kyle Dugger",
-      "pos": "S",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Oren Burks",
-      "pos": "LB",
-      "status": "Questionable"
-     },
-     {
       "name": "Colbie Young",
       "pos": "WR",
-      "status": "Questionable"
+      "status": "Out"
      },
      {
-      "name": "Jonathan Allen",
+      "name": "Chase Brown",
+      "pos": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Landon Robinson",
       "pos": "DT",
-      "status": "Questionable"
+      "status": "Out"
+     },
+     {
+      "name": "Brian Parker II",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "name": "Cedric Johnson",
+      "pos": "DE",
+      "status": "Out"
      }
     ],
     "power": {
@@ -258,9 +255,9 @@
    "dog": "IND",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -269,7 +266,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 19 of 40"
+      "detail": "Score 18 of 40"
      },
      {
       "rule": "B",
@@ -280,8 +277,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "CIN key starter out: Chase Brown"
      },
      {
       "rule": "Power",
@@ -318,18 +315,20 @@
     ],
     "qualifiers": [],
     "fails": [
-     "Watch list: score 19 (qualifies at 28)"
+     "CIN key starter out: Chase Brown",
+     "Would be on the watch list otherwise (score 18)"
     ],
     "failed": [
-     "Watch list: score 19 (qualifies at 28)"
+     "CIN key starter out: Chase Brown",
+     "Would be on the watch list otherwise (score 18)"
     ],
     "hero": {
-     "score": 19,
+     "score": 18,
      "band": "yellow",
      "parts": {
       "fav_strength": 4,
       "dog_weakness": 10,
-      "health": 4,
+      "health": 3,
       "home": 0,
       "rest": 0,
       "form": 1
@@ -356,10 +355,6 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3, 7"
-     },
-     {
-      "level": "yellow",
-      "text": "Favorite questionable: Chase Brown, Jonathan Allen"
      }
     ],
     "under": {
@@ -371,7 +366,7 @@
      "total_move": 1.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -455,230 +450,6 @@
      }
     ],
     "notes": "CBS Dajani + Dubin Bengals -7; Sullivan Bengals -7.5. BR Colts: Gagnon only. Covers Bengals -7. SI Bengals -7. Yahoo Schwab Colts +7. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff. Re-checked Sat Dec 26 morning: no newer Week 16 ATS articles from the five sources (CBS's Week 16 head-to-head and last-minute pieces found in search are 2025); Bleacher Report counts re-verified; counts unchanged."
-   },
-   "readout": {
-    "matchup": "CIN @ IND",
-    "fav": "CIN",
-    "dog": "IND",
-    "summary": "Nearly every preview takes Cincinnati to win: the line is CIN -7 to -7.5 (moneyline about -375 to -440, total 53.5), Dimers gives the Bengals 76.9% and Covers 66.5%, and Bleacher Report's panel went 6-1. Backers cite the league's top passing offense under Joe Burrow against an Indianapolis team that SI Betting ranks last in net yards per play and 31st in EPA per play, a weak Colts passing game under Anthony Richardson, and a Colts defense without Sauce Gardner, Grover Stewart and CJ Allen (IR) and CB Justin Walley (out, concussion). Burrow was limited all week with a rib injury but has no game designation. The split is on the spread: Covers' model, Statz.ai (25-24) and Doc's Sports take the Colts plus the points, pointing to Jonathan Taylor's running and Richardson's mobility indoors; both teams lost last week (CIN 45-20 at Carolina).",
-    "picks": [
-     {
-      "source": "SI Betting (Road to 272)",
-      "side": "fav",
-      "bet": "Bengals -7",
-      "price": "-115",
-      "note": "Colts last in net yards/play, 31st in EPA/play (Dec 22)"
-     },
-     {
-      "source": "CBS Sports",
-      "side": "fav",
-      "bet": "Bengals -7.5 (spread pick)",
-      "note": "Projects CIN 30-21 (Dec 23)"
-     },
-     {
-      "source": "Bleacher Report (6 of 7 panelists)",
-      "side": "fav",
-      "bet": "Bengals -7 (spread pick)",
-      "note": "Colts injuries on defense, Richardson regression (Dec 24)"
-     },
-     {
-      "source": "Bleacher Report (Gagnon)",
-      "side": "dog",
-      "bet": "Colts +7 (spread pick)",
-      "note": "Colts rarely lose big at home; Taylor keeps it close (Dec 24)"
-     },
-     {
-      "source": "Covers (AI model)",
-      "side": "fav",
-      "bet": "Colts +7.5 (best bet); Under 54",
-      "price": "CIN -375 / IND +310; CIN 66.5%",
-      "note": "Burrow plays through ribs; Richardson's mobility keeps it close (Dec 24)"
-     },
-     {
-      "source": "Dimers (model)",
-      "side": "fav",
-      "bet": "Bengals to win (best bets paywalled)",
-      "price": "CIN 76.9%; CIN -440 / IND +340",
-      "note": "Model projection"
-     },
-     {
-      "source": "Statz.ai (model)",
-      "side": "fav",
-      "bet": "Lean Colts +7.5; lean Under 54 (model has CIN winning)",
-      "price": "CIN 54%",
-      "note": "CIN pass offense vs IND run game (Dec 24)"
-     },
-     {
-      "source": "Doc's Sports",
-      "side": "dog",
-      "bet": "Colts +7 (spread pick)",
-      "note": "No rationale beyond team stats (Dec 22)"
-     },
-     {
-      "source": "Squawka",
-      "side": "fav",
-      "bet": "Bengals to win; Bengals by 7+",
-      "price": "Kalshi CIN 76c (-308), Dec 22",
-      "note": "Top pass offense, best red-zone defense; IND worst passer rating (Dec 23)"
-     },
-     {
-      "source": "ClutchPoints",
-      "side": "fav",
-      "bet": "Bengals to win (bold predictions)",
-      "note": "Burrow 350+ yards, 4 TD; Colts 23 giveaways (Dec 22)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "CBS Sports",
-      "fav": 30,
-      "dog": 21
-     },
-     {
-      "source": "Covers (AI model)",
-      "fav": 28,
-      "dog": 22
-     },
-     {
-      "source": "Dimers",
-      "fav": 30,
-      "dog": 22
-     },
-     {
-      "source": "Statz.ai",
-      "fav": 25,
-      "dog": 24
-     },
-     {
-      "source": "Squawka",
-      "fav": 30,
-      "dog": 17
-     },
-     {
-      "source": "ClutchPoints",
-      "fav": 34,
-      "dog": 23
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Joe Burrow (QB)",
-       "status": "No designation",
-       "note": "Ribs; limited Tue-Thu, expected to play (Bengals.com report, Dec 24-25)"
-      },
-      {
-       "player": "Chase Brown (RB)",
-       "status": "Questionable",
-       "note": "Ankle; full practice Thursday (Dec 24)"
-      },
-      {
-       "player": "Colbie Young (WR)",
-       "status": "Questionable",
-       "note": "Ribs (Dec 24)"
-      },
-      {
-       "player": "Jonathan Allen (DT)",
-       "status": "Questionable",
-       "note": "Rest; DNP all week (Dec 24)"
-      },
-      {
-       "player": "Oren Burks (LB)",
-       "status": "Questionable",
-       "note": "Groin; activated from IR (Dec 25 update)"
-      },
-      {
-       "player": "Cedric Johnson (DE)",
-       "status": "Out",
-       "note": "Shoulder (Dec 24)"
-      },
-      {
-       "player": "Swayze Bozeman (LB)",
-       "status": "Out",
-       "note": "Neck (Dec 24)"
-      },
-      {
-       "player": "Boye Mafe (DE)",
-       "status": "No designation",
-       "note": "Heel; limited Wed-Thu (Dec 24)"
-      },
-      {
-       "player": "Kyle Dugger (S)",
-       "status": "Out",
-       "note": "Ankle (Field Level Media, Dec 24)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Justin Walley (CB)",
-       "status": "Out",
-       "note": "Concussion (Bengals.com report of both teams, Dec 24)"
-      },
-      {
-       "player": "Sauce Gardner (CB)",
-       "status": "Out (IR)",
-       "note": "Bleacher Report / Covers, Dec 24"
-      },
-      {
-       "player": "Grover Stewart (DT)",
-       "status": "Out (IR)",
-       "note": "Bleacher Report / Covers, Dec 24"
-      },
-      {
-       "player": "CJ Allen (LB)",
-       "status": "Out (IR)",
-       "note": "Bleacher Report / Covers, Dec 24"
-      }
-     ],
-     "note": "Game statuses from the final Week 16 report (Bengals.com, Dec 24, updated Dec 25). Statz.ai's earlier list (Burrow, Perine, Mafe questionable) is superseded."
-    },
-    "sources": [
-     {
-      "site": "SI Betting",
-      "url": "https://www.si.com/betting/road-to-272-bets-nfl-week-16-picks-for-every-game-01mad7z6qqm5"
-     },
-     {
-      "site": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/"
-     },
-     {
-      "site": "Bleacher Report",
-      "url": "https://bleacherreport.com/articles/25548654-bleacher-reports-expert-week-16-2026-nfl-picks"
-     },
-     {
-      "site": "Covers",
-      "url": "https://www.covers.com/nfl/ai-predictions-week-16-2026"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/nfl/predictions/2026_16_ind_cin"
-     },
-     {
-      "site": "Statz.ai",
-      "url": "https://statz.ai/nfl/news/bengals-vs-colts-prediction-picks-odds-december-26-2026"
-     },
-     {
-      "site": "Doc's Sports",
-      "url": "https://www.docsports.com/free-picks/nfl/2026/cincinnati-bengals-vs-indianapolis-colts-prediction-12-26-2026-nfl-picks-best-bets-odds-week-16.html"
-     },
-     {
-      "site": "Squawka",
-      "url": "https://www.squawka.com/us/nfl/nfl-news/bengals-vs-colts-prediction-picks-week-16/"
-     },
-     {
-      "site": "ClutchPoints",
-      "url": "https://clutchpoints.com/nfl/nfl-stories/bengals-vs-colts-bold-predictions-for-nfl-week-16"
-     },
-     {
-      "site": "Bengals.com (official injury report)",
-      "url": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"
-     },
-     {
-      "site": "Field Level Media",
-      "url": "https://fieldlevelmedia.com/news/bengals-qb-joe-burrow-good-to-go-rb-chase-brown-questionable-vs-colts/"
-     }
-    ],
-    "updated": "2026-12-26T06:40-08:00"
    }
   },
   {
@@ -1332,8 +1103,8 @@
    "total_open": 45.5,
    "fav_ml": -172.0,
    "favorite": "away",
-   "spread": -3.0,
-   "movement": 1.5,
+   "spread": -3.5,
+   "movement": 2.0,
    "total_move": -4.0,
    "fav_home": false,
    "home": {
@@ -1776,7 +1547,7 @@
    "open_spread": -9.5,
    "total": 41.5,
    "total_open": 43.5,
-   "fav_ml": -157.0,
+   "fav_ml": -160.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": -6.5,
@@ -3987,10 +3758,9 @@
     "key_out": [
      "Pat Freiermuth"
     ],
-    "key_questionable": [
-     "Nick Herbig"
-    ],
+    "key_questionable": [],
     "key_long_term": [
+     "Keeanu Benton",
      "Mason McCormick"
     ],
     "interior_ol_out": [],
@@ -4018,9 +3788,9 @@
       "status": "Injured Reserve"
      },
      {
-      "name": "Nick Herbig",
-      "pos": "LB",
-      "status": "Questionable"
+      "name": "Keeanu Benton",
+      "pos": "DT",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -4249,10 +4019,6 @@
      {
       "level": "yellow",
       "text": "Favorite questionable: Jalen Coker"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Nick Herbig"
      }
     ],
     "under": {
@@ -4799,7 +4565,7 @@
    "open_spread": 2.5,
    "total": 46.5,
    "total_open": 46.5,
-   "fav_ml": -154.0,
+   "fav_ml": -155.0,
    "favorite": "away",
    "spread": -2.5,
    "movement": 5.0,
@@ -8352,9 +8118,9 @@
   "upcoming": 12,
   "tracked": 0,
   "qualified": 0,
-  "watch": 4,
+  "watch": 3,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sat Dec 26, 12:01 PM PT"
+  "built_label": "Sat Dec 26, 1:00 PM PT"
  }
 }
