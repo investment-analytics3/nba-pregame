@@ -76273,6 +76273,34 @@
    "actual": null
   },
   {
+   "id": "lows:KXLOWTMIN-26DEC27-B11.5",
+   "group": "lows",
+   "series": "KXLOWTMIN",
+   "city": "Minneapolis",
+   "kind": "low",
+   "event": "KXLOWTMIN-26DEC27",
+   "ticker": "KXLOWTMIN-26DEC27-B11.5",
+   "date": "2026-12-27",
+   "bracket": "11\u00b0 to 12\u00b0",
+   "logged_utc": "2026-12-26T23:30:48+00:00",
+   "hours_before": 30.5,
+   "close_utc": "2026-12-28T05:59:00+00:00",
+   "yes_bid": 0.01,
+   "no_price": 0.99,
+   "depth": 137.0,
+   "contracts": 25,
+   "fee": 0.02,
+   "cost": 24.77,
+   "max_win": 0.23,
+   "forecast": null,
+   "volume": 10.0,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
    "id": "lows:KXLOWTNOLA-26DEC27-B43.5",
    "group": "lows",
    "series": "KXLOWTNOLA",
@@ -76686,6 +76714,34 @@
    "max_win": 0.39,
    "forecast": 79.9,
    "volume": 325.59,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_utc": null,
+   "actual": null
+  },
+  {
+   "id": "main:KXHIGHNY-26DEC27-T46",
+   "group": "main",
+   "series": "KXHIGHNY",
+   "city": "New York",
+   "kind": "high",
+   "event": "KXHIGHNY-26DEC27",
+   "ticker": "KXHIGHNY-26DEC27-T46",
+   "date": "2026-12-27",
+   "bracket": "45\u00b0 or below",
+   "logged_utc": "2026-12-26T23:30:48+00:00",
+   "hours_before": 29.5,
+   "close_utc": "2026-12-28T04:59:00+00:00",
+   "yes_bid": 0.03,
+   "no_price": 0.97,
+   "depth": 39.0,
+   "contracts": 25,
+   "fee": 0.06,
+   "cost": 24.31,
+   "max_win": 0.69,
+   "forecast": 46.4,
+   "volume": 252.86,
    "status": "open",
    "result": null,
    "pnl": null,
@@ -77282,36 +77338,6 @@
   }
  ],
  "checked": [
-  [
-   "main",
-   "KXHIGHMIA-26DEC17",
-   "2026-12-16T23:29:45+00:00"
-  ],
-  [
-   "other_highs",
-   "KXHIGHTPHX-26DEC17",
-   "2026-12-16T23:29:45+00:00"
-  ],
-  [
-   "lows",
-   "KXLOWTMIN-26DEC17",
-   "2026-12-16T23:29:45+00:00"
-  ],
-  [
-   "main",
-   "KXHIGHMIA-26DEC17",
-   "2026-12-16T23:30:41+00:00"
-  ],
-  [
-   "other_highs",
-   "KXHIGHTPHX-26DEC17",
-   "2026-12-16T23:30:41+00:00"
-  ],
-  [
-   "lows",
-   "KXLOWTMIN-26DEC17",
-   "2026-12-16T23:30:41+00:00"
-  ],
   [
    "main",
    "KXHIGHMIA-26DEC17",
@@ -82166,6 +82192,26 @@
    "lows",
    "KXLOWTPHIL-26DEC27",
    "2026-12-26T23:16:03+00:00"
+  ],
+  [
+   "main",
+   "KXHIGHNY-26DEC27",
+   "2026-12-26T23:30:48+00:00"
+  ],
+  [
+   "other_highs",
+   "KXHIGHTATL-26DEC27",
+   "2026-12-26T23:30:48+00:00"
+  ],
+  [
+   "lows",
+   "KXLOWTMIN-26DEC27",
+   "2026-12-26T23:30:48+00:00"
+  ],
+  [
+   "lows",
+   "KXLOWTPHIL-26DEC27",
+   "2026-12-26T23:30:48+00:00"
   ]
  ]
 }
