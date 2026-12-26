@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-26T14:00:53-08:00",
- "built_label": "Sat Dec 26, 2:00 PM PT",
+ "built_at": "2026-12-26T15:00:58-08:00",
+ "built_label": "Sat Dec 26, 3:00 PM PT",
  "games": [
   {
    "id": "401873145",
@@ -11,14 +11,14 @@
    "kick_pt": "Sat 1:30 PM PT",
    "day_et": "2026-12-26",
    "state": "in",
-   "detail": "0:54 - 1st",
+   "detail": "Halftime",
    "neutral": false,
    "venue": "Lucas Oil Stadium",
    "home_code": "IND",
    "away_code": "CIN",
    "score": {
-    "home": 6,
-    "away": 7
+    "home": 16,
+    "away": 20
    },
    "line_source": "DraftKings",
    "open_spread": -1.5,
@@ -101,13 +101,20 @@
     "key_out": [
      "Justin Walley"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Tanor Bortolini"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "qb_reset": "A.Richardson, 97 dropbacks this season",
     "injury_list": [
+     {
+      "name": "Tanor Bortolini",
+      "pos": "C",
+      "status": "Questionable"
+     },
      {
       "name": "Shane Buechele",
       "pos": "QB",
@@ -126,11 +133,6 @@
      {
       "name": "Easton Kilty",
       "pos": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Wanya Morris",
-      "pos": "OT",
       "status": "Out"
      }
     ],
@@ -353,6 +355,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3, 7"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Tanor Bortolini"
      }
     ],
     "under": {
@@ -464,7 +470,7 @@
    "open_spread": -2.5,
    "total": 41.5,
    "total_open": 46.5,
-   "fav_ml": -323.0,
+   "fav_ml": -327.0,
    "favorite": "home",
    "spread": -7.0,
    "movement": 4.5,
@@ -662,11 +668,6 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Brandon Aiyuk",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
       "name": "Frankie Luvu",
       "pos": "LB",
       "status": "Questionable"
@@ -685,6 +686,11 @@
       "name": "Treylon Burks",
       "pos": "WR",
       "status": "Out"
+     },
+     {
+      "name": "Drew Stevens",
+      "pos": "PK",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -1093,7 +1099,7 @@
    "open_spread": -1.5,
    "total": 41.5,
    "total_open": 45.5,
-   "fav_ml": -172.0,
+   "fav_ml": -171.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 2.0,
@@ -1482,8 +1488,8 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC27TBATL",
-    "fav_prob": 0.615,
-    "bid": 0.61,
+    "fav_prob": 0.61,
+    "bid": 0.6,
     "ask": 0.62
    },
    "votes": {
@@ -3151,16 +3157,24 @@
      "rank": 18
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
-     "David Bailey",
+    "key_out": [
      "Dylan Parham"
     ],
+    "key_questionable": [
+     "David Bailey"
+    ],
     "key_long_term": [],
-    "interior_ol_out": [],
+    "interior_ol_out": [
+     "Dylan Parham"
+    ],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Dylan Parham",
+      "pos": "G",
+      "status": "Doubtful"
+     },
      {
       "name": "Anez Cooper",
       "pos": "G",
@@ -3179,11 +3193,6 @@
      {
       "name": "Jeremy Ruckert",
       "pos": "TE",
-      "status": "Questionable"
-     },
-     {
-      "name": "Dylan Parham",
-      "pos": "G",
       "status": "Questionable"
      }
     ],
@@ -3275,14 +3284,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Reggie Gilliam",
-      "pos": "FB",
-      "status": "Injured Reserve"
-     },
-     {
       "name": "Christian Gonzalez",
       "pos": "CB",
       "status": "Questionable"
+     },
+     {
+      "name": "Reggie Gilliam",
+      "pos": "FB",
+      "status": "Injured Reserve"
      },
      {
       "name": "TreVeyon Henderson",
@@ -3311,9 +3320,9 @@
    "dog": "NE",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -3322,7 +3331,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 19 of 40"
+      "detail": "Score 17 of 40"
      },
      {
       "rule": "B",
@@ -3333,8 +3342,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "NYJ key starter out: Dylan Parham"
      },
      {
       "rule": "Power",
@@ -3371,18 +3380,18 @@
     ],
     "qualifiers": [],
     "fails": [
-     "Watch list: score 19 (qualifies at 28)"
+     "NYJ key starter out: Dylan Parham"
     ],
     "failed": [
-     "Watch list: score 19 (qualifies at 28)"
+     "NYJ key starter out: Dylan Parham"
     ],
     "hero": {
-     "score": 19,
-     "band": "yellow",
+     "score": 17,
+     "band": "red",
      "parts": {
       "fav_strength": 5,
       "dog_weakness": 8,
-      "health": 4,
+      "health": 2,
       "home": 1,
       "rest": 0,
       "form": 1
@@ -3400,11 +3409,15 @@
     "flags": [
      {
       "level": "yellow",
+      "text": "Favorite interior OL out: Dylan Parham"
+     },
+     {
+      "level": "yellow",
       "text": "Line moved +9 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: David Bailey, Dylan Parham"
+      "text": "Favorite questionable: David Bailey"
      },
      {
       "level": "yellow",
@@ -3420,7 +3433,7 @@
      "total_move": -1.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -3498,159 +3511,6 @@
      }
     ],
     "notes": "CBS Sullivan Patriots +2.5. BR all seven Patriots. Covers Patriots +2. SI Jets -3.5. Yahoo Schwab Patriots +2.5. Not in the CBS Dajani/Dubin article. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff. Re-checked Sat Dec 26 morning: no newer Week 16 ATS articles from the five sources (CBS's Week 16 head-to-head and last-minute pieces found in search are 2025); Bleacher Report counts re-verified; counts unchanged."
-   },
-   "readout": {
-    "matchup": "NE @ NYJ",
-    "fav": "NYJ",
-    "dog": "NE",
-    "summary": "The Jets (5-9) are small home favorites over the Patriots (8-6): -2 to -2.5 with moneylines from -130 (BetMGM) to -148 (FanDuel), and numberFire gives them 55%. Most previews lean New York because New England is down to Tommy DeVito at quarterback. Drake Maye is out with a fractured fibula, and DeVito is questionable with a chest injury after a short week. The Jets' pass rush, led by rookie David Bailey (13 sacks, questionable with a hamstring), faces a Patriots line that allows pressure on 42.2% of dropbacks. The Jets' weakness is finishing drives: they score touchdowns on only 42.6% of red-zone trips. NBC Sports Boston and SportsChatPlace take the Patriots, who won the first meeting, and most expect a one-score game.",
-    "picks": [
-     {
-      "source": "SI Betting",
-      "side": "fav",
-      "bet": "Jets -2 (-108) (spread pick)",
-      "price": "NYJ -130 (BetMGM)",
-      "note": "Healthier home team; NE on short week (Dec 22)"
-     },
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "Jets to win (model projection)",
-      "price": "55% win; NYJ -148 (FanDuel)",
-      "note": "numberFire model; no written reasoning (Dec 22)"
-     },
-     {
-      "source": "TheRx",
-      "side": "fav",
-      "bet": "Jets -2.5 (-120) (spread pick); Under 41.5 (-112)",
-      "price": "NYJ -150",
-      "note": "Jets pass rush vs banged-up DeVito (Dec 24)"
-     },
-     {
-      "source": "Statz.ai",
-      "side": "fav",
-      "bet": "Jets (model pick)",
-      "price": "51% win; NYJ 1.74 decimal (Kalshi)",
-      "note": "Model edge is a near coin flip (Dec 25)"
-     },
-     {
-      "source": "NBC Sports Boston",
-      "side": "dog",
-      "bet": "Patriots win (score prediction)",
-      "note": "Season sweep if NE protects QB, avoids turnovers (Dec 24)"
-     },
-     {
-      "source": "SportsChatPlace",
-      "side": "dog",
-      "bet": "Patriots +2.5 (spread pick)",
-      "note": "Jets 1-9 ATS last 10 vs AFC East (Dec 24)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "TheRx",
-      "fav": 20,
-      "dog": 17
-     },
-     {
-      "source": "Statz.ai",
-      "fav": 21,
-      "dog": 20
-     },
-     {
-      "source": "NBC Sports Boston",
-      "fav": 17,
-      "dog": 20
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "David Bailey (EDGE)",
-       "status": "Questionable",
-       "note": "hamstring; limited Wed/Thu (Patriots.com, Dec 25 final report)"
-      },
-      {
-       "player": "Dylan Parham (OL)",
-       "status": "Questionable",
-       "note": "knee; limited Wed/Thu (Patriots.com, Dec 25 final report)"
-      },
-      {
-       "player": "Jeremy Ruckert (TE)",
-       "status": "Questionable",
-       "note": "elbow; limited Wed/Thu (Patriots.com, Dec 25 final report)"
-      },
-      {
-       "player": "Tyler Baron (EDGE)",
-       "status": "Out",
-       "note": "knee (Patriots.com, Dec 25 final report)"
-      },
-      {
-       "player": "Anez Cooper (OL)",
-       "status": "Out",
-       "note": "shoulder (Patriots.com, Dec 25 final report)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Drake Maye (QB)",
-       "status": "Out",
-       "note": "fibula (Patriots.com, Dec 25 final report)"
-      },
-      {
-       "player": "Tommy DeVito (QB)",
-       "status": "Questionable",
-       "note": "chest; limited Wed/Thu, projected starter (Patriots.com, Dec 25 final report)"
-      },
-      {
-       "player": "Rhamondre Stevenson (RB)",
-       "status": "Questionable",
-       "note": "knee; limited Wed/Thu (Patriots.com, Dec 25 final report)"
-      },
-      {
-       "player": "TreVeyon Henderson (RB)",
-       "status": "Out",
-       "note": "illness (Patriots.com, Dec 25 final report)"
-      },
-      {
-       "player": "Reggie Gilliam (FB)",
-       "status": "Out",
-       "note": "wrist (Patriots.com, Dec 25 final report)"
-      }
-     ],
-     "note": "Game statuses come from the official Friday Dec 25 Week 16 injury report on Patriots.com, which lists both teams. Neither team has a player listed Doubtful. Morgan Moses (NE T, knee) practiced limited all week and has no game status."
-    },
-    "sources": [
-     {
-      "site": "SI Betting",
-      "url": "https://www.si.com/betting/patriots-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"
-     },
-     {
-      "site": "FanDuel Research",
-      "url": "https://www.fanduel.com/research/jets-vs-patriots-predictions-odds-picks-best-bets-for-nfl-week-16-2026"
-     },
-     {
-      "site": "NBC Sports Boston",
-      "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/jets-week-16-preview-prediction-tommy-devito/821712/"
-     },
-     {
-      "site": "TheRx",
-      "url": "https://www.therx.com/nfl/patriots-jets-prediction-december-27-2026/58323/"
-     },
-     {
-      "site": "Statz.ai",
-      "url": "https://statz.ai/nfl/news/patriots-vs-jets-prediction-picks-odds-december-27-2026"
-     },
-     {
-      "site": "SportsChatPlace",
-      "url": "https://sportschatplace.com/nfl-picks/jets-vs-patriots-prediction-12-27-26-nfl-picks-today/"
-     },
-     {
-      "site": "Patriots.com (official injury report)",
-      "url": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets"
-     }
-    ],
-    "updated": "2026-12-26T06:40-08:00"
    }
   },
   {
@@ -5020,7 +4880,7 @@
    "open_spread": 2.5,
    "total": 55.5,
    "total_open": 51.5,
-   "fav_ml": -212.0,
+   "fav_ml": -209.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 6.0,
@@ -8109,9 +7969,9 @@
   "upcoming": 11,
   "tracked": 0,
   "qualified": 0,
-  "watch": 3,
+  "watch": 2,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sat Dec 26, 2:00 PM PT"
+  "built_label": "Sat Dec 26, 3:00 PM PT"
  }
 }
