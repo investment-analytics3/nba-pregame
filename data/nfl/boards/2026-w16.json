@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-26T10:51:21-08:00",
- "built_label": "Sat Dec 26, 10:51 AM PT",
+ "built_at": "2026-12-26T12:01:00-08:00",
+ "built_label": "Sat Dec 26, 12:01 PM PT",
  "games": [
   {
    "id": "401873145",
@@ -24,7 +24,7 @@
    "open_spread": -1.5,
    "total": 53.5,
    "total_open": 52.5,
-   "fav_ml": -475.0,
+   "fav_ml": -474.0,
    "favorite": "away",
    "spread": -9.5,
    "movement": 8.0,
@@ -222,6 +222,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Chase Brown",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
       "name": "Kyle Dugger",
       "pos": "S",
       "status": "Injured Reserve"
@@ -234,11 +239,6 @@
      {
       "name": "Colbie Young",
       "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Chase Brown",
-      "pos": "RB",
       "status": "Questionable"
      },
      {
@@ -408,9 +408,9 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC26CININD",
-    "fav_prob": 0.795,
-    "bid": 0.79,
-    "ask": 0.8
+    "fav_prob": 0.805,
+    "bid": 0.8,
+    "ask": 0.81
    },
    "votes": {
     "fav": 11,
@@ -701,7 +701,7 @@
    "open_spread": -2.5,
    "total": 41.5,
    "total_open": 46.5,
-   "fav_ml": -330.0,
+   "fav_ml": -326.0,
    "favorite": "home",
    "spread": -7.0,
    "movement": 4.5,
@@ -1330,7 +1330,7 @@
    "open_spread": -1.5,
    "total": 41.5,
    "total_open": 45.5,
-   "fav_ml": -173.0,
+   "fav_ml": -172.0,
    "favorite": "away",
    "spread": -3.0,
    "movement": 1.5,
@@ -1851,6 +1851,7 @@
     },
     "injuries_known": true,
     "key_out": [
+     "Jaylinn Hawkins",
      "Mike Green",
      "Nate Wiggins"
     ],
@@ -1864,6 +1865,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Jaylinn Hawkins",
+      "pos": "S",
+      "status": "Out"
+     },
+     {
       "name": "Marlon Humphrey",
       "pos": "CB",
       "status": "Questionable"
@@ -1876,17 +1882,12 @@
      {
       "name": "Nate Wiggins",
       "pos": "CB",
-      "status": "Doubtful"
+      "status": "Out"
      },
      {
       "name": "Mike Green",
       "pos": "LB",
       "status": "Out"
-     },
-     {
-      "name": "Keondre Jackson",
-      "pos": "S",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -2038,7 +2039,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "BAL key starter out: Mike Green, Nate Wiggins"
+      "detail": "BAL key starter out: Jaylinn Hawkins, Mike Green, Nate Wiggins"
      },
      {
       "rule": "Power",
@@ -2075,10 +2076,10 @@
     ],
     "qualifiers": [],
     "fails": [
-     "BAL key starter out: Mike Green, Nate Wiggins"
+     "BAL key starter out: Jaylinn Hawkins, Mike Green, Nate Wiggins"
     ],
     "failed": [
-     "BAL key starter out: Mike Green, Nate Wiggins"
+     "BAL key starter out: Jaylinn Hawkins, Mike Green, Nate Wiggins"
     ],
     "hero": {
      "score": 8,
@@ -2224,7 +2225,7 @@
    "open_spread": -7.0,
    "total": 42.5,
    "total_open": 44.5,
-   "fav_ml": -214.0,
+   "fav_ml": -208.0,
    "favorite": "away",
    "spread": -4.5,
    "movement": -2.5,
@@ -2876,7 +2877,7 @@
    "open_spread": -5.5,
    "total": 45.5,
    "total_open": 44.5,
-   "fav_ml": -275.0,
+   "fav_ml": -286.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 1.0,
@@ -3909,7 +3910,7 @@
    "open_spread": 3.5,
    "total": 42.5,
    "total_open": 41.5,
-   "fav_ml": -152.0,
+   "fav_ml": -153.0,
    "favorite": "away",
    "spread": -3.0,
    "movement": 6.5,
@@ -4110,6 +4111,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Ikem Ekwonu",
+      "pos": "OT",
+      "status": "Questionable"
+     },
+     {
       "name": "Darren Waller",
       "pos": "TE",
       "status": "Doubtful"
@@ -4123,11 +4129,6 @@
       "name": "Jalen Coker",
       "pos": "WR",
       "status": "Questionable"
-     },
-     {
-      "name": "Ikem Ekwonu",
-      "pos": "OT",
-      "status": "Out"
      },
      {
       "name": "Jaycee Horn",
@@ -4363,7 +4364,7 @@
    "open_spread": -1.5,
    "total": 51.5,
    "total_open": 43.5,
-   "fav_ml": -157.0,
+   "fav_ml": -156.0,
    "favorite": "home",
    "spread": -3.0,
    "movement": 1.5,
@@ -4798,7 +4799,7 @@
    "open_spread": 2.5,
    "total": 46.5,
    "total_open": 46.5,
-   "fav_ml": -153.0,
+   "fav_ml": -154.0,
    "favorite": "away",
    "spread": -2.5,
    "movement": 5.0,
@@ -5261,7 +5262,7 @@
    "open_spread": 2.5,
    "total": 55.5,
    "total_open": 51.5,
-   "fav_ml": -212.0,
+   "fav_ml": -211.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 6.0,
@@ -5348,12 +5349,12 @@
      {
       "name": "Camden Brown",
       "pos": "WR",
-      "status": "Out"
+      "status": "Injured Reserve"
      },
      {
       "name": "Tyler Goodson",
       "pos": "RB",
-      "status": "Injured Reserve"
+      "status": "Questionable"
      },
      {
       "name": "Otito Ogbonnia",
@@ -8354,6 +8355,6 @@
   "watch": 4,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sat Dec 26, 10:51 AM PT"
+  "built_label": "Sat Dec 26, 12:01 PM PT"
  }
 }
