@@ -3,8 +3,8 @@
  "date_label": "Saturday, December 26",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-25T22:01:04-08:00",
- "built_label": "Fri Dec 25, 10:01 PM PT",
+ "built_at": "2026-12-25T22:20:48-08:00",
+ "built_label": "Fri Dec 25, 10:20 PM PT",
  "metrics_through": "2026-12-22",
  "metrics_through_label": "Dec 22",
  "max": 40,
@@ -35,7 +35,7 @@
    "favorite": "home",
    "line": {
     "details": "CAR -345",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -345,
     "ml_away": null,
     "puck_line": -1.5,
@@ -44,7 +44,7 @@
    },
    "spread": {
     "details": "CAR -345",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -443,6 +443,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-14T21:58Z",
       "comment": "ir"
+     },
+     {
+      "name": "Ryan Graves",
+      "last": "Graves",
+      "status": "Injured Reserve",
+      "date": "2026-09-27T15:21Z",
+      "comment": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
      }
     ],
     "injuries_known": true,
@@ -806,6 +813,155 @@
     "fav_prob": 0.765,
     "bid": 0.76,
     "ask": 0.77
+   },
+   "readout": {
+    "matchup": "PIT @ CAR",
+    "fav": "CAR",
+    "dog": "PIT",
+    "summary": "No track: not a top-7 vs bottom-7 game (Pittsburgh 21st in the power rank), though it scores 29. Every source backs Carolina, mostly on the moneyline around -325 to -346; iHeartSports also takes the Hurricanes -1.5. The case: Carolina (27-6-3, 13-2-2 at home) leads the league in shots for and against per these previews (34.0 for, 23.0 allowed) and allows 2.11 goals a game, while Pittsburgh (15-19-3) allows 3.41 and runs a 16.7% power play. Pittsburgh has been better lately (6-3-1 in its last 10), the upset path the previews name. Goalies are not confirmed: Kochetkov (18-2-1) is Daily Faceoff's projection for Carolina; Pittsburgh is split between Murashov and Silovs across sources. Malkin is listed day-to-day/questionable (upper body) and Rakell on injured reserve. Dimers gives Carolina 70.7%.",
+    "picks": [
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "Carolina -335",
+      "price": "CAR -335 / PIT +265",
+      "note": "27-6-3 record, league-high shot volume"
+     },
+     {
+      "source": "Bang the Book",
+      "side": "fav",
+      "bet": "Carolina ML",
+      "price": "CAR -325 / PIT +260",
+      "note": "Shot volume and defense; 13-2-2 at home"
+     },
+     {
+      "source": "iHeartSports",
+      "side": "fav",
+      "bet": "Hurricanes ML (-346), Hurricanes -1.5, Under 6.5",
+      "price": "CAR -346",
+      "note": "Carolina 1st in goals for and against; PIT PP 29th"
+     },
+     {
+      "source": "Cappers Picks (AI)",
+      "side": "fav",
+      "bet": "Hurricanes (4-star)",
+      "price": "CAR -339 / PIT +279",
+      "note": "Model: Hurricanes by 3; 23-6 as favorites"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Model probability only",
+      "price": "CAR 70.7% (-330)",
+      "note": "Simulation win probability"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Bang the Book",
+      "fav": 4,
+      "dog": 2
+     },
+     {
+      "source": "iHeartSports",
+      "fav": 5,
+      "dog": 1
+     },
+     {
+      "source": "Cappers Picks (AI)",
+      "fav": 3,
+      "dog": 0
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Pyotr Kochetkov",
+      "status": "Expected"
+     },
+     "dog": {
+      "name": "Sergei Murashov",
+      "status": "Unknown"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "William Carrier",
+       "status": "Probable",
+       "note": "undisclosed (Cappers Picks, Dec 25)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Evgeni Malkin",
+       "status": "Day-to-day",
+       "note": "upper body; Cappers Picks lists him questionable (Dec 25)"
+      },
+      {
+       "player": "Rickard Rakell",
+       "status": "Injured reserve",
+       "note": "upper body (Bang the Book, Dec 25)"
+      },
+      {
+       "player": "Samuel Girard",
+       "status": "Day-to-day",
+       "note": "lower body (Bang the Book, Dec 25)"
+      },
+      {
+       "player": "Blake Lizotte",
+       "status": "Injured reserve",
+       "note": "lower body (Bang the Book, Dec 25)"
+      },
+      {
+       "player": "Owen Pickering",
+       "status": "Out",
+       "note": "shoulder (Bang the Book, Dec 25)"
+      },
+      {
+       "player": "Egor Chinakhov",
+       "status": "Out",
+       "note": "Cappers Picks, Dec 25"
+      },
+      {
+       "player": "Ryan Graves",
+       "status": "Out",
+       "note": "Cappers Picks, Dec 25"
+      },
+      {
+       "player": "Trevor van Riemsdyk",
+       "status": "Out",
+       "note": "Cappers Picks, Dec 25"
+      }
+     ],
+     "note": "Night-before statuses from betting previews, not an official report; Bang the Book found no Carolina statuses. Pittsburgh goalie: Daily Faceoff projects Murashov (unconfirmed), Doc's Sports names Silovs."
+    },
+    "sources": [
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/pittsburgh-penguins-vs-carolina-hurricanes-prediction-12-26-2026-nhl-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Bang the Book",
+      "url": "https://bangthebook.com/pittsburgh-penguins-vs-carolina-hurricanes-prediction-2026-12-26/"
+     },
+     {
+      "site": "iHeartSports (NewsBreak)",
+      "url": "https://www.newsbreak.com/iheartsports-399562707/5090307105598-penguins-vs-hurricanes-prediction-picks-dec-26"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/ai/pittsburgh-penguins-at-carolina-hurricanes-pick-nhl-prediction-preview-odds-12-26-2026/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nhl/predictions"
+     },
+     {
+      "site": "Daily Faceoff",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+     }
+    ],
+    "updated": "2026-12-25T22:40-08:00"
    }
   },
   {
@@ -820,7 +976,7 @@
    "favorite": "home",
    "line": {
     "details": "WSH -192",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -192,
     "ml_away": null,
     "puck_line": -1.5,
@@ -829,7 +985,7 @@
    },
    "spread": {
     "details": "WSH -192",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -1578,6 +1734,135 @@
     "fav_prob": 0.645,
     "bid": 0.64,
     "ask": 0.65
+   },
+   "readout": {
+    "matchup": "CBJ @ WSH",
+    "fav": "WSH",
+    "dog": "CBJ",
+    "summary": "No track: not a top-7 vs bottom-7 game (Washington 12th, Columbus 24th in the power rank); it scores 25. Every source backs Washington at about -190 to -200, and two DataSkrive-built previews add Capitals -1.5. The case: Washington scores 3.56 goals a game (5th) against Columbus's 2.69 (28th-30th), and has allowed 1.8 a game over its last 10. Columbus is the hot side, four straight one-goal wins and 7-3 in its last 10, the main argument against. Predicted scores range 4-2 to 4-3 Washington. Goalies are unconfirmed: Logan Thompson (.893) is expected for Washington and Jet Greaves for Columbus. Washington is without Jakob Chychrun and Boone Jenner (injured reserve); Columbus lists Fantilli (illness) and Voronkov day-to-day. Dimers gives Washington 61.3%.",
+    "picks": [
+     {
+      "source": "Bang the Book",
+      "side": "fav",
+      "bet": "Capitals ML",
+      "price": "WSH -192 / CBJ +160",
+      "note": "Washington's scoring: 3.56 vs 2.69 goals a game"
+     },
+     {
+      "source": "Bleacher Nation",
+      "side": "fav",
+      "bet": "Capitals -1.5 and Over 6.5",
+      "price": "WSH -195 / CBJ +157",
+      "note": "Capitals 16-6 as favorites; Columbus 30th in goals"
+     },
+     {
+      "source": "iHeartSports",
+      "side": "fav",
+      "bet": "Capitals ML (-195), Capitals -1.5",
+      "price": "WSH -195",
+      "note": "Model; Columbus 28th in goals, 27th on the power play"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "Washington -200",
+      "price": "WSH -200 / CBJ +165",
+      "note": "Columbus 30th in goals; Capitals 25% power play"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Model probability only",
+      "price": "WSH 61.3% (-189)",
+      "note": "Simulation win probability"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Bang the Book",
+      "fav": 4,
+      "dog": 3
+     },
+     {
+      "source": "Bleacher Nation",
+      "fav": 4,
+      "dog": 2
+     },
+     {
+      "source": "iHeartSports",
+      "fav": 4,
+      "dog": 2
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Logan Thompson",
+      "status": "Expected"
+     },
+     "dog": {
+      "name": "Jet Greaves",
+      "status": "Expected"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Jakob Chychrun",
+       "status": "Injured reserve",
+       "note": "upper body (Bang the Book, Dec 25)"
+      },
+      {
+       "player": "Boone Jenner",
+       "status": "Injured reserve",
+       "note": "finger (Bang the Book, Dec 25)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Adam Fantilli",
+       "status": "Day-to-day",
+       "note": "illness (Bang the Book, Dec 25)"
+      },
+      {
+       "player": "Dmitri Voronkov",
+       "status": "Day-to-day",
+       "note": "lower body (Bang the Book, Dec 25)"
+      },
+      {
+       "player": "Mathieu Olivier",
+       "status": "Out",
+       "note": "upper body (Bleacher Nation, Dec 24)"
+      }
+     ],
+     "note": "Night-before statuses from betting previews. Goalies: Daily Faceoff projects Thompson and Greaves (both unconfirmed); Doc's Sports also names Greaves and calls Thompson likely; Bleacher Nation lists Cam Talbot as Columbus's key goalie."
+    },
+    "sources": [
+     {
+      "site": "Bang the Book",
+      "url": "https://bangthebook.com/columbus-blue-jackets-vs-washington-capitals-prediction-2026-12-26/"
+     },
+     {
+      "site": "Bleacher Nation",
+      "url": "https://www.bleachernation.com/picks/2026/12/24/capitals-vs-blue-jackets-how-to-watch-odds-picks-predictions/"
+     },
+     {
+      "site": "iHeartSports (NewsBreak)",
+      "url": "https://www.newsbreak.com/iheartsports-399562707/5090307126141-blue-jackets-vs-capitals-prediction-picks-dec-26"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/columbus-blue-jackets-vs-washington-capitals-prediction-12-26-2026-nhl-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nhl/predictions"
+     },
+     {
+      "site": "Daily Faceoff",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+     }
+    ],
+    "updated": "2026-12-25T22:40-08:00"
    }
   },
   {
@@ -1592,7 +1877,7 @@
    "favorite": "home",
    "line": {
     "details": "MIN -198",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -198,
     "ml_away": null,
     "puck_line": -1.5,
@@ -1601,7 +1886,7 @@
    },
    "spread": {
     "details": "MIN -198",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -1997,6 +2282,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-10T16:38Z",
       "comment": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports."
+     },
+     {
+      "name": "Nick Bjugstad",
+      "last": "Bjugstad",
+      "status": "Injured Reserve",
+      "date": "2026-10-23T16:48Z",
+      "comment": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
      }
     ],
     "injuries_known": true,
@@ -2372,7 +2664,7 @@
    "favorite": "home",
    "line": {
     "details": "CGY -180",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -180,
     "ml_away": null,
     "puck_line": -1.5,
@@ -2381,7 +2673,7 @@
    },
    "spread": {
     "details": "CGY -180",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -2807,6 +3099,13 @@
       "status": "Injured Reserve",
       "date": "2026-09-29T17:03Z",
       "comment": "ir-nr"
+     },
+     {
+      "name": "Thatcher Demko",
+      "last": "Demko",
+      "status": "Injured Reserve",
+      "date": "2026-09-28T17:58Z",
+      "comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
      }
     ],
     "injuries_known": true,
@@ -3186,7 +3485,7 @@
    "favorite": "away",
    "line": {
     "details": "UTAH -122",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -122,
     "puck_line": 1.5,
@@ -3195,7 +3494,7 @@
    },
    "spread": {
     "details": "UTAH -122",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -3954,7 +4253,7 @@
    "favorite": "home",
    "line": {
     "details": "MTL -192",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -192,
     "ml_away": null,
     "puck_line": -1.5,
@@ -3963,7 +4262,7 @@
    },
    "spread": {
     "details": "MTL -192",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -4339,11 +4638,25 @@
       "comment": "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday."
      },
      {
+      "name": "Miles Wood",
+      "last": "Wood",
+      "status": "Injured Reserve",
+      "date": "2026-10-29T00:11Z",
+      "comment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+     },
+     {
       "name": "Marshall Rifai",
       "last": "Rifai",
       "status": "Injured Reserve",
       "date": "2026-10-23T02:22Z",
       "comment": "ir"
+     },
+     {
+      "name": "Max Domi",
+      "last": "Domi",
+      "status": "Injured Reserve",
+      "date": "2026-09-30T18:51Z",
+      "comment": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
      },
      {
       "name": "Elvis Merzlikins",
@@ -4733,7 +5046,7 @@
    "favorite": "home",
    "line": {
     "details": "FLA -125",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -125,
     "ml_away": null,
     "puck_line": -1.5,
@@ -4742,7 +5055,7 @@
    },
    "spread": {
     "details": "FLA -125",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -4920,7 +5233,15 @@
      "N. Mikkola",
      "C. Verhaeghe"
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "name": "Jonah Gadjovich",
+      "last": "Gadjovich",
+      "status": "Injured Reserve",
+      "date": "2026-11-19T16:20Z",
+      "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+     }
+    ],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [],
@@ -5512,7 +5833,7 @@
    "favorite": "home",
    "line": {
     "details": "NSH -148",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -148,
     "ml_away": null,
     "puck_line": -1.5,
@@ -5521,7 +5842,7 @@
    },
    "spread": {
     "details": "NSH -148",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -6279,7 +6600,7 @@
    "favorite": "away",
    "line": {
     "details": "VGK -166",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -166,
     "puck_line": 1.5,
@@ -6288,7 +6609,7 @@
    },
    "spread": {
     "details": "VGK -166",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -7072,7 +7393,7 @@
    "favorite": "away",
    "line": {
     "details": "NJ -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -142,
     "puck_line": 1.5,
@@ -7081,7 +7402,7 @@
    },
    "spread": {
     "details": "NJ -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -7294,6 +7615,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-18T16:20Z",
       "comment": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday."
+     },
+     {
+      "name": "Matt Grzelcyk",
+      "last": "Grzelcyk",
+      "status": "Injured Reserve",
+      "date": "2026-10-13T20:51Z",
+      "comment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
      }
     ],
     "injuries_known": true,
@@ -7851,9 +8179,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC26NJBUF",
-    "fav_prob": 0.565,
+    "fav_prob": 0.57,
     "bid": 0.56,
-    "ask": 0.57
+    "ask": 0.58
    }
   },
   {
@@ -7868,7 +8196,7 @@
    "favorite": "home",
    "line": {
     "details": "BOS -125",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -125,
     "ml_away": null,
     "puck_line": -1.5,
@@ -7877,7 +8205,7 @@
    },
    "spread": {
     "details": "BOS -125",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -8304,6 +8632,13 @@
       "status": "Injured Reserve",
       "date": "2026-11-27T15:49Z",
       "comment": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
+     },
+     {
+      "name": "Alexander Romanov",
+      "last": "Romanov",
+      "status": "Injured Reserve",
+      "date": "2026-10-19T13:56Z",
+      "comment": "ir"
      }
     ],
     "injuries_known": true,
@@ -8677,7 +9012,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Fri Dec 25, 10:01 PM PT"
+  "built_label": "Fri Dec 25, 10:20 PM PT"
  },
  "power_table": [
   {
