@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-26T13:00:57-08:00",
- "built_label": "Sat Dec 26, 1:00 PM PT",
+ "built_at": "2026-12-26T14:00:53-08:00",
+ "built_label": "Sat Dec 26, 2:00 PM PT",
  "games": [
   {
    "id": "401873145",
@@ -10,24 +10,24 @@
    "kick_utc": "2026-12-26T21:30:00+00:00",
    "kick_pt": "Sat 1:30 PM PT",
    "day_et": "2026-12-26",
-   "state": "pre",
-   "detail": "12/26 - 4:30 PM EST",
+   "state": "in",
+   "detail": "0:54 - 1st",
    "neutral": false,
    "venue": "Lucas Oil Stadium",
    "home_code": "IND",
    "away_code": "CIN",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 6,
+    "away": 7
    },
    "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 53.5,
    "total_open": 52.5,
-   "fav_ml": -444.0,
+   "fav_ml": -425.0,
    "favorite": "away",
-   "spread": -9.5,
-   "movement": 8.0,
+   "spread": -8.5,
+   "movement": 7.0,
    "total_move": 1.0,
    "fav_home": false,
    "home": {
@@ -138,8 +138,7 @@
      "consensus": 22,
      "fpi": 20,
      "nfl_com": 23
-    },
-    "fpi_win": 0.326
+    }
    },
    "away": {
     "code": "CIN",
@@ -248,8 +247,7 @@
      "consensus": 12,
      "fpi": 9,
      "nfl_com": 14
-    },
-    "fpi_win": 0.671
+    }
    },
    "fav": "CIN",
    "dog": "IND",
@@ -350,7 +348,7 @@
      },
      {
       "level": "yellow",
-      "text": "Line moved +8 toward the favorite (4+): downgrade"
+      "text": "Line moved +7 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
@@ -401,12 +399,6 @@
     ]
    },
    "fav_defense_top10": false,
-   "kalshi": {
-    "event": "KXNFLGAME-26DEC26CININD",
-    "fav_prob": 0.805,
-    "bid": 0.8,
-    "ask": 0.81
-   },
    "votes": {
     "fav": 11,
     "dog": 2,
@@ -472,7 +464,7 @@
    "open_spread": -2.5,
    "total": 41.5,
    "total_open": 46.5,
-   "fav_ml": -326.0,
+   "fav_ml": -323.0,
    "favorite": "home",
    "spread": -7.0,
    "movement": 4.5,
@@ -670,6 +662,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Brandon Aiyuk",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
       "name": "Frankie Luvu",
       "pos": "LB",
       "status": "Questionable"
@@ -688,11 +685,6 @@
       "name": "Treylon Burks",
       "pos": "WR",
       "status": "Out"
-     },
-     {
-      "name": "Drew Stevens",
-      "pos": "PK",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -1490,8 +1482,8 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-26DEC27TBATL",
-    "fav_prob": 0.61,
-    "bid": 0.6,
+    "fav_prob": 0.615,
+    "bid": 0.61,
     "ask": 0.62
    },
    "votes": {
@@ -1623,18 +1615,24 @@
     "injuries_known": true,
     "key_out": [
      "Jaylinn Hawkins",
-     "Mike Green",
      "Nate Wiggins"
     ],
     "key_questionable": [
      "Kyle Hamilton",
      "Marlon Humphrey"
     ],
-    "key_long_term": [],
+    "key_long_term": [
+     "Mike Green"
+    ],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Mike Green",
+      "pos": "LB",
+      "status": "Injured Reserve"
+     },
      {
       "name": "Jaylinn Hawkins",
       "pos": "S",
@@ -1653,11 +1651,6 @@
      {
       "name": "Nate Wiggins",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Mike Green",
-      "pos": "LB",
       "status": "Out"
      }
     ],
@@ -1810,7 +1803,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "BAL key starter out: Jaylinn Hawkins, Mike Green, Nate Wiggins"
+      "detail": "BAL key starter out: Jaylinn Hawkins, Nate Wiggins (on injured reserve, not counted: Mike Green)"
      },
      {
       "rule": "Power",
@@ -1847,10 +1840,10 @@
     ],
     "qualifiers": [],
     "fails": [
-     "BAL key starter out: Jaylinn Hawkins, Mike Green, Nate Wiggins"
+     "BAL key starter out: Jaylinn Hawkins, Nate Wiggins"
     ],
     "failed": [
-     "BAL key starter out: Jaylinn Hawkins, Mike Green, Nate Wiggins"
+     "BAL key starter out: Jaylinn Hawkins, Nate Wiggins"
     ],
     "hero": {
      "score": 8,
@@ -1996,7 +1989,7 @@
    "open_spread": -7.0,
    "total": 42.5,
    "total_open": 44.5,
-   "fav_ml": -208.0,
+   "fav_ml": -209.0,
    "favorite": "away",
    "spread": -4.5,
    "movement": -2.5,
@@ -2082,6 +2075,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Trey Moore",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "Jonah Savaiinaea",
       "pos": "G",
       "status": "Out"
@@ -2100,11 +2098,6 @@
       "name": "JuJu Brents",
       "pos": "CB",
       "status": "Questionable"
-     },
-     {
-      "name": "Trey Moore",
-      "pos": "LB",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -2648,7 +2641,7 @@
    "open_spread": -5.5,
    "total": 45.5,
    "total_open": 44.5,
-   "fav_ml": -286.0,
+   "fav_ml": -284.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 1.0,
@@ -2739,7 +2732,7 @@
      {
       "name": "Martin Emerson Jr.",
       "pos": "CB",
-      "status": "Out"
+      "status": "Injured Reserve"
      },
      {
       "name": "Barion Brown",
@@ -2837,7 +2830,6 @@
     ],
     "key_questionable": [],
     "key_long_term": [
-     "Hjalte Froholdt",
      "Jayden Williams"
     ],
     "interior_ol_out": [],
@@ -2847,6 +2839,11 @@
     "qb_active": false,
     "qb_reset": "Kedon Slovis out",
     "injury_list": [
+     {
+      "name": "Andrew Wingard",
+      "pos": "S",
+      "status": "Questionable"
+     },
      {
       "name": "Karson Sharar",
       "pos": "LB",
@@ -2865,11 +2862,6 @@
      {
       "name": "L.J. Collier",
       "pos": "DE",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Hjalte Froholdt",
-      "pos": "C",
       "status": "Injured Reserve"
      }
     ],
@@ -3283,14 +3275,14 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Reggie Gilliam",
+      "pos": "FB",
+      "status": "Injured Reserve"
+     },
+     {
       "name": "Christian Gonzalez",
       "pos": "CB",
       "status": "Questionable"
-     },
-     {
-      "name": "Reggie Gilliam",
-      "pos": "FB",
-      "status": "Out"
      },
      {
       "name": "TreVeyon Henderson",
@@ -3681,7 +3673,7 @@
    "open_spread": 3.5,
    "total": 42.5,
    "total_open": 41.5,
-   "fav_ml": -153.0,
+   "fav_ml": -152.0,
    "favorite": "away",
    "spread": -3.0,
    "movement": 6.5,
@@ -3775,7 +3767,7 @@
      {
       "name": "Sean Murphy-Bunting",
       "pos": "CB",
-      "status": "Out"
+      "status": "Injured Reserve"
      },
      {
       "name": "Donte Kent",
@@ -5028,7 +5020,7 @@
    "open_spread": 2.5,
    "total": 55.5,
    "total_open": 51.5,
-   "fav_ml": -211.0,
+   "fav_ml": -212.0,
    "favorite": "away",
    "spread": -3.5,
    "movement": 6.0,
@@ -5685,7 +5677,7 @@
    "open_spread": -5.5,
    "total": 50.5,
    "total_open": 48.5,
-   "fav_ml": -272.0,
+   "fav_ml": -273.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 0.5,
@@ -5769,13 +5761,18 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Amon-Ra St. Brown",
-      "pos": "WR",
+      "name": "Trevor Nowaske",
+      "pos": "LB",
       "status": "Questionable"
      },
      {
       "name": "Isiah Pacheco",
       "pos": "RB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
       "status": "Questionable"
      },
      {
@@ -5787,11 +5784,6 @@
       "name": "Cade Mays",
       "pos": "C",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Tyler Lacy",
-      "pos": "DT",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -5869,40 +5861,43 @@
      "rank": 15
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
+    "key_out": [
      "Darnell Mooney",
-     "Kayvon Thibodeaux"
+     "Deonte Banks",
+     "Jon Runyan Jr."
     ],
+    "key_questionable": [],
     "key_long_term": [],
-    "interior_ol_out": [],
+    "interior_ol_out": [
+     "Jon Runyan Jr."
+    ],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
       "name": "Darnell Mooney",
       "pos": "WR",
-      "status": "Questionable"
+      "status": "Out"
      },
      {
-      "name": "Kayvon Thibodeaux",
-      "pos": "LB",
-      "status": "Questionable"
+      "name": "Jon Runyan",
+      "pos": "G",
+      "status": "Out"
      },
      {
-      "name": "Chris Manhertz",
-      "pos": "TE",
-      "status": "Questionable"
+      "name": "Deonte Banks",
+      "pos": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Paulson Adebo",
+      "pos": "CB",
+      "status": "Out"
      },
      {
       "name": "Jaxson Dart",
       "pos": "QB",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Paulson Adebo",
-      "pos": "CB",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -6012,10 +6007,6 @@
      {
       "level": "yellow",
       "text": "Favorite questionable: Amon-Ra St. Brown"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Darnell Mooney, Kayvon Thibodeaux"
      }
     ],
     "under": {
@@ -8115,12 +8106,12 @@
   "season": 2026,
   "week": 16,
   "games": 16,
-  "upcoming": 12,
+  "upcoming": 11,
   "tracked": 0,
   "qualified": 0,
   "watch": 3,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sat Dec 26, 1:00 PM PT"
+  "built_label": "Sat Dec 26, 2:00 PM PT"
  }
 }
