@@ -1,468 +1,34 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-25T16:45:51-08:00",
- "built_label": "Fri Dec 25, 4:45 PM PT",
+ "built_at": "2026-12-25T19:47:57-08:00",
+ "built_label": "Fri Dec 25, 7:47 PM PT",
  "games": [
-  {
-   "id": "401873142",
-   "nflverse_id": "2026_16_BUF_DEN",
-   "kick_utc": "2026-12-25T21:30:00+00:00",
-   "kick_pt": "Fri 1:30 PM PT",
-   "day_et": "2026-12-25",
-   "state": "in",
-   "detail": "1:10 - 4th",
-   "neutral": false,
-   "venue": "Empower Field at Mile High",
-   "home_code": "DEN",
-   "away_code": "BUF",
-   "score": {
-    "home": 20,
-    "away": 24
-   },
-   "line_source": "DraftKings",
-   "open_spread": -1.5,
-   "total": 53.5,
-   "total_open": 46.5,
-   "fav_ml": -171.0,
-   "favorite": "away",
-   "spread": -3.0,
-   "movement": 1.5,
-   "total_move": 7.0,
-   "fav_home": false,
-   "home": {
-    "code": "DEN",
-    "abbr": "DEN",
-    "season": {
-     "games": 14,
-     "off_epa": 0.0248,
-     "off_sr": 0.4273,
-     "def_epa": -0.0123,
-     "def_sr": 0.4117,
-     "off_pass_epa": 0.0727,
-     "off_rush_epa": -0.0497,
-     "def_pass_epa": 0.0111,
-     "def_rush_epa": -0.0496,
-     "ranks": {
-      "off_epa": 15,
-      "off_sr": 23,
-      "def_epa": 10,
-      "def_sr": 4
-     }
-    },
-    "last3": {
-     "games": 3,
-     "off_epa": 0.1389,
-     "off_sr": 0.5052,
-     "def_epa": -0.0226,
-     "def_sr": 0.3978,
-     "off_pass_epa": 0.2475,
-     "off_rush_epa": -0.0296,
-     "def_pass_epa": -0.015,
-     "def_rush_epa": -0.0332,
-     "ranks": {
-      "off_epa": 6,
-      "off_sr": 6,
-      "def_epa": 11,
-      "def_sr": 6
-     }
-    },
-    "net": 0.0371,
-    "net_rank": 12,
-    "adjusted": {
-     "off": 0.026,
-     "def": -0.0253,
-     "net": 0.0257,
-     "recent_net": -0.0085,
-     "sr_off": 0.4273,
-     "sr_def": 0.4117
-    },
-    "record": "11-3",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 5,
-    "qb": {
-     "regular": "B.Nix",
-     "regular_id": "00-0039732",
-     "season_leader": "B.Nix",
-     "reset": false,
-     "dropbacks": 492,
-     "epa_db": 0.0294,
-     "rank": 20
-    },
-    "injuries_known": true,
-    "key_out": [
-     "Alex Singleton"
-    ],
-    "key_questionable": [
-     "Riley Moss"
-    ],
-    "key_long_term": [],
-    "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [
-     {
-      "name": "Riley Moss",
-      "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Sam Ehlinger",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Tyler Onyedim",
-      "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Taylor Rapp",
-      "pos": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Alex Singleton",
-      "pos": "LB",
-      "status": "Out"
-     }
-    ],
-    "power": {
-     "consensus": 9,
-     "fpi": 12,
-     "nfl_com": 7
-    }
-   },
-   "away": {
-    "code": "BUF",
-    "abbr": "BUF",
-    "season": {
-     "games": 14,
-     "off_epa": 0.1252,
-     "off_sr": 0.4886,
-     "def_epa": 0.0347,
-     "def_sr": 0.468,
-     "off_pass_epa": 0.1934,
-     "off_rush_epa": 0.0372,
-     "def_pass_epa": 0.0578,
-     "def_rush_epa": -0.0104,
-     "ranks": {
-      "off_epa": 3,
-      "off_sr": 6,
-      "def_epa": 19,
-      "def_sr": 26
-     }
-    },
-    "last3": {
-     "games": 3,
-     "off_epa": 0.2088,
-     "off_sr": 0.5243,
-     "def_epa": 0.1976,
-     "def_sr": 0.5258,
-     "off_pass_epa": 0.3752,
-     "off_rush_epa": -0.0647,
-     "def_pass_epa": 0.269,
-     "def_rush_epa": 0.074,
-     "ranks": {
-      "off_epa": 3,
-      "off_sr": 2,
-      "def_epa": 30,
-      "def_sr": 31
-     }
-    },
-    "net": 0.0905,
-    "net_rank": 5,
-    "adjusted": {
-     "off": 0.125,
-     "def": 0.0404,
-     "net": 0.0588,
-     "recent_net": 0.0482,
-     "sr_off": 0.4886,
-     "sr_def": 0.468
-    },
-    "record": "12-2",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "L"
-    ],
-    "rest": 6,
-    "qb": {
-     "regular": "J.Allen",
-     "regular_id": "00-0034857",
-     "season_leader": "J.Allen",
-     "reset": false,
-     "dropbacks": 446,
-     "epa_db": 0.1362,
-     "rank": 6
-    },
-    "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [],
-    "key_long_term": [],
-    "interior_ol_out": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [
-     {
-      "name": "Jalon Kilgore",
-      "pos": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Jude Bowry",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "name": "Mike Danna",
-      "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Skyler Bell",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Zane Durant",
-      "pos": "DT",
-      "status": "Injured Reserve"
-     }
-    ],
-    "power": {
-     "consensus": 2,
-     "fpi": 2,
-     "nfl_com": 2
-    }
-   },
-   "fav": "BUF",
-   "dog": "DEN",
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 17 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 BUF last-3 top 10 in 2 of 4 \u00b7 \u2717 DEN last-3 bottom 10 (23-32) in 0 of 4 \u00b7 \u2717 BUF season outside top 15: Def EPA allowed #19, Def success allowed #26 \u00b7 \u2717 DEN season top 10: Def EPA allowed #10, Def success allowed #4"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not top 10 in any power ranking",
-      "pass": false,
-      "detail": "DEN top 10 in power ranking: consensus #9, NFL.com #7"
-     }
-    ],
-    "context": [
-     {
-      "n": 1,
-      "ok": true,
-      "text": "Favorite top 10 (season) in a core metric",
-      "detail": "Off EPA/play, Off success"
-     },
-     {
-      "n": 2,
-      "ok": true,
-      "text": "Also top 10 over its last 3 in that same metric",
-      "detail": "Off EPA/play, Off success"
-     },
-     {
-      "n": 3,
-      "ok": false,
-      "text": "Underdog not top 10 in any metric over its last 3",
-      "detail": "Off EPA/play, Off success, Def success allowed"
-     },
-     {
-      "n": 4,
-      "ok": false,
-      "text": "Underdog not 3-0 in its last 3",
-      "detail": "3-0"
-     }
-    ],
-    "qualifiers": [
-     "off_epa",
-     "off_sr"
-    ],
-    "fails": [
-     "DEN top 10 in power ranking: consensus #9, NFL.com #7"
-    ],
-    "failed": [
-     "DEN top 10 in power ranking: consensus #9, NFL.com #7"
-    ],
-    "hero": {
-     "score": 17,
-     "band": "red",
-     "parts": {
-      "fav_strength": 7,
-      "dog_weakness": 4,
-      "health": 4,
-      "home": 0,
-      "rest": 0,
-      "form": 2
-     },
-     "max": 40
-    },
-    "edge": {
-     "gap": 0.053,
-     "required": 0.35,
-     "clears": false,
-     "short_by": 0.297,
-     "adjusted_gap": 0.033,
-     "adjusted_recent_gap": 0.057
-    },
-    "flags": [
-     {
-      "level": "red",
-      "text": "DEN top 10 in power ranking: consensus #9, NFL.com #7 (no track)"
-     },
-     {
-      "level": "yellow",
-      "text": "Line crossed key number 3"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Riley Moss"
-     }
-    ],
-    "under": {
-     "passes": false,
-     "ranks": [
-      3,
-      15
-     ],
-     "total_move": 7.0,
-     "note": ""
-    },
-    "call": "No track",
-    "matchups": [
-     {
-      "key": "def_def",
-      "label": "Defense vs defense",
-      "fav_metric": "def_sr",
-      "dog_metric": "def_sr",
-      "fav_rank": 31,
-      "dog_rank": 6,
-      "in_range": false,
-      "met": false
-     },
-     {
-      "key": "def_off",
-      "label": "Defense vs offense",
-      "fav_metric": "def_sr",
-      "dog_metric": "off_sr",
-      "fav_rank": 31,
-      "dog_rank": 6,
-      "in_range": false,
-      "met": false
-     },
-     {
-      "key": "off_def",
-      "label": "Offense vs defense",
-      "fav_metric": "off_sr",
-      "dog_metric": "def_sr",
-      "fav_rank": 2,
-      "dog_rank": 6,
-      "in_range": false,
-      "met": false
-     }
-    ]
-   },
-   "fav_defense_top10": false,
-   "votes": {
-    "fav": 8,
-    "dog": 4,
-    "support": 0.667,
-    "sources": [
-     {
-      "site": "CBS Sports (Dajani, Dubin)",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
-      "fav": 2,
-      "dog": 0
-     },
-     {
-      "site": "CBS Sports (Sullivan)",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/",
-      "fav": 1,
-      "dog": 0
-     },
-     {
-      "site": "Bleacher Report",
-      "url": "https://bleacherreport.com/articles/25548654-bleacher-reports-expert-week-16-2026-nfl-picks",
-      "fav": 4,
-      "dog": 3
-     },
-     {
-      "site": "Covers (Vasile, ATS picks for every game)",
-      "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-      "fav": 0,
-      "dog": 1
-     },
-     {
-      "site": "Yahoo Sports (Schwab)",
-      "url": "https://sports.yahoo.com/nfl/betting/article/week-16-nfl-picks-against-the-spread-predictions-for-every-game-can-chiefs-keep-up-with-the-49ers-212644075.html",
-      "fav": 1,
-      "dog": 0
-     }
-    ],
-    "notes": "CBS Dajani + Dubin Bills -3; Sullivan Bills -2.5. BR Bills: Davenport, Gagnon, Hanford, Moton; Broncos: Knox, O'Donnell, Sobleski. Covers Broncos +3. Yahoo Schwab Bills -3 (heading misprints 'over Bears'). SI Road to 272 gives only a total (Under 52.5): not counted. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff."
-   }
-  },
   {
    "id": "401873143",
    "nflverse_id": "2026_16_LA_SEA",
    "kick_utc": "2026-12-26T01:15:00+00:00",
    "kick_pt": "Fri 5:15 PM PT",
    "day_et": "2026-12-25",
-   "state": "pre",
-   "detail": "12/25 - 8:15 PM EST",
+   "state": "in",
+   "detail": "8:40 - 4th",
    "neutral": false,
    "venue": "Lumen Field",
    "home_code": "SEA",
    "away_code": "LA",
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 17,
+    "away": 10
    },
    "line_source": "DraftKings",
    "open_spread": -1.5,
-   "total": 38.5,
+   "total": 37.5,
    "total_open": 47.5,
-   "fav_ml": -204.0,
+   "fav_ml": -201.0,
    "favorite": "home",
    "spread": -3.5,
    "movement": 2.0,
-   "total_move": -9.0,
+   "total_move": -10.0,
    "fav_home": true,
    "home": {
     "code": "SEA",
@@ -571,8 +137,7 @@
      "consensus": 4,
      "fpi": 3,
      "nfl_com": 8
-    },
-    "fpi_win": 0.548
+    }
    },
    "away": {
     "code": "LA",
@@ -643,12 +208,19 @@
     },
     "injuries_known": true,
     "key_out": [],
-    "key_questionable": [],
+    "key_questionable": [
+     "Emmanuel Forbes"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Emmanuel Forbes Jr.",
+      "pos": "CB",
+      "status": "Questionable"
+     },
      {
       "name": "Ty Simpson",
       "pos": "QB",
@@ -668,19 +240,13 @@
       "name": "Omar Speights",
       "pos": "LB",
       "status": "Out"
-     },
-     {
-      "name": "Larrell Murchison",
-      "pos": "DE",
-      "status": "Out"
      }
     ],
     "power": {
      "consensus": 10,
      "fpi": 5,
      "nfl_com": 16
-    },
-    "fpi_win": 0.448
+    }
    },
    "fav": "SEA",
    "dog": "LA",
@@ -786,6 +352,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Emmanuel Forbes"
      }
     ],
     "under": {
@@ -794,7 +364,7 @@
       13,
       8
      ],
-     "total_move": -9.0,
+     "total_move": -10.0,
      "note": ""
     },
     "call": "No track",
@@ -832,12 +402,6 @@
     ]
    },
    "fav_defense_top10": false,
-   "kalshi": {
-    "event": "KXNFLGAME-26DEC25LARSEA",
-    "fav_prob": 0.655,
-    "bid": 0.65,
-    "ask": 0.66
-   },
    "votes": {
     "fav": 7,
     "dog": 6,
@@ -1105,13 +669,13 @@
    },
    "line_source": "DraftKings",
    "open_spread": -1.5,
-   "total": 53.5,
+   "total": 52.5,
    "total_open": 52.5,
-   "fav_ml": -432.0,
+   "fav_ml": -410.0,
    "favorite": "away",
    "spread": -8.5,
    "movement": 7.0,
-   "total_move": 1.0,
+   "total_move": 0.0,
    "fav_home": false,
    "home": {
     "code": "IND",
@@ -1451,7 +1015,7 @@
       5,
       31
      ],
-     "total_move": 1.0,
+     "total_move": 0.0,
      "note": ""
     },
     "call": "Watch list",
@@ -1538,6 +1102,221 @@
      }
     ],
     "notes": "CBS Dajani + Dubin Bengals -7; Sullivan Bengals -7.5. BR Colts: Gagnon only. Covers Bengals -7. SI Bengals -7. Yahoo Schwab Colts +7. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff."
+   },
+   "readout": {
+    "matchup": "CIN @ IND",
+    "fav": "CIN",
+    "dog": "IND",
+    "summary": "Nearly every preview takes Cincinnati to win: the line is CIN -7 to -7.5 (moneyline about -375 to -440, total 53.5), Dimers gives the Bengals 76.9% and Covers 66.5%, and Bleacher Report's panel went 6-1. Backers cite the league's top passing offense under Joe Burrow against an Indianapolis team that SI Betting ranks last in net yards per play and 31st in EPA per play, a weak Colts passing game under Anthony Richardson, and a Colts defense without Sauce Gardner, Grover Stewart and CJ Allen (IR) and CB Justin Walley (out, concussion). Burrow was limited all week with a rib injury but has no game designation. The split is on the spread: Covers' model, Statz.ai (25-24) and Doc's Sports take the Colts plus the points, pointing to Jonathan Taylor's running and Richardson's mobility indoors; both teams lost last week (CIN 45-20 at Carolina).",
+    "picks": [
+     {
+      "source": "SI Betting (Road to 272)",
+      "side": "fav",
+      "bet": "Bengals -7",
+      "price": "-115",
+      "note": "Colts last in net yards/play, 31st in EPA/play (Dec 22)"
+     },
+     {
+      "source": "CBS Sports",
+      "side": "fav",
+      "bet": "Bengals -7.5 (spread pick)",
+      "note": "Projects CIN 30-21 (Dec 23)"
+     },
+     {
+      "source": "Bleacher Report (6 of 7 panelists)",
+      "side": "fav",
+      "bet": "Bengals -7 (spread pick)",
+      "note": "Colts injuries on defense, Richardson regression (Dec 24)"
+     },
+     {
+      "source": "Bleacher Report (Gagnon)",
+      "side": "dog",
+      "bet": "Colts +7 (spread pick)",
+      "note": "Colts rarely lose big at home; Taylor keeps it close (Dec 24)"
+     },
+     {
+      "source": "Covers (AI model)",
+      "side": "fav",
+      "bet": "Colts +7.5 (best bet); Under 54",
+      "price": "CIN -375 / IND +310; CIN 66.5%",
+      "note": "Burrow plays through ribs; Richardson's mobility keeps it close (Dec 24)"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Bengals to win (best bets paywalled)",
+      "price": "CIN 76.9%; CIN -440 / IND +340",
+      "note": "Model projection"
+     },
+     {
+      "source": "Statz.ai (model)",
+      "side": "fav",
+      "bet": "Lean Colts +7.5; lean Under 54 (model has CIN winning)",
+      "price": "CIN 54%",
+      "note": "CIN pass offense vs IND run game (Dec 24)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "dog",
+      "bet": "Colts +7 (spread pick)",
+      "note": "No rationale beyond team stats (Dec 22)"
+     },
+     {
+      "source": "Squawka",
+      "side": "fav",
+      "bet": "Bengals to win; Bengals by 7+",
+      "price": "Kalshi CIN 76c (-308), Dec 22",
+      "note": "Top pass offense, best red-zone defense; IND worst passer rating (Dec 23)"
+     },
+     {
+      "source": "ClutchPoints",
+      "side": "fav",
+      "bet": "Bengals to win (bold predictions)",
+      "note": "Burrow 350+ yards, 4 TD; Colts 23 giveaways (Dec 22)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "CBS Sports",
+      "fav": 30,
+      "dog": 21
+     },
+     {
+      "source": "Covers (AI model)",
+      "fav": 28,
+      "dog": 22
+     },
+     {
+      "source": "Dimers",
+      "fav": 30,
+      "dog": 22
+     },
+     {
+      "source": "Statz.ai",
+      "fav": 25,
+      "dog": 24
+     },
+     {
+      "source": "Squawka",
+      "fav": 30,
+      "dog": 17
+     },
+     {
+      "source": "ClutchPoints",
+      "fav": 34,
+      "dog": 23
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Joe Burrow (QB)",
+       "status": "No designation",
+       "note": "Ribs; limited Tue-Thu, expected to play (Bengals.com report, Dec 24-25)"
+      },
+      {
+       "player": "Chase Brown (RB)",
+       "status": "Questionable",
+       "note": "Ankle; full practice Thursday (Dec 24)"
+      },
+      {
+       "player": "Colbie Young (WR)",
+       "status": "Questionable",
+       "note": "Ribs (Dec 24)"
+      },
+      {
+       "player": "Jonathan Allen (DT)",
+       "status": "Questionable",
+       "note": "Rest; DNP all week (Dec 24)"
+      },
+      {
+       "player": "Oren Burks (LB)",
+       "status": "Questionable",
+       "note": "Groin; activated from IR (Dec 25 update)"
+      },
+      {
+       "player": "Cedric Johnson (DE)",
+       "status": "Out",
+       "note": "Shoulder (Dec 24)"
+      },
+      {
+       "player": "Swayze Bozeman (LB)",
+       "status": "Out",
+       "note": "Neck (Dec 24)"
+      },
+      {
+       "player": "Boye Mafe (DE)",
+       "status": "No designation",
+       "note": "Heel; limited Wed-Thu (Dec 24)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Justin Walley (CB)",
+       "status": "Out",
+       "note": "Concussion (Bengals.com report of both teams, Dec 24)"
+      },
+      {
+       "player": "Sauce Gardner (CB)",
+       "status": "Out (IR)",
+       "note": "Bleacher Report / Covers, Dec 24"
+      },
+      {
+       "player": "Grover Stewart (DT)",
+       "status": "Out (IR)",
+       "note": "Bleacher Report / Covers, Dec 24"
+      },
+      {
+       "player": "CJ Allen (LB)",
+       "status": "Out (IR)",
+       "note": "Bleacher Report / Covers, Dec 24"
+      }
+     ],
+     "note": "Game statuses from the final Week 16 report (Bengals.com, Dec 24, updated Dec 25). Statz.ai's earlier list (Burrow, Perine, Mafe questionable) is superseded."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/road-to-272-bets-nfl-week-16-picks-for-every-game-01mad7z6qqm5"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25548654-bleacher-reports-expert-week-16-2026-nfl-picks"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/nfl/ai-predictions-week-16-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nfl/predictions/2026_16_ind_cin"
+     },
+     {
+      "site": "Statz.ai",
+      "url": "https://statz.ai/nfl/news/bengals-vs-colts-prediction-picks-odds-december-26-2026"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/nfl/2026/cincinnati-bengals-vs-indianapolis-colts-prediction-12-26-2026-nfl-picks-best-bets-odds-week-16.html"
+     },
+     {
+      "site": "Squawka",
+      "url": "https://www.squawka.com/us/nfl/nfl-news/bengals-vs-colts-prediction-picks-week-16/"
+     },
+     {
+      "site": "ClutchPoints",
+      "url": "https://clutchpoints.com/nfl/nfl-stories/bengals-vs-colts-bold-predictions-for-nfl-week-16"
+     },
+     {
+      "site": "Bengals.com (official injury report)",
+      "url": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"
+     }
+    ],
+    "updated": "2026-12-25T20:20-08:00"
    }
   },
   {
@@ -1984,6 +1763,189 @@
      }
     ],
     "notes": "CBS Dajani + Dubin Vikings -7; Sullivan Vikings -6.5. BR Commanders: Hanford, O'Donnell (BR line MIN -6.5). Covers Commanders +7. Yahoo Schwab Vikings -7. SI Road to 272 gives only a total (Under 42): not counted. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff."
+   },
+   "readout": {
+    "matchup": "WSH @ MIN",
+    "fav": "MIN",
+    "dog": "WSH",
+    "summary": "Most previews expect Minnesota to win at home: the line is MIN -6.5 to -7 (moneyline about -325/-330, total 42.5), Dimers gives the Vikings 72.4%, numberFire 56.3%, and Bleacher Report's panel went 5-2. The case for Minnesota is its defense, which allows the fewest points in the NFL (16.3) and ranks second in defensive EPA since 2023 under Brian Flores, against a Washington pass defense that allows the second-most passing yards; CBS expects Kirk Cousins to bounce back against his old team after seven sacks against Detroit. The doubts are Minnesota's offense (27th in EPA per play, eight Cousins interceptions in six starts) and its 0-4 ATS record at night, so Lineups, Covers' model and Statz.ai take Washington plus the points; SI Betting only bets Under 42. Jayden Daniels practiced fully; Washington is without WR Treylon Burks, S Quan Martin and DE Charles Omenihu, Minnesota without OLB Kyle Van Noy and TE Josh Oliver.",
+    "picks": [
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "No bet listed; model has MIN winning",
+      "price": "MIN 56.3%; MIN -330 / WSH +265",
+      "note": "numberFire projection (Dec 22)"
+     },
+     {
+      "source": "CBS Sports",
+      "side": "fav",
+      "bet": "Vikings -6.5 (spread pick)",
+      "note": "MIN 9-0 vs non-10-win teams; WSH weak pass defense (Dec 23)"
+     },
+     {
+      "source": "Bleacher Report (5 of 7 panelists)",
+      "side": "fav",
+      "bet": "Vikings -6.5 (spread pick)",
+      "note": "Jefferson and Addison vs a weak secondary (Dec 24)"
+     },
+     {
+      "source": "Bleacher Report (Hanford, O'Donnell)",
+      "side": "dog",
+      "bet": "Commanders +6.5 (spread pick)",
+      "note": "MIN lacks weapons; WSH playing for the playoffs (Dec 24)"
+     },
+     {
+      "source": "Covers (AI model)",
+      "side": "fav",
+      "bet": "Commanders +7; Over 42.5",
+      "price": "MIN -325 / WSH +260; MIN 68.0%",
+      "note": "Model projects MIN 24-19 (Dec 24)"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Vikings to win (best bets paywalled)",
+      "price": "MIN 72.4%; MIN -330 / WSH +265",
+      "note": "Model projection"
+     },
+     {
+      "source": "Statz.ai (model)",
+      "side": "fav",
+      "bet": "Lean Commanders +7.5; lean Over 42.5 (model has MIN winning)",
+      "price": "MIN 63%",
+      "note": "Cousins/Hockenson vs WSH pass defense (Dec 24)"
+     },
+     {
+      "source": "Lineups",
+      "side": "fav",
+      "bet": "Commanders +7.5 (best bet; predicts MIN win)",
+      "price": "-117",
+      "note": "MIN 0-4 ATS at night; MIN offense 27th in EPA (Dec 25)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "CBS Sports",
+      "fav": 27,
+      "dog": 17
+     },
+     {
+      "source": "Covers (AI model)",
+      "fav": 24,
+      "dog": 19
+     },
+     {
+      "source": "Dimers",
+      "fav": 25,
+      "dog": 18
+     },
+     {
+      "source": "Statz.ai",
+      "fav": 25,
+      "dog": 20
+     },
+     {
+      "source": "Lineups",
+      "fav": 24,
+      "dog": 17
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Kyle Van Noy (OLB)",
+       "status": "Out",
+       "note": "Hamstring (Vikings.com final report, Dec 24)"
+      },
+      {
+       "player": "Josh Oliver (TE)",
+       "status": "Out",
+       "note": "Biceps (Dec 24)"
+      },
+      {
+       "player": "James Pierre (CB)",
+       "status": "Questionable",
+       "note": "Concussion (Dec 24)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Jayden Daniels (QB)",
+       "status": "No designation",
+       "note": "Left elbow / right finger; full practice all week (SI Commanders On SI, Dec 25)"
+      },
+      {
+       "player": "Treylon Burks (WR)",
+       "status": "Out",
+       "note": "Quadriceps (Dec 24-25)"
+      },
+      {
+       "player": "Quan Martin (S)",
+       "status": "Out",
+       "note": "Groin (Dec 24-25)"
+      },
+      {
+       "player": "Charles Omenihu (DE)",
+       "status": "Out",
+       "note": "Calf; third straight missed game (Dec 25)"
+      },
+      {
+       "player": "Frankie Luvu (LB)",
+       "status": "Questionable",
+       "note": "Ankle/hand (Dec 24-25)"
+      },
+      {
+       "player": "Stefon Diggs (WR)",
+       "status": "No designation",
+       "note": "Knee/foot; playing through it (Dec 25)"
+      }
+     ],
+     "note": "From the final Week 16 reports (Vikings.com, Dec 24; SI Commanders On SI, Dec 25). Statz.ai's list (Beckham, Briscoe, Byrd out for MIN) doesn't match the official report and is ignored."
+    },
+    "sources": [
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://fanduel.com/research/vikings-vs-commanders-predictions-odds-picks-best-bets-for-nfl-week-16-2026"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/road-to-272-bets-nfl-week-16-picks-for-every-game-01mad7z6qqm5"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25548654-bleacher-reports-expert-week-16-2026-nfl-picks"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/nfl/ai-predictions-week-16-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nfl/predictions/2026_16_min_was"
+     },
+     {
+      "site": "Statz.ai",
+      "url": "https://statz.ai/nfl/news/commanders-vs-vikings-prediction-picks-odds-december-26-2026"
+     },
+     {
+      "site": "Lineups",
+      "url": "https://lineups.com/articles/commanders-vikings-picks-predictions-odds-nfl-week-16"
+     },
+     {
+      "site": "Vikings.com (official injury report)",
+      "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
+     },
+     {
+      "site": "SI (Commanders On SI)",
+      "url": "https://www.si.com/nfl/commanders/onsi/commanders-vikings-final-injury-report-week-16"
+     }
+    ],
+    "updated": "2026-12-25T20:20-08:00"
    }
   },
   {
@@ -2006,7 +1968,7 @@
    "open_spread": -1.5,
    "total": 41.5,
    "total_open": 45.5,
-   "fav_ml": -171.0,
+   "fav_ml": -172.0,
    "favorite": "away",
    "spread": -3.0,
    "movement": 1.5,
@@ -4755,11 +4717,6 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Michael Mayer",
-      "pos": "TE",
-      "status": "Out"
-     },
-     {
       "name": "Jeremy Chinn",
       "pos": "S",
       "status": "Out"
@@ -4768,6 +4725,11 @@
       "name": "Maxx Crosby",
       "pos": "DE",
       "status": "Questionable"
+     },
+     {
+      "name": "Michael Mayer",
+      "pos": "TE",
+      "status": "Out"
      },
      {
       "name": "Jackson Powers-Johnson",
@@ -5103,7 +5065,7 @@
    "open_spread": 2.5,
    "total": 46.5,
    "total_open": 46.5,
-   "fav_ml": -155.0,
+   "fav_ml": -157.0,
    "favorite": "away",
    "spread": -2.5,
    "movement": 5.0,
@@ -5651,14 +5613,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Tyler Goodson",
-      "pos": "RB",
-      "status": "Injured Reserve"
-     },
-     {
       "name": "Camden Brown",
       "pos": "WR",
       "status": "Out"
+     },
+     {
+      "name": "Tyler Goodson",
+      "pos": "RB",
+      "status": "Injured Reserve"
      },
      {
       "name": "Otito Ogbonnia",
@@ -5763,14 +5725,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Travis Hunter",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
       "name": "LeQuint Allen Jr.",
       "pos": "RB",
       "status": "Out"
+     },
+     {
+      "name": "Travis Hunter",
+      "pos": "WR",
+      "status": "Questionable"
      },
      {
       "name": "Zach Durfee",
@@ -7328,6 +7290,446 @@
     ],
     "notes": "CBS Dajani Packers +3.5, Dubin Bears -3.5; Sullivan Bears -4.5. BR Bears: Davenport, Gagnon, Moton; Packers: Hanford, Knox, O'Donnell, Sobleski. Covers Packers +3.5. SI Packers +3.5. Yahoo Schwab Bears -3.5. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff."
    }
+  },
+  {
+   "id": "401873142",
+   "nflverse_id": "2026_16_BUF_DEN",
+   "kick_utc": "2026-12-25T21:30:00+00:00",
+   "kick_pt": "Fri 1:30 PM PT",
+   "day_et": "2026-12-25",
+   "state": "post",
+   "detail": "Final",
+   "neutral": false,
+   "venue": "Empower Field at Mile High",
+   "home_code": "DEN",
+   "away_code": "BUF",
+   "score": {
+    "home": 20,
+    "away": 24
+   },
+   "line_source": "DraftKings",
+   "open_spread": -1.5,
+   "total": 53.5,
+   "total_open": 46.5,
+   "fav_ml": -171.0,
+   "favorite": "away",
+   "spread": -3.0,
+   "movement": 1.5,
+   "total_move": 7.0,
+   "fav_home": false,
+   "home": {
+    "code": "DEN",
+    "abbr": "DEN",
+    "season": {
+     "games": 14,
+     "off_epa": 0.0248,
+     "off_sr": 0.4273,
+     "def_epa": -0.0123,
+     "def_sr": 0.4117,
+     "off_pass_epa": 0.0727,
+     "off_rush_epa": -0.0497,
+     "def_pass_epa": 0.0111,
+     "def_rush_epa": -0.0496,
+     "ranks": {
+      "off_epa": 15,
+      "off_sr": 23,
+      "def_epa": 10,
+      "def_sr": 4
+     }
+    },
+    "last3": {
+     "games": 3,
+     "off_epa": 0.1389,
+     "off_sr": 0.5052,
+     "def_epa": -0.0226,
+     "def_sr": 0.3978,
+     "off_pass_epa": 0.2475,
+     "off_rush_epa": -0.0296,
+     "def_pass_epa": -0.015,
+     "def_rush_epa": -0.0332,
+     "ranks": {
+      "off_epa": 6,
+      "off_sr": 6,
+      "def_epa": 11,
+      "def_sr": 6
+     }
+    },
+    "net": 0.0371,
+    "net_rank": 12,
+    "adjusted": {
+     "off": 0.026,
+     "def": -0.0253,
+     "net": 0.0257,
+     "recent_net": -0.0085,
+     "sr_off": 0.4273,
+     "sr_def": 0.4117
+    },
+    "record": "11-3",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 5,
+    "qb": {
+     "regular": "B.Nix",
+     "regular_id": "00-0039732",
+     "season_leader": "B.Nix",
+     "reset": false,
+     "dropbacks": 492,
+     "epa_db": 0.0294,
+     "rank": 20
+    },
+    "injuries_known": true,
+    "key_out": [
+     "Alex Singleton"
+    ],
+    "key_questionable": [
+     "Riley Moss"
+    ],
+    "key_long_term": [],
+    "interior_ol_out": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [
+     {
+      "name": "Riley Moss",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Sam Ehlinger",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Tyler Onyedim",
+      "pos": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Taylor Rapp",
+      "pos": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Alex Singleton",
+      "pos": "LB",
+      "status": "Out"
+     }
+    ],
+    "power": {
+     "consensus": 9,
+     "fpi": 12,
+     "nfl_com": 7
+    }
+   },
+   "away": {
+    "code": "BUF",
+    "abbr": "BUF",
+    "season": {
+     "games": 14,
+     "off_epa": 0.1252,
+     "off_sr": 0.4886,
+     "def_epa": 0.0347,
+     "def_sr": 0.468,
+     "off_pass_epa": 0.1934,
+     "off_rush_epa": 0.0372,
+     "def_pass_epa": 0.0578,
+     "def_rush_epa": -0.0104,
+     "ranks": {
+      "off_epa": 3,
+      "off_sr": 6,
+      "def_epa": 19,
+      "def_sr": 26
+     }
+    },
+    "last3": {
+     "games": 3,
+     "off_epa": 0.2088,
+     "off_sr": 0.5243,
+     "def_epa": 0.1976,
+     "def_sr": 0.5258,
+     "off_pass_epa": 0.3752,
+     "off_rush_epa": -0.0647,
+     "def_pass_epa": 0.269,
+     "def_rush_epa": 0.074,
+     "ranks": {
+      "off_epa": 3,
+      "off_sr": 2,
+      "def_epa": 30,
+      "def_sr": 31
+     }
+    },
+    "net": 0.0905,
+    "net_rank": 5,
+    "adjusted": {
+     "off": 0.125,
+     "def": 0.0404,
+     "net": 0.0588,
+     "recent_net": 0.0482,
+     "sr_off": 0.4886,
+     "sr_def": 0.468
+    },
+    "record": "12-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 6,
+    "qb": {
+     "regular": "J.Allen",
+     "regular_id": "00-0034857",
+     "season_leader": "J.Allen",
+     "reset": false,
+     "dropbacks": 446,
+     "epa_db": 0.1362,
+     "rank": 6
+    },
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [
+     "D.J. Moore"
+    ],
+    "key_long_term": [],
+    "interior_ol_out": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [
+     {
+      "name": "DJ Moore",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jalon Kilgore",
+      "pos": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Jude Bowry",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "name": "Mike Danna",
+      "pos": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Skyler Bell",
+      "pos": "WR",
+      "status": "Out"
+     }
+    ],
+    "power": {
+     "consensus": 2,
+     "fpi": 2,
+     "nfl_com": 2
+    }
+   },
+   "fav": "BUF",
+   "dog": "DEN",
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 17 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 BUF last-3 top 10 in 2 of 4 \u00b7 \u2717 DEN last-3 bottom 10 (23-32) in 0 of 4 \u00b7 \u2717 BUF season outside top 15: Def EPA allowed #19, Def success allowed #26 \u00b7 \u2717 DEN season top 10: Def EPA allowed #10, Def success allowed #4"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key starter newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "Clear"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not top 10 in any power ranking",
+      "pass": false,
+      "detail": "DEN top 10 in power ranking: consensus #9, NFL.com #7"
+     }
+    ],
+    "context": [
+     {
+      "n": 1,
+      "ok": true,
+      "text": "Favorite top 10 (season) in a core metric",
+      "detail": "Off EPA/play, Off success"
+     },
+     {
+      "n": 2,
+      "ok": true,
+      "text": "Also top 10 over its last 3 in that same metric",
+      "detail": "Off EPA/play, Off success"
+     },
+     {
+      "n": 3,
+      "ok": false,
+      "text": "Underdog not top 10 in any metric over its last 3",
+      "detail": "Off EPA/play, Off success, Def success allowed"
+     },
+     {
+      "n": 4,
+      "ok": false,
+      "text": "Underdog not 3-0 in its last 3",
+      "detail": "3-0"
+     }
+    ],
+    "qualifiers": [
+     "off_epa",
+     "off_sr"
+    ],
+    "fails": [
+     "DEN top 10 in power ranking: consensus #9, NFL.com #7"
+    ],
+    "failed": [
+     "DEN top 10 in power ranking: consensus #9, NFL.com #7"
+    ],
+    "hero": {
+     "score": 17,
+     "band": "red",
+     "parts": {
+      "fav_strength": 7,
+      "dog_weakness": 4,
+      "health": 4,
+      "home": 0,
+      "rest": 0,
+      "form": 2
+     },
+     "max": 40
+    },
+    "edge": {
+     "gap": 0.053,
+     "required": 0.35,
+     "clears": false,
+     "short_by": 0.297,
+     "adjusted_gap": 0.033,
+     "adjusted_recent_gap": 0.057
+    },
+    "flags": [
+     {
+      "level": "red",
+      "text": "DEN top 10 in power ranking: consensus #9, NFL.com #7 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "Line crossed key number 3"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: D.J. Moore"
+     },
+     {
+      "level": "yellow",
+      "text": "Underdog questionable: Riley Moss"
+     }
+    ],
+    "under": {
+     "passes": false,
+     "ranks": [
+      3,
+      15
+     ],
+     "total_move": 7.0,
+     "note": ""
+    },
+    "call": "No track",
+    "matchups": [
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "def_sr",
+      "dog_metric": "def_sr",
+      "fav_rank": 31,
+      "dog_rank": 6,
+      "in_range": false,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def_sr",
+      "dog_metric": "off_sr",
+      "fav_rank": 31,
+      "dog_rank": 6,
+      "in_range": false,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off_sr",
+      "dog_metric": "def_sr",
+      "fav_rank": 2,
+      "dog_rank": 6,
+      "in_range": false,
+      "met": false
+     }
+    ]
+   },
+   "fav_defense_top10": false,
+   "votes": {
+    "fav": 8,
+    "dog": 4,
+    "support": 0.667,
+    "sources": [
+     {
+      "site": "CBS Sports (Dajani, Dubin)",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
+      "fav": 2,
+      "dog": 0
+     },
+     {
+      "site": "CBS Sports (Sullivan)",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/",
+      "fav": 1,
+      "dog": 0
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25548654-bleacher-reports-expert-week-16-2026-nfl-picks",
+      "fav": 4,
+      "dog": 3
+     },
+     {
+      "site": "Covers (Vasile, ATS picks for every game)",
+      "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
+      "fav": 0,
+      "dog": 1
+     },
+     {
+      "site": "Yahoo Sports (Schwab)",
+      "url": "https://sports.yahoo.com/nfl/betting/article/week-16-nfl-picks-against-the-spread-predictions-for-every-game-can-chiefs-keep-up-with-the-49ers-212644075.html",
+      "fav": 1,
+      "dog": 0
+     }
+    ],
+    "notes": "CBS Dajani + Dubin Bills -3; Sullivan Bills -2.5. BR Bills: Davenport, Gagnon, Hanford, Moton; Broncos: Knox, O'Donnell, Sobleski. Covers Broncos +3. Yahoo Schwab Bills -3 (heading misprints 'over Bears'). SI Road to 272 gives only a total (Under 52.5): not counted. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff."
+   }
   }
  ],
  "notes": [],
@@ -7359,12 +7761,12 @@
   "season": 2026,
   "week": 16,
   "games": 16,
-  "upcoming": 13,
+  "upcoming": 12,
   "tracked": 0,
   "qualified": 0,
   "watch": 4,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Fri Dec 25, 4:45 PM PT"
+  "built_label": "Fri Dec 25, 7:47 PM PT"
  }
 }
