@@ -1,513 +1,16 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-26T14:30:57-08:00",
- "built_label": "Sat Dec 26, 2:30 PM PT",
+ "built_at": "2026-12-26T15:16:02-08:00",
+ "built_label": "Sat Dec 26, 3:16 PM PT",
  "games": [
-  {
-   "id": "401874418",
-   "kick_utc": "2026-12-26T19:00:00+00:00",
-   "kick_pt": "Sat 11:00 AM PT",
-   "day_et": "2026-12-26",
-   "state": "in",
-   "detail": "2:48 - 4th",
-   "neutral": true,
-   "venue": "Fenway Park",
-   "favorite": "away",
-   "fav_home": false,
-   "spread": -10.0,
-   "open_spread": -2.5,
-   "line_source": "DraftKings",
-   "total": 48.5,
-   "fav_ml": -380.0,
-   "movement": 7.5,
-   "home": {
-    "code": 221,
-    "abbr": "PITT",
-    "name": "Pitt",
-    "display": "Pittsburgh Panthers",
-    "season": {
-     "off_epa": -0.0211,
-     "off_sr": 0.4097,
-     "def_epa": -0.0618,
-     "def_sr": 0.367,
-     "games": 12,
-     "ranks": {
-      "off_epa": 112,
-      "off_sr": 115,
-      "def_epa": 25,
-      "def_sr": 5
-     }
-    },
-    "last3": {
-     "off_epa": -0.3716,
-     "off_sr": 0.2989,
-     "def_epa": -0.063,
-     "def_sr": 0.3785,
-     "games": 3,
-     "ranks": {
-      "off_epa": 137,
-      "off_sr": 137,
-      "def_epa": 31,
-      "def_sr": 20
-     }
-    },
-    "net": 0.0407,
-    "net_rank": 61,
-    "record": "6-6",
-    "last2_results": [
-     "L",
-     "L"
-    ],
-    "last3_results": [
-     "L",
-     "L",
-     "L"
-    ],
-    "rest": 27,
-    "qb": {
-     "regular": "Holden Geriner",
-     "dropbacks": 158,
-     "epa_db": -0.115,
-     "rank": 128
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 56,
-     "fpi": 56,
-     "own_net": 61
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.435
-   },
-   "away": {
-    "code": 256,
-    "abbr": "JMU",
-    "name": "James Madison",
-    "display": "James Madison Dukes",
-    "season": {
-     "off_epa": 0.1355,
-     "off_sr": 0.4677,
-     "def_epa": -0.0323,
-     "def_sr": 0.3816,
-     "games": 12,
-     "ranks": {
-      "off_epa": 31,
-      "off_sr": 31,
-      "def_epa": 36,
-      "def_sr": 11
-     }
-    },
-    "last3": {
-     "off_epa": 0.2683,
-     "off_sr": 0.5613,
-     "def_epa": 0.0461,
-     "def_sr": 0.399,
-     "games": 3,
-     "ranks": {
-      "off_epa": 5,
-      "off_sr": 1,
-      "def_epa": 71,
-      "def_sr": 37
-     }
-    },
-    "net": 0.1678,
-    "net_rank": 20,
-    "record": "9-3",
-    "last2_results": [
-     "L",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "L",
-     "W"
-    ],
-    "rest": 28,
-    "qb": {
-     "regular": "Camden Coleman",
-     "dropbacks": 258,
-     "epa_db": 0.138,
-     "rank": 45
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 32,
-     "fpi": 48,
-     "own_net": 20
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.565
-   },
-   "fav": 256,
-   "dog": 221,
-   "scoring": {
-    "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 19 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 JMU last-3 top 25 in 2 of 4 \u00b7 \u2717 PITT last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2713 JMU season top half (1-69) in all four \u00b7 \u2717 PITT season top 25: Def EPA allowed #25, Def success allowed #5"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "PITT: consensus #56, ESPN FPI #56"
-     }
-    ],
-    "fails": [
-     "Watch list: score 19 (qualifies at 28)"
-    ],
-    "hero": {
-     "score": 19,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 5,
-      "dog_weakness": 8,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 1
-     },
-     "max": 40
-    },
-    "call": "Watch list",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for JMU yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC26JMUPITT",
-    "fav_prob": 0.775,
-    "bid": 0.77,
-    "ask": 0.78
-   },
-   "locked_at": "2026-12-26T10:00:57-08:00",
-   "readout": {
-    "matchup": "JMU @ PITT",
-    "fav": "JMU",
-    "dog": "PITT",
-    "summary": "Wasabi Fenway Bowl (Fenway Park, Boston). Most previews take James Madison (9-3): the line moved from JMU -2.5 to -4.5/-5.5 (moneyline about -200 to -218), and Dimers (64.2%) and Statz.ai (65%) agree. Backers point to JMU's 41.2 points per game, 142 over the last three with JC Evans at quarterback, against a Pitt team that started 5-0, lost six of seven, lost QB Mason Heintschel for the season and its defensive coordinator to Arkansas. Pitt's bowl depth chart is missing several portal entries, among them OL BJ Williams and Ryan Caretta, DEs Isaiah Neal and Jaeden Moore, LB Jeremiah Marcelin and S Cruce Brookins. The dissent (GameHaus 28-25 Pitt; two of three Sports Gambling Podcast hosts on +4.5) rests on Pitt's top-ranked run defense and a low-scoring script.",
-    "picks": [
-     {
-      "source": "ESPN (Mark Zinno)",
-      "side": "fav",
-      "bet": "JMU moneyline",
-      "price": "-198",
-      "note": "Pitt lost 6 of 7, QB instability (Dec 23)"
-     },
-     {
-      "source": "Oddspedia",
-      "side": "fav",
-      "bet": "JMU -5.5; also JMU ML -200, lean Over 51.5",
-      "price": "-110",
-      "note": "JMU 41.2 ppg; Pitt QB situation unsettled (Dec 18)"
-     },
-     {
-      "source": "Dimers (model)",
-      "side": "fav",
-      "bet": "JMU to win (no free bet listed)",
-      "price": "JMU 64.2%",
-      "note": "Model projects JMU 28-23"
-     },
-     {
-      "source": "Statz.ai (model)",
-      "side": "fav",
-      "bet": "JMU to win; lean Over 51.5",
-      "price": "JMU 65%",
-      "note": "Model spread JMU -6.5 (Dec 24)"
-     },
-     {
-      "source": "Doc's Sports",
-      "side": "fav",
-      "bet": "JMU -4.5 (spread pick)",
-      "note": "JMU scoring; Pitt lost 41-17 to Cal (Dec 21)"
-     },
-     {
-      "source": "Pickdawgz",
-      "side": "fav",
-      "bet": "JMU -4.5 (spread pick)",
-      "note": "Pitt under 19 ppg since QB injury (Dec 23)"
-     },
-     {
-      "source": "Sports Gambling Podcast (Kramer)",
-      "side": "fav",
-      "bet": "JMU -4.5 (spread pick)",
-      "note": "JMU treats it as a showcase game (Dec 22)"
-     },
-     {
-      "source": "Sports Gambling Podcast (Green)",
-      "side": "dog",
-      "bet": "Pitt +4.5 (spread pick)",
-      "note": "Expects a sloppy field-goal game (Dec 22)"
-     },
-     {
-      "source": "Sports Gambling Podcast (Dant)",
-      "side": "dog",
-      "bet": "Pitt +4.5 (spread pick)",
-      "note": "Didn't like JMU late in the season (Dec 22)"
-     },
-     {
-      "source": "GameHaus",
-      "side": "dog",
-      "bet": "Pitt to win (no bet listed)",
-      "note": "Pitt's No. 1 run defense slows JMU (Dec 23)"
-     },
-     {
-      "source": "Covers (Rob Paul, Chris Vasile)",
-      "side": "fav",
-      "bet": "JMU ML (both); Paul also JMU -3.5",
-      "price": "-163",
-      "note": "Pitt 1-6 since losing Heintschel; offense 121st in success rate (Dec 23)"
-     },
-     {
-      "source": "VSiN (Adam Burke)",
-      "side": "fav",
-      "bet": "James Madison -4.5",
-      "note": "Pitt 1-6 after QB Heintschel's ACL tear; Narduzzi 2-6 in bowls (Dec 24)"
-     },
-     {
-      "source": "Predictem",
-      "side": "fav",
-      "bet": "James Madison -4.5 (-115), playable to -6",
-      "price": "JMU -198 / PITT +164",
-      "note": "SP+ 24th vs 53rd, projects JMU by 10.6 (Dec 23)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Oddspedia",
-      "fav": 31,
-      "dog": 23
-     },
-     {
-      "source": "Dimers",
-      "fav": 28,
-      "dog": 23
-     },
-     {
-      "source": "Statz.ai",
-      "fav": 33,
-      "dog": 26
-     },
-     {
-      "source": "GameHaus",
-      "fav": 25,
-      "dog": 28
-     },
-     {
-      "source": "Predictem",
-      "fav": 31,
-      "dog": 20
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Camden Coleman (QB)",
-       "status": "Backup",
-       "note": "Started the first 9 games; JC Evans started the last three (ESPN, Dec 23); portal watch after the bowl (SBR, Dec 22)"
-      },
-      {
-       "player": "DJ Fox (LT)",
-       "status": "Out",
-       "note": "Out for season (SBR, Dec 22)"
-      },
-      {
-       "player": "KD Mosley (TE)",
-       "status": "Out",
-       "note": "Out for season (SBR, Dec 22)"
-      },
-      {
-       "player": "George Pettaway (RB)",
-       "status": "Questionable",
-       "note": "Missed final 4 games (SBR / GameHaus, Dec 22-23)"
-      },
-      {
-       "player": "Braeden Wisloski (WR/KR)",
-       "status": "Questionable",
-       "note": "Missed the finale (SBR, Dec 22)"
-      },
-      {
-       "player": "Frankie Tinilau (OT)",
-       "status": "Questionable",
-       "note": "Missed the finale (SBR, Dec 22)"
-      },
-      {
-       "player": "Michael Scott (WR), Gannon Weathersby (LB)",
-       "status": "Transfer portal",
-       "note": "SBR, Dec 22"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Mason Heintschel (QB)",
-       "status": "Out",
-       "note": "Season-ending injury in Week 5; Geriner and Dailey have split starts"
-      },
-      {
-       "player": "Cruce Brookins (S)",
-       "status": "Transfer portal",
-       "note": "Off the bowl depth chart; secondary's best player (SI, Dec 22)"
-      },
-      {
-       "player": "BJ Williams (RG), Ryan Caretta (C)",
-       "status": "Transfer portal",
-       "note": "Off the bowl depth chart (SI, Dec 22)"
-      },
-      {
-       "player": "Isaiah Neal, Jaeden Moore (DE)",
-       "status": "Transfer portal",
-       "note": "Off the bowl depth chart (SI, Dec 22)"
-      },
-      {
-       "player": "Jeremiah Marcelin (LB), Bryce Yates (WR)",
-       "status": "Transfer portal",
-       "note": "Off the bowl depth chart (SI, Dec 22)"
-      },
-      {
-       "player": "Ryan Baer (RT)",
-       "status": "Not on depth chart",
-       "note": "Graduating, preparing for the Senior Bowl (SI, Dec 22)"
-      },
-      {
-       "player": "Cameron Lindsey (LB)",
-       "status": "Out",
-       "note": "Out for season (SBR, Dec 22)"
-      },
-      {
-       "player": "Sean FitzSimmons (DT)",
-       "status": "Questionable",
-       "note": "Missed final 4 games; not on the two-deep (SBR / SI, Dec 22)"
-      },
-      {
-       "player": "Shadarian Harrison (CB)",
-       "status": "Questionable",
-       "note": "Missed final 2 games (SBR, Dec 22)"
-      },
-      {
-       "player": "La'Vell Wright (RB)",
-       "status": "Questionable",
-       "note": "Missed final 3 games (SBR, Dec 22)"
-      },
-      {
-       "player": "Pitt offensive line",
-       "status": "Up to three starters missing",
-       "note": "VSiN, Dec 24"
-      }
-     ],
-     "note": "No official availability report. Statuses from the SportsBookReview bowl opt-out tracker (Dec 22), SI All Pitt depth chart (Dec 22), Heavy (Nov 6, Dec 17) and ESPN (Dec 23). Pitt DC Cory Sanders left for Arkansas (Joe Bowen promoted). No formal opt-outs named by either team."
-    },
-    "sources": [
-     {
-      "site": "ESPN via ABC7 (Mark Zinno)",
-      "url": "https://abc7news.com/post/college-football-betting-bet-make-every-bowl-game/20191042"
-     },
-     {
-      "site": "Oddspedia",
-      "url": "https://oddspedia.com/insights/college-football/fenway-bowl-odds"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/cfb/predictions/2026_17_pitt_jmu"
-     },
-     {
-      "site": "Statz.ai",
-      "url": "https://statz.ai/college-football/news/james-madison-vs-pittsburgh-prediction-picks-odds-december-26-2026"
-     },
-     {
-      "site": "Doc's Sports",
-      "url": "https://www.docsports.com/free-picks/football/2026/james-madison-dukes-vs-pittsburgh-panthers-prediction-12-26-2026-college-football-picks-best-bets-odds.html"
-     },
-     {
-      "site": "Pickdawgz",
-      "url": "https://pickdawgz.com/college-football-picks/james-madison-vs-pittsburgh-prediction-12-26-2026-todays-college-football-picks/"
-     },
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/22/james-madison-vs-pittsburgh-prediction-bowl-games-2026/"
-     },
-     {
-      "site": "GameHaus",
-      "url": "https://thegamehaus.com/college-football/2026-wasabi-fenway-bowl-preview/2026/12/15/"
-     },
-     {
-      "site": "SI All Pitt",
-      "url": "https://www.si.com/college/pittsburgh/football/pitt-panthers-make-numerous-depth-chart-changes-fenway-bowl"
-     },
-     {
-      "site": "SportsBookReview opt-out tracker",
-      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
-     },
-     {
-      "site": "Heavy",
-      "url": "https://heavy.com/sports/college-football/james-madison-qb-camden-coleman-transfer-decision-fenway-bowl-pitt/"
-     },
-     {
-      "site": "Covers (moneyline picks)",
-      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-21-to-26-2026"
-     },
-     {
-      "site": "Covers (ATS picks)",
-      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-21-to-26-2026"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026/"
-     },
-     {
-      "site": "Predictem",
-      "url": "https://www.predictem.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-odds-pick/"
-     }
-    ],
-    "updated": "2026-12-26T06:40-08:00"
-   },
-   "score": {
-    "home": 17,
-    "away": 31
-   }
-  },
   {
    "id": "401874419",
    "kick_utc": "2026-12-26T20:30:00+00:00",
    "kick_pt": "Sat 12:30 PM PT",
    "day_et": "2026-12-26",
    "state": "in",
-   "detail": "12:03 - 3rd",
+   "detail": "8:55 - 4th",
    "neutral": true,
    "venue": "Bank of America Stadium",
    "favorite": "home",
@@ -960,7 +463,7 @@
    },
    "score": {
     "home": 7,
-    "away": 21
+    "away": 28
    }
   },
   {
@@ -968,8 +471,8 @@
    "kick_utc": "2026-12-26T22:30:00+00:00",
    "kick_pt": "Sat 2:30 PM PT",
    "day_et": "2026-12-26",
-   "state": "pre",
-   "detail": "12/26 - 5:30 PM EST",
+   "state": "in",
+   "detail": "15:00 - 2nd",
    "neutral": true,
    "venue": "Hancock Whitney Stadium",
    "favorite": "away",
@@ -1387,8 +890,8 @@
     "updated": "2026-12-26T06:40-08:00"
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 7,
+    "away": 7
    }
   },
   {
@@ -1404,7 +907,7 @@
    "fav_home": true,
    "spread": -3.0,
    "open_spread": -3.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 41.5,
    "fav_ml": -166.0,
    "movement": -0.5,
@@ -1857,9 +1360,9 @@
    "fav_home": true,
    "spread": -1.5,
    "open_spread": -3.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 45.5,
-   "fav_ml": -125.0,
+   "fav_ml": -120.0,
    "movement": -2.0,
    "home": {
     "code": 259,
@@ -2052,9 +1555,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC28ARMYVT",
-    "fav_prob": 0.505,
-    "bid": 0.5,
-    "ask": 0.51
+    "fav_prob": 0.515,
+    "bid": 0.51,
+    "ask": 0.52
    }
   },
   {
@@ -2070,7 +1573,7 @@
    "fav_home": true,
    "spread": -6.5,
    "open_spread": -5.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -230.0,
    "movement": 1.0,
@@ -2285,7 +1788,7 @@
    "fav_home": true,
    "spread": -15.5,
    "open_spread": -11.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 46.5,
    "fav_ml": -650.0,
    "movement": 4.0,
@@ -2498,7 +2001,7 @@
    "fav_home": true,
    "spread": -2.5,
    "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 51.5,
    "fav_ml": -135.0,
    "movement": 5.0,
@@ -2711,7 +2214,7 @@
    "fav_home": true,
    "spread": -3.0,
    "open_spread": -4.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 59.5,
    "fav_ml": -166.0,
    "movement": -1.0,
@@ -2932,7 +2435,7 @@
    "fav_home": true,
    "spread": -7.5,
    "open_spread": -7.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 50.5,
    "fav_ml": -270.0,
    "movement": 0.5,
@@ -3151,7 +2654,7 @@
    "fav_home": true,
    "spread": -3.5,
    "open_spread": -3.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 45.5,
    "fav_ml": -162.0,
    "movement": 0.5,
@@ -3365,7 +2868,7 @@
    "fav_home": false,
    "spread": -1.5,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 59.5,
    "fav_ml": -120.0,
    "movement": -1.0,
@@ -3586,7 +3089,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": -2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 47.5,
    "fav_ml": -148.0,
    "movement": 0.5,
@@ -3805,7 +3308,7 @@
    "fav_home": true,
    "spread": -6.0,
    "open_spread": -4.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -218.0,
    "movement": 1.5,
@@ -4020,7 +3523,7 @@
    "fav_home": false,
    "spread": -1.5,
    "open_spread": -1.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 63.5,
    "fav_ml": -122.0,
    "movement": 0.0,
@@ -4241,7 +3744,7 @@
    "fav_home": true,
    "spread": -3.0,
    "open_spread": -7.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 42.5,
    "fav_ml": -155.0,
    "movement": -4.0,
@@ -4454,7 +3957,7 @@
    "fav_home": true,
    "spread": -10.0,
    "open_spread": -10.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 43.5,
    "fav_ml": -380.0,
    "movement": 0.0,
@@ -4676,7 +4179,7 @@
    "fav_home": true,
    "spread": -17.5,
    "open_spread": -16.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 49.5,
    "fav_ml": -900.0,
    "movement": 1.0,
@@ -4898,7 +4401,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": -3.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 50.5,
    "fav_ml": -166.0,
    "movement": -0.5,
@@ -5101,8 +4604,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN01TEXWAKE",
-    "fav_prob": 0.605,
-    "bid": 0.6,
+    "fav_prob": 0.6,
+    "bid": 0.59,
     "ask": 0.61
    }
   },
@@ -5119,7 +4622,7 @@
    "fav_home": false,
    "spread": -3.0,
    "open_spread": -5.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 37.5,
    "fav_ml": -155.0,
    "movement": -2.5,
@@ -5321,9 +4824,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OKLAWIS",
-    "fav_prob": 0.575,
+    "fav_prob": 0.57,
     "bid": 0.56,
-    "ask": 0.59
+    "ask": 0.58
    }
   },
   {
@@ -5339,7 +4842,7 @@
    "fav_home": false,
    "spread": -8.5,
    "open_spread": 2.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 55.5,
    "fav_ml": -325.0,
    "movement": 11.0,
@@ -5534,9 +5037,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02MEMLT",
-    "fav_prob": 0.76,
+    "fav_prob": 0.755,
     "bid": 0.75,
-    "ask": 0.77
+    "ask": 0.76
    }
   },
   {
@@ -5552,7 +5055,7 @@
    "fav_home": true,
    "spread": -10.0,
    "open_spread": -10.0,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 44.5,
    "fav_ml": -395.0,
    "movement": 0.0,
@@ -5765,7 +5268,7 @@
    "fav_home": true,
    "spread": -7.0,
    "open_spread": -6.5,
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "total": 52.5,
    "fav_ml": -278.0,
    "movement": 0.5,
@@ -5960,9 +5463,9 @@
    "fav_defense_top25": true,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02ISULSU",
-    "fav_prob": 0.705,
+    "fav_prob": 0.71,
     "bid": 0.7,
-    "ask": 0.71
+    "ask": 0.72
    }
   },
   {
@@ -14925,6 +14428,503 @@
     "home": 20,
     "away": 14
    }
+  },
+  {
+   "id": "401874418",
+   "kick_utc": "2026-12-26T19:00:00+00:00",
+   "kick_pt": "Sat 11:00 AM PT",
+   "day_et": "2026-12-26",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Fenway Park",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -10.0,
+   "open_spread": -2.5,
+   "line_source": "DraftKings",
+   "total": 48.5,
+   "fav_ml": -380.0,
+   "movement": 7.5,
+   "home": {
+    "code": 221,
+    "abbr": "PITT",
+    "name": "Pitt",
+    "display": "Pittsburgh Panthers",
+    "season": {
+     "off_epa": -0.0211,
+     "off_sr": 0.4097,
+     "def_epa": -0.0618,
+     "def_sr": 0.367,
+     "games": 12,
+     "ranks": {
+      "off_epa": 112,
+      "off_sr": 115,
+      "def_epa": 25,
+      "def_sr": 5
+     }
+    },
+    "last3": {
+     "off_epa": -0.3716,
+     "off_sr": 0.2989,
+     "def_epa": -0.063,
+     "def_sr": 0.3785,
+     "games": 3,
+     "ranks": {
+      "off_epa": 137,
+      "off_sr": 137,
+      "def_epa": 31,
+      "def_sr": 20
+     }
+    },
+    "net": 0.0407,
+    "net_rank": 61,
+    "record": "6-6",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "L"
+    ],
+    "rest": 27,
+    "qb": {
+     "regular": "Holden Geriner",
+     "dropbacks": 158,
+     "epa_db": -0.115,
+     "rank": 128
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 56,
+     "fpi": 56,
+     "own_net": 61
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.435
+   },
+   "away": {
+    "code": 256,
+    "abbr": "JMU",
+    "name": "James Madison",
+    "display": "James Madison Dukes",
+    "season": {
+     "off_epa": 0.1355,
+     "off_sr": 0.4677,
+     "def_epa": -0.0323,
+     "def_sr": 0.3816,
+     "games": 12,
+     "ranks": {
+      "off_epa": 31,
+      "off_sr": 31,
+      "def_epa": 36,
+      "def_sr": 11
+     }
+    },
+    "last3": {
+     "off_epa": 0.2683,
+     "off_sr": 0.5613,
+     "def_epa": 0.0461,
+     "def_sr": 0.399,
+     "games": 3,
+     "ranks": {
+      "off_epa": 5,
+      "off_sr": 1,
+      "def_epa": 71,
+      "def_sr": 37
+     }
+    },
+    "net": 0.1678,
+    "net_rank": 20,
+    "record": "9-3",
+    "last2_results": [
+     "L",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "W"
+    ],
+    "rest": 28,
+    "qb": {
+     "regular": "Camden Coleman",
+     "dropbacks": 258,
+     "epa_db": 0.138,
+     "rank": 45
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 32,
+     "fpi": 48,
+     "own_net": 20
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.565
+   },
+   "fav": 256,
+   "dog": 221,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 JMU last-3 top 25 in 2 of 4 \u00b7 \u2717 PITT last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2713 JMU season top half (1-69) in all four \u00b7 \u2717 PITT season top 25: Def EPA allowed #25, Def success allowed #5"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "PITT: consensus #56, ESPN FPI #56"
+     }
+    ],
+    "fails": [
+     "Watch list: score 19 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 5,
+      "dog_weakness": 8,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for JMU yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC26JMUPITT",
+    "fav_prob": 0.775,
+    "bid": 0.77,
+    "ask": 0.78
+   },
+   "locked_at": "2026-12-26T10:00:57-08:00",
+   "readout": {
+    "matchup": "JMU @ PITT",
+    "fav": "JMU",
+    "dog": "PITT",
+    "summary": "Wasabi Fenway Bowl (Fenway Park, Boston). Most previews take James Madison (9-3): the line moved from JMU -2.5 to -4.5/-5.5 (moneyline about -200 to -218), and Dimers (64.2%) and Statz.ai (65%) agree. Backers point to JMU's 41.2 points per game, 142 over the last three with JC Evans at quarterback, against a Pitt team that started 5-0, lost six of seven, lost QB Mason Heintschel for the season and its defensive coordinator to Arkansas. Pitt's bowl depth chart is missing several portal entries, among them OL BJ Williams and Ryan Caretta, DEs Isaiah Neal and Jaeden Moore, LB Jeremiah Marcelin and S Cruce Brookins. The dissent (GameHaus 28-25 Pitt; two of three Sports Gambling Podcast hosts on +4.5) rests on Pitt's top-ranked run defense and a low-scoring script.",
+    "picks": [
+     {
+      "source": "ESPN (Mark Zinno)",
+      "side": "fav",
+      "bet": "JMU moneyline",
+      "price": "-198",
+      "note": "Pitt lost 6 of 7, QB instability (Dec 23)"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "JMU -5.5; also JMU ML -200, lean Over 51.5",
+      "price": "-110",
+      "note": "JMU 41.2 ppg; Pitt QB situation unsettled (Dec 18)"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "JMU to win (no free bet listed)",
+      "price": "JMU 64.2%",
+      "note": "Model projects JMU 28-23"
+     },
+     {
+      "source": "Statz.ai (model)",
+      "side": "fav",
+      "bet": "JMU to win; lean Over 51.5",
+      "price": "JMU 65%",
+      "note": "Model spread JMU -6.5 (Dec 24)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "JMU -4.5 (spread pick)",
+      "note": "JMU scoring; Pitt lost 41-17 to Cal (Dec 21)"
+     },
+     {
+      "source": "Pickdawgz",
+      "side": "fav",
+      "bet": "JMU -4.5 (spread pick)",
+      "note": "Pitt under 19 ppg since QB injury (Dec 23)"
+     },
+     {
+      "source": "Sports Gambling Podcast (Kramer)",
+      "side": "fav",
+      "bet": "JMU -4.5 (spread pick)",
+      "note": "JMU treats it as a showcase game (Dec 22)"
+     },
+     {
+      "source": "Sports Gambling Podcast (Green)",
+      "side": "dog",
+      "bet": "Pitt +4.5 (spread pick)",
+      "note": "Expects a sloppy field-goal game (Dec 22)"
+     },
+     {
+      "source": "Sports Gambling Podcast (Dant)",
+      "side": "dog",
+      "bet": "Pitt +4.5 (spread pick)",
+      "note": "Didn't like JMU late in the season (Dec 22)"
+     },
+     {
+      "source": "GameHaus",
+      "side": "dog",
+      "bet": "Pitt to win (no bet listed)",
+      "note": "Pitt's No. 1 run defense slows JMU (Dec 23)"
+     },
+     {
+      "source": "Covers (Rob Paul, Chris Vasile)",
+      "side": "fav",
+      "bet": "JMU ML (both); Paul also JMU -3.5",
+      "price": "-163",
+      "note": "Pitt 1-6 since losing Heintschel; offense 121st in success rate (Dec 23)"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "fav",
+      "bet": "James Madison -4.5",
+      "note": "Pitt 1-6 after QB Heintschel's ACL tear; Narduzzi 2-6 in bowls (Dec 24)"
+     },
+     {
+      "source": "Predictem",
+      "side": "fav",
+      "bet": "James Madison -4.5 (-115), playable to -6",
+      "price": "JMU -198 / PITT +164",
+      "note": "SP+ 24th vs 53rd, projects JMU by 10.6 (Dec 23)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 31,
+      "dog": 23
+     },
+     {
+      "source": "Dimers",
+      "fav": 28,
+      "dog": 23
+     },
+     {
+      "source": "Statz.ai",
+      "fav": 33,
+      "dog": 26
+     },
+     {
+      "source": "GameHaus",
+      "fav": 25,
+      "dog": 28
+     },
+     {
+      "source": "Predictem",
+      "fav": 31,
+      "dog": 20
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Camden Coleman (QB)",
+       "status": "Backup",
+       "note": "Started the first 9 games; JC Evans started the last three (ESPN, Dec 23); portal watch after the bowl (SBR, Dec 22)"
+      },
+      {
+       "player": "DJ Fox (LT)",
+       "status": "Out",
+       "note": "Out for season (SBR, Dec 22)"
+      },
+      {
+       "player": "KD Mosley (TE)",
+       "status": "Out",
+       "note": "Out for season (SBR, Dec 22)"
+      },
+      {
+       "player": "George Pettaway (RB)",
+       "status": "Questionable",
+       "note": "Missed final 4 games (SBR / GameHaus, Dec 22-23)"
+      },
+      {
+       "player": "Braeden Wisloski (WR/KR)",
+       "status": "Questionable",
+       "note": "Missed the finale (SBR, Dec 22)"
+      },
+      {
+       "player": "Frankie Tinilau (OT)",
+       "status": "Questionable",
+       "note": "Missed the finale (SBR, Dec 22)"
+      },
+      {
+       "player": "Michael Scott (WR), Gannon Weathersby (LB)",
+       "status": "Transfer portal",
+       "note": "SBR, Dec 22"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Mason Heintschel (QB)",
+       "status": "Out",
+       "note": "Season-ending injury in Week 5; Geriner and Dailey have split starts"
+      },
+      {
+       "player": "Cruce Brookins (S)",
+       "status": "Transfer portal",
+       "note": "Off the bowl depth chart; secondary's best player (SI, Dec 22)"
+      },
+      {
+       "player": "BJ Williams (RG), Ryan Caretta (C)",
+       "status": "Transfer portal",
+       "note": "Off the bowl depth chart (SI, Dec 22)"
+      },
+      {
+       "player": "Isaiah Neal, Jaeden Moore (DE)",
+       "status": "Transfer portal",
+       "note": "Off the bowl depth chart (SI, Dec 22)"
+      },
+      {
+       "player": "Jeremiah Marcelin (LB), Bryce Yates (WR)",
+       "status": "Transfer portal",
+       "note": "Off the bowl depth chart (SI, Dec 22)"
+      },
+      {
+       "player": "Ryan Baer (RT)",
+       "status": "Not on depth chart",
+       "note": "Graduating, preparing for the Senior Bowl (SI, Dec 22)"
+      },
+      {
+       "player": "Cameron Lindsey (LB)",
+       "status": "Out",
+       "note": "Out for season (SBR, Dec 22)"
+      },
+      {
+       "player": "Sean FitzSimmons (DT)",
+       "status": "Questionable",
+       "note": "Missed final 4 games; not on the two-deep (SBR / SI, Dec 22)"
+      },
+      {
+       "player": "Shadarian Harrison (CB)",
+       "status": "Questionable",
+       "note": "Missed final 2 games (SBR, Dec 22)"
+      },
+      {
+       "player": "La'Vell Wright (RB)",
+       "status": "Questionable",
+       "note": "Missed final 3 games (SBR, Dec 22)"
+      },
+      {
+       "player": "Pitt offensive line",
+       "status": "Up to three starters missing",
+       "note": "VSiN, Dec 24"
+      }
+     ],
+     "note": "No official availability report. Statuses from the SportsBookReview bowl opt-out tracker (Dec 22), SI All Pitt depth chart (Dec 22), Heavy (Nov 6, Dec 17) and ESPN (Dec 23). Pitt DC Cory Sanders left for Arkansas (Joe Bowen promoted). No formal opt-outs named by either team."
+    },
+    "sources": [
+     {
+      "site": "ESPN via ABC7 (Mark Zinno)",
+      "url": "https://abc7news.com/post/college-football-betting-bet-make-every-bowl-game/20191042"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/fenway-bowl-odds"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_17_pitt_jmu"
+     },
+     {
+      "site": "Statz.ai",
+      "url": "https://statz.ai/college-football/news/james-madison-vs-pittsburgh-prediction-picks-odds-december-26-2026"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/james-madison-dukes-vs-pittsburgh-panthers-prediction-12-26-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Pickdawgz",
+      "url": "https://pickdawgz.com/college-football-picks/james-madison-vs-pittsburgh-prediction-12-26-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/22/james-madison-vs-pittsburgh-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "GameHaus",
+      "url": "https://thegamehaus.com/college-football/2026-wasabi-fenway-bowl-preview/2026/12/15/"
+     },
+     {
+      "site": "SI All Pitt",
+      "url": "https://www.si.com/college/pittsburgh/football/pitt-panthers-make-numerous-depth-chart-changes-fenway-bowl"
+     },
+     {
+      "site": "SportsBookReview opt-out tracker",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     },
+     {
+      "site": "Heavy",
+      "url": "https://heavy.com/sports/college-football/james-madison-qb-camden-coleman-transfer-decision-fenway-bowl-pitt/"
+     },
+     {
+      "site": "Covers (moneyline picks)",
+      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-21-to-26-2026"
+     },
+     {
+      "site": "Covers (ATS picks)",
+      "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-21-to-26-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026/"
+     },
+     {
+      "site": "Predictem",
+      "url": "https://www.predictem.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-odds-pick/"
+     }
+    ],
+    "updated": "2026-12-26T06:40-08:00"
+   },
+   "score": {
+    "home": 17,
+    "away": 31
+   }
   }
  ],
  "notes": [],
@@ -14944,10 +14944,10 @@
   "week": 21,
   "games": 44,
   "range_short": "FBS games, any spread",
-  "upcoming": 21,
+  "upcoming": 20,
   "qualified": 0,
-  "watch": 4,
+  "watch": 3,
   "other_fbs_games": 0,
-  "built_label": "Sat Dec 26, 2:30 PM PT"
+  "built_label": "Sat Dec 26, 3:16 PM PT"
  }
 }
