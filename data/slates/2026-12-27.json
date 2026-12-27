@@ -1,11 +1,11 @@
 {
  "date": "2026-12-27",
- "built_at": "2026-12-27T10:00:34-08:00",
+ "built_at": "2026-12-27T11:00:47-08:00",
  "retro": false,
  "metrics_through": "2026-12-26",
- "injury_source": "NBA official injury report + ESPN backup",
- "injury_report_time": "2026-12-27T13:00:00-05:00",
- "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_00PM.pdf",
+ "injury_source": "NBA official injury report",
+ "injury_report_time": "2026-12-27T14:00:00-05:00",
+ "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_02_00PM.pdf",
  "first_tip_utc": "2026-12-27T20:30Z",
  "games": [
   {
@@ -336,7 +336,7 @@
     "injuries": [
      {
       "player": "Jabari Smith Jr.",
-      "status": "Probable",
+      "status": "Available",
       "reason": "Injury: Right Ankle Sprain",
       "is_key": true,
       "key_info": {
@@ -382,7 +382,7 @@
     "favorite_id": "10",
     "spread": 17.5,
     "details": "HOU -17.5",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -1320,
     "ml_away": 800
    },
@@ -1187,7 +1187,7 @@
      {
       "player": "Kevin Porter Jr.",
       "status": "Questionable",
-      "reason": "Injury: Left Hipsoreness",
+      "reason": "Injury: Right Hipsoreness",
       "is_key": false,
       "key_info": null,
       "counts_as_out": false
@@ -1203,9 +1203,9 @@
     "favorite_id": "19",
     "spread": 8.5,
     "details": "ORL -8.5",
-    "provider": "DraftKings",
-    "ml_home": -318,
-    "ml_away": 257
+    "provider": "Draft Kings",
+    "ml_home": -325,
+    "ml_away": 262
    },
    "favorite": "home",
    "scoring": {
@@ -1750,9 +1750,83 @@
       "opp_power_rank": 13
      }
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "player": "CJ McCollum",
+      "status": "Out",
+      "reason": "Injury: Left Calf Strain",
+      "is_key": true,
+      "key_info": {
+       "name": "CJ McCollum",
+       "starts": 9,
+       "team_games": 30,
+       "mpg": 26.4,
+       "ppg": 14.5,
+       "why": "top-5 minutes"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Jalen Johnson",
+      "status": "Out",
+      "reason": "Injury: Left Ankle Sprain",
+      "is_key": true,
+      "key_info": {
+       "name": "Jalen Johnson",
+       "starts": 21,
+       "team_games": 30,
+       "mpg": 33.0,
+       "ppg": 19.7,
+       "why": "starter"
+      },
+      "counts_as_out": true
+     },
+     {
+      "player": "Aaron Wiggins",
+      "status": "Out",
+      "reason": "Injury: Left Achilles Tendinitis/Tendinopathy",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Asa Newell",
+      "status": "Out",
+      "reason": "Injury: Left Great Toe Surgery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Corey Kispert",
+      "status": "Out",
+      "reason": "Personal Reasons",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Henri Veesaar",
+      "status": "Out",
+      "reason": "Injury: Right ACLRepair/Surgery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Mouhamed Gueye",
+      "status": "Out",
+      "reason": "Injury: Left Foot Fracture",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     }
+    ],
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "CJ McCollum",
+     "Jalen Johnson"
+    ],
     "key_questionable": []
    },
    "home": {
@@ -1873,7 +1947,7 @@
      },
      {
       "player": "Victor Wembanyama",
-      "status": "Doubtful",
+      "status": "Out",
       "reason": "Injury: Left Ankle Sprain",
       "is_key": true,
       "key_info": {
@@ -1890,6 +1964,14 @@
       "player": "Jayden Quaintance",
       "status": "Out",
       "reason": "Injury: Right Knee Surgery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Jordan McLaughlin",
+      "status": "Doubtful",
+      "reason": "Injury: Illness",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -1912,11 +1994,11 @@
    },
    "spread": {
     "favorite_id": "24",
-    "spread": 5.5,
-    "details": "SA -5.5",
-    "provider": "DraftKings",
-    "ml_home": -227,
-    "ml_away": 188
+    "spread": 4.5,
+    "details": "SA -4.5",
+    "provider": "Draft Kings",
+    "ml_home": -191,
+    "ml_away": 160
    },
    "favorite": "home",
    "scoring": {
@@ -1934,7 +2016,9 @@
      "ATL top 10 in power ranking: consensus #8, our net rating #10, ESPN BPI #8, NBA.com #8",
      "Favorite key player out: De'Aaron Fox, Victor Wembanyama"
     ],
-    "warnings": [],
+    "warnings": [
+     "Info: ATL without CJ McCollum, Jalen Johnson"
+    ],
     "rules": [
      {
       "rule": "A",
@@ -2617,7 +2701,7 @@
     "favorite_id": "7",
     "spread": 10.5,
     "details": "DEN -10.5",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -440,
     "ml_away": 342
    },
@@ -3370,7 +3454,7 @@
      {
       "player": "Stephen Curry",
       "status": "Probable",
-      "reason": "Injury: Right Elbow Injury",
+      "reason": "Injury: Right Elbow Injury Management",
       "is_key": true,
       "key_info": {
        "name": "Stephen Curry",
@@ -3417,7 +3501,7 @@
     "favorite_id": "16",
     "spread": 1.5,
     "details": "MIN -1.5",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -103,
     "ml_away": -115
    },
@@ -4171,7 +4255,7 @@
     "favorite_id": "5",
     "spread": 9.5,
     "details": "CLE -9.5",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -397,
     "ml_away": 313
    },
@@ -4941,7 +5025,7 @@
     "favorite_id": "26",
     "spread": 2.5,
     "details": "UTAH -2.5",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": 120,
     "ml_away": -142
    },
@@ -5626,7 +5710,7 @@
     "favorite_id": "20",
     "spread": 9.5,
     "details": "PHI -9.5",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": 311,
     "ml_away": -394
    },
@@ -6173,8 +6257,7 @@
      {
       "player": "Damian Lillard",
       "status": "Out",
-      "reason": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
-      "source": "ESPN",
+      "reason": "Injury: Right Calf Injury Management",
       "is_key": true,
       "key_info": {
        "name": "Damian Lillard",
@@ -6187,10 +6270,25 @@
       "counts_as_out": true
      },
      {
+      "player": "Chris Youngblood",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Robert Williams III",
+      "status": "Out",
+      "reason": "Rest",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
       "player": "Shaedon Sharpe",
       "status": "Out",
-      "reason": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
-      "source": "ESPN",
+      "reason": "Injury: Right Meniscus Surgery",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -6198,8 +6296,7 @@
      {
       "player": "Vit Krejci",
       "status": "Out",
-      "reason": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
-      "source": "ESPN",
+      "reason": "Injury: Left Ankle Fracture",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -6315,8 +6412,7 @@
      {
       "player": "Cade Cunningham",
       "status": "Out",
-      "reason": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
-      "source": "ESPN",
+      "reason": "Injury: Right Knee Tendinopathy",
       "is_key": true,
       "key_info": {
        "name": "Cade Cunningham",
@@ -6330,9 +6426,8 @@
      },
      {
       "player": "John Collins",
-      "status": "Day-To-Day",
-      "reason": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
-      "source": "ESPN",
+      "status": "Out",
+      "reason": "Injury: Left Ankle Sprain",
       "is_key": true,
       "key_info": {
        "name": "John Collins",
@@ -6342,13 +6437,12 @@
        "ppg": 12.2,
        "why": "starter"
       },
-      "counts_as_out": false
+      "counts_as_out": true
      },
      {
       "player": "Jalen Duren",
       "status": "Out",
-      "reason": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
-      "source": "ESPN",
+      "reason": "Injury: Right Hamstring Injury Management",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
@@ -6356,26 +6450,42 @@
      {
       "player": "Taurean Prince",
       "status": "Out",
-      "reason": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
-      "source": "ESPN",
+      "reason": "Injury: Right Knee Arthroscopy",
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
+     },
+     {
+      "player": "Ugonna Onyenso",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Tolu Smith",
+      "status": "Questionable",
+      "reason": "Injury: Left Knee Sprain",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
      }
     ],
     "injuries_known": true,
     "key_out": [
-     "Cade Cunningham"
+     "Cade Cunningham",
+     "John Collins"
     ],
     "key_questionable": []
    },
    "spread": {
     "favorite_id": "8",
-    "spread": 2.5,
-    "details": "DET -2.5",
-    "provider": "DraftKings",
-    "ml_home": -134,
-    "ml_away": 113
+    "spread": 1.5,
+    "details": "DET -1.5",
+    "provider": "Draft Kings",
+    "ml_home": -124,
+    "ml_away": 105
    },
    "favorite": "home",
    "scoring": {
@@ -6391,7 +6501,7 @@
     "route": "",
     "fails": [
      "POR top 10 in power ranking: ESPN BPI #10",
-     "Favorite key player out: Cade Cunningham"
+     "Favorite key player out: Cade Cunningham, John Collins"
     ],
     "warnings": [
      "Info: POR without Damian Lillard"
@@ -6413,7 +6523,7 @@
       "rule": "Injury",
       "name": "No key player out for the favorite",
       "pass": false,
-      "detail": "Favorite key player out: Cade Cunningham"
+      "detail": "Favorite key player out: Cade Cunningham, John Collins"
      },
      {
       "rule": "Power",
@@ -7091,9 +7201,9 @@
     "favorite_id": "14",
     "spread": 9.5,
     "details": "MIA -9.5",
-    "provider": "DraftKings",
-    "ml_home": -393,
-    "ml_away": 310
+    "provider": "Draft Kings",
+    "ml_home": -408,
+    "ml_away": 321
    },
    "favorite": "home",
    "scoring": {
@@ -7806,11 +7916,11 @@
    },
    "spread": {
     "favorite_id": "18",
-    "spread": 11.5,
-    "details": "NY -11.5",
-    "provider": "DraftKings",
-    "ml_home": -522,
-    "ml_away": 396
+    "spread": 10.5,
+    "details": "NY -10.5",
+    "provider": "Draft Kings",
+    "ml_home": -441,
+    "ml_away": 343
    },
    "favorite": "home",
    "scoring": {
@@ -8514,7 +8624,7 @@
     "favorite_id": "13",
     "spread": 2.5,
     "details": "LAL -2.5",
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "ml_home": -131,
     "ml_away": 111
    },
