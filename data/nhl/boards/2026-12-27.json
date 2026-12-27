@@ -3,8 +3,8 @@
  "date_label": "Sunday, December 27",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-27T07:16:07-08:00",
- "built_label": "Sun Dec 27, 7:16 AM PT",
+ "built_at": "2026-12-27T08:30:58-08:00",
+ "built_label": "Sun Dec 27, 8:30 AM PT",
  "metrics_through": "2026-12-26",
  "metrics_through_label": "Dec 26",
  "max": 40,
@@ -39,7 +39,7 @@
     "ml_home": null,
     "ml_away": -180,
     "puck_line": 1.5,
-    "total": 5.5,
+    "total": 6.5,
     "fav_price": 0.6429
    },
    "spread": {
@@ -387,7 +387,7 @@
      "name": "Devon Levi",
      "last": "Levi",
      "espn_id": "4894487",
-     "confirmed": false
+     "confirmed": true
     },
     "goalie_status": "regular",
     "regular_goalie_name": "D. Levi",
@@ -490,7 +490,7 @@
       "rule": "Goalie",
       "name": "EDM's regular goalie starts",
       "pass": true,
-      "detail": "Devon Levi (probable)"
+      "detail": "Devon Levi (confirmed)"
      },
      {
       "rule": "Matchup",
@@ -805,7 +805,7 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (EDM #7, CBJ #25). Devon Levi in goal for EDM (probable). Biggest edge over the last 5: GSAx/gm (EDM #4, CBJ #28). EDM 3-0-0 in its last 3, CBJ 2-1-0; CBJ played yesterday.",
+   "summary": "Not a top-7 vs bottom-7 matchup (EDM #7, CBJ #25). Devon Levi in goal for EDM (confirmed). Biggest edge over the last 5: GSAx/gm (EDM #4, CBJ #28). EDM 3-0-0 in its last 3, CBJ 2-1-0; CBJ played yesterday.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC27EDMCBJ",
@@ -1372,6 +1372,13 @@
     ],
     "injuries": [
      {
+      "name": "Jason Robertson",
+      "last": "Robertson",
+      "status": "Injured Reserve",
+      "date": "2026-12-27T15:26Z",
+      "comment": "Robertson (lower body) was placed on injured reserve Sunday."
+     },
+     {
       "name": "Tyler Seguin",
       "last": "Seguin",
       "status": "Injured Reserve",
@@ -1384,13 +1391,6 @@
       "status": "Injured Reserve",
       "date": "2026-12-26T17:39Z",
       "comment": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday."
-     },
-     {
-      "name": "Jason Robertson",
-      "last": "Robertson",
-      "status": "Out",
-      "date": "2026-12-26T17:33Z",
-      "comment": "Robertson (lower body) is expected to miss at least the next few weeks, Stars radio analyst Bruce LeVine reports Saturday."
      },
      {
       "name": "Radek Faksa",
@@ -1408,11 +1408,10 @@
      }
     ],
     "injuries_known": true,
-    "key_out": [
-     "Jason Robertson"
-    ],
+    "key_out": [],
     "key_questionable": [],
     "key_long_term": [
+     "Jason Robertson",
      "Mikko Rantanen"
     ],
     "spread_text": "-118"
@@ -1442,7 +1441,7 @@
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": true,
-      "detail": "Score 24 of 40"
+      "detail": "Score 25 of 40"
      },
      {
       "rule": "Goalie",
@@ -1460,11 +1459,9 @@
     "fails": [
      "Not a top-7 vs bottom-7 matchup (DAL #8, MTL #14)"
     ],
-    "warnings": [
-     "DAL key skater out: Jason Robertson"
-    ],
+    "warnings": [],
     "flags": [],
-    "score": 24,
+    "score": 25,
     "max": 40,
     "band": "green",
     "parts": [
@@ -1483,7 +1480,7 @@
      {
       "key": "goalies",
       "label": "Goalies + health",
-      "points": 2,
+      "points": 3,
       "max": 4
      },
      {
@@ -4275,9 +4272,9 @@
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC27PHICHI",
-    "fav_prob": 0.585,
-    "bid": 0.58,
-    "ask": 0.59
+    "fav_prob": 0.575,
+    "bid": 0.57,
+    "ask": 0.58
    }
   },
   {
@@ -5901,7 +5898,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Sun Dec 27, 7:16 AM PT"
+  "built_label": "Sun Dec 27, 8:30 AM PT"
  },
  "power_table": [
   {
