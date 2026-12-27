@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-27T14:45:55-08:00",
- "built_label": "Sun Dec 27, 2:45 PM PT",
+ "built_at": "2026-12-27T15:45:54-08:00",
+ "built_label": "Sun Dec 27, 3:45 PM PT",
  "games": [
   {
    "id": "401873152",
@@ -11,14 +11,14 @@
    "kick_pt": "Sun 1:05 PM PT",
    "day_et": "2026-12-27",
    "state": "in",
-   "detail": "11:35 - 3rd",
+   "detail": "4:38 - 4th",
    "neutral": false,
    "venue": "Allegiant Stadium",
    "home_code": "LV",
    "away_code": "TEN",
    "score": {
-    "home": 13,
-    "away": 0
+    "home": 16,
+    "away": 10
    },
    "line_source": "Draft Kings",
    "open_spread": -1.5,
@@ -98,17 +98,32 @@
      "rank": 31
     },
     "injuries_known": true,
-    "key_out": [
-     "Maxx Crosby"
-    ],
+    "key_out": [],
     "key_questionable": [
-     "Taron Johnson"
+     "Kwity Paye",
+     "Taron Johnson",
+     "Tyler Linderbaum"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Kwity Paye",
+      "pos": "DE",
+      "status": "Questionable"
+     },
+     {
+      "name": "Ian Thomas",
+      "pos": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Tyler Linderbaum",
+      "pos": "C",
+      "status": "Questionable"
+     },
      {
       "name": "Mike Washington Jr.",
       "pos": "RB",
@@ -118,21 +133,6 @@
       "name": "Taron Johnson",
       "pos": "CB",
       "status": "Questionable"
-     },
-     {
-      "name": "Maxx Crosby",
-      "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Dont'e Thornton Jr.",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "JJ Pegues",
-      "pos": "DT",
-      "status": "Out"
      }
     ],
     "power": {
@@ -268,7 +268,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 11 of 40"
+      "detail": "Score 12 of 40"
      },
      {
       "rule": "B",
@@ -279,8 +279,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "LV key starter out: Maxx Crosby"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -317,18 +317,18 @@
     ],
     "qualifiers": [],
     "fails": [
-     "LV key starter out: Maxx Crosby"
+     "Score 12 (watch list from 18, qualifies at 28)"
     ],
     "failed": [
-     "LV key starter out: Maxx Crosby"
+     "Score 12 (watch list from 18, qualifies at 28)"
     ],
     "hero": {
-     "score": 11,
+     "score": 12,
      "band": "red",
      "parts": {
       "fav_strength": 0,
       "dog_weakness": 7,
-      "health": 3,
+      "health": 4,
       "home": 1,
       "rest": 0,
       "form": 0
@@ -346,7 +346,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Taron Johnson"
+      "text": "Favorite questionable: Kwity Paye, Taron Johnson, Tyler Linderbaum"
      },
      {
       "level": "yellow",
@@ -437,14 +437,14 @@
    "kick_pt": "Sun 1:25 PM PT",
    "day_et": "2026-12-27",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "7:21 - 4th",
    "neutral": false,
    "venue": "Arrowhead Stadium",
    "home_code": "KC",
    "away_code": "SF",
    "score": {
-    "home": 6,
-    "away": 6
+    "home": 13,
+    "away": 9
    },
    "line_source": "Draft Kings",
    "open_spread": 2.5,
@@ -890,7 +890,7 @@
    "open_spread": 2.5,
    "total": 56.5,
    "total_open": 51.5,
-   "fav_ml": -173.0,
+   "fav_ml": -174.0,
    "favorite": "away",
    "spread": -3.0,
    "movement": 5.5,
@@ -1590,7 +1590,7 @@
    "open_spread": -5.5,
    "total": 50.5,
    "total_open": 48.5,
-   "fav_ml": -289.0,
+   "fav_ml": -291.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 0.5,
@@ -7996,6 +7996,6 @@
   "watch": 1,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sun Dec 27, 2:45 PM PT"
+  "built_label": "Sun Dec 27, 3:45 PM PT"
  }
 }
