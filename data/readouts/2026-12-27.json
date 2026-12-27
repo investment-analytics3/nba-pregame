@@ -1,52 +1,242 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-26T22:43-08:00",
+  "updated": "2026-12-27T09:58-08:00",
   "games": {
     "401910199": {
       "matchup": "MIL @ ORL",
       "fav": "ORL",
       "dog": "MIL",
-      "summary": "The sources that pick a winner all have Orlando, mostly on Milwaukee's form: the Bucks are 5-27, 1-14 on the road and have lost their last five, giving up about 120 points a game against Orlando's roughly 109. Orlando is only 15-14 (3-9 at home) and plays without Paolo Banchero and Franz Wagner (both ankles), so the case rests on defense, with Jalen Suggs carrying the offense (25.2 points and 7.2 assists over his last five, per OG). Milwaukee is thin too: Myles Turner, Kyle Kuzma and Jaime Jaquez Jr. are out on the official report, with Kel'el Ware questionable. The split is on the spread: Picks and Parlays takes Orlando -7.5, while Dimers' model finds value on Milwaukee +7.5. Predicted scores run from an 8-point to a 12-point Orlando win.",
+      "summary": "Every source that picks a winner has Orlando, mostly on Milwaukee's form: the Bucks are 5-27, have lost nine straight and are 1-14 on the road, allowing 119.9 points a game (30th) to Orlando's 108.4 (5th). Orlando is 16-14 after beating Toronto 94-84 on Saturday, but this is the second night of a back-to-back while Milwaukee has rested since Wednesday, and the Magic are still without Paolo Banchero and Franz Wagner; Jase Richardson is out and Kevin Porter Jr. (hip) is questionable. Milwaukee gets Tyler Herro back (off the report per Squawka) but is missing Myles Turner, Kyle Kuzma and Jaime Jaquez Jr. Model win chances for Orlando run 72-78%, and predicted scores from a 6-point to a 12-point Orlando win. The split is the spread: Fox's model and Picks and Parlays take Orlando -7.5, while Predictem and Dimers see value on Milwaukee's points.",
       "picks": [
-        {"source": "BangTheBook", "side": "fav", "bet": "ORL ML", "price": "ORL -329", "note": "Far better defense (109.2 vs 119.9 allowed); Bucks 1-14 on the road"},
-        {"source": "BettingNews (BN model)", "side": "fav", "bet": "ORL to win (no spread edge)", "price": "ORL 77.8% fair", "note": "Model win at 78% confidence; sees no edge on the spread"},
-        {"source": "Picks and Parlays", "side": "fav", "bet": "ORL -7.5 (also Under 222.5)", "note": "Orlando better on both ends; Milwaukee 'terrible'"},
-        {"source": "OG.com", "side": "fav", "bet": "No bet (lean ORL)", "price": "ORL 72%", "note": "Bucks allow 120.4 a game vs Orlando's 108.5"},
-        {"source": "Dimers", "side": "dog", "bet": "MIL +7.5 (+104)", "note": "Model value on the spread only, 4.2% edge; no winner pick"}
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "No pick (model win probability)",
+          "price": "ORL -310, 77.1%",
+          "note": "numberFire model has Orlando winning 77%"
+        },
+        {
+          "source": "Fox Sports / iHeart model",
+          "side": "fav",
+          "bet": "ORL ML, ORL -7.5, Over 220.5",
+          "price": "ORL -307",
+          "note": "Computer projects 118-106 Orlando"
+        },
+        {
+          "source": "BangTheBook",
+          "side": "fav",
+          "bet": "ORL ML",
+          "price": "ORL -329",
+          "note": "Far better defense (109.2 vs 119.9 allowed); Bucks 1-14 on the road"
+        },
+        {
+          "source": "BettingNews (BN model)",
+          "side": "fav",
+          "bet": "ORL to win (no spread edge)",
+          "price": "ORL 77.8% fair",
+          "note": "Model win at 78% confidence; sees no edge on the spread"
+        },
+        {
+          "source": "Picks and Parlays",
+          "side": "fav",
+          "bet": "ORL -7.5 (also Under 222.5)",
+          "note": "Orlando better on both ends; Milwaukee 'terrible'"
+        },
+        {
+          "source": "Squawka",
+          "side": "fav",
+          "bet": "ORL to win (passes on -7.5)",
+          "note": "Projects a 7-point margin; Orlando's back-to-back is the risk"
+        },
+        {
+          "source": "OG.com",
+          "side": "fav",
+          "bet": "No bet (lean ORL)",
+          "price": "ORL 72%",
+          "note": "Bucks allow 120.4 a game vs Orlando's 108.5"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "MIL +8.5 (spread value only)",
+          "price": "ORL 74.3%",
+          "note": "Model has Orlando winning 114-106; 4.3% edge on Bucks +8.5"
+        },
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "MIL +7.5",
+          "note": "Magic on a back-to-back, slow pace, 3-10 ATS at home; projects 111-105"
+        }
       ],
       "scores": [
-        {"source": "BangTheBook", "fav": 112, "dog": 104},
-        {"source": "BettingNews (BN model)", "fav": 118.5, "dog": 106.5}
+        {
+          "source": "Fox Sports / iHeart model",
+          "fav": 118,
+          "dog": 106
+        },
+        {
+          "source": "BettingNews (BN model)",
+          "fav": 118.5,
+          "dog": 106.5
+        },
+        {
+          "source": "Dimers",
+          "fav": 114,
+          "dog": 106
+        },
+        {
+          "source": "BangTheBook",
+          "fav": 112,
+          "dog": 104
+        },
+        {
+          "source": "Squawka",
+          "fav": 112,
+          "dog": 105
+        },
+        {
+          "source": "Predictem",
+          "fav": 111,
+          "dog": 105
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Paolo Banchero", "status": "Out", "note": "right high ankle sprain; out since Oct 23 (BangTheBook, Picks and Parlays, OG, Dec 26-27)"},
-          {"player": "Franz Wagner", "status": "Out", "note": "left ankle sprain; out since Dec 12 (BangTheBook, Picks and Parlays, OG, Dec 26-27)"},
-          {"player": "Kevin Porter Jr.", "status": "Out", "note": "hip (BangTheBook, Dec 26 9 PM ET)"},
-          {"player": "Goga Bitadze", "status": "Out", "note": "pectoral; out for the season (OG, Picks and Parlays)"},
-          {"player": "Jase Richardson", "status": "Questionable", "note": "concussion; Picks and Parlays GTD, BangTheBook Out (Dec 26-27)"},
-          {"player": "Noah Penda", "status": "Out", "note": "hamstring (Picks and Parlays, OG)"},
-          {"player": "Jonathan Isaac", "status": "Out", "note": "knee (OG)"}
+          {
+            "player": "Paolo Banchero",
+            "status": "Out",
+            "note": "ankle; out since late October (AP, Fox/iHeart, Dec 27)"
+          },
+          {
+            "player": "Franz Wagner",
+            "status": "Out",
+            "note": "ankle (AP, Fox/iHeart, Dec 27)"
+          },
+          {
+            "player": "Jase Richardson",
+            "status": "Out",
+            "note": "concussion protocol; ruled out, third straight game missed (RotoWire, Dec 27)"
+          },
+          {
+            "player": "Kevin Porter Jr.",
+            "status": "Questionable",
+            "note": "right hip; left Saturday's game vs Toronto (NBC Sports/Rotoworld, Dec 27)"
+          },
+          {
+            "player": "Goga Bitadze",
+            "status": "Out",
+            "note": "out for the season; shoulder per AP/iHeart, pectoral per Predictem (Dec 27)"
+          },
+          {
+            "player": "Jonathan Isaac",
+            "status": "Out",
+            "note": "knee (AP, Dec 27)"
+          },
+          {
+            "player": "Noah Penda",
+            "status": "Out",
+            "note": "hamstring (AP, Dec 27)"
+          },
+          {
+            "player": "Izaiyah Nelson",
+            "status": "Out",
+            "note": "ankle (AP, Dec 27)"
+          }
         ],
         "dog": [
-          {"player": "Myles Turner", "status": "Out", "note": "right MCL sprain (official NBA report, Dec 27 1 AM ET)"},
-          {"player": "Kyle Kuzma", "status": "Out", "note": "abdominal soreness (official NBA report, Dec 27 1 AM ET)"},
-          {"player": "Jaime Jaquez Jr.", "status": "Out", "note": "left ankle synovitis (official NBA report, Dec 27 1 AM ET)"},
-          {"player": "Kel'el Ware", "status": "Questionable", "note": "left hamstring soreness (official NBA report, Dec 27 1 AM ET)"},
-          {"player": "Caris LeVert", "status": "Probable", "note": "left patellar tendinopathy (official NBA report, Dec 27 1 AM ET); BangTheBook and Picks and Parlays still list him Out"},
-          {"player": "Ousmane Dieng", "status": "Out", "note": "left finger fracture (official NBA report, Dec 27 1 AM ET)"},
-          {"player": "Tyler Herro", "status": "Questionable", "note": "back; Picks and Parlays lists Out, OG had him questionable for Dec 23. Unconfirmed: not on the official report"}
+          {
+            "player": "Myles Turner",
+            "status": "Out",
+            "note": "right MCL sprain (official NBA report, Dec 27 1 AM ET)"
+          },
+          {
+            "player": "Kyle Kuzma",
+            "status": "Out",
+            "note": "abdominal soreness (official NBA report, Dec 27 1 AM ET)"
+          },
+          {
+            "player": "Jaime Jaquez Jr.",
+            "status": "Out",
+            "note": "left ankle synovitis (official NBA report, Dec 27 1 AM ET)"
+          },
+          {
+            "player": "Kel'el Ware",
+            "status": "Questionable",
+            "note": "left hamstring soreness (official NBA report, Dec 27 1 AM ET)"
+          },
+          {
+            "player": "Caris LeVert",
+            "status": "Probable",
+            "note": "left patellar tendinopathy (official NBA report, Dec 27 1 AM ET); BangTheBook and Picks and Parlays still list him Out"
+          },
+          {
+            "player": "Ousmane Dieng",
+            "status": "Out",
+            "note": "left finger fracture (official NBA report, Dec 27 1 AM ET)"
+          }
         ],
-        "note": "Milwaukee statuses from the official NBA injury report (Dec 27, 1 AM ET) where listed. That report showed no Orlando entries at that time, so Orlando statuses come from the previews (Dec 26-27); the board's injury gate passed for that reason. Check the morning report."
+        "note": "Milwaukee statuses from the official NBA injury report (Dec 27, 1 AM ET); AP and Fox/iHeart (Dec 27) agree. Tyler Herro (back) is off the report after missing four games (Squawka, Dec 27), so he's no longer listed. Orlando played Saturday, and its statuses come from AP, RotoWire and NBC Sports/Rotoworld (Dec 27 morning), not the official report. Check Porter Jr. before tip."
       },
       "sources": [
-        {"site": "BangTheBook", "url": "https://bangthebook.com/milwaukee-bucks-vs-orlando-magic-prediction-2026-12-27/"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nba/matchup/2026-12-27-milwaukee_bucks-orlando_magic-n-1/"},
-        {"site": "Picks and Parlays", "url": "https://picksandparlays.net/free-picks/nba/milwaukee-bucks-vs-orlando-magic-predictions-and-picks-for-sunday-december-272026"},
-        {"site": "OG.com", "url": "https://og.com/learn/bucks-at-magic-prediction-december-27-2026"},
-        {"site": "Dimers", "url": "https://dimers.com/nba/news/nba-best-bets-12-27-2026-ac"}
+        {
+          "site": "FanDuel Research (numberFire)",
+          "url": "https://www.fanduel.com/research/nba-predictions-odds-12-27-2026"
+        },
+        {
+          "site": "Fox Sports / iHeart",
+          "url": "https://957wdae.iheart.com/content/2026-12-27-bucks-vs-magic-predictions-odds-stats-dec-27/"
+        },
+        {
+          "site": "Fox Sports / iHeart (injury report)",
+          "url": "https://969thegame.iheart.com/content/2026-12-27-bucks-vs-magic-injury-report-dec-27/"
+        },
+        {
+          "site": "NBC Sports (Rotoworld)",
+          "url": "https://nbcsports.com/fantasy/basketball/player-news/2026-12-27/kevin-porter-jr-hip-questionable-sunday-vs-mil"
+        },
+        {
+          "site": "RotoWire",
+          "url": "https://rotowire.com/basketball/headlines/jase-richardson-injury-out-sunday-545725"
+        },
+        {
+          "site": "AP (ABC News)",
+          "url": "https://abcnews.com/Sports/wireStory/milwaukee-faces-orlando-6-game-road-slide-139193090"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/milwaukee-bucks-vs-orlando-magic-prediction-12-27-2026-ac"
+        },
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/bucks-at-magic-nba-prediction-odds-pick-for-december-27/"
+        },
+        {
+          "site": "Squawka",
+          "url": "https://www.squawka.com/ca/news/nba/bucks-vs-magic-prediction-team-news/"
+        },
+        {
+          "site": "BangTheBook",
+          "url": "https://bangthebook.com/milwaukee-bucks-vs-orlando-magic-prediction-2026-12-27/"
+        },
+        {
+          "site": "BettingNews",
+          "url": "https://www.bettingnews.com/nba/matchup/2026-12-27-milwaukee_bucks-orlando_magic-n-1/"
+        },
+        {
+          "site": "Picks and Parlays",
+          "url": "https://picksandparlays.net/free-picks/nba/milwaukee-bucks-vs-orlando-magic-predictions-and-picks-for-sunday-december-272026"
+        },
+        {
+          "site": "OG.com",
+          "url": "https://og.com/learn/bucks-at-magic-prediction-december-27-2026"
+        },
+        {
+          "site": "Dimers (best bets)",
+          "url": "https://dimers.com/nba/news/nba-best-bets-12-27-2026-ac"
+        }
       ]
     }
   },
-  "notes": "Evening run (night-before pass, written Dec 26 10:43 PM PT); the 9:41 AM PT morning run will refresh it. Covered: MIL @ ORL only, the one tracked game (Watch list, score 18); no other game scores over 20 (next best 18, OKC, No track). None of the owner's preferred sources (Yahoo/NBC, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) had a preview for this game yet, so five secondary sources were used. BettingNews quotes ORL -11 / -351, which doesn't match the board's DraftKings line (ORL -7.5, -309); its price is left out and only its model win probability is shown. OG.com has no publish date and cites market data as of Dec 23. Its win probabilities add to 103%. Orlando injury statuses are from previews, not an official report, and they disagree on Jase Richardson; Tyler Herro's status is unclear. The official report has Caris LeVert Probable, but the previews still list him Out."
-    }
+  "notes": "Morning run (game-day refresh, Dec 27 9:58 AM PT) of the night-before pass. Covered: MIL @ ORL only, the one tracked game (Watch list, score 18); no other game scores over 20 (next best OKC @ HOU, 18, No track). Added FanDuel Research (numberFire, the only preferred source with this game; no pick, win probability only), NBC Sports/Rotoworld for an injury note, Fox/iHeart model, Dimers game page, Predictem, Squawka and the AP preview. No Yahoo, SI Betting, Action Network or Sports Betting Dime preview for this game was found. In the picks table 'side' is who the source expects to win: Dimers and Predictem expect Orlando to win but bet Milwaukee on the spread. Dimers' spread pick moved from MIL +7.5 (+104, best-bets page) to MIL +8.5 on Polymarket (game page, 10 AM ET). BettingNews quotes ORL -11 / -351, which doesn't match the board's DraftKings line (ORL -7.5); only its model win probability is shown. OG.com has no publish date. Resolved since last night: Jase Richardson ruled out; Tyler Herro off the Bucks' report. Orlando is on the second night of a back-to-back (beat Toronto Saturday), which the board's rest point already reflects. Orlando's entries come from previews, not the official report; Kevin Porter Jr. is questionable. The Bucks' losing streak is nine per Predictem and Squawka (AP: 1-9 in the last 10)."
+}
