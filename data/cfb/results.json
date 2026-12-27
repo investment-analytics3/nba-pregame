@@ -29,7 +29,7 @@
    "opp_team": {
     "record": "6-6",
     "form": "LW",
-    "pr": 68,
+    "pr": 70,
     "rest": "35 days",
     "rest_days": 35
    },
@@ -911,7 +911,7 @@
    "opp_team": {
     "record": "6-6",
     "form": "LL",
-    "pr": 39,
+    "pr": 38,
     "rest": "32 days",
     "rest_days": 32
    },
@@ -1030,7 +1030,7 @@
    "fav_team": {
     "record": "9-3",
     "form": "WW",
-    "pr": 38,
+    "pr": 36,
     "rest": "33 days",
     "rest_days": 33
    },
@@ -1660,7 +1660,7 @@
    "fav_team": {
     "record": "8-4",
     "form": "WW",
-    "pr": 41,
+    "pr": 40,
     "rest": "31 days",
     "rest_days": 31
    },
@@ -1912,7 +1912,7 @@
    "fav_team": {
     "record": "8-4",
     "form": "WW",
-    "pr": 58,
+    "pr": 59,
     "rest": "31 days",
     "rest_days": 31
    },
@@ -2027,8 +2027,8 @@
    "opponent": "ECU",
    "fav_site": "neutral",
    "fav_side": "home",
-   "line": "-15.5",
-   "line_num": 15.5,
+   "line": "-14.5",
+   "line_num": 14.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -2038,7 +2038,7 @@
    "fav_team": {
     "record": "6-6",
     "form": "LL",
-    "pr": 57,
+    "pr": 56,
     "rest": "30 days",
     "rest_days": 30
    },
@@ -2153,8 +2153,8 @@
    "opponent": "DUKE",
    "fav_site": "neutral",
    "fav_side": "home",
-   "line": "-6.5",
-   "line_num": 6.5,
+   "line": "-7",
+   "line_num": 7.0,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -2275,33 +2275,79 @@
    "period_label": "Bowls & CFP",
    "date": "2026-12-28",
    "start_utc": "2026-12-28T19:00:00+00:00",
-   "favorite": "VT",
-   "opponent": "ARMY",
+   "favorite": "ARMY",
+   "opponent": "VT",
    "fav_site": "neutral",
-   "fav_side": "home",
+   "fav_side": "away",
    "line": "-1.5",
    "line_num": 1.5,
-   "tier": "out",
-   "tier_label": "No track",
+   "tier": "watch",
+   "tier_label": "Watch list",
    "route": "",
-   "score": 13,
-   "band": "red",
+   "score": 20,
+   "band": "yellow",
    "flag": "No",
    "fav_team": {
-    "record": "6-6",
-    "form": "LL",
-    "pr": 69,
-    "rest": "29 days",
-    "rest_days": 29
-   },
-   "opp_team": {
     "record": "7-5",
     "form": "WW",
     "pr": 71,
     "rest": "15 days",
     "rest_days": 15
    },
+   "opp_team": {
+    "record": "6-6",
+    "form": "LL",
+    "pr": 68,
+    "rest": "29 days",
+    "rest_days": 29
+   },
    "fav_metrics": {
+    "season": {
+     "off_epa": {
+      "v": "+0.231",
+      "r": 5,
+      "c": "green"
+     },
+     "off_sr": {
+      "v": "49.5%",
+      "r": 15,
+      "c": "green"
+     },
+     "def_epa": {
+      "v": "+0.194",
+      "r": 134,
+      "c": "red"
+     },
+     "def_sr": {
+      "v": "47.2%",
+      "r": 126,
+      "c": "red"
+     }
+    },
+    "last3": {
+     "off_epa": {
+      "v": "+0.134",
+      "r": 38,
+      "c": "yellow"
+     },
+     "off_sr": {
+      "v": "45.4%",
+      "r": 47,
+      "c": "yellow"
+     },
+     "def_epa": {
+      "v": "+0.101",
+      "r": 101,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "44.6%",
+      "r": 82,
+      "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
     "season": {
      "off_epa": {
       "v": "+0.036",
@@ -2328,7 +2374,7 @@
      "off_epa": {
       "v": "-0.151",
       "r": 120,
-      "c": "red"
+      "c": "green"
      },
      "off_sr": {
       "v": "38.9%",
@@ -2343,53 +2389,7 @@
      "def_sr": {
       "v": "47.4%",
       "r": 115,
-      "c": "red"
-     }
-    }
-   },
-   "opp_metrics": {
-    "season": {
-     "off_epa": {
-      "v": "+0.231",
-      "r": 5,
-      "c": "deep-red"
-     },
-     "off_sr": {
-      "v": "49.5%",
-      "r": 15,
-      "c": "red"
-     },
-     "def_epa": {
-      "v": "+0.194",
-      "r": 134,
       "c": "green"
-     },
-     "def_sr": {
-      "v": "47.2%",
-      "r": 126,
-      "c": "green"
-     }
-    },
-    "last3": {
-     "off_epa": {
-      "v": "+0.134",
-      "r": 38,
-      "c": "yellow"
-     },
-     "off_sr": {
-      "v": "45.4%",
-      "r": 47,
-      "c": "yellow"
-     },
-     "def_epa": {
-      "v": "+0.101",
-      "r": 101,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "44.6%",
-      "r": 82,
-      "c": "yellow"
      }
     }
    },
