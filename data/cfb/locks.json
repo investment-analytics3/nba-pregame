@@ -10904,5 +10904,490 @@
     "away": 3
    }
   }
+ },
+ "401874423": {
+  "at": "2026-12-28T10:01:05-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874423",
+   "kick_utc": "2026-12-28T19:00:00+00:00",
+   "kick_pt": "Mon 11:00 AM PT",
+   "day_et": "2026-12-28",
+   "state": "pre",
+   "detail": "12/28 - 2:00 PM EST",
+   "neutral": true,
+   "venue": "Navy-Marine Corps Memorial Stadium",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -6.5,
+   "open_spread": 3.5,
+   "line_source": "Draft Kings",
+   "total": 40.5,
+   "fav_ml": -238.0,
+   "movement": 10.0,
+   "home": {
+    "code": 259,
+    "abbr": "VT",
+    "name": "Virginia Tech",
+    "display": "Virginia Tech Hokies",
+    "season": {
+     "off_epa": 0.0365,
+     "off_sr": 0.4467,
+     "def_epa": 0.0322,
+     "def_sr": 0.4386,
+     "games": 12,
+     "ranks": {
+      "off_epa": 83,
+      "off_sr": 54,
+      "def_epa": 71,
+      "def_sr": 81
+     }
+    },
+    "last3": {
+     "off_epa": -0.1513,
+     "off_sr": 0.3892,
+     "def_epa": 0.0606,
+     "def_sr": 0.4739,
+     "games": 3,
+     "ranks": {
+      "off_epa": 120,
+      "off_sr": 109,
+      "def_epa": 78,
+      "def_sr": 115
+     }
+    },
+    "net": 0.0043,
+    "net_rank": 78,
+    "record": "6-6",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "L"
+    ],
+    "rest": 29,
+    "qb": {
+     "regular": "Ethan Grunkemeyer",
+     "dropbacks": 446,
+     "epa_db": 0.032,
+     "rank": 83
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 68,
+     "fpi": 63,
+     "own_net": 78
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.59
+   },
+   "away": {
+    "code": 349,
+    "abbr": "ARMY",
+    "name": "Army",
+    "display": "Army Black Knights",
+    "season": {
+     "off_epa": 0.2313,
+     "off_sr": 0.4953,
+     "def_epa": 0.1944,
+     "def_sr": 0.4718,
+     "games": 12,
+     "ranks": {
+      "off_epa": 5,
+      "off_sr": 15,
+      "def_epa": 134,
+      "def_sr": 126
+     }
+    },
+    "last3": {
+     "off_epa": 0.1337,
+     "off_sr": 0.4535,
+     "def_epa": 0.1006,
+     "def_sr": 0.4463,
+     "games": 3,
+     "ranks": {
+      "off_epa": 38,
+      "off_sr": 47,
+      "def_epa": 101,
+      "def_sr": 82
+     }
+    },
+    "net": 0.037,
+    "net_rank": 63,
+    "record": "7-5",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 15,
+    "qb": {
+     "regular": "Cale Hellums",
+     "dropbacks": 116,
+     "epa_db": 0.011,
+     "rank": 91
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 71,
+     "fpi": 80,
+     "own_net": 63
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.41
+   },
+   "fav": 349,
+   "dog": 259,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 20 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 ARMY last-3 top 25 in 0 of 4 \u00b7 \u2717 VT last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2717 ARMY season outside 1-69: Def EPA allowed #134, Def success allowed #126 \u00b7 \u2713 VT season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "VT: consensus #68, ESPN FPI #63"
+     }
+    ],
+    "fails": [
+     "Watch list: score 20 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 20,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 3,
+      "dog_weakness": 10,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for ARMY yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC28ARMYVT",
+    "fav_prob": 0.695,
+    "bid": 0.69,
+    "ask": 0.7
+   },
+   "locked_at": "2026-12-28T10:01:05-08:00",
+   "readout": {
+    "matchup": "ARMY @ VT",
+    "fav": "ARMY",
+    "dog": "VT",
+    "summary": "Watch list (hero 20), Military Bowl in Annapolis. The line has swung hard to Army: it opened Virginia Tech -6.5 (Winners and Whiners), most previews were written at Tech -1.5 to -2.5, and by early Monday DraftKings had Army -2.5 (-142) and Athlon showed Army -3.5 (-180). Most pickers back Army: Covers, VSiN (Army ML), DraftKings Network, Athlon (28-24), Winners and Whiners, Oddspedia, Doc's Sports and SGP point to the nation's top rushing EPA (about 309 yards a game) against a Tech run defense that gave up about 210 a game in November, a fired DC and a four-game skid. Tech backers (SP+, Pickswise, Capper's Picks, CBS's Hummer, Fighting Gobbler 28-27) cite prep time and an Army flat spot after Navy. Tech is missing Copeland, Hilson, Howland, Greene and Mason; Army is without three interior linemen it has played without for a month.",
+    "picks": [
+     {
+      "source": "Athlon",
+      "side": "fav",
+      "bet": "Army (ATS lean Army)",
+      "price": "ARMY -180; ARMY -3.5",
+      "note": "Tech lost four straight; Army allowed 75 pts in last four (Dec 28)"
+     },
+     {
+      "source": "Covers",
+      "side": "fav",
+      "bet": "Army +2.5 (-117), top pick; Under 49.5",
+      "price": "ARMY +140 (BetMGM)",
+      "note": "Army 1st in EPA/rush vs Tech 96th run D; windy, rain"
+     },
+     {
+      "source": "VSiN",
+      "side": "fav",
+      "bet": "Army ML +110 (2 units)",
+      "price": "ARMY +110",
+      "note": "Army 7th in EPA/play; Tech allowed 210 rush yds/game (Dec 26 odds)"
+     },
+     {
+      "source": "DraftKings Network",
+      "side": "fav",
+      "bet": "Army +1.5 (-102)",
+      "note": "Tech motivation, younger players; Army top EPA/rush (Dec 28)"
+     },
+     {
+      "source": "Winners and Whiners",
+      "side": "fav",
+      "bet": "Army +2.5 (-108)",
+      "price": "ARMY +116",
+      "note": "Ball control ~33.5 min; Tech winless since Oct 24 (Dec 23 odds)"
+     },
+     {
+      "source": "CBS Sports (Crawford)",
+      "side": "fav",
+      "bet": "Army",
+      "note": "Option hard to prep for; Tech 6+ opt-outs (Dec 27)"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Army +2.5 (best bet); Army ML +115; Under 49.5",
+      "price": "ARMY +115 / VT -135",
+      "note": "Triple option vs Tech's weak run defense (Dec 20)"
+     },
+     {
+      "source": "Sports Gambling Podcast",
+      "side": "fav",
+      "bet": "Army +2.5 (all three hosts)",
+      "note": "Tech poor down the stretch; Army at Navy's stadium (Dec 22)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "Army +2.5",
+      "note": "Army 2nd in rushing, better scoring defense (Dec 21)"
+     },
+     {
+      "source": "CBS Sports (Hummer)",
+      "side": "dog",
+      "bet": "Virginia Tech",
+      "note": "Pick at VT -2.5 (Dec 27)"
+     },
+     {
+      "source": "Fighting Gobbler (FanSided)",
+      "side": "dog",
+      "bet": "Virginia Tech (prediction)",
+      "price": "VT +120 (DK)",
+      "note": "Turnovers and third downs decide it (Dec 28)"
+     },
+     {
+      "source": "Pickswise",
+      "side": "dog",
+      "bet": "Virginia Tech -1.5 (-110)",
+      "note": "Army flat spot after Navy; Tech had time to prep (updated Dec 27)"
+     },
+     {
+      "source": "Capper's Picks",
+      "side": "dog",
+      "bet": "Virginia Tech -3.5",
+      "price": "VT -164",
+      "note": "Tech top-5 stuff rate stops early-down runs (Dec 22)"
+     },
+     {
+      "source": "SP+ (via SI)",
+      "side": "dog",
+      "bet": "Virginia Tech by 1.4 (model)",
+      "price": "VT 53%",
+      "note": "Model projection (Dec 22)"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "dog",
+      "bet": "Virginia Tech (model)",
+      "price": "VT 54.8%; VT -120",
+      "note": "Model pick, written Dec 13"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Athlon",
+      "fav": 28,
+      "dog": 24
+     },
+     {
+      "source": "Winners and Whiners",
+      "fav": 24,
+      "dog": 23
+     },
+     {
+      "source": "CBS Sports (Crawford)",
+      "fav": 24,
+      "dog": 17
+     },
+     {
+      "source": "CBS Sports (Hummer)",
+      "fav": 20,
+      "dog": 27
+     },
+     {
+      "source": "Fighting Gobbler",
+      "fav": 27,
+      "dog": 28
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 27,
+      "dog": 24
+     },
+     {
+      "source": "SP+ (via SI)",
+      "fav": 27,
+      "dog": 29
+     },
+     {
+      "source": "Capper's Picks",
+      "fav": 24,
+      "dog": 28
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Kyle Kloska",
+       "status": "Out",
+       "note": "LG, out for the season (Athlon Dec 28; Winners and Whiners)"
+      },
+      {
+       "player": "Brady Small",
+       "status": "Unclear",
+       "note": "C, hurt late in the season; bowl status not stated (Winners and Whiners)"
+      },
+      {
+       "player": "Paolo Gennarelli",
+       "status": "Unclear",
+       "note": "G, hurt late in the season; bowl status not stated (Winners and Whiners)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Kemari Copeland",
+       "status": "Out",
+       "note": "DT, opted out for the NFL draft (Athlon Dec 28; VSiN; Fighting Gobbler)"
+      },
+      {
+       "player": "Javion Hilson",
+       "status": "Out",
+       "note": "DE (Athlon Dec 28; SI Dec 22)"
+      },
+      {
+       "player": "Logan Howland",
+       "status": "Out",
+       "note": "OT, transfer portal (Athlon Dec 28; SI Dec 22)"
+      },
+      {
+       "player": "Ayden Greene",
+       "status": "Out",
+       "note": "WR, transfer portal (Athlon Dec 28; Covers)"
+      },
+      {
+       "player": "Tyler Mason",
+       "status": "Out",
+       "note": "RB (No. 2), transfer portal (Athlon Dec 28; Winners and Whiners)"
+      }
+     ],
+     "note": "Covers: Army is missing three interior linemen but has played without them for over a month; OC Cody Worley (to Furman) still calls plays. Tech: DC Brent Pry fired, safeties coach Anthony Midget calls the defense; TE Luke Reynolds plays; QB Ethan Grunkemeyer starts. Army: Cale Hellums starts, Bryson Luter shares snaps. DraftKings Network: Army has no opt-outs. No official availability report found."
+    },
+    "sources": [
+     {
+      "site": "Athlon",
+      "url": "https://athlonsports.com/college-football/army-black-knights-at-virginia-tech-hokies-ncaaf-prediction-picks-odds-week17-2026"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/army-vs-virginia-tech-prediction-picks-odds-dec-28-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/army-v-virginia-tech-prediction-military-bowl-december-28-2026/"
+     },
+     {
+      "site": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/28/virginia-tech-hokies-vs-army-black-knights-prediction-pick-for-military-bowl-on-monday-12-28-26"
+     },
+     {
+      "site": "Winners and Whiners",
+      "url": "https://winnersandwhiners.com/free-picks/college-football/military-bowl-army-vs-virginia-tech-picks-prediction-odds-and-line-movement-for-monday-december-28-2026"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/"
+     },
+     {
+      "site": "Fighting Gobbler (FanSided)",
+      "url": "https://fightinggobbler.com/virginia-tech-vs-army-military-bowl-final-odds-and-prediction"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/military-bowl-odds"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/22/army-vs-virginia-tech-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/army-black-knights-vs-virginia-tech-hokies-prediction-12-28-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-monday-december-28-inc-army-vs-virginia-tech-duke-vs-arizona/"
+     },
+     {
+      "site": "Capper's Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/army-black-knights-vs-virginia-tech-hokies-betting-prediction-12-28-2026/"
+     },
+     {
+      "site": "SI (Hokies, SP+)",
+      "url": "https://www.si.com/college/virginiatech/football/sp-projects-final-score-for-military-bowl-matchup-between-virginia-tech-and-army-01maf6nvvrer"
+     },
+     {
+      "site": "SI (Hokies, storylines)",
+      "url": "https://www.si.com/college/virginiatech/football/three-biggest-storylines-for-this-year-s-military-bowl-between-virginia-tech-and-army-01ma68gewvhx"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://www.fanduel.com/research/virginia-tech-vs-army-military-bowl-college-football-odds-picks-best-bets-for-12-28-2026"
+     },
+     {
+      "site": "Field Level Media",
+      "url": "https://fieldlevelmedia.com/ncaaf/army-visits-the-scene-of-the-crime-faces-virginia-tech-in-military-bowl/"
+     },
+     {
+      "site": "Yahoo Sports (Franklin Dec 26 notes)",
+      "url": "https://sports.yahoo.com/college-football/articles/notes-quotes-james-franklins-dec-021420398.html"
+     }
+    ],
+    "updated": "2026-12-28T05:46-08:00"
+   }
+  }
  }
 }
