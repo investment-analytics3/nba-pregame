@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-28T06:46:06-08:00",
- "built_label": "Mon Dec 28, 6:46 AM PT",
+ "built_at": "2026-12-28T08:01:15-08:00",
+ "built_label": "Mon Dec 28, 8:01 AM PT",
  "games": [
   {
    "id": "401873155",
@@ -24,10 +24,10 @@
    "open_spread": -5.5,
    "total": 50.5,
    "total_open": 48.5,
-   "fav_ml": -322.0,
+   "fav_ml": -327.0,
    "favorite": "home",
-   "spread": -6.5,
-   "movement": 1.0,
+   "spread": -7.0,
+   "movement": 1.5,
    "total_move": 2.0,
    "fav_home": true,
    "home": {
@@ -355,6 +355,10 @@
      },
      {
       "level": "yellow",
+      "text": "Line crossed key number 7"
+     },
+     {
+      "level": "yellow",
       "text": "Favorite questionable: Amon-Ra St. Brown"
      }
     ],
@@ -376,7 +380,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 25,
       "dog_rank": 27,
-      "in_range": false,
+      "in_range": true,
       "met": false
      },
      {
@@ -386,7 +390,7 @@
       "dog_metric": "off_sr",
       "fav_rank": 25,
       "dog_rank": 18,
-      "in_range": false,
+      "in_range": true,
       "met": false
      },
      {
@@ -396,7 +400,7 @@
       "dog_metric": "def_sr",
       "fav_rank": 16,
       "dog_rank": 27,
-      "in_range": false,
+      "in_range": true,
       "met": false
      }
     ]
@@ -4386,10 +4390,10 @@
      "rank": 13
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
+    "key_out": [
      "Maliek Collins"
     ],
+    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
@@ -4398,7 +4402,7 @@
      {
       "name": "Maliek Collins",
       "pos": "DT",
-      "status": "Questionable"
+      "status": "Out"
      },
      {
       "name": "Taylen Green",
@@ -4525,10 +4529,6 @@
      {
       "level": "yellow",
       "text": "Favorite questionable: Kyle Hamilton, Ronnie Stanley"
-     },
-     {
-      "level": "yellow",
-      "text": "Underdog questionable: Maliek Collins"
      }
     ],
     "under": {
@@ -7645,6 +7645,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Shavon Revel Jr.",
+      "pos": "CB",
+      "status": "Out"
+     },
+     {
       "name": "CeeDee Lamb",
       "pos": "WR",
       "status": "Questionable"
@@ -7653,11 +7658,6 @@
       "name": "Luke Schoonmaker",
       "pos": "TE",
       "status": "Questionable"
-     },
-     {
-      "name": "Shavon Revel Jr.",
-      "pos": "CB",
-      "status": "Doubtful"
      },
      {
       "name": "Malik Hooker",
@@ -7744,7 +7744,9 @@
      "rank": 7
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Travis Hunter"
+    ],
     "key_questionable": [
      "Brian Thomas"
     ],
@@ -7753,6 +7755,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Travis Hunter",
+      "pos": "WR",
+      "status": "Out"
+     },
      {
       "name": "Brian Thomas Jr.",
       "pos": "WR",
@@ -7772,11 +7779,6 @@
       "name": "Dennis Gardeck",
       "pos": "LB",
       "status": "Questionable"
-     },
-     {
-      "name": "Daniel Faalele",
-      "pos": "G",
-      "status": "Out"
      }
     ],
     "power": {
@@ -7789,9 +7791,9 @@
    "dog": "DAL",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -7800,7 +7802,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 24 of 40"
+      "detail": "Score 23 of 40"
      },
      {
       "rule": "B",
@@ -7811,8 +7813,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "JAX key starter out: Travis Hunter"
      },
      {
       "rule": "Power",
@@ -7852,18 +7854,20 @@
      "def_sr"
     ],
     "fails": [
-     "Watch list: score 24 (qualifies at 28)"
+     "JAX key starter out: Travis Hunter",
+     "Would be on the watch list otherwise (score 23)"
     ],
     "failed": [
-     "Watch list: score 24 (qualifies at 28)"
+     "JAX key starter out: Travis Hunter",
+     "Would be on the watch list otherwise (score 23)"
     ],
     "hero": {
-     "score": 24,
+     "score": 23,
      "band": "yellow",
      "parts": {
       "fav_strength": 8,
       "dog_weakness": 10,
-      "health": 4,
+      "health": 3,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -7905,7 +7909,7 @@
      "total_move": 5.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -8270,6 +8274,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 28, 6:46 AM PT"
+  "built_label": "Mon Dec 28, 8:01 AM PT"
  }
 }
