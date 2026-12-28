@@ -1,13 +1,20 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-27T19:48-08:00",
+  "updated": "2026-12-28T05:46-08:00",
   "games": {
     "401873155": {
       "matchup": "NYG @ DET",
       "fav": "DET",
       "dog": "NYG",
-      "summary": "No track: power gate (NYG is #10 in the NFL.com power ranking); hero score 21. Nearly every preview backs Detroit (11-3, nine wins in 10, coming off 27-24 at Minnesota) at -5.5 to -6.5, moneyline about -250 to -285; models range from 66% (Statz.ai) to 83.7% (numberFire). The case: Detroit leads the league with 52 sacks against a Giants line that has allowed 41, its run game (Gibbs) faces a weak Giants run defense, and the Giants' secondary is down to backups. The Giants (8-5-1, 9-5 ATS per Predictem) beat Cleveland 21-13 by running the ball and can attack Detroit's pass defense (ranked near the bottom). The big question is Amon-Ra St. Brown (ribs, questionable; AP cites an ESPN report of a broken rib). The only dissent is one Sports Gambling Podcast host taking Giants +6.",
+      "summary": "No track: power gate (NYG is #10 in the NFL.com power ranking); hero score 21. Every preview but one backs Detroit (11-3, nine wins in 10) at -5.5 to -6.5, moneyline about -250 to -285; ESPN's FPI gives Detroit 73.6% and all three ESPN analysts pick the Lions by 5 to 14. The case: a league-leading pass rush (52 sacks) against a Giants line that has allowed 41, and Gibbs against a Giants run defense ranked 23rd, with the Giants' cornerbacks thinned out (Adebo and Banks did not practice). The swing factor is Amon-Ra St. Brown (broken rib, questionable): Schefter called it 'very much up in the air' on Dec 27 and the Lions may decide about 90 minutes before kickoff. The lone dissent is one Sports Gambling Podcast host on Giants +6.",
       "picks": [
+        {
+          "source": "ESPN (Maldonado, Moody, Walder)",
+          "side": "fav",
+          "bet": "Lions to win (all three)",
+          "price": "FPI DET 73.6%; DET -5.5",
+          "note": "Gibbs vs 23rd-ranked run D; Lions 5 straight MNF wins (Dec 26)"
+        },
         {
           "source": "Covers",
           "side": "fav",
@@ -76,6 +83,21 @@
       ],
       "scores": [
         {
+          "source": "ESPN (Maldonado)",
+          "fav": 31,
+          "dog": 23
+        },
+        {
+          "source": "ESPN (Moody)",
+          "fav": 31,
+          "dog": 17
+        },
+        {
+          "source": "ESPN (Walder)",
+          "fav": 27,
+          "dog": 22
+        },
+        {
           "source": "Predictem",
           "fav": 31,
           "dog": 21
@@ -106,27 +128,32 @@
           {
             "player": "Amon-Ra St. Brown",
             "status": "Questionable",
-            "note": "WR, ribs; left Week 15 at halftime; AP says ESPN reported a broken rib, plays depending on pain (Dec 24-25)"
+            "note": "WR, broken rib; limited practice; Schefter: 'very much up in the air', Glazer: trying to play, team may be careful (Dec 27); decision may come ~90 min before kickoff"
           },
           {
             "player": "Penei Sewell",
             "status": "Out",
-            "note": "OT; absent per ClutchPoints (Dec 22); injured reserve on the board's ESPN list"
-          },
-          {
-            "player": "Isiah Pacheco",
-            "status": "Questionable",
-            "note": "RB, ankle (Statz.ai, Dec 25)"
+            "note": "OT, injured reserve (board's ESPN list; ClutchPoints Dec 22)"
           },
           {
             "player": "Blake Miller",
             "status": "Out",
-            "note": "OT, knee (Statz.ai, Dec 25)"
+            "note": "OT, knee; did not practice (SI projected report, Dec 25)"
           },
           {
             "player": "Devin Cochran",
-            "status": "Out",
-            "note": "OT, knee (Statz.ai, Dec 25)"
+            "status": "Unclear",
+            "note": "OT, knee; back at practice, limited (Lions.com Dec 26; SI Dec 25)"
+          },
+          {
+            "player": "Isiah Pacheco",
+            "status": "Questionable",
+            "note": "RB, ankle; limited practice (SI Dec 25; Statz.ai Dec 25)"
+          },
+          {
+            "player": "Tyler Lacy",
+            "status": "Unclear",
+            "note": "DL, shoulder; limited practice (SI, Dec 25)"
           },
           {
             "player": "Anthony Lucas",
@@ -142,28 +169,23 @@
           },
           {
             "player": "Paulson Adebo",
-            "status": "Questionable",
-            "note": "CB, shoulder (Predictem, Dec 24)"
+            "status": "Out",
+            "note": "CB, shoulder; did not practice (SI Dec 25); Out on the board's ESPN list"
           },
           {
             "player": "Deonte Banks",
-            "status": "Questionable",
-            "note": "CB, concussion protocol (Predictem, Dec 24)"
+            "status": "Out",
+            "note": "CB, concussion; did not practice (SI Dec 25); Out on the board's ESPN list"
           },
           {
             "player": "Jon Runyan",
-            "status": "Questionable",
-            "note": "G (Predictem, Dec 24)"
-          },
-          {
-            "player": "Francis Mauigoa",
-            "status": "Questionable",
-            "note": "OL (Predictem, Dec 24)"
+            "status": "Out",
+            "note": "G, knee; did not practice (SI Dec 25); Out on the board's ESPN list"
           },
           {
             "player": "Darnell Mooney",
-            "status": "Questionable",
-            "note": "WR, knee (Statz.ai, Dec 25)"
+            "status": "Out",
+            "note": "WR, knee; did not practice (SI Dec 25); Out on the board's ESPN list"
           },
           {
             "player": "Greg Newsome",
@@ -174,11 +196,45 @@
             "player": "Charlie Jones",
             "status": "Out",
             "note": "WR, thumb (Statz.ai, Dec 25)"
+          },
+          {
+            "player": "Kayvon Thibodeaux",
+            "status": "Unclear",
+            "note": "OLB, jaw; limited practice (SI, Dec 25)"
+          },
+          {
+            "player": "Chris Manhertz",
+            "status": "Unclear",
+            "note": "TE, knee; limited practice (SI, Dec 25)"
           }
         ],
-        "note": "Statuses from previews dated Dec 22-25; no official final injury report was found in the articles. The board's ESPN list (newer) shows Runyan, Banks, Adebo and Mooney Out for NYG and St. Brown Questionable for DET."
+        "note": "Practice reports from SI (Dec 25, projected; teams did not practice Friday) and Lions.com (Dec 26); 'Out' for the four Giants follows the board's ESPN list, not a published final report. Francis Mauigoa and Cam Skattebo practiced fully. Lions inactives come out 90 minutes before kickoff."
       },
       "sources": [
+        {
+          "site": "ESPN via ABC7",
+          "url": "https://abc7.com/post/nfl-week-16-christmas-games-preview-picks-predictions-schedule-betting-odds/20192846/"
+        },
+        {
+          "site": "SI Betting (St. Brown update)",
+          "url": "https://www.si.com/betting/amon-ra-st-brown-injury-update-betting-impact-for-giants-vs-lions-in-nfl-week-16-2026"
+        },
+        {
+          "site": "Yahoo Sports (Schefter on St. Brown)",
+          "url": "https://sports.yahoo.com/nfl/articles/lions-amon-ra-st-brown-233421565.html"
+        },
+        {
+          "site": "Fox Sports (Glazer on St. Brown)",
+          "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer"
+        },
+        {
+          "site": "Detroit Lions (notebook)",
+          "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran"
+        },
+        {
+          "site": "SI (Giants injury report)",
+          "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp"
+        },
         {
           "site": "Covers",
           "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-early-leans-week-16-2026"
@@ -222,5 +278,5 @@
       ]
     }
   },
-  "notes": "Evening run (Dec 27, night-before pass); the game-day morning run will refresh it. Covered: NYG @ DET (No track, hero 21: power gate). Skipped as stale: NBC Sports, CBS Sports and SI pages that search returned for Giants-Lions were from the 2024/2025 seasons; a Dimers page had probabilities last updated Nov 17. No Action Network, SI Betting or Sports Betting Dime preview for this game was found. Previews disagree on some injury details (e.g. Statz.ai lists Isiah Pacheco for DET); treat statuses as unconfirmed until the game-day refresh."
+  "notes": "Morning game-day refresh (Dec 28) of the Dec 27 night-before pass. Covered: NYG @ DET (No track, hero 21: power gate). Added ESPN's three analyst picks and FPI, the latest St. Brown reports (Schefter, Glazer, SI Betting) and practice reports for both teams. SI Betting's only bet is a prop (Gibbs 20+ rush attempts -140, more runs if St. Brown sits), so it is not in the picks table. No Action Network or Sports Betting Dime preview for this game was found; SportsLine's model pick is paywalled; BetMGM's preview would not load. Totals quoted vary by date and book (45.5 to 54.5). St. Brown's status will only be settled by the inactive list."
 }
