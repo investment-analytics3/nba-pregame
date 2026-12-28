@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-28T09:01:13-08:00",
- "built_label": "Mon Dec 28, 9:01 AM PT",
+ "built_at": "2026-12-28T10:01:04-08:00",
+ "built_label": "Mon Dec 28, 10:01 AM PT",
  "games": [
   {
    "id": "401873155",
@@ -24,7 +24,7 @@
    "open_spread": -5.5,
    "total": 50.5,
    "total_open": 48.5,
-   "fav_ml": -327.0,
+   "fav_ml": -326.0,
    "favorite": "home",
    "spread": -7.0,
    "movement": 1.5,
@@ -4714,13 +4714,19 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Jacob Rodriguez"
+     "Jacob Rodriguez",
+     "Malik Willis"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Malik Willis",
+      "pos": "QB",
+      "status": "Questionable"
+     },
      {
       "name": "Jarrett Kingston",
       "pos": "OT",
@@ -4740,11 +4746,6 @@
       "name": "Jacob Rodriguez",
       "pos": "LB",
       "status": "Questionable"
-     },
-     {
-      "name": "Carlos Washington Jr.",
-      "pos": "RB",
-      "status": "Out"
      }
     ],
     "power": {
@@ -4963,7 +4964,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Jacob Rodriguez"
+      "text": "Underdog questionable: Jacob Rodriguez, Malik Willis"
      }
     ],
     "under": {
@@ -5993,7 +5994,9 @@
      "rank": 29
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Drake Maye"
+    ],
     "key_questionable": [
      "Christian Elliss"
     ],
@@ -6002,6 +6005,16 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "TreVeyon Henderson",
+      "pos": "RB",
+      "status": "Injured Reserve"
+     },
+     {
+      "name": "Drake Maye",
+      "pos": "QB",
+      "status": "Out"
+     },
      {
       "name": "Cory Durden",
       "pos": "DT",
@@ -6016,16 +6029,6 @@
       "name": "Christian Elliss",
       "pos": "LB",
       "status": "Questionable"
-     },
-     {
-      "name": "Karon Prunty",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Dametrious Crownover",
-      "pos": "OT",
-      "status": "Out"
      }
     ],
     "power": {
@@ -8279,6 +8282,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 28, 9:01 AM PT"
+  "built_label": "Mon Dec 28, 10:01 AM PT"
  }
 }
