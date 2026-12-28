@@ -10914,7 +10914,7 @@
    "kick_pt": "Mon 11:00 AM PT",
    "day_et": "2026-12-28",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "12:19 - 3rd",
    "neutral": true,
    "venue": "Navy-Marine Corps Memorial Stadium",
    "favorite": "away",
@@ -11391,6 +11391,413 @@
    "score": {
     "home": 12,
     "away": 27
+   }
+  }
+ },
+ "401915453": {
+  "at": "2026-12-28T13:01:02-08:00",
+  "week": 21,
+  "game": {
+   "id": "401915453",
+   "kick_utc": "2026-12-28T22:00:00+00:00",
+   "kick_pt": "Mon 2:00 PM PT",
+   "day_et": "2026-12-28",
+   "state": "pre",
+   "detail": "12/28 - 5:00 PM EST",
+   "neutral": true,
+   "venue": "Snapdragon Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -13.5,
+   "open_spread": -5.5,
+   "line_source": "DraftKings",
+   "total": 50.5,
+   "fav_ml": -470.0,
+   "movement": 8.0,
+   "home": {
+    "code": 12,
+    "abbr": "ARIZ",
+    "name": "Arizona",
+    "display": "Arizona Wildcats",
+    "season": {
+     "off_epa": 0.1208,
+     "off_sr": 0.4532,
+     "def_epa": -0.0098,
+     "def_sr": 0.4077,
+     "games": 12,
+     "ranks": {
+      "off_epa": 34,
+      "off_sr": 47,
+      "def_epa": 47,
+      "def_sr": 42
+     }
+    },
+    "last3": {
+     "off_epa": 0.0774,
+     "off_sr": 0.4176,
+     "def_epa": -0.0169,
+     "def_sr": 0.4439,
+     "games": 3,
+     "ranks": {
+      "off_epa": 56,
+      "off_sr": 86,
+      "def_epa": 42,
+      "def_sr": 80
+     }
+    },
+    "net": 0.1306,
+    "net_rank": 28,
+    "record": "9-3",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 29,
+    "qb": {
+     "regular": "Noah Fifita",
+     "dropbacks": 441,
+     "epa_db": 0.244,
+     "rank": 22
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 18,
+     "fpi": 21,
+     "own_net": 28,
+     "ap": 14,
+     "cfp": 16
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.625
+   },
+   "away": {
+    "code": 150,
+    "abbr": "DUKE",
+    "name": "Duke",
+    "display": "Duke Blue Devils",
+    "season": {
+     "off_epa": 0.0715,
+     "off_sr": 0.4188,
+     "def_epa": -0.0448,
+     "def_sr": 0.4215,
+     "games": 12,
+     "ranks": {
+      "off_epa": 60,
+      "off_sr": 106,
+      "def_epa": 32,
+      "def_sr": 59
+     }
+    },
+    "last3": {
+     "off_epa": -0.1155,
+     "off_sr": 0.3427,
+     "def_epa": 0.1227,
+     "def_sr": 0.4597,
+     "games": 3,
+     "ranks": {
+      "off_epa": 116,
+      "off_sr": 128,
+      "def_epa": 112,
+      "def_sr": 97
+     }
+    },
+    "net": 0.1163,
+    "net_rank": 34,
+    "record": "7-5",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "L"
+    ],
+    "rest": 30,
+    "qb": {
+     "regular": "Walker Eget",
+     "dropbacks": 340,
+     "epa_db": 0.106,
+     "rank": 55
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 29,
+     "fpi": 30,
+     "own_net": 34
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.375
+   },
+   "fav": 12,
+   "dog": 150,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 17 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 ARIZ last-3 top 25 in 0 of 4 \u00b7 \u2717 DUKE last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2713 ARIZ season top half (1-69) in all four \u00b7 \u2713 DUKE season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "DUKE: consensus #29, ESPN FPI #30"
+     }
+    ],
+    "fails": [
+     "Score 17 (watch list from 18, qualifies at 28)"
+    ],
+    "hero": {
+     "score": 17,
+     "band": "red",
+     "parts": {
+      "fav_strength": 0,
+      "dog_weakness": 10,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for ARIZ yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC28DUKEARIZ",
+    "fav_prob": 0.805,
+    "bid": 0.8,
+    "ask": 0.81
+   },
+   "locked_at": "2026-12-28T13:01:02-08:00",
+   "readout": {
+    "matchup": "DUKE @ ARIZ",
+    "fav": "ARIZ",
+    "dog": "DUKE",
+    "summary": "No track: hero score 17, under the Watch list cutoff (postseason readout for every board game). Duke QB Walker Eget is out after surgery on his throwing hand and redshirt freshman Dan Mahan (27 completions all season) makes his first start; sharp money moved the line from Arizona -5.5 to -9.5 (Action Network), and the board has -10. Post-news picks back Arizona: Action Network lays -9.5 (play to -11), RotoWire projects 31-14, and Fifita's offense (35.3 points a game, 3,705 yards, 29 TDs) faces a Duke defense that faded late and could be without five starters. Earlier picks were split: ESPN, CBS (both analysts), VSiN and Doc's Sports took Arizona at -5.5 to -6.5; Oddspedia, Capper's Picks, TheRx and Pickswise liked Duke, mostly before the Eget news. RB Nate Sheppard (1,508 yards) plans to play.",
+    "picks": [
+     {
+      "source": "Action Network (via Yahoo Sports)",
+      "side": "fav",
+      "bet": "Arizona -9.5 (-110), play to -11",
+      "price": "ARIZ -340",
+      "note": "Eget out, Mahan starts; follow sharp move from -5.5 (Dec 28)"
+     },
+     {
+      "source": "RotoWire",
+      "side": "fav",
+      "bet": "Under 51.0 (-108) (total pick; projects Arizona 31-14)",
+      "price": "ARIZ -320",
+      "note": "Eget out; Arizona early lead limits Duke (Dec 27)"
+     },
+     {
+      "source": "CBS Sports (Hummer, Crawford)",
+      "side": "fav",
+      "bet": "Arizona (both)",
+      "note": "Fifita; Sheppard playing; at ARIZ -6.5, before Eget news (Dec 27)"
+     },
+     {
+      "source": "VSiN",
+      "side": "fav",
+      "bet": "Arizona -5.5 (-112)",
+      "note": "Duke 72nd in EPA/play; Arizona 14th adjusted (written before Eget news)"
+     },
+     {
+      "source": "ESPN (via ABC7 Chicago)",
+      "side": "fav",
+      "bet": "Arizona -5.5",
+      "price": "ARIZ -218",
+      "note": "Duke's defense stats inflated; Arizona beat three CFP teams (Dec 23)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "Arizona -6",
+      "note": "Arizona offense 35.3 ppg; Duke 2.4 ypc vs Wake (Dec 21)"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Arizona (model)",
+      "price": "ARIZ 63.7%; ARIZ -255",
+      "note": "Model pick, written Dec 7"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "dog",
+      "bet": "Duke +5.5 (best bet); Duke ML +170; Under 51.5",
+      "price": "DUKE +170",
+      "note": "Duke defense 17 ppg; Sheppard vs soft run D (Dec 20, before Eget news)"
+     },
+     {
+      "source": "Capper's Picks",
+      "side": "dog",
+      "bet": "Duke +5.5",
+      "price": "DUKE +169",
+      "note": "Sheppard vs Arizona run D; Duke only 10 turnovers (Dec 22)"
+     },
+     {
+      "source": "TheRx",
+      "side": "dog",
+      "bet": "Duke +4.5 (-108); Under 51",
+      "price": "DUKE +172",
+      "note": "Duke run game vs 147.9 rush yds allowed; written with Eget at QB"
+     },
+     {
+      "source": "Pickswise",
+      "side": "dog",
+      "bet": "Duke ML (+210); Under 51.5 (+100)",
+      "price": "DUKE +210",
+      "note": "Duke defense allows ~17; Arizona lost to Utah (updated Dec 27)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "RotoWire",
+      "fav": 31,
+      "dog": 14
+     },
+     {
+      "source": "CBS Sports (Hummer)",
+      "fav": 31,
+      "dog": 27
+     },
+     {
+      "source": "CBS Sports (Crawford)",
+      "fav": 34,
+      "dog": 27
+     },
+     {
+      "source": "TheRx",
+      "fav": 27,
+      "dog": 23
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 24,
+      "dog": 27
+     },
+     {
+      "source": "Capper's Picks",
+      "fav": 24,
+      "dog": 27
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Isaiah Mizell",
+       "status": "Unclear",
+       "note": "WR; availability to confirm before kickoff (RotoWire, Dec 27)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Walker Eget",
+       "status": "Out",
+       "note": "QB, surgery on throwing-hand finger; Dan Mahan starts (Arizona Sports Dec 27; Action Network Dec 28)"
+      },
+      {
+       "player": "Nate Sheppard",
+       "status": "Expected to play",
+       "note": "RB (1,508 yds, 21 TD); plans to play despite portal interest (Action Network Dec 28; CBS, VSiN Dec 27); role could be limited (RotoWire Dec 27)"
+      }
+     ],
+     "note": "Action Network (Dec 28): Duke could be without five defensive starters to injury or opt-outs (not named). Arizona coach Brent Brennan knows of no opt-outs and Arizona's defense is healthy for the first time since late October (RotoWire, Dec 27); Fifita plans to play. No official availability report found."
+    },
+    "sources": [
+     {
+      "site": "Action Network via Yahoo Sports",
+      "url": "https://sports.yahoo.com/betting/articles/duke-vs-arizona-prediction-pick-110322984.html"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/duke-vs-arizona-prediction-holiday-bowl-december-28-2026/"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/college-football/duke-arizona-holiday-bowl-prediction-2026/58181/"
+     },
+     {
+      "site": "Arizona Sports",
+      "url": "https://arizonasports.com/ncaa/arizona-wildcats/uofa-football/duke-qb-walker-eget-holiday-bowl"
+     },
+     {
+      "site": "RotoWire",
+      "url": "https://www.rotowire.com/cfootball/article/duke-vs-arizona-holiday-bowl-odds-predictions-and-best-bets-154186"
+     },
+     {
+      "site": "ESPN via ABC7 Chicago",
+      "url": "https://abc7chicago.com/post/college-football-betting-bet-make-every-bowl-game/20191042/"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/duke-blue-devils-vs-arizona-wildcats-prediction-12-28-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://fanduel.com/research/arizona-vs-duke-holiday-bowl-college-football-odds-picks-best-bets-for-12-28-2026"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/holiday-bowl-odds"
+     },
+     {
+      "site": "Capper's Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/duke-blue-devils-vs-arizona-wildcats-betting-prediction-12-28-2026/"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-monday-december-28-inc-army-vs-virginia-tech-duke-vs-arizona/"
+     }
+    ],
+    "updated": "2026-12-28T05:46-08:00"
    }
   }
  }
