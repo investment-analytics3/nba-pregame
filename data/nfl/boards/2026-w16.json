@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-27T23:15:52-08:00",
- "built_label": "Sun Dec 27, 11:15 PM PT",
+ "built_at": "2026-12-28T05:47:24-08:00",
+ "built_label": "Mon Dec 28, 5:47 AM PT",
  "games": [
   {
    "id": "401873155",
@@ -24,7 +24,7 @@
    "open_spread": -5.5,
    "total": 50.5,
    "total_open": 48.5,
-   "fav_ml": -324.0,
+   "fav_ml": -329.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 1.0,
@@ -136,11 +136,11 @@
      }
     ],
     "power": {
-     "consensus": 6,
+     "consensus": 5,
      "fpi": 8,
      "nfl_com": 4
     },
-    "fpi_win": 0.732
+    "fpi_win": 0.748
    },
    "away": {
     "code": "NYG",
@@ -254,7 +254,7 @@
      "fpi": 17,
      "nfl_com": 10
     },
-    "fpi_win": 0.266
+    "fpi_win": 0.25
    },
    "fav": "DET",
    "dog": "NYG",
@@ -456,8 +456,15 @@
     "matchup": "NYG @ DET",
     "fav": "DET",
     "dog": "NYG",
-    "summary": "No track: power gate (NYG is #10 in the NFL.com power ranking); hero score 21. Nearly every preview backs Detroit (11-3, nine wins in 10, coming off 27-24 at Minnesota) at -5.5 to -6.5, moneyline about -250 to -285; models range from 66% (Statz.ai) to 83.7% (numberFire). The case: Detroit leads the league with 52 sacks against a Giants line that has allowed 41, its run game (Gibbs) faces a weak Giants run defense, and the Giants' secondary is down to backups. The Giants (8-5-1, 9-5 ATS per Predictem) beat Cleveland 21-13 by running the ball and can attack Detroit's pass defense (ranked near the bottom). The big question is Amon-Ra St. Brown (ribs, questionable; AP cites an ESPN report of a broken rib). The only dissent is one Sports Gambling Podcast host taking Giants +6.",
+    "summary": "No track: power gate (NYG is #10 in the NFL.com power ranking); hero score 21. Every preview but one backs Detroit (11-3, nine wins in 10) at -5.5 to -6.5, moneyline about -250 to -285; ESPN's FPI gives Detroit 73.6% and all three ESPN analysts pick the Lions by 5 to 14. The case: a league-leading pass rush (52 sacks) against a Giants line that has allowed 41, and Gibbs against a Giants run defense ranked 23rd, with the Giants' cornerbacks thinned out (Adebo and Banks did not practice). The swing factor is Amon-Ra St. Brown (broken rib, questionable): Schefter called it 'very much up in the air' on Dec 27 and the Lions may decide about 90 minutes before kickoff. The lone dissent is one Sports Gambling Podcast host on Giants +6.",
     "picks": [
+     {
+      "source": "ESPN (Maldonado, Moody, Walder)",
+      "side": "fav",
+      "bet": "Lions to win (all three)",
+      "price": "FPI DET 73.6%; DET -5.5",
+      "note": "Gibbs vs 23rd-ranked run D; Lions 5 straight MNF wins (Dec 26)"
+     },
      {
       "source": "Covers",
       "side": "fav",
@@ -526,6 +533,21 @@
     ],
     "scores": [
      {
+      "source": "ESPN (Maldonado)",
+      "fav": 31,
+      "dog": 23
+     },
+     {
+      "source": "ESPN (Moody)",
+      "fav": 31,
+      "dog": 17
+     },
+     {
+      "source": "ESPN (Walder)",
+      "fav": 27,
+      "dog": 22
+     },
+     {
       "source": "Predictem",
       "fav": 31,
       "dog": 21
@@ -556,27 +578,32 @@
       {
        "player": "Amon-Ra St. Brown",
        "status": "Questionable",
-       "note": "WR, ribs; left Week 15 at halftime; AP says ESPN reported a broken rib, plays depending on pain (Dec 24-25)"
+       "note": "WR, broken rib; limited practice; Schefter: 'very much up in the air', Glazer: trying to play, team may be careful (Dec 27); decision may come ~90 min before kickoff"
       },
       {
        "player": "Penei Sewell",
        "status": "Out",
-       "note": "OT; absent per ClutchPoints (Dec 22); injured reserve on the board's ESPN list"
-      },
-      {
-       "player": "Isiah Pacheco",
-       "status": "Questionable",
-       "note": "RB, ankle (Statz.ai, Dec 25)"
+       "note": "OT, injured reserve (board's ESPN list; ClutchPoints Dec 22)"
       },
       {
        "player": "Blake Miller",
        "status": "Out",
-       "note": "OT, knee (Statz.ai, Dec 25)"
+       "note": "OT, knee; did not practice (SI projected report, Dec 25)"
       },
       {
        "player": "Devin Cochran",
-       "status": "Out",
-       "note": "OT, knee (Statz.ai, Dec 25)"
+       "status": "Unclear",
+       "note": "OT, knee; back at practice, limited (Lions.com Dec 26; SI Dec 25)"
+      },
+      {
+       "player": "Isiah Pacheco",
+       "status": "Questionable",
+       "note": "RB, ankle; limited practice (SI Dec 25; Statz.ai Dec 25)"
+      },
+      {
+       "player": "Tyler Lacy",
+       "status": "Unclear",
+       "note": "DL, shoulder; limited practice (SI, Dec 25)"
       },
       {
        "player": "Anthony Lucas",
@@ -592,28 +619,23 @@
       },
       {
        "player": "Paulson Adebo",
-       "status": "Questionable",
-       "note": "CB, shoulder (Predictem, Dec 24)"
+       "status": "Out",
+       "note": "CB, shoulder; did not practice (SI Dec 25); Out on the board's ESPN list"
       },
       {
        "player": "Deonte Banks",
-       "status": "Questionable",
-       "note": "CB, concussion protocol (Predictem, Dec 24)"
+       "status": "Out",
+       "note": "CB, concussion; did not practice (SI Dec 25); Out on the board's ESPN list"
       },
       {
        "player": "Jon Runyan",
-       "status": "Questionable",
-       "note": "G (Predictem, Dec 24)"
-      },
-      {
-       "player": "Francis Mauigoa",
-       "status": "Questionable",
-       "note": "OL (Predictem, Dec 24)"
+       "status": "Out",
+       "note": "G, knee; did not practice (SI Dec 25); Out on the board's ESPN list"
       },
       {
        "player": "Darnell Mooney",
-       "status": "Questionable",
-       "note": "WR, knee (Statz.ai, Dec 25)"
+       "status": "Out",
+       "note": "WR, knee; did not practice (SI Dec 25); Out on the board's ESPN list"
       },
       {
        "player": "Greg Newsome",
@@ -624,11 +646,45 @@
        "player": "Charlie Jones",
        "status": "Out",
        "note": "WR, thumb (Statz.ai, Dec 25)"
+      },
+      {
+       "player": "Kayvon Thibodeaux",
+       "status": "Unclear",
+       "note": "OLB, jaw; limited practice (SI, Dec 25)"
+      },
+      {
+       "player": "Chris Manhertz",
+       "status": "Unclear",
+       "note": "TE, knee; limited practice (SI, Dec 25)"
       }
      ],
-     "note": "Statuses from previews dated Dec 22-25; no official final injury report was found in the articles. The board's ESPN list (newer) shows Runyan, Banks, Adebo and Mooney Out for NYG and St. Brown Questionable for DET."
+     "note": "Practice reports from SI (Dec 25, projected; teams did not practice Friday) and Lions.com (Dec 26); 'Out' for the four Giants follows the board's ESPN list, not a published final report. Francis Mauigoa and Cam Skattebo practiced fully. Lions inactives come out 90 minutes before kickoff."
     },
     "sources": [
+     {
+      "site": "ESPN via ABC7",
+      "url": "https://abc7.com/post/nfl-week-16-christmas-games-preview-picks-predictions-schedule-betting-odds/20192846/"
+     },
+     {
+      "site": "SI Betting (St. Brown update)",
+      "url": "https://www.si.com/betting/amon-ra-st-brown-injury-update-betting-impact-for-giants-vs-lions-in-nfl-week-16-2026"
+     },
+     {
+      "site": "Yahoo Sports (Schefter on St. Brown)",
+      "url": "https://sports.yahoo.com/nfl/articles/lions-amon-ra-st-brown-233421565.html"
+     },
+     {
+      "site": "Fox Sports (Glazer on St. Brown)",
+      "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer"
+     },
+     {
+      "site": "Detroit Lions (notebook)",
+      "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran"
+     },
+     {
+      "site": "SI (Giants injury report)",
+      "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp"
+     },
      {
       "site": "Covers",
       "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-early-leans-week-16-2026"
@@ -670,7 +726,7 @@
       "url": "https://abc7ny.com/post/lions-giants-meet-monday-night-motown-both-hoping-take-step-winning-division-title/20193921/"
      }
     ],
-    "updated": "2026-12-27T19:48-08:00"
+    "updated": "2026-12-28T05:46-08:00"
    }
   },
   {
@@ -915,8 +971,8 @@
      }
     ],
     "power": {
-     "consensus": 17,
-     "fpi": 13,
+     "consensus": 16,
+     "fpi": 12,
      "nfl_com": 25
     }
    },
@@ -1689,7 +1745,7 @@
      }
     ],
     "power": {
-     "consensus": 8,
+     "consensus": 7,
      "fpi": 11,
      "nfl_com": 7
     }
@@ -1837,7 +1893,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": false,
-      "detail": "DEN top 10 in power ranking: consensus #8, NFL.com #7"
+      "detail": "DEN top 10 in power ranking: consensus #7, NFL.com #7"
      }
     ],
     "context": [
@@ -1871,10 +1927,10 @@
      "off_sr"
     ],
     "fails": [
-     "DEN top 10 in power ranking: consensus #8, NFL.com #7"
+     "DEN top 10 in power ranking: consensus #7, NFL.com #7"
     ],
     "failed": [
-     "DEN top 10 in power ranking: consensus #8, NFL.com #7"
+     "DEN top 10 in power ranking: consensus #7, NFL.com #7"
     ],
     "hero": {
      "score": 17,
@@ -1900,7 +1956,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "DEN top 10 in power ranking: consensus #8, NFL.com #7 (no track)"
+      "text": "DEN top 10 in power ranking: consensus #7, NFL.com #7 (no track)"
      },
      {
       "level": "yellow",
@@ -2128,8 +2184,8 @@
      }
     ],
     "power": {
-     "consensus": 5,
-     "fpi": 4,
+     "consensus": 6,
+     "fpi": 5,
      "nfl_com": 8
     }
    },
@@ -2778,8 +2834,8 @@
      }
     ],
     "power": {
-     "consensus": 22,
-     "fpi": 20,
+     "consensus": 23,
+     "fpi": 23,
      "nfl_com": 23
     }
    },
@@ -2925,7 +2981,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "IND: consensus #22, ESPN FPI #20, NFL.com #23"
+      "detail": "IND: consensus #23, ESPN FPI #23, NFL.com #23"
      }
     ],
     "context": [
@@ -3219,8 +3275,8 @@
      }
     ],
     "power": {
-     "consensus": 7,
-     "fpi": 12,
+     "consensus": 9,
+     "fpi": 14,
      "nfl_com": 5
     }
    },
@@ -3326,7 +3382,7 @@
      }
     ],
     "power": {
-     "consensus": 18,
+     "consensus": 20,
      "fpi": 18,
      "nfl_com": 20
     }
@@ -3364,7 +3420,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "WSH: consensus #18, ESPN FPI #18, NFL.com #20"
+      "detail": "WSH: consensus #20, ESPN FPI #18, NFL.com #20"
      }
     ],
     "context": [
@@ -3942,8 +3998,8 @@
      }
     ],
     "power": {
-     "consensus": 19,
-     "fpi": 15,
+     "consensus": 17,
+     "fpi": 13,
      "nfl_com": 24
     }
    },
@@ -4257,8 +4313,8 @@
      }
     ],
     "power": {
-     "consensus": 28,
-     "fpi": 26,
+     "consensus": 27,
+     "fpi": 21,
      "nfl_com": 29
     }
    },
@@ -4366,8 +4422,8 @@
      }
     ],
     "power": {
-     "consensus": 16,
-     "fpi": 23,
+     "consensus": 19,
+     "fpi": 25,
      "nfl_com": 12
     }
    },
@@ -4404,7 +4460,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "CLE: consensus #16, ESPN FPI #23, NFL.com #12"
+      "detail": "CLE: consensus #19, ESPN FPI #25, NFL.com #12"
      }
     ],
     "context": [
@@ -4797,8 +4853,8 @@
      }
     ],
     "power": {
-     "consensus": 27,
-     "fpi": 21,
+     "consensus": 28,
+     "fpi": 22,
      "nfl_com": 30
     }
    },
@@ -5424,7 +5480,7 @@
      }
     ],
     "power": {
-     "consensus": 25,
+     "consensus": 24,
      "fpi": 24,
      "nfl_com": 22
     }
@@ -5860,8 +5916,8 @@
      }
     ],
     "power": {
-     "consensus": 21,
-     "fpi": 22,
+     "consensus": 18,
+     "fpi": 19,
      "nfl_com": 18
     }
    },
@@ -5970,7 +6026,7 @@
     ],
     "power": {
      "consensus": 15,
-     "fpi": 19,
+     "fpi": 20,
      "nfl_com": 13
     }
    },
@@ -6007,7 +6063,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "NE: consensus #15, ESPN FPI #19, NFL.com #13"
+      "detail": "NE: consensus #15, ESPN FPI #20, NFL.com #13"
      }
     ],
     "context": [
@@ -6300,8 +6356,8 @@
      }
     ],
     "power": {
-     "consensus": 23,
-     "fpi": 25,
+     "consensus": 25,
+     "fpi": 27,
      "nfl_com": 19
     }
    },
@@ -6450,7 +6506,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "PIT: consensus #23, ESPN FPI #25, NFL.com #19"
+      "detail": "PIT: consensus #25, ESPN FPI #27, NFL.com #19"
      }
     ],
     "context": [
@@ -6749,8 +6805,8 @@
      }
     ],
     "power": {
-     "consensus": 24,
-     "fpi": 28,
+     "consensus": 22,
+     "fpi": 26,
      "nfl_com": 17
     }
    },
@@ -6862,7 +6918,7 @@
     ],
     "power": {
      "consensus": 26,
-     "fpi": 27,
+     "fpi": 28,
      "nfl_com": 21
     }
    },
@@ -6899,7 +6955,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "TEN: consensus #26, ESPN FPI #27, NFL.com #21"
+      "detail": "TEN: consensus #26, ESPN FPI #28, NFL.com #21"
      }
     ],
     "context": [
@@ -7171,8 +7227,8 @@
      }
     ],
     "power": {
-     "consensus": 9,
-     "fpi": 5,
+     "consensus": 8,
+     "fpi": 4,
      "nfl_com": 15
     }
    },
@@ -7321,7 +7377,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": false,
-      "detail": "KC top 10 in power ranking: consensus #9, ESPN FPI #5"
+      "detail": "KC top 10 in power ranking: consensus #8, ESPN FPI #4"
      }
     ],
     "context": [
@@ -7356,12 +7412,12 @@
      "def_epa"
     ],
     "fails": [
-     "KC top 10 in power ranking: consensus #9, ESPN FPI #5",
+     "KC top 10 in power ranking: consensus #8, ESPN FPI #4",
      "SF key starter out: Deommodore Lenoir, Dominick Puni",
      "Would be on the watch list otherwise (score 19)"
     ],
     "failed": [
-     "KC top 10 in power ranking: consensus #9, ESPN FPI #5",
+     "KC top 10 in power ranking: consensus #8, ESPN FPI #4",
      "SF key starter out: Deommodore Lenoir, Dominick Puni",
      "Would be on the watch list otherwise (score 19)"
     ],
@@ -7389,7 +7445,7 @@
     "flags": [
      {
       "level": "red",
-      "text": "KC top 10 in power ranking: consensus #9, ESPN FPI #5 (no track)"
+      "text": "KC top 10 in power ranking: consensus #8, ESPN FPI #4 (no track)"
      },
      {
       "level": "yellow",
@@ -7601,7 +7657,7 @@
      {
       "name": "Shavon Revel Jr.",
       "pos": "CB",
-      "status": "Questionable"
+      "status": "Doubtful"
      },
      {
       "name": "Malik Hooker",
@@ -7615,8 +7671,8 @@
      }
     ],
     "power": {
-     "consensus": 20,
-     "fpi": 14,
+     "consensus": 21,
+     "fpi": 15,
      "nfl_com": 26
     }
    },
@@ -7762,7 +7818,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "DAL: consensus #20, ESPN FPI #14, NFL.com #26"
+      "detail": "DAL: consensus #21, ESPN FPI #15, NFL.com #26"
      }
     ],
     "context": [
@@ -8214,6 +8270,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Sun Dec 27, 11:15 PM PT"
+  "built_label": "Mon Dec 28, 5:47 AM PT"
  }
 }
