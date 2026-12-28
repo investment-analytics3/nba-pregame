@@ -1,11 +1,11 @@
 {
  "date": "2026-12-28",
- "built_at": "2026-12-28T03:00:45-08:00",
+ "built_at": "2026-12-28T09:43:20-08:00",
  "retro": false,
  "metrics_through": "2026-12-27",
  "injury_source": "NBA official injury report + ESPN backup",
- "injury_report_time": "2026-12-28T06:00:00-05:00",
- "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_00AM.pdf",
+ "injury_report_time": "2026-12-28T12:30:00-05:00",
+ "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_12_30PM.pdf",
  "first_tip_utc": "2026-12-29T00:30Z",
  "games": [
   {
@@ -254,8 +254,8 @@
     "spread": 10.5,
     "details": "BOS -10.5",
     "provider": "Draft Kings",
-    "ml_home": -394,
-    "ml_away": 311
+    "ml_home": -405,
+    "ml_away": 319
    },
    "favorite": "home",
    "scoring": {
@@ -833,33 +833,6 @@
       "counts_as_out": false
      },
      {
-      "player": "Bones Hyland",
-      "status": "Out",
-      "reason": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-      "source": "ESPN",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Donte DiVincenzo",
-      "status": "Out",
-      "reason": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-      "source": "ESPN",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Jaylen Clark",
-      "status": "Out",
-      "reason": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
-      "source": "ESPN",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
       "player": "Joan Beringer",
       "status": "Out",
       "reason": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
@@ -876,6 +849,33 @@
       "is_key": false,
       "key_info": null,
       "counts_as_out": true
+     },
+     {
+      "player": "Bones Hyland",
+      "status": "Day-To-Day",
+      "reason": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+      "source": "ESPN",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Donte DiVincenzo",
+      "status": "Day-To-Day",
+      "reason": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+      "source": "ESPN",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Jaylen Clark",
+      "status": "Day-To-Day",
+      "reason": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+      "source": "ESPN",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
      }
     ],
     "injuries_known": true,
@@ -987,7 +987,7 @@
     "injuries": [
      {
       "player": "Rui Hachimura",
-      "status": "Out",
+      "status": "Day-To-Day",
       "reason": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
       "source": "ESPN",
       "is_key": true,
@@ -999,7 +999,7 @@
        "ppg": 14.7,
        "why": "top-5 minutes"
       },
-      "counts_as_out": true
+      "counts_as_out": false
      },
      {
       "player": "DeMar DeRozan",
@@ -1030,9 +1030,7 @@
      }
     ],
     "injuries_known": true,
-    "key_out": [
-     "Rui Hachimura"
-    ],
+    "key_out": [],
     "key_questionable": []
    },
    "spread": {
@@ -1040,8 +1038,8 @@
     "spread": 5.5,
     "details": "DEN -5.5",
     "provider": "Draft Kings",
-    "ml_home": -215,
-    "ml_away": 179
+    "ml_home": -216,
+    "ml_away": 180
    },
    "favorite": "home",
    "scoring": {
@@ -1056,8 +1054,7 @@
     "routes": [],
     "route": "",
     "fails": [
-     "MIN top 10 in power ranking: consensus #5, our net rating #5, ESPN BPI #6, NBA.com #6",
-     "Favorite key player out: Rui Hachimura"
+     "MIN top 10 in power ranking: consensus #5, our net rating #5, ESPN BPI #6, NBA.com #6"
     ],
     "warnings": [
      "Info: MIN without Anthony Edwards"
@@ -1067,7 +1064,7 @@
       "rule": "A",
       "name": "Analysis Score 28+",
       "pass": false,
-      "detail": "Score 14 of 40"
+      "detail": "Score 15 of 40"
      },
      {
       "rule": "B",
@@ -1078,8 +1075,8 @@
      {
       "rule": "Injury",
       "name": "No key player out for the favorite",
-      "pass": false,
-      "detail": "Favorite key player out: Rui Hachimura"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -1109,7 +1106,7 @@
      "eFG%",
      "Off Eff"
     ],
-    "score": 14,
+    "score": 15,
     "max": 40,
     "band": "red",
     "parts": [
@@ -1152,7 +1149,7 @@
      {
       "key": "health",
       "label": "Health",
-      "points": 0,
+      "points": 1,
       "max": 1
      },
      {
@@ -1773,6 +1770,14 @@
       "is_key": false,
       "key_info": null,
       "counts_as_out": false
+     },
+     {
+      "player": "Nate Bittle",
+      "status": "Probable",
+      "reason": "Injury: Right Shin/Tibia Inflammation",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
      }
     ],
     "injuries_known": true,
@@ -1783,11 +1788,11 @@
    },
    "spread": {
     "favorite_id": "28",
-    "spread": 4.5,
-    "details": "TOR -4.5",
+    "spread": 3.5,
+    "details": "TOR -3.5",
     "provider": "Draft Kings",
-    "ml_home": -184,
-    "ml_away": 155
+    "ml_home": -173,
+    "ml_away": 145
    },
    "favorite": "home",
    "scoring": {
@@ -2477,8 +2482,8 @@
     "spread": 9.5,
     "details": "PHX -9.5",
     "provider": "Draft Kings",
-    "ml_home": -398,
-    "ml_away": 314
+    "ml_home": -372,
+    "ml_away": 296
    },
    "favorite": "home",
    "scoring": {
