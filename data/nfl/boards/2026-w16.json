@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-28T08:01:15-08:00",
- "built_label": "Mon Dec 28, 8:01 AM PT",
+ "built_at": "2026-12-28T09:01:13-08:00",
+ "built_label": "Mon Dec 28, 9:01 AM PT",
  "games": [
   {
    "id": "401873155",
@@ -3965,7 +3965,9 @@
      "rank": 39
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Bucky Irving"
+    ],
     "key_questionable": [
      "Jacob Parrish",
      "Josiah Trotter"
@@ -3976,9 +3978,14 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Jacob Parrish",
-      "pos": "CB",
-      "status": "Questionable"
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Kenny Gainwell",
+      "pos": "RB",
+      "status": "Injured Reserve"
      },
      {
       "name": "Josiah Trotter",
@@ -3986,19 +3993,14 @@
       "status": "Questionable"
      },
      {
-      "name": "David Walker",
-      "pos": "LB",
+      "name": "Jacob Parrish",
+      "pos": "CB",
       "status": "Questionable"
      },
      {
-      "name": "Easton Stick",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Antoine Winfield Jr.",
-      "pos": "S",
-      "status": "Out"
+      "name": "David Walker",
+      "pos": "LB",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -4011,9 +4013,9 @@
    "dog": "ATL",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -4022,7 +4024,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 21 of 40"
+      "detail": "Score 20 of 40"
      },
      {
       "rule": "B",
@@ -4033,8 +4035,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "TB key starter out: Bucky Irving"
      },
      {
       "rule": "Power",
@@ -4073,18 +4075,20 @@
      "def_sr"
     ],
     "fails": [
-     "Watch list: score 21 (qualifies at 28)"
+     "TB key starter out: Bucky Irving",
+     "Would be on the watch list otherwise (score 20)"
     ],
     "failed": [
-     "Watch list: score 21 (qualifies at 28)"
+     "TB key starter out: Bucky Irving",
+     "Would be on the watch list otherwise (score 20)"
     ],
     "hero": {
-     "score": 21,
+     "score": 20,
      "band": "yellow",
      "parts": {
       "fav_strength": 4,
       "dog_weakness": 12,
-      "health": 4,
+      "health": 3,
       "home": 0,
       "rest": 0,
       "form": 1
@@ -4118,7 +4122,7 @@
      "total_move": -4.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -6316,7 +6320,8 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Mason Rudolph"
+     "Mason Rudolph",
+     "Pat Freiermuth"
     ],
     "key_questionable": [
      "Jamel Dean"
@@ -6329,6 +6334,11 @@
     "qb_active": false,
     "qb_reset": "Mason Rudolph out",
     "injury_list": [
+     {
+      "name": "Pat Freiermuth",
+      "pos": "TE",
+      "status": "Out"
+     },
      {
       "name": "Jamel Dean",
       "pos": "CB",
@@ -6347,11 +6357,6 @@
      {
       "name": "Mason Rudolph",
       "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Dean Lowry",
-      "pos": "DE",
       "status": "Out"
      }
     ],
@@ -6779,13 +6784,13 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Ian Thomas",
-      "pos": "TE",
+      "name": "Tyler Linderbaum",
+      "pos": "C",
       "status": "Questionable"
      },
      {
-      "name": "Tyler Linderbaum",
-      "pos": "C",
+      "name": "Ian Thomas",
+      "pos": "TE",
       "status": "Questionable"
      },
      {
@@ -8274,6 +8279,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 28, 8:01 AM PT"
+  "built_label": "Mon Dec 28, 9:01 AM PT"
  }
 }
