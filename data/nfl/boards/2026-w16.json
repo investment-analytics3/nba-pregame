@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "built_at": "2026-12-28T16:01:18-08:00",
- "built_label": "Mon Dec 28, 4:01 PM PT",
+ "built_at": "2026-12-28T16:58:31-08:00",
+ "built_label": "Mon Dec 28, 4:58 PM PT",
  "games": [
   {
    "id": "401873155",
@@ -20,11 +20,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -5.5,
    "total": 50.5,
    "total_open": 48.5,
-   "fav_ml": -342.0,
+   "fav_ml": -350.0,
    "favorite": "home",
    "spread": -7.0,
    "movement": 1.5,
@@ -98,41 +98,39 @@
      "rank": 3
     },
     "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
-     "Amon-Ra St. Brown"
+    "key_out": [
+     "Isaac TeSlaa"
     ],
-    "key_long_term": [
-     "Penei Sewell"
-    ],
+    "key_questionable": [],
+    "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Amon-Ra St. Brown",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Penei Sewell",
-      "pos": "OT",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Giovanni Manu",
+      "name": "Devin Cochran",
       "pos": "OT",
       "status": "Out"
      },
      {
-      "name": "Thomas Harper",
-      "pos": "S",
-      "status": "Injured Reserve"
+      "name": "Isaac TeSlaa",
+      "pos": "WR",
+      "status": "Out"
      },
      {
-      "name": "Trevor Nowaske",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Tyrus Wheat",
       "pos": "LB",
-      "status": "Questionable"
+      "status": "Out"
+     },
+     {
+      "name": "Ennis Rakestraw Jr.",
+      "pos": "CB",
+      "status": "Out"
      }
     ],
     "power": {
@@ -212,7 +210,6 @@
     "injuries_known": true,
     "key_out": [
      "Darnell Mooney",
-     "Deonte Banks",
      "Jon Runyan Jr."
     ],
     "key_questionable": [],
@@ -224,18 +221,13 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Dominic Zvada",
+      "pos": "PK",
+      "status": "Out"
+     },
+     {
       "name": "Jon Runyan",
       "pos": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Deonte Banks",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Paulson Adebo",
-      "pos": "CB",
       "status": "Out"
      },
      {
@@ -244,9 +236,14 @@
       "status": "Out"
      },
      {
-      "name": "Jaxson Dart",
-      "pos": "QB",
-      "status": "Injured Reserve"
+      "name": "J.C. Davis",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "name": "Thomas Fidone II",
+      "pos": "TE",
+      "status": "Out"
      }
     ],
     "power": {
@@ -271,7 +268,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 21 of 40"
+      "detail": "Score 20 of 40"
      },
      {
       "rule": "B",
@@ -282,8 +279,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear (on injured reserve, not counted: Penei Sewell)"
+      "pass": false,
+      "detail": "DET key starter out: Isaac TeSlaa"
      },
      {
       "rule": "Power",
@@ -321,19 +318,21 @@
     "qualifiers": [],
     "fails": [
      "NYG top 10 in power ranking: NFL.com #10",
-     "Would be on the watch list otherwise (score 21)"
+     "DET key starter out: Isaac TeSlaa",
+     "Would be on the watch list otherwise (score 20)"
     ],
     "failed": [
      "NYG top 10 in power ranking: NFL.com #10",
-     "Would be on the watch list otherwise (score 21)"
+     "DET key starter out: Isaac TeSlaa",
+     "Would be on the watch list otherwise (score 20)"
     ],
     "hero": {
-     "score": 21,
+     "score": 20,
      "band": "yellow",
      "parts": {
       "fav_strength": 5,
       "dog_weakness": 9,
-      "health": 4,
+      "health": 3,
       "home": 1,
       "rest": 0,
       "form": 2
@@ -356,10 +355,6 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 7"
-     },
-     {
-      "level": "yellow",
-      "text": "Favorite questionable: Amon-Ra St. Brown"
      }
     ],
     "under": {
@@ -455,282 +450,6 @@
      }
     ],
     "notes": "CBS Dajani + Dubin Lions -6; Sullivan Lions -4.5. BR Lions: Davenport, Gagnon, Knox; Giants: Hanford, Moton, O'Donnell, Sobleski. Covers Lions -5.5. SI Giants +6.5. Yahoo Schwab Lions -5.5. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff. Re-checked Sat Dec 26 morning: no newer Week 16 ATS articles from the five sources (CBS's Week 16 head-to-head and last-minute pieces found in search are 2025); Bleacher Report counts re-verified; counts unchanged."
-   },
-   "readout": {
-    "matchup": "NYG @ DET",
-    "fav": "DET",
-    "dog": "NYG",
-    "summary": "No track: power gate (NYG is #10 in the NFL.com power ranking); hero score 21. Every preview but one backs Detroit (11-3, nine wins in 10) at -5.5 to -6.5, moneyline about -250 to -285; ESPN's FPI gives Detroit 73.6% and all three ESPN analysts pick the Lions by 5 to 14. The case: a league-leading pass rush (52 sacks) against a Giants line that has allowed 41, and Gibbs against a Giants run defense ranked 23rd, with the Giants' cornerbacks thinned out (Adebo and Banks did not practice). The swing factor is Amon-Ra St. Brown (broken rib, questionable): Schefter called it 'very much up in the air' on Dec 27 and the Lions may decide about 90 minutes before kickoff. The lone dissent is one Sports Gambling Podcast host on Giants +6.",
-    "picks": [
-     {
-      "source": "ESPN (Maldonado, Moody, Walder)",
-      "side": "fav",
-      "bet": "Lions to win (all three)",
-      "price": "FPI DET 73.6%; DET -5.5",
-      "note": "Gibbs vs 23rd-ranked run D; Lions 5 straight MNF wins (Dec 26)"
-     },
-     {
-      "source": "Covers",
-      "side": "fav",
-      "bet": "Lions -5.5; lean Under 48.5",
-      "price": "DET -285",
-      "note": "Top-10 EPA since bye; 52 sacks vs leaky Giants line (Dec 23)"
-     },
-     {
-      "source": "Predictem",
-      "side": "fav",
-      "bet": "Lions -6 (buy before 6.5/7)",
-      "note": "Better efficiency; Giants down to three healthy corners (Dec 24)"
-     },
-     {
-      "source": "Pickswise",
-      "side": "fav",
-      "bet": "Lions -5.5 (-105), high confidence; Under 49.5",
-      "note": "Detroit 7-1 at home, defense improved under Sheppard"
-     },
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "Lions to win (model)",
-      "price": "83.7% win prob; DET -275",
-      "note": "Model pick; trends only (Dec 24)"
-     },
-     {
-      "source": "TheRx",
-      "side": "fav",
-      "bet": "Lions -5 (-110); Over 50",
-      "price": "DET -250",
-      "note": "Detroit runs it; early lead forces McCarthy to pass (Dec 23)"
-     },
-     {
-      "source": "Statz.ai",
-      "side": "fav",
-      "bet": "Lions (model); model line DET -5.7, total 51.8",
-      "price": "66% win prob",
-      "note": "League-best yards; ground edge vs 23rd run D (Dec 25)"
-     },
-     {
-      "source": "Squawka",
-      "side": "fav",
-      "bet": "Detroit to win (4/5); Over 45.5",
-      "price": "Kalshi 72c (DET -251)",
-      "note": "52 sacks vs Giants line allowing 41 (Dec 23)"
-     },
-     {
-      "source": "ClutchPoints",
-      "side": "fav",
-      "bet": "Lions to win (bold predictions)",
-      "note": "Gibbs over 125 total yards (Dec 22)"
-     },
-     {
-      "source": "Sports Gambling Podcast (Sean Green)",
-      "side": "fav",
-      "bet": "Lions -6",
-      "note": "Giants struggle stepping up in class; pass rush (Dec 24)"
-     },
-     {
-      "source": "Sports Gambling Podcast (Ryan Kramer)",
-      "side": "dog",
-      "bet": "Giants +6 (spread pick)",
-      "note": "Replacement linemen run-block better; Giants run game (Dec 24)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "ESPN (Maldonado)",
-      "fav": 31,
-      "dog": 23
-     },
-     {
-      "source": "ESPN (Moody)",
-      "fav": 31,
-      "dog": 17
-     },
-     {
-      "source": "ESPN (Walder)",
-      "fav": 27,
-      "dog": 22
-     },
-     {
-      "source": "Predictem",
-      "fav": 31,
-      "dog": 21
-     },
-     {
-      "source": "TheRx",
-      "fav": 30,
-      "dog": 23
-     },
-     {
-      "source": "Statz.ai",
-      "fav": 29,
-      "dog": 23
-     },
-     {
-      "source": "Squawka",
-      "fav": 27,
-      "dog": 20
-     },
-     {
-      "source": "ClutchPoints",
-      "fav": 27,
-      "dog": 20
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Amon-Ra St. Brown",
-       "status": "Questionable",
-       "note": "WR, broken rib; limited practice; Schefter: 'very much up in the air', Glazer: trying to play, team may be careful (Dec 27); decision may come ~90 min before kickoff"
-      },
-      {
-       "player": "Penei Sewell",
-       "status": "Out",
-       "note": "OT, injured reserve (board's ESPN list; ClutchPoints Dec 22)"
-      },
-      {
-       "player": "Blake Miller",
-       "status": "Out",
-       "note": "OT, knee; did not practice (SI projected report, Dec 25)"
-      },
-      {
-       "player": "Devin Cochran",
-       "status": "Unclear",
-       "note": "OT, knee; back at practice, limited (Lions.com Dec 26; SI Dec 25)"
-      },
-      {
-       "player": "Isiah Pacheco",
-       "status": "Questionable",
-       "note": "RB, ankle; limited practice (SI Dec 25; Statz.ai Dec 25)"
-      },
-      {
-       "player": "Tyler Lacy",
-       "status": "Unclear",
-       "note": "DL, shoulder; limited practice (SI, Dec 25)"
-      },
-      {
-       "player": "Anthony Lucas",
-       "status": "Out",
-       "note": "DE (Statz.ai, Dec 25)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Jaxson Dart",
-       "status": "Out",
-       "note": "QB, knee, injured reserve; J.J. McCarthy starts (Statz.ai, Dec 25)"
-      },
-      {
-       "player": "Paulson Adebo",
-       "status": "Out",
-       "note": "CB, shoulder; did not practice (SI Dec 25); Out on the board's ESPN list"
-      },
-      {
-       "player": "Deonte Banks",
-       "status": "Out",
-       "note": "CB, concussion; did not practice (SI Dec 25); Out on the board's ESPN list"
-      },
-      {
-       "player": "Jon Runyan",
-       "status": "Out",
-       "note": "G, knee; did not practice (SI Dec 25); Out on the board's ESPN list"
-      },
-      {
-       "player": "Darnell Mooney",
-       "status": "Out",
-       "note": "WR, knee; did not practice (SI Dec 25); Out on the board's ESPN list"
-      },
-      {
-       "player": "Greg Newsome",
-       "status": "Out",
-       "note": "CB, injured reserve (Predictem, Dec 24)"
-      },
-      {
-       "player": "Charlie Jones",
-       "status": "Out",
-       "note": "WR, thumb (Statz.ai, Dec 25)"
-      },
-      {
-       "player": "Kayvon Thibodeaux",
-       "status": "Unclear",
-       "note": "OLB, jaw; limited practice (SI, Dec 25)"
-      },
-      {
-       "player": "Chris Manhertz",
-       "status": "Unclear",
-       "note": "TE, knee; limited practice (SI, Dec 25)"
-      }
-     ],
-     "note": "Practice reports from SI (Dec 25, projected; teams did not practice Friday) and Lions.com (Dec 26); 'Out' for the four Giants follows the board's ESPN list, not a published final report. Francis Mauigoa and Cam Skattebo practiced fully. Lions inactives come out 90 minutes before kickoff."
-    },
-    "sources": [
-     {
-      "site": "ESPN via ABC7",
-      "url": "https://abc7.com/post/nfl-week-16-christmas-games-preview-picks-predictions-schedule-betting-odds/20192846/"
-     },
-     {
-      "site": "SI Betting (St. Brown update)",
-      "url": "https://www.si.com/betting/amon-ra-st-brown-injury-update-betting-impact-for-giants-vs-lions-in-nfl-week-16-2026"
-     },
-     {
-      "site": "Yahoo Sports (Schefter on St. Brown)",
-      "url": "https://sports.yahoo.com/nfl/articles/lions-amon-ra-st-brown-233421565.html"
-     },
-     {
-      "site": "Fox Sports (Glazer on St. Brown)",
-      "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer"
-     },
-     {
-      "site": "Detroit Lions (notebook)",
-      "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran"
-     },
-     {
-      "site": "SI (Giants injury report)",
-      "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp"
-     },
-     {
-      "site": "Covers",
-      "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-early-leans-week-16-2026"
-     },
-     {
-      "site": "Predictem",
-      "url": "https://www.predictem.com/nfl/giants-at-lions-prediction-odds-mnf-week-16-pick/"
-     },
-     {
-      "site": "Pickswise",
-      "url": "https://www.pickswise.com/nfl/games/detroit-lions-new-york-giants-nfl-2026-12-28-2015/picks/"
-     },
-     {
-      "site": "FanDuel Research",
-      "url": "https://fanduel.com/research/lions-vs-giants-predictions-odds-picks-best-bets-for-nfl-week-16-monday-night-football-2026"
-     },
-     {
-      "site": "TheRx",
-      "url": "https://www.therx.com/nfl/giants-lions-nfl-week-16-betting-preview-2026/58183/"
-     },
-     {
-      "site": "Statz.ai",
-      "url": "https://statz.ai/nfl/news/giants-vs-lions-prediction-picks-odds-december-28-2026"
-     },
-     {
-      "site": "Squawka",
-      "url": "https://www.squawka.com/us/nfl/nfl-news/giants-vs-lions-prediction-picks-week-16/"
-     },
-     {
-      "site": "ClutchPoints",
-      "url": "https://clutchpoints.com/nfl/nfl-stories/giants-vs-lions-bold-predictions-for-week-16-monday-night-football"
-     },
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/24/giants-vs-lions-prediction-week-16-2026/"
-     },
-     {
-      "site": "AP via ABC7 New York",
-      "url": "https://abc7ny.com/post/lions-giants-meet-monday-night-motown-both-hoping-take-step-winning-division-title/20193921/"
-     }
-    ],
-    "updated": "2026-12-28T05:46-08:00"
    }
   },
   {
@@ -749,7 +468,7 @@
     "home": 13,
     "away": 17
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 2.5,
    "total": 35.5,
    "total_open": 41.5,
@@ -1195,7 +914,7 @@
     "home": 21,
     "away": 19
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 47.5,
    "total_open": 47.5,
@@ -1639,7 +1358,7 @@
     "home": 20,
     "away": 24
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 53.5,
    "total_open": 46.5,
@@ -2080,7 +1799,7 @@
     "home": 20,
     "away": 13
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 37.5,
    "total_open": 47.5,
@@ -2278,6 +1997,11 @@
     "qb_active": true,
     "injury_list": [
      {
+      "name": "David Quessenberry",
+      "pos": "OT",
+      "status": "Questionable"
+     },
+     {
       "name": "Colby Parkinson",
       "pos": "TE",
       "status": "Questionable"
@@ -2285,11 +2009,6 @@
      {
       "name": "Emmanuel Forbes Jr.",
       "pos": "CB",
-      "status": "Questionable"
-     },
-     {
-      "name": "David Quessenberry",
-      "pos": "OT",
       "status": "Questionable"
      },
      {
@@ -2728,7 +2447,7 @@
     "home": 23,
     "away": 41
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 53.5,
    "total_open": 52.5,
@@ -2920,39 +2639,39 @@
      "rank": 4
     },
     "injuries_known": true,
-    "key_out": [
-     "Chase Brown"
+    "key_out": [],
+    "key_questionable": [
+     "Dalton Risner"
     ],
-    "key_questionable": [],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Colbie Young",
-      "pos": "WR",
-      "status": "Out"
+      "name": "Dax Hill",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Samaje Perine",
+      "pos": "RB",
+      "status": "Questionable"
+     },
+     {
+      "name": "Dalton Risner",
+      "pos": "G",
+      "status": "Questionable"
+     },
+     {
+      "name": "Joe Giles-Harris",
+      "pos": "LB",
+      "status": "Questionable"
      },
      {
       "name": "Swayze Bozeman",
       "pos": "LB",
       "status": "Out"
-     },
-     {
-      "name": "Cedric Johnson",
-      "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Chase Brown",
-      "pos": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Cashius Howell",
-      "pos": "DE",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -2965,9 +2684,9 @@
    "dog": "IND",
    "scoring": {
     "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -2976,7 +2695,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 18 of 40"
+      "detail": "Score 19 of 40"
      },
      {
       "rule": "B",
@@ -2987,8 +2706,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": false,
-      "detail": "CIN key starter out: Chase Brown"
+      "pass": true,
+      "detail": "Clear"
      },
      {
       "rule": "Power",
@@ -3025,20 +2744,18 @@
     ],
     "qualifiers": [],
     "fails": [
-     "CIN key starter out: Chase Brown",
-     "Would be on the watch list otherwise (score 18)"
+     "Watch list: score 19 (qualifies at 28)"
     ],
     "failed": [
-     "CIN key starter out: Chase Brown",
-     "Would be on the watch list otherwise (score 18)"
+     "Watch list: score 19 (qualifies at 28)"
     ],
     "hero": {
-     "score": 18,
+     "score": 19,
      "band": "yellow",
      "parts": {
       "fav_strength": 4,
       "dog_weakness": 10,
-      "health": 3,
+      "health": 4,
       "home": 0,
       "rest": 0,
       "form": 1
@@ -3068,6 +2785,10 @@
      },
      {
       "level": "yellow",
+      "text": "Favorite questionable: Dalton Risner"
+     },
+     {
+      "level": "yellow",
       "text": "Underdog questionable: Bernhard Raimann"
      }
     ],
@@ -3080,7 +2801,7 @@
      "total_move": 1.0,
      "note": ""
     },
-    "call": "No track",
+    "call": "Watch list",
     "matchups": [
      {
       "key": "def_def",
@@ -3158,6 +2879,230 @@
      }
     ],
     "notes": "CBS Dajani + Dubin Bengals -7; Sullivan Bengals -7.5. BR Colts: Gagnon only. Covers Bengals -7. SI Bengals -7. Yahoo Schwab Colts +7. Not counted anywhere: Prisco (CBS) and other score-pick articles, CBS SportsLine model/AI picks (not named experts), Yahoo-syndicated straight-up pieces. Covers article lists one pick per game under Vasile's byline (counted once as Vasile). Sources' lines may differ from the board's by a half point to two points; picks counted by side. Saved Thu Dec 24 morning, before the 5:15 PM PT Thursday kickoff. Re-checked Sat Dec 26 morning: no newer Week 16 ATS articles from the five sources (CBS's Week 16 head-to-head and last-minute pieces found in search are 2025); Bleacher Report counts re-verified; counts unchanged."
+   },
+   "readout": {
+    "matchup": "CIN @ IND",
+    "fav": "CIN",
+    "dog": "IND",
+    "summary": "Nearly every preview takes Cincinnati to win: the line is CIN -7 to -7.5 (moneyline about -375 to -440, total 53.5), Dimers gives the Bengals 76.9% and Covers 66.5%, and Bleacher Report's panel went 6-1. Backers cite the league's top passing offense under Joe Burrow against an Indianapolis team that SI Betting ranks last in net yards per play and 31st in EPA per play, a weak Colts passing game under Anthony Richardson, and a Colts defense without Sauce Gardner, Grover Stewart and CJ Allen (IR) and CB Justin Walley (out, concussion). Burrow was limited all week with a rib injury but has no game designation. The split is on the spread: Covers' model, Statz.ai (25-24) and Doc's Sports take the Colts plus the points, pointing to Jonathan Taylor's running and Richardson's mobility indoors; both teams lost last week (CIN 45-20 at Carolina).",
+    "picks": [
+     {
+      "source": "SI Betting (Road to 272)",
+      "side": "fav",
+      "bet": "Bengals -7",
+      "price": "-115",
+      "note": "Colts last in net yards/play, 31st in EPA/play (Dec 22)"
+     },
+     {
+      "source": "CBS Sports",
+      "side": "fav",
+      "bet": "Bengals -7.5 (spread pick)",
+      "note": "Projects CIN 30-21 (Dec 23)"
+     },
+     {
+      "source": "Bleacher Report (6 of 7 panelists)",
+      "side": "fav",
+      "bet": "Bengals -7 (spread pick)",
+      "note": "Colts injuries on defense, Richardson regression (Dec 24)"
+     },
+     {
+      "source": "Bleacher Report (Gagnon)",
+      "side": "dog",
+      "bet": "Colts +7 (spread pick)",
+      "note": "Colts rarely lose big at home; Taylor keeps it close (Dec 24)"
+     },
+     {
+      "source": "Covers (AI model)",
+      "side": "fav",
+      "bet": "Colts +7.5 (best bet); Under 54",
+      "price": "CIN -375 / IND +310; CIN 66.5%",
+      "note": "Burrow plays through ribs; Richardson's mobility keeps it close (Dec 24)"
+     },
+     {
+      "source": "Dimers (model)",
+      "side": "fav",
+      "bet": "Bengals to win (best bets paywalled)",
+      "price": "CIN 76.9%; CIN -440 / IND +340",
+      "note": "Model projection"
+     },
+     {
+      "source": "Statz.ai (model)",
+      "side": "fav",
+      "bet": "Lean Colts +7.5; lean Under 54 (model has CIN winning)",
+      "price": "CIN 54%",
+      "note": "CIN pass offense vs IND run game (Dec 24)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "dog",
+      "bet": "Colts +7 (spread pick)",
+      "note": "No rationale beyond team stats (Dec 22)"
+     },
+     {
+      "source": "Squawka",
+      "side": "fav",
+      "bet": "Bengals to win; Bengals by 7+",
+      "price": "Kalshi CIN 76c (-308), Dec 22",
+      "note": "Top pass offense, best red-zone defense; IND worst passer rating (Dec 23)"
+     },
+     {
+      "source": "ClutchPoints",
+      "side": "fav",
+      "bet": "Bengals to win (bold predictions)",
+      "note": "Burrow 350+ yards, 4 TD; Colts 23 giveaways (Dec 22)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "CBS Sports",
+      "fav": 30,
+      "dog": 21
+     },
+     {
+      "source": "Covers (AI model)",
+      "fav": 28,
+      "dog": 22
+     },
+     {
+      "source": "Dimers",
+      "fav": 30,
+      "dog": 22
+     },
+     {
+      "source": "Statz.ai",
+      "fav": 25,
+      "dog": 24
+     },
+     {
+      "source": "Squawka",
+      "fav": 30,
+      "dog": 17
+     },
+     {
+      "source": "ClutchPoints",
+      "fav": 34,
+      "dog": 23
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Joe Burrow (QB)",
+       "status": "No designation",
+       "note": "Ribs; limited Tue-Thu, expected to play (Bengals.com report, Dec 24-25)"
+      },
+      {
+       "player": "Chase Brown (RB)",
+       "status": "Questionable",
+       "note": "Ankle; full practice Thursday (Dec 24)"
+      },
+      {
+       "player": "Colbie Young (WR)",
+       "status": "Questionable",
+       "note": "Ribs (Dec 24)"
+      },
+      {
+       "player": "Jonathan Allen (DT)",
+       "status": "Questionable",
+       "note": "Rest; DNP all week (Dec 24)"
+      },
+      {
+       "player": "Oren Burks (LB)",
+       "status": "Questionable",
+       "note": "Groin; activated from IR (Dec 25 update)"
+      },
+      {
+       "player": "Cedric Johnson (DE)",
+       "status": "Out",
+       "note": "Shoulder (Dec 24)"
+      },
+      {
+       "player": "Swayze Bozeman (LB)",
+       "status": "Out",
+       "note": "Neck (Dec 24)"
+      },
+      {
+       "player": "Boye Mafe (DE)",
+       "status": "No designation",
+       "note": "Heel; limited Wed-Thu (Dec 24)"
+      },
+      {
+       "player": "Kyle Dugger (S)",
+       "status": "Out",
+       "note": "Ankle (Field Level Media, Dec 24)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Justin Walley (CB)",
+       "status": "Out",
+       "note": "Concussion (Bengals.com report of both teams, Dec 24)"
+      },
+      {
+       "player": "Sauce Gardner (CB)",
+       "status": "Out (IR)",
+       "note": "Bleacher Report / Covers, Dec 24"
+      },
+      {
+       "player": "Grover Stewart (DT)",
+       "status": "Out (IR)",
+       "note": "Bleacher Report / Covers, Dec 24"
+      },
+      {
+       "player": "CJ Allen (LB)",
+       "status": "Out (IR)",
+       "note": "Bleacher Report / Covers, Dec 24"
+      }
+     ],
+     "note": "Game statuses from the final Week 16 report (Bengals.com, Dec 24, updated Dec 25). Statz.ai's earlier list (Burrow, Perine, Mafe questionable) is superseded."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/road-to-272-bets-nfl-week-16-picks-for-every-game-01mad7z6qqm5"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25548654-bleacher-reports-expert-week-16-2026-nfl-picks"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/nfl/ai-predictions-week-16-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/nfl/predictions/2026_16_ind_cin"
+     },
+     {
+      "site": "Statz.ai",
+      "url": "https://statz.ai/nfl/news/bengals-vs-colts-prediction-picks-odds-december-26-2026"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/nfl/2026/cincinnati-bengals-vs-indianapolis-colts-prediction-12-26-2026-nfl-picks-best-bets-odds-week-16.html"
+     },
+     {
+      "site": "Squawka",
+      "url": "https://www.squawka.com/us/nfl/nfl-news/bengals-vs-colts-prediction-picks-week-16/"
+     },
+     {
+      "site": "ClutchPoints",
+      "url": "https://clutchpoints.com/nfl/nfl-stories/bengals-vs-colts-bold-predictions-for-nfl-week-16"
+     },
+     {
+      "site": "Bengals.com (official injury report)",
+      "url": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"
+     },
+     {
+      "site": "Field Level Media",
+      "url": "https://fieldlevelmedia.com/news/bengals-qb-joe-burrow-good-to-go-rb-chase-brown-questionable-vs-colts/"
+     }
+    ],
+    "updated": "2026-12-26T06:40-08:00"
    }
   },
   {
@@ -3176,7 +3121,7 @@
     "home": 10,
     "away": 17
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -2.5,
    "total": 42.5,
    "total_open": 46.5,
@@ -3791,7 +3736,7 @@
     "home": 9,
     "away": 26
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 41.5,
    "total_open": 45.5,
@@ -4223,7 +4168,7 @@
     "home": 23,
     "away": 20
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -9.5,
    "total": 42.5,
    "total_open": 43.5,
@@ -4302,39 +4247,41 @@
     },
     "injuries_known": true,
     "key_out": [
-     "Jaylinn Hawkins",
-     "Nate Wiggins"
+     "Jaylinn Hawkins"
     ],
-    "key_questionable": [],
+    "key_questionable": [
+     "Kyle Hamilton",
+     "Marlon Humphrey"
+    ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
+      "name": "Kaimon Rucker",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "name": "John Jenkins",
       "pos": "DT",
       "status": "Injured Reserve"
      },
      {
-      "name": "Bilhal Kone",
+      "name": "Jaylinn Hawkins",
+      "pos": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Marlon Humphrey",
       "pos": "CB",
       "status": "Questionable"
      },
      {
-      "name": "Nate Wiggins",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Keyon Martin",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Jaylinn Hawkins",
+      "name": "Kyle Hamilton",
       "pos": "S",
-      "status": "Out"
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -4483,7 +4430,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "BAL key starter out: Jaylinn Hawkins, Nate Wiggins"
+      "detail": "BAL key starter out: Jaylinn Hawkins"
      },
      {
       "rule": "Power",
@@ -4520,10 +4467,10 @@
     ],
     "qualifiers": [],
     "fails": [
-     "BAL key starter out: Jaylinn Hawkins, Nate Wiggins"
+     "BAL key starter out: Jaylinn Hawkins"
     ],
     "failed": [
-     "BAL key starter out: Jaylinn Hawkins, Nate Wiggins"
+     "BAL key starter out: Jaylinn Hawkins"
     ],
     "hero": {
      "score": 8,
@@ -4550,6 +4497,10 @@
      {
       "level": "yellow",
       "text": "Line crossed key number 3, 7"
+     },
+     {
+      "level": "yellow",
+      "text": "Favorite questionable: Kyle Hamilton, Marlon Humphrey"
      }
     ],
     "under": {
@@ -4651,7 +4602,7 @@
     "home": 20,
     "away": 22
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -7.0,
    "total": 42.5,
    "total_open": 44.5,
@@ -5390,7 +5341,7 @@
     "home": 41,
     "away": 16
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -5.5,
    "total": 44.5,
    "total_open": 44.5,
@@ -5826,7 +5777,7 @@
     "home": 34,
     "away": 0
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 6.5,
    "total": 41.5,
    "total_open": 41.5,
@@ -5928,14 +5879,14 @@
       "status": "Questionable"
      },
      {
-      "name": "Dylan Parham",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
       "name": "Geno Smith",
       "pos": "QB",
       "status": "Questionable"
+     },
+     {
+      "name": "Dylan Parham",
+      "pos": "G",
+      "status": "Out"
      },
      {
       "name": "Tyler Baron",
@@ -6267,7 +6218,7 @@
     "home": 6,
     "away": 16
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 3.5,
    "total": 43.5,
    "total_open": 41.5,
@@ -6720,7 +6671,7 @@
     "home": 16,
     "away": 10
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": -1.5,
    "total": 52.5,
    "total_open": 43.5,
@@ -7150,7 +7101,7 @@
     "home": 20,
     "away": 9
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 2.5,
    "total": 47.5,
    "total_open": 46.5,
@@ -7339,25 +7290,19 @@
     "injuries_known": true,
     "key_out": [
      "Deommodore Lenoir",
-     "Dominick Puni",
      "Mike Evans"
     ],
-    "key_questionable": [],
-    "key_long_term": [],
-    "interior_ol_out": [
-     "Dominick Puni"
+    "key_questionable": [
+     "Ji'Ayir Brown"
     ],
+    "key_long_term": [],
+    "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
      {
-      "name": "De'Zhaun Stribling",
-      "pos": "WR",
-      "status": "Injured Reserve"
-     },
-     {
-      "name": "Dominick Puni",
-      "pos": "G",
+      "name": "Deommodore Lenoir",
+      "pos": "CB",
       "status": "Out"
      },
      {
@@ -7366,14 +7311,19 @@
       "status": "Out"
      },
      {
-      "name": "Deommodore Lenoir",
-      "pos": "CB",
-      "status": "Out"
+      "name": "Ji'Ayir Brown",
+      "pos": "S",
+      "status": "Questionable"
      },
      {
       "name": "Mike Evans",
       "pos": "WR",
       "status": "Out"
+     },
+     {
+      "name": "Mykel Williams",
+      "pos": "DE",
+      "status": "Questionable"
      }
     ],
     "power": {
@@ -7397,7 +7347,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 19 of 40"
+      "detail": "Score 20 of 40"
      },
      {
       "rule": "B",
@@ -7409,7 +7359,7 @@
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
       "pass": false,
-      "detail": "SF key starter out: Deommodore Lenoir, Dominick Puni, Mike Evans"
+      "detail": "SF key starter out: Deommodore Lenoir, Mike Evans"
      },
      {
       "rule": "Power",
@@ -7451,21 +7401,21 @@
     ],
     "fails": [
      "KC top 10 in power ranking: consensus #8, ESPN FPI #4",
-     "SF key starter out: Deommodore Lenoir, Dominick Puni, Mike Evans",
-     "Would be on the watch list otherwise (score 19)"
+     "SF key starter out: Deommodore Lenoir, Mike Evans",
+     "Would be on the watch list otherwise (score 20)"
     ],
     "failed": [
      "KC top 10 in power ranking: consensus #8, ESPN FPI #4",
-     "SF key starter out: Deommodore Lenoir, Dominick Puni, Mike Evans",
-     "Would be on the watch list otherwise (score 19)"
+     "SF key starter out: Deommodore Lenoir, Mike Evans",
+     "Would be on the watch list otherwise (score 20)"
     ],
     "hero": {
-     "score": 19,
+     "score": 20,
      "band": "yellow",
      "parts": {
       "fav_strength": 11,
       "dog_weakness": 4,
-      "health": 2,
+      "health": 3,
       "home": 0,
       "rest": 0,
       "form": 2
@@ -7487,11 +7437,11 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite interior OL out: Dominick Puni"
+      "text": "Line moved +4 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
-      "text": "Line moved +4 toward the favorite (4+): downgrade"
+      "text": "Favorite questionable: Ji'Ayir Brown"
      }
     ],
     "under": {
@@ -7593,7 +7543,7 @@
     "home": 24,
     "away": 30
    },
-   "line_source": "Draft Kings",
+   "line_source": "DraftKings",
    "open_spread": 2.5,
    "total": 56.5,
    "total_open": 51.5,
@@ -8311,6 +8261,6 @@
   "watch": 0,
   "green": 0,
   "edge_clears": 0,
-  "built_label": "Mon Dec 28, 4:01 PM PT"
+  "built_label": "Mon Dec 28, 4:58 PM PT"
  }
 }
