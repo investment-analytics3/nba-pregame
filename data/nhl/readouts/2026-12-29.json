@@ -1,85 +1,182 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-28T22:40-08:00",
+  "updated": "2026-12-29T11:35-08:00",
   "games": {
     "401893023": {
       "matchup": "CAR @ PIT",
       "fav": "CAR",
       "dog": "PIT",
-      "summary": "No track: not a top-7 vs bottom-7 game, but it scores 29. Every source picks Carolina, priced about -198 to -212 (BettingNews fair 67.6%). The Hurricanes (29-6-3, first in the East) score about 4.1 a game and allow 2.1, both best in the league, with a top-5 power play and penalty kill; Pittsburgh (15-20-3) allows 3.53 (26th), has a 28th-ranked power play and lost 8-2 in Raleigh on Dec 26. Carolina is on the second night of a back-to-back after hosting Tampa Bay on Dec 28. No starters confirmed: Doc's Sports lists Bussi vs Silovs, while OG.com calls Kochetkov a live option and Pittsburgh could go Murashov. Malkin was day-to-day (upper body) in OG.com's Dec 22-24 data. No contrarian pick found; BettingNews sees no puck-line value either way.",
+      "summary": "No track: not a top-7 vs bottom-7 game, but it scores 28. All eight sources pick Carolina, priced about -198 to -228 (BettingNews fair 67.6%); SI Betting and BettingPros go further and take Carolina -1.5 at +110. The Hurricanes (29-6-3) lead the league in goals for (4.13) and against (2.11) and beat Pittsburgh 8-2 on Dec 26, while the Penguins (15-20-3) allow 3.53 a game (26th) and have a 28th-ranked power play. The worry is rest: Carolina beat Tampa Bay 6-2 on Dec 28 and is on the second night of a back-to-back, though SI notes it is 4-1-0 in those spots. Brandon Bussi is likely in goal for Carolina; Pittsburgh's starter is unconfirmed (Silovs or Murashov). Malkin is expected back; Carolina is fully healthy. No contrarian pick found.",
       "picks": [
-        {"source": "iHeart (DataSkrive model)", "side": "fav", "bet": "Hurricanes ML; Hurricanes -1.5", "price": "CAR -212", "note": "Best goals for and against; CAR 27-0-1 when scoring 3+"},
-        {"source": "BettingNews", "side": "fav", "bet": "Carolina ML (value flagged)", "price": "CAR -208; model 67.6%", "note": "Clear edge; no puck-line value (CAR -1.5 +122 slightly negative)"},
-        {"source": "Doc's Sports", "side": "fav", "bet": "Carolina ML", "price": "CAR -198 / PIT +170", "note": "Won the last meeting 8-2; PP 25.8% vs PIT 17.3%"},
-        {"source": "OG.com", "side": "fav", "bet": "Lean Carolina (no bet)", "note": "Carolina has the stronger case; PIT's path is a close game"}
+        {
+          "source": "SI Betting",
+          "side": "fav",
+          "bet": "Hurricanes -1.5 (+110)",
+          "price": "CAR -225",
+          "note": "Elite road team; 4-1-0 on the second night of back-to-backs"
+        },
+        {
+          "source": "BettingPros",
+          "side": "fav",
+          "bet": "Hurricanes -1.5 (+110)",
+          "note": "Best goals for and against; covered puck line in 15 of last 25 road games"
+        },
+        {
+          "source": "Bleacher Nation",
+          "side": "fav",
+          "bet": "Hurricanes ML (-220); Under 6.5",
+          "price": "CAR -220 / PIT +180",
+          "note": "CAR 14-2 when priced -220 or shorter; projects 6.4 goals"
+        },
+        {
+          "source": "Pick Dawgz",
+          "side": "fav",
+          "bet": "Carolina ML",
+          "price": "CAR -218 / PIT +180",
+          "note": "Talent gap and PIT goaltending outweigh back-to-back and revenge spot"
+        },
+        {
+          "source": "iHeart (DataSkrive model)",
+          "side": "fav",
+          "bet": "Hurricanes ML; Hurricanes -1.5",
+          "price": "CAR -212",
+          "note": "Best goals for and against; CAR 27-0-1 when scoring 3+"
+        },
+        {
+          "source": "BettingNews",
+          "side": "fav",
+          "bet": "Carolina ML (value flagged)",
+          "price": "CAR -208; model 67.6%",
+          "note": "Clear edge; no puck-line value (CAR -1.5 +122 slightly negative)"
+        },
+        {
+          "source": "Doc's Sports",
+          "side": "fav",
+          "bet": "Carolina ML",
+          "price": "CAR -198 / PIT +170",
+          "note": "Won the last meeting 8-2; PP 25.8% vs PIT 17.3%"
+        },
+        {
+          "source": "OG.com",
+          "side": "fav",
+          "bet": "Lean Carolina (no bet)",
+          "note": "Carolina has the stronger case; PIT's path is a close game"
+        }
       ],
       "scores": [
-        {"source": "iHeart (DataSkrive model)", "fav": 4, "dog": 2}
+        {
+          "source": "Bleacher Nation",
+          "fav": 4,
+          "dog": 2
+        },
+        {
+          "source": "iHeart (DataSkrive model)",
+          "fav": 4,
+          "dog": 2
+        }
       ],
       "goalies": {
-        "fav": {"name": "Brandon Bussi", "status": "Unknown"},
-        "dog": {"name": "Arturs Silovs", "status": "Unknown"}
+        "fav": {
+          "name": "Brandon Bussi",
+          "status": "Expected"
+        },
+        "dog": {
+          "name": "Arturs Silovs or Sergei Murashov",
+          "status": "Unknown"
+        }
       },
       "injuries": {
         "fav": [],
         "dog": [
-          {"player": "Evgeni Malkin", "status": "Day-to-day", "note": "upper body; had missed games (OG.com, data through Dec 22-24)"},
-          {"player": "Sam Girard", "status": "Day-to-day", "note": "hurt in practice Dec 21 (OG.com)"},
-          {"player": "Rickard Rakell", "status": "Injured reserve", "note": "OG.com"},
-          {"player": "Blake Lizotte", "status": "Injured reserve", "note": "OG.com"},
-          {"player": "Owen Pickering", "status": "Out", "note": "shoulder (OG.com)"}
+          {
+            "player": "Evgeni Malkin",
+            "status": "Probable",
+            "note": "upper body, missed three games; expected to return (NHL.com, Dec 29); in projected lineup (Pittsburgh Hockey Now, Dec 28)"
+          },
+          {
+            "player": "Rickard Rakell",
+            "status": "Injured reserve",
+            "note": "upper body (Pittsburgh Hockey Now Dec 28; Bleacher Nation Dec 29)"
+          },
+          {
+            "player": "Samuel Girard",
+            "status": "Injured reserve",
+            "note": "lower body (Pittsburgh Hockey Now Dec 28; Bleacher Nation Dec 29)"
+          },
+          {
+            "player": "Trevor van Riemsdyk",
+            "status": "Out",
+            "note": "upper body (Bleacher Nation, Dec 29)"
+          },
+          {
+            "player": "Ryan Graves",
+            "status": "Injured reserve",
+            "note": "lower body (Pittsburgh Hockey Now Dec 28; Bleacher Nation Dec 29)"
+          },
+          {
+            "player": "Egor Chinakhov",
+            "status": "Injured reserve",
+            "note": "lower body (Pittsburgh Hockey Now Dec 28; Bleacher Nation Dec 29)"
+          },
+          {
+            "player": "Blake Lizotte",
+            "status": "Injured reserve",
+            "note": "lower body (Pittsburgh Hockey Now Dec 28; Bleacher Nation Dec 29)"
+          }
         ],
-        "note": "No Carolina injuries listed in the sources. Pittsburgh statuses come from OG.com data that is several days old; the morning run should recheck Malkin."
+        "note": "Carolina: no injuries (NHL.com Hurricanes preview Dec 29; SI Betting calls them completely healthy). Malkin is listed as Probable here because NHL.com says he 'could be in line to return' and expects to play; no official status was published."
       },
       "sources": [
-        {"site": "iHeart (DataSkrive)", "url": "https://1390thegambler.iheart.com/content/2026-12-29-hurricanes-vs-penguins-prediction-picks-dec-29/"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nhl/matchup/2026-12-29-carolina_hurricanes-pittsburgh_penguins-n-1/"},
-        {"site": "Doc's Sports", "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/carolina-hurricanes-vs-pittsburgh-penguins-prediction-12-29-2026-nhl-picks-best-bets-odds.html"},
-        {"site": "OG.com", "url": "https://og.com/learn/hurricanes-vs-penguins-prediction-december-29-2026"}
-      ]
-    },
-    "401893019": {
-      "matchup": "CBJ @ MTL",
-      "fav": "MTL",
-      "dog": "CBJ",
-      "summary": "No track: not a top-7 vs bottom-7 game, but it scores 23. Most sources pick Montreal on the moneyline at about -140 to -151; BettingNews's model calls it close to a coin flip (MTL 54.2%) and finds value on Columbus. Montreal (20-12-8) has points in eight straight, has won three straight at home and allows 2.98 a game, against a Columbus side (18-18-2) that scores 2.74 (27th) and allows 3.32. Montreal is badly hurt: Slafkovsky and Larkin are out indefinitely (lower body), Demidov is out and Guhle is on IR; Columbus has Voronkov out and Fantilli day-to-day (illness). Goalies are unconfirmed: Doc's Sports lists Fowler for Montreal while FSRoundup projects Dobes; both list Greaves for Columbus. The contrarian view is BettingNews: Columbus +1.5 and a Columbus moneyline edge.",
-      "picks": [
-        {"source": "iHeart (DataSkrive model)", "side": "fav", "bet": "Canadiens ML; Canadiens -1.5", "price": "MTL -151", "note": "Three straight home wins; CBJ 27th in scoring"},
-        {"source": "Bang the Book", "side": "fav", "bet": "Montreal ML", "price": "MTL -148 / CBJ +124", "note": "Better defense (2.98 vs 3.32 allowed)"},
-        {"source": "Sports Gambling Podcast", "side": "fav", "bet": "Montreal ML (best bet for Tuesday)", "price": "MTL -146", "note": "Points in eight straight; better at both ends"},
-        {"source": "Doc's Sports", "side": "fav", "bet": "Montreal ML", "price": "MTL -140 / CBJ +130", "note": "CBJ 28th in goals; MTL .600 points pct"},
-        {"source": "BettingNews", "side": "fav", "bet": "Value: Columbus +1.5 (-186) and CBJ ML edge; model winner MTL", "price": "MTL 54.2% (book MTL -119)", "note": "Coin flip; CBJ +1.5 70.2% vs 65% implied"}
-      ],
-      "scores": [
-        {"source": "iHeart (DataSkrive model)", "fav": 4, "dog": 2},
-        {"source": "Bang the Book", "fav": 3, "dog": 2}
-      ],
-      "goalies": {
-        "fav": {"name": "Jacob Fowler or Jakub Dobes", "status": "Unknown"},
-        "dog": {"name": "Jet Greaves", "status": "Expected"}
-      },
-      "injuries": {
-        "fav": [
-          {"player": "Juraj Slafkovsky", "status": "Out", "note": "lower body, out indefinitely (Bang the Book / FSRoundup, Dec 28)"},
-          {"player": "Dylan Larkin", "status": "Injured reserve", "note": "lower body, out indefinitely (Bang the Book / FSRoundup, Dec 28)"},
-          {"player": "Ivan Demidov", "status": "Out", "note": "undisclosed; seeing a specialist (Bang the Book, Dec 28)"},
-          {"player": "Kaiden Guhle", "status": "Injured reserve", "note": "upper body (Bang the Book, Dec 28)"}
-        ],
-        "dog": [
-          {"player": "Adam Fantilli", "status": "Day-to-day", "note": "illness (Bang the Book, Dec 28)"},
-          {"player": "Dmitri Voronkov", "status": "Out", "note": "lower body (Bang the Book, Dec 28)"}
-        ],
-        "note": "Statuses from Bang the Book's Dec 28 injury table and FSRoundup's Dec 28 lineup page."
-      },
-      "sources": [
-        {"site": "iHeart (DataSkrive)", "url": "https://wone.iheart.com/content/2026-12-28-blue-jackets-vs-canadiens-prediction-picks-dec-29/"},
-        {"site": "Bang the Book", "url": "https://bangthebook.com/columbus-blue-jackets-vs-montreal-canadiens-prediction-2026-12-29/"},
-        {"site": "Sports Gambling Podcast", "url": "https://www.sportsgamblingpodcast.com/2026/12/28/best-bet-for-tuesday-dec-29th-nhl-predictions/"},
-        {"site": "Doc's Sports", "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/columbus-blue-jackets-vs-montreal-canadiens-prediction-12-29-2026-nhl-picks-best-bets-odds.html"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nhl/matchup/2026-12-29-columbus_blue_jackets-montreal_canadiens-n-1/"},
-        {"site": "FSRoundup (lineups)", "url": "https://www.fsroundup.com/nhl/line-combinations/montreal-canadiens"}
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-jackets-canadiens-hurricanes-penguins-predators-lightning-01mb1hjsf43m"
+        },
+        {
+          "site": "BettingPros",
+          "url": "https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-29/"
+        },
+        {
+          "site": "Bleacher Nation",
+          "url": "https://www.bleachernation.com/picks/2026/12/29/hurricanes-vs-penguins-nhl-best-bets-odds-prediction-and-pick-dec-29/"
+        },
+        {
+          "site": "Bleacher Nation (odds and injuries)",
+          "url": "https://www.bleachernation.com/picks/2026/12/29/hurricanes-vs-penguins-prediction-odds-picks-best-bets-tuesday-december-29-2026/"
+        },
+        {
+          "site": "Pick Dawgz",
+          "url": "https://pickdawgz.com/nhl-picks/hurricanes-vs-penguins-prediction-12-29-2026-todays-nhl-picks/"
+        },
+        {
+          "site": "iHeart (DataSkrive)",
+          "url": "https://1390thegambler.iheart.com/content/2026-12-29-hurricanes-vs-penguins-prediction-picks-dec-29/"
+        },
+        {
+          "site": "BettingNews",
+          "url": "https://www.bettingnews.com/nhl/matchup/2026-12-29-carolina_hurricanes-pittsburgh_penguins-n-1/"
+        },
+        {
+          "site": "Doc's Sports",
+          "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/carolina-hurricanes-vs-pittsburgh-penguins-prediction-12-29-2026-nhl-picks-best-bets-odds.html"
+        },
+        {
+          "site": "OG.com",
+          "url": "https://og.com/learn/hurricanes-vs-penguins-prediction-december-29-2026"
+        },
+        {
+          "site": "NHL.com (Hurricanes preview)",
+          "url": "https://www.nhl.com/hurricanes/news/preview-december-29-at-pittsburgh"
+        },
+        {
+          "site": "Pittsburgh Hockey Now (lines)",
+          "url": "https://pittsburghhockeynow.com/pittsburgh-penguins-lines/"
+        },
+        {
+          "site": "Daily Faceoff (starting goalies)",
+          "url": "https://www.dailyfaceoff.com/starting-goalies"
+        }
       ]
     }
   },
-  "notes": "Night-before pass (evening run Dec 28, 10:18 PM PT); the morning run will refresh it. Covered: the two games with readout=true (CAR @ PIT score 29, CBJ @ MTL score 23), both No track (out of range); PHI @ SEA scores exactly 20, so not covered. No starting goalie was confirmed for either game. Montreal's starter is split between sources (Doc's Sports: Fowler; FSRoundup: Dobes projected). Carolina played Tampa Bay on Dec 28, so this is the second night of a back-to-back (the board shows fav_b2b false). Pittsburgh's injury statuses come from OG.com data from Dec 22-24. No Dec 29 previews were found yet from the preferred sources (Yahoo/NBC, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) or from Covers, Dimers or Daily Faceoff. BettingNews's Columbus pick is filed under its model's winner (Montreal), with its value bets in the bet text."
+  "notes": "Morning game-day refresh (Dec 29, 11:35 AM PT) of the night-before file. Covered: CAR @ PIT only (readout=true, score 28, No track: out of range). CBJ @ MTL was dropped: its score is now 20 and readout is false, and it hasn't started. No game today is tracked. Goalies: no starter confirmed. NHL.com's Hurricanes preview says Bussi is likely (Kochetkov started Dec 28), matching the board; Daily Faceoff's early page still listed Kochetkov, unconfirmed. Pittsburgh is split: Pittsburgh Hockey Now (PuckPedia projection) and Doc's Sports list Silovs, Daily Faceoff lists Murashov (unconfirmed). Carolina is on the second night of a back-to-back (board fav_b2b true). Owen Pickering was dropped from the injury list (no current source lists him). Preferred sources: SI Betting found; no Dec 29 article for this game from Yahoo/NBC, FanDuel Research or Sports Betting Dime; the Action Network props page and Dimers failed to load, and BetMGM's preview looped on redirects, so none of them are used."
 }
