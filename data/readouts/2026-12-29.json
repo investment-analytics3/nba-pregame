@@ -1,57 +1,221 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-28T22:58-08:00",
+  "updated": "2026-12-29T09:58-08:00",
   "games": {
     "401910216": {
       "matchup": "MIL @ OKC",
       "fav": "OKC",
       "dog": "MIL",
-      "summary": "No track: Ajay Mitchell, Chet Holmgren and Jalen Williams out. The models still back Oklahoma City clearly: numberFire gives the Thunder an 88.8% win chance, the Fox Sports/iHeart model projects 120-106 and picks OKC on the moneyline and -12.5, and the BettingNews computer has OKC 121-109 at about 80%. The good news for OKC is that Shai Gilgeous-Alexander (right ankle sprain), Alex Caruso (ankle) and Isaiah Hartenstein (back) are all off Tuesday's injury report after each missed Sunday's loss in Houston; Jaylin Williams (illness) is still out. Milwaukee is 5-28, has lost seven straight on the road, and is without Myles Turner, Kyle Kuzma and Jaime Jaquez Jr. The one contrarian view is Dimers, whose model finds value on Milwaukee +11.5: a cover, not an upset.",
+      "summary": "No track: Ajay Mitchell, Chet Holmgren and Jalen Williams out. The analysts still back Oklahoma City clearly: numberFire gives the Thunder 88.8%, Dimers 82.2% (118-108), the Fox Sports/iHeart model projects 120-106 and Predictem takes OKC -12.5 with a 121-105 score. Shai Gilgeous-Alexander (ankle), Alex Caruso and Isaiah Hartenstein are off Tuesday's 9 AM ET injury report after sitting out Sunday's win in Houston; Jaylin Williams (illness) is still out. Milwaukee is 5-28, has lost 10 straight, is 1-15 on the road and has allowed 116+ in eight of those losses; Kuzma, Turner and Jaquez Jr. are out. The split is on the margin: Dimers' model likes Milwaukee +11.5 as a cover, and Predictem notes the Bucks beat OKC 119-111 in November.",
       "picks": [
-        {"source": "Fox Sports / iHeart model", "side": "fav", "bet": "OKC ML (-613); also OKC -12.5 and Over 224.5", "price": "OKC -613", "note": "Model projects OKC 120-106 (226.1 total)"},
-        {"source": "FanDuel Research (numberFire)", "side": "fav", "bet": "Projection only: OKC win", "price": "OKC 88.8%; FanDuel OKC -590 / MIL +430", "note": "numberFire projection; no best bet listed"},
-        {"source": "BettingNews (BN Computer Picks)", "side": "fav", "bet": "OKC to win (spread marked no edge)", "price": "OKC 79.5% (fair -388)", "note": "Model 121.2-109.3; spread -11.9 vs book -12.5"},
-        {"source": "Dimers", "side": "dog", "bet": "MIL +11.5 (-106, spread pick)", "price": "57.5% to cover", "note": "Model's top play by edge (6.1%) on the slate"}
+        {
+          "source": "Fox Sports / iHeart model",
+          "side": "fav",
+          "bet": "OKC ML (-613); also OKC -12.5 and Over 224.5",
+          "price": "OKC -613",
+          "note": "Model projects OKC 120-106 (226.1 total)"
+        },
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "Projection only: OKC win",
+          "price": "OKC 88.8%; FanDuel OKC -590 / MIL +430",
+          "note": "numberFire projection; no best bet listed"
+        },
+        {
+          "source": "BettingNews (BN Computer Picks)",
+          "side": "fav",
+          "bet": "OKC to win (spread marked no edge)",
+          "price": "OKC 79.5% (fair -388)",
+          "note": "Model 121.2-109.3; spread -11.9 vs book -12.5"
+        },
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "OKC -12.5",
+          "note": "Bucks short-handed, 10 straight losses; ~14 pts/100 poss gap"
+        },
+        {
+          "source": "Dimers",
+          "side": "dog",
+          "bet": "MIL +11.5 (-102, spread pick; model still has OKC to win)",
+          "price": "OKC 82.2% to win; MIL 57.5% to cover",
+          "note": "7.0% edge on the cover; slate's top play"
+        }
       ],
       "scores": [
-        {"source": "Fox Sports / iHeart model", "fav": 120, "dog": 106},
-        {"source": "BettingNews (BN Computer Picks)", "fav": 121.2, "dog": 109.3}
+        {
+          "source": "Fox Sports / iHeart model",
+          "fav": 120,
+          "dog": 106
+        },
+        {
+          "source": "BettingNews (BN Computer Picks)",
+          "fav": 121.2,
+          "dog": 109.3
+        },
+        {
+          "source": "Predictem",
+          "fav": 121,
+          "dog": 105
+        },
+        {
+          "source": "Dimers",
+          "fav": 118,
+          "dog": 108
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Shai Gilgeous-Alexander", "status": "Available", "note": "right ankle sprain; off Tuesday's injury report after missing Sunday at HOU (Rotowire / NBC Sports, Dec 28)"},
-          {"player": "Isaiah Hartenstein", "status": "Available", "note": "back; off Tuesday's report after a one-game absence (NBC Sports, Dec 28)"},
-          {"player": "Alex Caruso", "status": "Available", "note": "ankle; off Tuesday's report, expected to start (NBC Sports, Dec 28 6:30 PM report)"},
-          {"player": "Chet Holmgren", "status": "Out", "note": "right knee (Yahoo / iHeart, Dec 28-29)"},
-          {"player": "Jalen Williams", "status": "Out", "note": "left ankle surgery (Yahoo, Dec 28)"},
-          {"player": "Ajay Mitchell", "status": "Out", "note": "torn left ACL/MCL, out for season (Yahoo, Dec 28)"},
-          {"player": "Cason Wallace", "status": "Out", "note": "left shoulder surgery (Yahoo, Dec 28)"},
-          {"player": "Jaylin Williams", "status": "Out", "note": "illness; ruled out for Tuesday, sixth straight absence (NBC Sports, Dec 28)"},
-          {"player": "Thomas Sorber", "status": "Out", "note": "right knee surgery (Yahoo, Dec 28)"}
+          {
+            "player": "Shai Gilgeous-Alexander",
+            "status": "Available",
+            "note": "right ankle sprain; off Tuesday's injury report after missing Sunday at HOU; not on the Dec 29 9 AM ET NBA report (TalkBasket, Dec 29); probable starter (SI Bucks On SI, Dec 29)"
+          },
+          {
+            "player": "Isaiah Hartenstein",
+            "status": "Available",
+            "note": "back; off Tuesday's report after a one-game absence; not on the Dec 29 9 AM ET NBA report (TalkBasket, Dec 29); probable starter (SI Bucks On SI, Dec 29)"
+          },
+          {
+            "player": "Alex Caruso",
+            "status": "Available",
+            "note": "ankle; off Tuesday's report, expected to start; not on the Dec 29 9 AM ET NBA report (TalkBasket, Dec 29); probable starter (SI Bucks On SI, Dec 29)"
+          },
+          {
+            "player": "Chet Holmgren",
+            "status": "Out",
+            "note": "right knee (Yahoo / iHeart, Dec 28-29)"
+          },
+          {
+            "player": "Jalen Williams",
+            "status": "Out",
+            "note": "left ankle surgery (Yahoo, Dec 28)"
+          },
+          {
+            "player": "Ajay Mitchell",
+            "status": "Out",
+            "note": "torn left ACL/MCL, out for season (Yahoo, Dec 28)"
+          },
+          {
+            "player": "Cason Wallace",
+            "status": "Out",
+            "note": "left shoulder surgery (Yahoo, Dec 28)"
+          },
+          {
+            "player": "Jaylin Williams",
+            "status": "Out",
+            "note": "illness; ruled out for Tuesday, sixth straight absence (NBC Sports, Dec 28)"
+          },
+          {
+            "player": "Thomas Sorber",
+            "status": "Out",
+            "note": "right knee surgery (Yahoo, Dec 28)"
+          }
         ],
         "dog": [
-          {"player": "Myles Turner", "status": "Out", "note": "right MCL sprain (Yahoo / iHeart, Dec 28-29)"},
-          {"player": "Kyle Kuzma", "status": "Out", "note": "right external oblique strain; ruled out for Tuesday (CBS Sports, Dec 28)"},
-          {"player": "Jaime Jaquez Jr.", "status": "Out", "note": "left ankle synovitis; ruled out, no timetable (Rotowire, Dec 28)"},
-          {"player": "Ousmane Dieng", "status": "Available", "note": "finger; off Tuesday's report (NBC Sports, Dec 28)"}
+          {
+            "player": "Myles Turner",
+            "status": "Out",
+            "note": "right MCL sprain (Yahoo / iHeart, Dec 28-29)"
+          },
+          {
+            "player": "Kyle Kuzma",
+            "status": "Out",
+            "note": "right external oblique strain; ruled out for Tuesday (CBS Sports, Dec 28)"
+          },
+          {
+            "player": "Jaime Jaquez Jr.",
+            "status": "Out",
+            "note": "left ankle synovitis; ruled out, no timetable (Rotowire, Dec 28)"
+          },
+          {
+            "player": "Ousmane Dieng",
+            "status": "Available",
+            "note": "finger; off Tuesday's report (NBC Sports, Dec 28)"
+          }
         ],
-        "note": "From player notes citing the NBA injury report of Dec 28 (evening). The iHeart injury page (dated Dec 29) still lists SGA, Caruso and Hartenstein as day-to-day; the newer player notes clear them."
+        "note": "Confirmed against the official NBA injury report updated 9 AM ET Dec 29 (via TalkBasket) and Bucks On SI (Dec 29): OKC out Mitchell, Holmgren, Jal. Williams, Wallace, Sorber, Jay. Williams; MIL out Kuzma, Turner, Jaquez Jr. (and Kam Jones, two-way)."
       },
       "sources": [
-        {"site": "FanDuel Research (numberFire)", "url": "https://www.fanduel.com/research/thunder-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-29-2026"},
-        {"site": "Fox Sports / iHeart (predictions)", "url": "https://foxsports1070.iheart.com/content/2026-12-29-bucks-vs-thunder-predictions-odds-stats-dec-29/"},
-        {"site": "Fox Sports / iHeart (injury report)", "url": "https://foxsports1070.iheart.com/content/2026-12-29-bucks-vs-thunder-injury-report-dec-29/"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nba/matchup/2026-12-29-milwaukee_bucks-oklahoma_city_thunder-n-1/"},
-        {"site": "Dimers", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-29-2026-ac"},
-        {"site": "NBC Sports (Rotoworld): SGA", "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/shai-gilgeous-alexander-ankle-off-injury-report"},
-        {"site": "NBC Sports (Rotoworld): Caruso", "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/alex-caruso-ankle-off-injury-report-vs-bucks"},
-        {"site": "NBC Sports (Rotoworld): Dieng", "url": "https://nbcsports.com/fantasy/basketball/player-news/2026-12-28/ousmane-dieng-finger-off-tuesdays-injury-report"},
-        {"site": "Rotowire: SGA", "url": "https://www.rotowire.com/basketball/headlines/shai-gilgeous-alexander-news-off-injury-report-for-tuesday-545998"},
-        {"site": "Rotowire: Jaquez", "url": "https://rotowire.com/basketball/headlines/jaime-jaquez-injury-remains-without-timetable-545969"},
-        {"site": "CBS Sports: Kuzma", "url": "https://www.cbssports.com/fantasy/basketball/news/bucks-kyle-kuzma-ruled-out-for-tuesday-545968/"},
-        {"site": "Yahoo Sports", "url": "https://sports.yahoo.com/nba/articles/shai-gilgeous-alexander-injury-okc-233008710.html"}
+        {
+          "site": "FanDuel Research (numberFire)",
+          "url": "https://www.fanduel.com/research/thunder-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-29-2026"
+        },
+        {
+          "site": "Fox Sports / iHeart (predictions)",
+          "url": "https://foxsports1070.iheart.com/content/2026-12-29-bucks-vs-thunder-predictions-odds-stats-dec-29/"
+        },
+        {
+          "site": "Fox Sports / iHeart (injury report)",
+          "url": "https://foxsports1070.iheart.com/content/2026-12-29-bucks-vs-thunder-injury-report-dec-29/"
+        },
+        {
+          "site": "BettingNews",
+          "url": "https://www.bettingnews.com/nba/matchup/2026-12-29-milwaukee_bucks-oklahoma_city_thunder-n-1/"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/nba-best-bets-12-29-2026-ac"
+        },
+        {
+          "site": "NBC Sports (Rotoworld): SGA",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/shai-gilgeous-alexander-ankle-off-injury-report"
+        },
+        {
+          "site": "NBC Sports (Rotoworld): Caruso",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/alex-caruso-ankle-off-injury-report-vs-bucks"
+        },
+        {
+          "site": "NBC Sports (Rotoworld): Dieng",
+          "url": "https://nbcsports.com/fantasy/basketball/player-news/2026-12-28/ousmane-dieng-finger-off-tuesdays-injury-report"
+        },
+        {
+          "site": "Rotowire: SGA",
+          "url": "https://www.rotowire.com/basketball/headlines/shai-gilgeous-alexander-news-off-injury-report-for-tuesday-545998"
+        },
+        {
+          "site": "Rotowire: Jaquez",
+          "url": "https://rotowire.com/basketball/headlines/jaime-jaquez-injury-remains-without-timetable-545969"
+        },
+        {
+          "site": "CBS Sports: Kuzma",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/bucks-kyle-kuzma-ruled-out-for-tuesday-545968/"
+        },
+        {
+          "site": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/shai-gilgeous-alexander-injury-okc-233008710.html"
+        },
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/nba-prediction-for-dec-29-bucks-at-thunder-odds-picks/"
+        },
+        {
+          "site": "Dimers (game prediction)",
+          "url": "https://www.dimers.com/nba/news/milwaukee-bucks-vs-oklahoma-city-thunder-prediction-12-29-2026-ac"
+        },
+        {
+          "site": "Yahoo Sports (Action Network preview)",
+          "url": "https://sports.yahoo.com/betting/articles/bucks-vs-thunder-prediction-pick-145133486.html"
+        },
+        {
+          "site": "Covers (top picks Dec 29)",
+          "url": "https://www.covers.com/nba/top-picks-dec-29-2026"
+        },
+        {
+          "site": "BettingPros",
+          "url": "https://bettingpros.com/articles/nba-picks-predictions-tuesday-12-29-2026"
+        },
+        {
+          "site": "SI (Bucks On SI): injuries + starters",
+          "url": "https://si.com/nba/bucks/onsi/sga-jaquez-kuzma-s-status-for-bucks-thunder-injuries-odds-how-to-watch-starters-01mb167aq7rp"
+        },
+        {
+          "site": "TalkBasket (NBA injury report Dec 29)",
+          "url": "https://www.talkbasket.net/236962-nba-injury-report-wembanyama-doncic-listed-on-tuesday-december-29"
+        }
       ]
     }
   },
-  "notes": "Evening run (night-before pass, written 10:58 PM PT Dec 28); the morning run will refresh it. Only one game is covered: MIL @ OKC (score 27, No track because of the favorite injury gate). No other game is tracked or scores over 20. No same-day SI Betting, Action Network or Sports Betting Dime preview for this game was found yet; the SI/Fox Sports/Action Network pages found were from earlier seasons and were not used. OG.com was left out (stale injury list, inconsistent probabilities); Moby gave market prices only (OKC ~84c), no pick. BettingNews model scores kept with decimals as published."
+  "notes": "Morning run (game-day refresh, 9:58 AM PT Dec 29) of the night-before pass. Still one game covered: MIL @ OKC (score 27, No track by the favorite injury gate); no other game is tracked or scores over 20. Added Predictem (OKC -12.5, 121-105) and Dimers' game page (OKC 82.2%, 118-108; best bet now MIL +11.5 at -102, was -106 last night). Prop/team-total-only picks are left out of the picks table and named here: Yahoo/Action Network (Aday Mara over 20.5 pts+reb, -128), Covers (Jared McCain over 24.5 PRA), BettingPros (OKC team total over 118.5, -115). Injury statuses confirmed against the Dec 29 9 AM ET NBA report. The Action Network and Bang the Book pages did not load; no same-day SI Betting or Sports Betting Dime preview for this game was found. Earlier notes: OG.com left out (stale injury list); Moby gave market prices only; BettingNews model scores kept with decimals as published."
 }
