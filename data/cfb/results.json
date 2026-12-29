@@ -389,8 +389,8 @@
    "opponent": "WIS",
    "fav_site": "neutral",
    "fav_side": "away",
-   "line": "-3",
-   "line_num": 3.0,
+   "line": "-2.5",
+   "line_num": 2.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -641,8 +641,8 @@
    "opponent": "BYU",
    "fav_site": "neutral",
    "fav_side": "home",
-   "line": "-17.5",
-   "line_num": 17.5,
+   "line": "-16.5",
+   "line_num": 16.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -1015,10 +1015,10 @@
    "period_label": "Bowls & CFP",
    "date": "2026-12-31",
    "start_utc": "2026-12-31T20:45:00+00:00",
-   "favorite": "USC",
-   "opponent": "MISS",
+   "favorite": "MISS",
+   "opponent": "USC",
    "fav_site": "neutral",
-   "fav_side": "away",
+   "fav_side": "home",
    "line": "-1.5",
    "line_num": 1.5,
    "tier": "out",
@@ -1028,66 +1028,20 @@
    "band": "red",
    "flag": "No",
    "fav_team": {
-    "record": "9-3",
-    "form": "WW",
-    "pr": 36,
-    "rest": "33 days",
-    "rest_days": 33
-   },
-   "opp_team": {
     "record": "8-4",
     "form": "WW",
     "pr": 24,
     "rest": "34 days",
     "rest_days": 34
    },
-   "fav_metrics": {
-    "season": {
-     "off_epa": {
-      "v": "+0.166",
-      "r": 21,
-      "c": "green"
-     },
-     "off_sr": {
-      "v": "50.5%",
-      "r": 10,
-      "c": "green"
-     },
-     "def_epa": {
-      "v": "+0.137",
-      "r": 121,
-      "c": "red"
-     },
-     "def_sr": {
-      "v": "44.8%",
-      "r": 93,
-      "c": "yellow"
-     }
-    },
-    "last3": {
-     "off_epa": {
-      "v": "+0.145",
-      "r": 34,
-      "c": "yellow"
-     },
-     "off_sr": {
-      "v": "48.3%",
-      "r": 22,
-      "c": "green"
-     },
-     "def_epa": {
-      "v": "+0.064",
-      "r": 82,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "41.9%",
-      "r": 56,
-      "c": "yellow"
-     }
-    }
+   "opp_team": {
+    "record": "9-3",
+    "form": "WW",
+    "pr": 36,
+    "rest": "33 days",
+    "rest_days": 33
    },
-   "opp_metrics": {
+   "fav_metrics": {
     "season": {
      "off_epa": {
       "v": "+0.140",
@@ -1097,7 +1051,7 @@
      "off_sr": {
       "v": "49.2%",
       "r": 19,
-      "c": "red"
+      "c": "green"
      },
      "def_epa": {
       "v": "+0.051",
@@ -1114,12 +1068,12 @@
      "off_epa": {
       "v": "+0.162",
       "r": 21,
-      "c": "red"
+      "c": "green"
      },
      "off_sr": {
       "v": "51.0%",
       "r": 12,
-      "c": "red"
+      "c": "green"
      },
      "def_epa": {
       "v": "-0.068",
@@ -1129,6 +1083,52 @@
      "def_sr": {
       "v": "40.1%",
       "r": 41,
+      "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
+    "season": {
+     "off_epa": {
+      "v": "+0.166",
+      "r": 21,
+      "c": "red"
+     },
+     "off_sr": {
+      "v": "50.5%",
+      "r": 10,
+      "c": "deep-red"
+     },
+     "def_epa": {
+      "v": "+0.137",
+      "r": 121,
+      "c": "green"
+     },
+     "def_sr": {
+      "v": "44.8%",
+      "r": 93,
+      "c": "yellow"
+     }
+    },
+    "last3": {
+     "off_epa": {
+      "v": "+0.145",
+      "r": 34,
+      "c": "yellow"
+     },
+     "off_sr": {
+      "v": "48.3%",
+      "r": 22,
+      "c": "red"
+     },
+     "def_epa": {
+      "v": "+0.064",
+      "r": 82,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "41.9%",
+      "r": 56,
       "c": "yellow"
      }
     }
@@ -1649,8 +1649,8 @@
    "opponent": "LOU",
    "fav_site": "neutral",
    "fav_side": "home",
-   "line": "-10.5",
-   "line_num": 10.5,
+   "line": "-11.5",
+   "line_num": 11.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
@@ -2267,7 +2267,13 @@
      }
     }
    },
-   "live_page": "cfb/game.html?g=401915453"
+   "live_page": "cfb/game.html?g=401915453",
+   "fav_pts": 24,
+   "opp_pts": 14,
+   "final": true,
+   "winner": "ARIZ",
+   "fav_won": "Yes",
+   "covered": "No"
   },
   {
    "id": "401874423",
@@ -2393,7 +2399,13 @@
      }
     }
    },
-   "live_page": "cfb/game.html?g=401874423"
+   "live_page": "cfb/game.html?g=401874423",
+   "fav_pts": 34,
+   "opp_pts": 18,
+   "final": true,
+   "winner": "ARMY",
+   "fav_won": "Yes",
+   "covered": "Yes"
   },
   {
    "id": "401874422",
