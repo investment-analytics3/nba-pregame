@@ -1,409 +1,9 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-29T21:01:07-08:00",
- "built_label": "Tue Dec 29, 9:01 PM PT",
+ "built_at": "2026-12-29T22:01:06-08:00",
+ "built_label": "Tue Dec 29, 10:01 PM PT",
  "games": [
-  {
-   "id": "401874426",
-   "kick_utc": "2026-12-30T02:00:00+00:00",
-   "kick_pt": "Tue 6:00 PM PT",
-   "day_et": "2026-12-29",
-   "state": "in",
-   "detail": "9:56 - 4th",
-   "neutral": true,
-   "venue": "Alamodome",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -6.5,
-   "open_spread": -4.0,
-   "line_source": "Draft Kings",
-   "total": 59.5,
-   "fav_ml": -238.0,
-   "movement": 2.5,
-   "home": {
-    "code": 2483,
-    "abbr": "ORE",
-    "name": "Oregon",
-    "display": "Oregon Ducks",
-    "season": {
-     "off_epa": 0.1028,
-     "off_sr": 0.4362,
-     "def_epa": -0.0751,
-     "def_sr": 0.3937,
-     "games": 12,
-     "ranks": {
-      "off_epa": 41,
-      "off_sr": 79,
-      "def_epa": 20,
-      "def_sr": 23
-     }
-    },
-    "last3": {
-     "off_epa": 0.1231,
-     "off_sr": 0.4604,
-     "def_epa": -0.1355,
-     "def_sr": 0.3814,
-     "games": 3,
-     "ranks": {
-      "off_epa": 42,
-      "off_sr": 40,
-      "def_epa": 14,
-      "def_sr": 22
-     }
-    },
-    "net": 0.1779,
-    "net_rank": 17,
-    "record": "8-4",
-    "last2_results": [
-     "W",
-     "L"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "L"
-    ],
-    "rest": 31,
-    "qb": {
-     "regular": "Dylan Raiola",
-     "dropbacks": 292,
-     "epa_db": 0.169,
-     "rank": 37
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 12,
-     "fpi": 11,
-     "own_net": 17,
-     "ap": 20,
-     "cfp": 17
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.644
-   },
-   "away": {
-    "code": 248,
-    "abbr": "HOU",
-    "name": "Houston",
-    "display": "Houston Cougars",
-    "season": {
-     "off_epa": 0.2281,
-     "off_sr": 0.5236,
-     "def_epa": 0.171,
-     "def_sr": 0.4537,
-     "games": 12,
-     "ranks": {
-      "off_epa": 7,
-      "off_sr": 1,
-      "def_epa": 130,
-      "def_sr": 108
-     }
-    },
-    "last3": {
-     "off_epa": 0.183,
-     "off_sr": 0.4807,
-     "def_epa": 0.2254,
-     "def_sr": 0.4597,
-     "games": 3,
-     "ranks": {
-      "off_epa": 16,
-      "off_sr": 23,
-      "def_epa": 131,
-      "def_sr": 97
-     }
-    },
-    "net": 0.0571,
-    "net_rank": 54,
-    "record": "9-3",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "L",
-     "W",
-     "W"
-    ],
-    "rest": 30,
-    "qb": {
-     "regular": "Conner Weigman",
-     "dropbacks": 309,
-     "epa_db": 0.313,
-     "rank": 10
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 35,
-     "fpi": 25,
-     "own_net": 54,
-     "ap": 16,
-     "cfp": 18
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.356
-   },
-   "fav": 2483,
-   "dog": 248,
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 16 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 ORE last-3 top 25 in 2 of 4 \u00b7 \u2717 HOU last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2717 ORE season outside 1-69: Off success #79 \u00b7 \u2717 HOU season top 25: Off EPA/play #7, Off success #1"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": false,
-      "detail": "HOU ranked: AP Top 25 #16, CFP #18, ESPN FPI #25"
-     }
-    ],
-    "fails": [
-     "HOU ranked: AP Top 25 #16, CFP #18, ESPN FPI #25"
-    ],
-    "hero": {
-     "score": 16,
-     "band": "red",
-     "parts": {
-      "fav_strength": 4,
-      "dog_weakness": 6,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 1
-     },
-     "max": 40
-    },
-    "call": "No track",
-    "flags": [
-     {
-      "level": "red",
-      "text": "HOU ranked: AP Top 25 #16, CFP #18, ESPN FPI #25 (no track)"
-     },
-     {
-      "level": "yellow",
-      "text": "No injury report for ORE yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": true,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC29HOUORE",
-    "fav_prob": 0.685,
-    "bid": 0.68,
-    "ask": 0.69
-   },
-   "locked_at": "2026-12-29T17:16:40-08:00",
-   "readout": {
-    "matchup": "HOU @ ORE",
-    "fav": "ORE",
-    "dog": "HOU",
-    "summary": "No track (hero 16, below the Watch list); readout written because every bowl game gets one. Alamo Bowl in San Antonio, Oregon -3 to -3.5 (about -155 to -160, total 57-61). Houston announced Dec 27 that freshman QB Keisean Henderson starts (2-0 as starter; Conner Weigman still out with a shoulder injury). Previews lean Houston: VSiN (Houston +3.5 and a half-unit ML +148), Oddspedia (30-27), ESPN's Rittenberg (31-28), CBS's Crawford (34-27) and Capper's Picks like the Cougars' run game and nation-leading 56.1% third-down rate against a shorthanded Oregon line. numberFire (60.9%), CBS's Hummer (31-24) and TheRx (31-28, but taking Houston +3.5) expect Oregon, citing its defense and 51-of-55 red-zone scoring. Oregon starts Dylan Raiola at QB.",
-    "picks": [
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "Oregon (model)",
-      "price": "ORE 60.9%; ORE -182",
-      "note": "No bet given; model win probability (Dec 7 odds)"
-     },
-     {
-      "source": "CBS Sports (Hummer, via Roundtable)",
-      "side": "fav",
-      "bet": "Oregon 31-24",
-      "note": "No reason given (Dec 26)"
-     },
-     {
-      "source": "TheRx",
-      "side": "fav",
-      "bet": "Houston +3.5; Over 57 (projects Oregon 31-28)",
-      "price": "ORE -160 / HOU +140",
-      "note": "Oregon 51 of 55 in red zone; Houston 56% third downs (Dec 23)"
-     },
-     {
-      "source": "VSiN",
-      "side": "dog",
-      "bet": "Houston +3.5; Houston ML (0.5 units)",
-      "price": "HOU +148",
-      "note": "Fritz 5-1 in bowls; Oregon run game 100th in adj. EPA (Dec 27)"
-     },
-     {
-      "source": "Oddspedia",
-      "side": "dog",
-      "bet": "Houston +3.5 (best bet); lean Under 56.5; Houston ML +135",
-      "price": "HOU +135 / ORE -155",
-      "note": "Houston moves the ball, converts third downs (Dec 21)"
-     },
-     {
-      "source": "ESPN (Rittenberg, via SI)",
-      "side": "dog",
-      "bet": "Houston 31-28",
-      "note": "Late Houston TD pass (Dec 22)"
-     },
-     {
-      "source": "CBS Sports (Crawford, via Roundtable)",
-      "side": "dog",
-      "bet": "Houston 34-27",
-      "note": "No reason given (Dec 26)"
-     },
-     {
-      "source": "Capper's Picks",
-      "side": "dog",
-      "bet": "Houston +4",
-      "price": "HOU +154 / ORE -188",
-      "note": "Run game vs shorthanded Oregon OL (Dec 24)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Oddspedia",
-      "fav": 27,
-      "dog": 30
-     },
-     {
-      "source": "ESPN (Rittenberg)",
-      "fav": 28,
-      "dog": 31
-     },
-     {
-      "source": "CBS Sports (Hummer)",
-      "fav": 31,
-      "dog": 24
-     },
-     {
-      "source": "CBS Sports (Crawford)",
-      "fav": 27,
-      "dog": 34
-     },
-     {
-      "source": "Capper's Picks",
-      "fav": 28,
-      "dog": 31
-     },
-     {
-      "source": "TheRx",
-      "fav": 31,
-      "dog": 28
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Dante Moore",
-       "status": "Out",
-       "note": "QB; season-ending injury, Dylan Raiola starts (Oddspedia, Dec 21)"
-      },
-      {
-       "player": "Dave Iuli",
-       "status": "Out",
-       "note": "OL; unavailable (Capper's Picks, Dec 24)"
-      },
-      {
-       "player": "Trent Ferguson",
-       "status": "Out",
-       "note": "OL; unavailable (Capper's Picks, Dec 24)"
-      },
-      {
-       "player": "Teitum Tuioti",
-       "status": "Out",
-       "note": "DL; described as lost (Capper's Picks, Dec 24)"
-      },
-      {
-       "player": "Dierre Hill Jr.",
-       "status": "Questionable",
-       "note": "RB; missed the Washington game (Capper's Picks, Dec 24)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Conner Weigman",
-       "status": "Out",
-       "note": "QB; right shoulder, still sidelined; Keisean Henderson announced as starter (SI, Dec 27)"
-      },
-      {
-       "player": "Patrick Overmyer, Anthony Boswell, Shadre Hurst, Amare Thomas, Jalen Mayo",
-       "status": "Expected to play",
-       "note": "considered opting out; Fritz expects all five (VSiN, Dec 27)"
-      }
-     ],
-     "note": "Oregon's Matayo Uiagalelei, Bear Alexander and Jamari Johnson say they will play (SI, Dec 22). Dante Moore: Oddspedia (Dec 21) calls it season-ending, while an SI piece (Dec 21) says he is practicing; TheRx (Dec 23) and others name Raiola the starter. Houston OC Slade Nagle left for Florida State."
-    },
-    "sources": [
-     {
-      "site": "FanDuel Research",
-      "url": "https://www.fanduel.com/research/oregon-vs-houston-alamo-bowl-college-football-odds-picks-best-bets-for-12-29-2026"
-     },
-     {
-      "site": "Oddspedia",
-      "url": "https://oddspedia.com/insights/college-football/alamo-bowl-odds"
-     },
-     {
-      "site": "SI (Ducks)",
-      "url": "https://www.si.com/college/oregon/football/alamo-bowl-prediction-sounds-alarm-oregon-ducks-houston-cougars"
-     },
-     {
-      "site": "SI (Weigman status)",
-      "url": "https://si.com/college/oregon/football/willie-fritz-hints-which-quarterback-oregon-ducks-face-alamo-bowl"
-     },
-     {
-      "site": "Roundtable (CBS picks)",
-      "url": "https://roundtable.io/sports/ncaa/oregon/football/oregon-houston-is-a-toss-up-in-latest-predictions-for-alamo-bowl"
-     },
-     {
-      "site": "Capper's Picks",
-      "url": "https://www.capperspicks.com/free-picks/college-football/houston-cougars-vs-oregon-ducks-betting-prediction-12-29-2026/"
-     },
-     {
-      "site": "SI (Henderson starting)",
-      "url": "https://www.si.com/college/oregon/football/chris-hampton-reacts-quarterback-keisean-henderson-starting-oregon-ducks"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/houston-vs-oregon-prediction-valero-alamo-bowl-december-29-2026/"
-     },
-     {
-      "site": "TheRx",
-      "url": "https://therx.com/college-football/houston-oregon-alamo-bowl-prediction-2026/58180"
-     }
-    ],
-    "updated": "2026-12-29T06:05-08:00"
-   },
-   "score": {
-    "home": 24,
-    "away": 16
-   }
-  },
   {
    "id": "401874427",
    "kick_utc": "2026-12-30T16:30:00+00:00",
@@ -1782,8 +1382,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC31FLANEB",
-    "fav_prob": 0.545,
-    "bid": 0.54,
+    "fav_prob": 0.54,
+    "bid": 0.53,
     "ask": 0.55
    }
   },
@@ -1997,8 +1597,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC31SMUUCLA",
-    "fav_prob": 0.74,
-    "bid": 0.73,
+    "fav_prob": 0.745,
+    "bid": 0.74,
     "ask": 0.75
    }
   },
@@ -3742,9 +3342,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OHIONDSU",
-    "fav_prob": 0.77,
+    "fav_prob": 0.765,
     "bid": 0.76,
-    "ask": 0.78
+    "ask": 0.77
    }
   },
   {
@@ -16461,6 +16061,406 @@
     "home": 21,
     "away": 44
    }
+  },
+  {
+   "id": "401874426",
+   "kick_utc": "2026-12-30T02:00:00+00:00",
+   "kick_pt": "Tue 6:00 PM PT",
+   "day_et": "2026-12-29",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Alamodome",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -6.5,
+   "open_spread": -4.0,
+   "line_source": "Draft Kings",
+   "total": 59.5,
+   "fav_ml": -238.0,
+   "movement": 2.5,
+   "home": {
+    "code": 2483,
+    "abbr": "ORE",
+    "name": "Oregon",
+    "display": "Oregon Ducks",
+    "season": {
+     "off_epa": 0.1028,
+     "off_sr": 0.4362,
+     "def_epa": -0.0751,
+     "def_sr": 0.3937,
+     "games": 12,
+     "ranks": {
+      "off_epa": 41,
+      "off_sr": 79,
+      "def_epa": 20,
+      "def_sr": 23
+     }
+    },
+    "last3": {
+     "off_epa": 0.1231,
+     "off_sr": 0.4604,
+     "def_epa": -0.1355,
+     "def_sr": 0.3814,
+     "games": 3,
+     "ranks": {
+      "off_epa": 42,
+      "off_sr": 40,
+      "def_epa": 14,
+      "def_sr": 22
+     }
+    },
+    "net": 0.1779,
+    "net_rank": 17,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 31,
+    "qb": {
+     "regular": "Dylan Raiola",
+     "dropbacks": 292,
+     "epa_db": 0.169,
+     "rank": 37
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 12,
+     "fpi": 11,
+     "own_net": 17,
+     "ap": 20,
+     "cfp": 17
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.644
+   },
+   "away": {
+    "code": 248,
+    "abbr": "HOU",
+    "name": "Houston",
+    "display": "Houston Cougars",
+    "season": {
+     "off_epa": 0.2281,
+     "off_sr": 0.5236,
+     "def_epa": 0.171,
+     "def_sr": 0.4537,
+     "games": 12,
+     "ranks": {
+      "off_epa": 7,
+      "off_sr": 1,
+      "def_epa": 130,
+      "def_sr": 108
+     }
+    },
+    "last3": {
+     "off_epa": 0.183,
+     "off_sr": 0.4807,
+     "def_epa": 0.2254,
+     "def_sr": 0.4597,
+     "games": 3,
+     "ranks": {
+      "off_epa": 16,
+      "off_sr": 23,
+      "def_epa": 131,
+      "def_sr": 97
+     }
+    },
+    "net": 0.0571,
+    "net_rank": 54,
+    "record": "9-3",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 30,
+    "qb": {
+     "regular": "Conner Weigman",
+     "dropbacks": 309,
+     "epa_db": 0.313,
+     "rank": 10
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 35,
+     "fpi": 25,
+     "own_net": 54,
+     "ap": 16,
+     "cfp": 18
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.356
+   },
+   "fav": 2483,
+   "dog": 248,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 16 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 ORE last-3 top 25 in 2 of 4 \u00b7 \u2717 HOU last-3 bottom 25 (114+) in 1 of 4 \u00b7 \u2717 ORE season outside 1-69: Off success #79 \u00b7 \u2717 HOU season top 25: Off EPA/play #7, Off success #1"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "HOU ranked: AP Top 25 #16, CFP #18, ESPN FPI #25"
+     }
+    ],
+    "fails": [
+     "HOU ranked: AP Top 25 #16, CFP #18, ESPN FPI #25"
+    ],
+    "hero": {
+     "score": 16,
+     "band": "red",
+     "parts": {
+      "fav_strength": 4,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "HOU ranked: AP Top 25 #16, CFP #18, ESPN FPI #25 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for ORE yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": true,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC29HOUORE",
+    "fav_prob": 0.685,
+    "bid": 0.68,
+    "ask": 0.69
+   },
+   "locked_at": "2026-12-29T17:16:40-08:00",
+   "readout": {
+    "matchup": "HOU @ ORE",
+    "fav": "ORE",
+    "dog": "HOU",
+    "summary": "No track (hero 16, below the Watch list); readout written because every bowl game gets one. Alamo Bowl in San Antonio, Oregon -3 to -3.5 (about -155 to -160, total 57-61). Houston announced Dec 27 that freshman QB Keisean Henderson starts (2-0 as starter; Conner Weigman still out with a shoulder injury). Previews lean Houston: VSiN (Houston +3.5 and a half-unit ML +148), Oddspedia (30-27), ESPN's Rittenberg (31-28), CBS's Crawford (34-27) and Capper's Picks like the Cougars' run game and nation-leading 56.1% third-down rate against a shorthanded Oregon line. numberFire (60.9%), CBS's Hummer (31-24) and TheRx (31-28, but taking Houston +3.5) expect Oregon, citing its defense and 51-of-55 red-zone scoring. Oregon starts Dylan Raiola at QB.",
+    "picks": [
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Oregon (model)",
+      "price": "ORE 60.9%; ORE -182",
+      "note": "No bet given; model win probability (Dec 7 odds)"
+     },
+     {
+      "source": "CBS Sports (Hummer, via Roundtable)",
+      "side": "fav",
+      "bet": "Oregon 31-24",
+      "note": "No reason given (Dec 26)"
+     },
+     {
+      "source": "TheRx",
+      "side": "fav",
+      "bet": "Houston +3.5; Over 57 (projects Oregon 31-28)",
+      "price": "ORE -160 / HOU +140",
+      "note": "Oregon 51 of 55 in red zone; Houston 56% third downs (Dec 23)"
+     },
+     {
+      "source": "VSiN",
+      "side": "dog",
+      "bet": "Houston +3.5; Houston ML (0.5 units)",
+      "price": "HOU +148",
+      "note": "Fritz 5-1 in bowls; Oregon run game 100th in adj. EPA (Dec 27)"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "dog",
+      "bet": "Houston +3.5 (best bet); lean Under 56.5; Houston ML +135",
+      "price": "HOU +135 / ORE -155",
+      "note": "Houston moves the ball, converts third downs (Dec 21)"
+     },
+     {
+      "source": "ESPN (Rittenberg, via SI)",
+      "side": "dog",
+      "bet": "Houston 31-28",
+      "note": "Late Houston TD pass (Dec 22)"
+     },
+     {
+      "source": "CBS Sports (Crawford, via Roundtable)",
+      "side": "dog",
+      "bet": "Houston 34-27",
+      "note": "No reason given (Dec 26)"
+     },
+     {
+      "source": "Capper's Picks",
+      "side": "dog",
+      "bet": "Houston +4",
+      "price": "HOU +154 / ORE -188",
+      "note": "Run game vs shorthanded Oregon OL (Dec 24)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 27,
+      "dog": 30
+     },
+     {
+      "source": "ESPN (Rittenberg)",
+      "fav": 28,
+      "dog": 31
+     },
+     {
+      "source": "CBS Sports (Hummer)",
+      "fav": 31,
+      "dog": 24
+     },
+     {
+      "source": "CBS Sports (Crawford)",
+      "fav": 27,
+      "dog": 34
+     },
+     {
+      "source": "Capper's Picks",
+      "fav": 28,
+      "dog": 31
+     },
+     {
+      "source": "TheRx",
+      "fav": 31,
+      "dog": 28
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Dante Moore",
+       "status": "Out",
+       "note": "QB; season-ending injury, Dylan Raiola starts (Oddspedia, Dec 21)"
+      },
+      {
+       "player": "Dave Iuli",
+       "status": "Out",
+       "note": "OL; unavailable (Capper's Picks, Dec 24)"
+      },
+      {
+       "player": "Trent Ferguson",
+       "status": "Out",
+       "note": "OL; unavailable (Capper's Picks, Dec 24)"
+      },
+      {
+       "player": "Teitum Tuioti",
+       "status": "Out",
+       "note": "DL; described as lost (Capper's Picks, Dec 24)"
+      },
+      {
+       "player": "Dierre Hill Jr.",
+       "status": "Questionable",
+       "note": "RB; missed the Washington game (Capper's Picks, Dec 24)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Conner Weigman",
+       "status": "Out",
+       "note": "QB; right shoulder, still sidelined; Keisean Henderson announced as starter (SI, Dec 27)"
+      },
+      {
+       "player": "Patrick Overmyer, Anthony Boswell, Shadre Hurst, Amare Thomas, Jalen Mayo",
+       "status": "Expected to play",
+       "note": "considered opting out; Fritz expects all five (VSiN, Dec 27)"
+      }
+     ],
+     "note": "Oregon's Matayo Uiagalelei, Bear Alexander and Jamari Johnson say they will play (SI, Dec 22). Dante Moore: Oddspedia (Dec 21) calls it season-ending, while an SI piece (Dec 21) says he is practicing; TheRx (Dec 23) and others name Raiola the starter. Houston OC Slade Nagle left for Florida State."
+    },
+    "sources": [
+     {
+      "site": "FanDuel Research",
+      "url": "https://www.fanduel.com/research/oregon-vs-houston-alamo-bowl-college-football-odds-picks-best-bets-for-12-29-2026"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/alamo-bowl-odds"
+     },
+     {
+      "site": "SI (Ducks)",
+      "url": "https://www.si.com/college/oregon/football/alamo-bowl-prediction-sounds-alarm-oregon-ducks-houston-cougars"
+     },
+     {
+      "site": "SI (Weigman status)",
+      "url": "https://si.com/college/oregon/football/willie-fritz-hints-which-quarterback-oregon-ducks-face-alamo-bowl"
+     },
+     {
+      "site": "Roundtable (CBS picks)",
+      "url": "https://roundtable.io/sports/ncaa/oregon/football/oregon-houston-is-a-toss-up-in-latest-predictions-for-alamo-bowl"
+     },
+     {
+      "site": "Capper's Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/houston-cougars-vs-oregon-ducks-betting-prediction-12-29-2026/"
+     },
+     {
+      "site": "SI (Henderson starting)",
+      "url": "https://www.si.com/college/oregon/football/chris-hampton-reacts-quarterback-keisean-henderson-starting-oregon-ducks"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/houston-vs-oregon-prediction-valero-alamo-bowl-december-29-2026/"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://therx.com/college-football/houston-oregon-alamo-bowl-prediction-2026/58180"
+     }
+    ],
+    "updated": "2026-12-29T06:05-08:00"
+   },
+   "score": {
+    "home": 38,
+    "away": 16
+   }
   }
  ],
  "notes": [],
@@ -16484,6 +16484,6 @@
   "qualified": 0,
   "watch": 2,
   "other_fbs_games": 0,
-  "built_label": "Tue Dec 29, 9:01 PM PT"
+  "built_label": "Tue Dec 29, 10:01 PM PT"
  }
 }
