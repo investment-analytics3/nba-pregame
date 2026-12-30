@@ -1,42 +1,145 @@
 {
   "date": "2026-12-30",
-  "updated": "2026-12-29T22:55-08:00",
+  "updated": "2026-12-30T09:58-08:00",
   "games": {
     "401910222": {
       "matchup": "BOS @ CHI",
       "fav": "BOS",
       "dog": "CHI",
-      "summary": "Every source expects Boston to win; the split is on the 11.5-point spread. Boston comes in on a 12-game win streak (10-0 over its last 10, beat Cleveland 134-120 Monday) and has won 8 of the last 10 meetings, while Chicago (13-19) has dropped four of five and plays on no rest after a 112-111 loss to Atlanta Tuesday. PickDawgz backs Boston -11.5 expecting a blowout. The models are less sure about the margin: Capper's Picks' AI has Boston by 10 (110-100), BettingNews' model by 6 (117-111) with value on Chicago +11.5, and Dimers' top edge of the night is Bulls +11.5 (Celtics 79.9% to win). Boston's only listed concern is Devin Carter (questionable, wrist); Chicago is without Jalen Smith (calf), with Nic Claxton probable.",
+      "summary": "Every source expects Boston to win; the split is on the 11.5-point spread. Boston has won 12 straight (24-8, beat Cleveland 134-120 Monday) and beat Chicago 134-99 and 125-111 earlier this season, while Chicago (13-19) has lost four of five and plays on zero rest after a 112-111 loss in Atlanta Tuesday. SI Betting, Predictem (122-106) and PickDawgz back Boston -11.5; numberFire gives the Celtics 78.4%. The models are tighter on the margin: Capper's Picks' AI has Boston by 10, BettingNews' model by 6, and Dimers' top edge is Bulls +11.5. Action Network's Matt Moore (Yahoo) plays the Under 225.5, citing Boston's switching defense against a tired, pace-reliant Bulls team. Boston's only listed concern is Devin Carter (questionable, wrist); Chicago is without Jalen Smith (calf).",
       "picks": [
-        {"source": "PickDawgz", "side": "fav", "bet": "BOS -11.5 (-115)", "price": "BOS -581", "note": "Hottest team in the league; Bulls on zero days' rest"},
-        {"source": "Capper's Picks (AI)", "side": "fav", "bet": "Celtics to win (no spread pick; projects a 10-point win vs -11.5)", "price": "BOS -561", "note": "Model likes Boston by 10; won last 3 meetings by 22.7 avg"},
-        {"source": "BettingNews (model)", "side": "fav", "bet": "Edge on CHI +11.5 (model line BOS -6)", "price": "BOS 65% (model)", "note": "Projects Boston by 6, so the dog covers the spread"},
-        {"source": "Dimers", "side": "fav", "bet": "CHI +11.5 (-104), top edge of the night", "price": "BOS 79.9% to win", "note": "Model gives Bulls +11.5 55.7% to cover, a 4.7% edge"}
+        {
+          "source": "SI Betting",
+          "side": "fav",
+          "bet": "BOS -11.5 (-110); best bet Payton Pritchard over 14.5 pts (-128)",
+          "price": "BOS -581",
+          "note": "Win streak; Bulls on a back-to-back, 4 losses in 5"
+        },
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "BOS -11.5",
+          "note": "Net rating +10.7 vs -3.0; Bulls on zero rest, Jalen Smith out"
+        },
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "Celtics win (no spread pick)",
+          "price": "BOS -560 (FanDuel); 78.4% to win",
+          "note": "Projection only, no reasoning given"
+        },
+        {
+          "source": "PickDawgz",
+          "side": "fav",
+          "bet": "BOS -11.5 (-115)",
+          "price": "BOS -581",
+          "note": "Hottest team in the league; Bulls on zero days' rest"
+        },
+        {
+          "source": "Capper's Picks (AI)",
+          "side": "fav",
+          "bet": "Celtics to win (no spread pick; projects a 10-point win vs -11.5)",
+          "price": "BOS -561",
+          "note": "Model likes Boston by 10; won last 3 meetings by 22.7 avg"
+        },
+        {
+          "source": "BettingNews (model)",
+          "side": "fav",
+          "bet": "Edge on CHI +11.5 (model line BOS -6)",
+          "price": "BOS 65% (model)",
+          "note": "Projects Boston by 6, so the dog covers the spread"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "CHI +11.5 (-104), top edge of the night",
+          "price": "BOS 79.9% to win",
+          "note": "Model gives Bulls +11.5 55.7% to cover, a 4.7% edge"
+        }
       ],
       "scores": [
-        {"source": "Capper's Picks (AI)", "fav": 110, "dog": 100},
-        {"source": "BettingNews (model)", "fav": 117, "dog": 111}
+        {
+          "source": "Predictem",
+          "fav": 122,
+          "dog": 106
+        },
+        {
+          "source": "Capper's Picks (AI)",
+          "fav": 110,
+          "dog": 100
+        },
+        {
+          "source": "BettingNews (model)",
+          "fav": 117,
+          "dog": 111
+        }
       ],
       "injuries": {
         "fav": [
-          {"player": "Devin Carter", "status": "Questionable", "note": "right wrist sprain (PickDawgz and Capper's Picks, Dec 29); Hoops Nightly lists no Celtics injuries"}
+          {
+            "player": "Devin Carter",
+            "status": "Questionable",
+            "note": "right wrist sprain (official NBA report 6 AM ET Dec 30; SI Betting and Predictem Dec 30)"
+          }
         ],
         "dog": [
-          {"player": "Jalen Smith", "status": "Out", "note": "left calf, est. return Jan 4 (Hoops Nightly; PickDawgz Dec 29 says ruled out; Capper's Picks lists questionable)"},
-          {"player": "Nic Claxton", "status": "Probable", "note": "foot (Capper's Picks Dec 29; Hoops Nightly: day-to-day)"},
-          {"player": "Zach Collins", "status": "Questionable", "note": "illness (Capper's Picks Dec 29 only)"}
+          {
+            "player": "Jalen Smith",
+            "status": "Out",
+            "note": "calf; to be re-evaluated next week (Predictem Dec 30; Hoops Nightly est. return Jan 4)"
+          },
+          {
+            "player": "Nic Claxton",
+            "status": "Probable",
+            "note": "foot (Capper's Picks Dec 29; Hoops Nightly: day-to-day)"
+          },
+          {
+            "player": "Zach Collins",
+            "status": "Questionable",
+            "note": "illness (Capper's Picks Dec 29 only)"
+          }
         ],
-        "note": "Night-before statuses from previews published Dec 29; the official NBA report will update on game day."
-      }
-    ,
+        "note": "Chicago had not submitted its official report as of the 6 AM ET Dec 30 report (SI Betting also says so), so Bulls statuses come from previews. SI Betting says the Celtics are otherwise fully healthy."
+      },
       "sources": [
-        {"site": "PickDawgz", "url": "https://pickdawgz.com/nba-picks/celtics-vs-bulls-prediction-12-30-2026-nba-picks-today/"},
-        {"site": "Capper's Picks", "url": "https://www.capperspicks.com/free-picks/ai/boston-celtics-at-chicago-bulls-pick-nba-prediction-preview-odds-12-30-2026/"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nba/matchup/2026-12-30-boston_celtics-chicago_bulls-n-1/"},
-        {"site": "Dimers", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-30-2026-ac"},
-        {"site": "Hoops Nightly", "url": "https://hoopsnightly.com/games/2026-12-30-bos-at-chi"}
+        {
+          "site": "SI Betting",
+          "url": "https://www.si.com/betting/celtics-vs-bulls-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-30-2026"
+        },
+        {
+          "site": "Yahoo Sports (Action Network)",
+          "url": "https://sports.yahoo.com/betting/articles/celtics-vs-bulls-prediction-pick-142453956.html"
+        },
+        {
+          "site": "FanDuel Research",
+          "url": "https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026"
+        },
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/celtics-at-bulls-picks-nba-best-bet-for-wednesday-night/"
+        },
+        {
+          "site": "PickDawgz",
+          "url": "https://pickdawgz.com/nba-picks/celtics-vs-bulls-prediction-12-30-2026-nba-picks-today/"
+        },
+        {
+          "site": "Capper's Picks",
+          "url": "https://www.capperspicks.com/free-picks/ai/boston-celtics-at-chicago-bulls-pick-nba-prediction-preview-odds-12-30-2026/"
+        },
+        {
+          "site": "BettingNews",
+          "url": "https://www.bettingnews.com/nba/matchup/2026-12-30-boston_celtics-chicago_bulls-n-1/"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/nba-best-bets-12-30-2026-ac"
+        },
+        {
+          "site": "Hoops Nightly",
+          "url": "https://hoopsnightly.com/games/2026-12-30-bos-at-chi"
+        }
       ]
     }
   },
-  "notes": "Evening (night-before) pass written Dec 29 at 10:41 PM PT; the 9:41 AM PT morning run will refresh it. Only one game is covered: BOS @ CHI (Watch list, score 20). No other game is tracked or scores over 20. None of the owner's preferred sources (Yahoo/NBC, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) had a preview up yet. Bang The Book and Legion Report previews exist but couldn't be opened. Two decisions: (1) BettingNews lists BOS -188 next to a -581 book line and a 25-8 record (other sources say 24-8), so its price is shown as the model's 65% only. (2) Picks that back Chicago against the spread still expect Boston to win, so side = fav; the spread lean is in bet. Jalen Smith's status differs between sources; Out is used, from two of three."
+  "notes": "Morning game-day refresh (9:41 AM PT run) of the Dec 29 night-before pass. Only one game is covered: BOS @ CHI (Watch list, score 20); no other game is tracked or scores over 20. Added SI Betting, Yahoo/Action Network, FanDuel Research (numberFire) and Predictem, all published Dec 30; kept the four night-before sources. Decisions: (1) Action Network's Matt Moore (on Yahoo) picks only the Under 225.5 and names no winner, so he is in the summary and sources but not the picks tally. (2) SI Betting says a 13-game streak and 25-8 in its body; the slate, Predictem and the box scores give 12 straight and 24-8, which is used. (3) Picks that back Chicago against the spread still expect Boston to win, so side = fav. (4) BettingNews' -188 price is not shown (book line is about -575). Missing: the Action Network page itself, Bang The Book and Sports Betting Dime couldn't be opened or had no preview for this game; NBC Sports had none found. Chicago's official injury report was not yet in at 6 AM ET; check the Final board for updates."
 }
