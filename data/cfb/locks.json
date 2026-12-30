@@ -13030,7 +13030,7 @@
    "kick_pt": "Wed 8:30 AM PT",
    "day_et": "2026-12-30",
    "state": "in",
-   "detail": "11:31 - 3rd",
+   "detail": "6:08 - 3rd",
    "neutral": true,
    "venue": "EverBank Stadium",
    "favorite": "home",
@@ -13434,8 +13434,457 @@
     "updated": "2026-12-30T06:05-08:00"
    },
    "score": {
-    "home": 31,
+    "home": 45,
     "away": 17
+   }
+  }
+ },
+ "401874428": {
+  "at": "2026-12-30T11:01:02-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874428",
+   "kick_utc": "2026-12-30T20:00:00+00:00",
+   "kick_pt": "Wed 12:00 PM PT",
+   "day_et": "2026-12-30",
+   "state": "pre",
+   "detail": "12/30 - 3:00 PM EST",
+   "neutral": true,
+   "venue": "Nissan Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -3.0,
+   "open_spread": -3.0,
+   "line_source": "Draft Kings",
+   "total": 45.5,
+   "fav_ml": -148.0,
+   "movement": 0.0,
+   "home": {
+    "code": 96,
+    "abbr": "UK",
+    "name": "Kentucky",
+    "display": "Kentucky Wildcats",
+    "season": {
+     "off_epa": 0.0683,
+     "off_sr": 0.4849,
+     "def_epa": 0.0721,
+     "def_sr": 0.4649,
+     "games": 12,
+     "ranks": {
+      "off_epa": 60,
+      "off_sr": 22,
+      "def_epa": 96,
+      "def_sr": 121
+     }
+    },
+    "last3": {
+     "off_epa": -0.0105,
+     "off_sr": 0.4674,
+     "def_epa": 0.1582,
+     "def_sr": 0.4817,
+     "games": 3,
+     "ranks": {
+      "off_epa": 88,
+      "off_sr": 35,
+      "def_epa": 122,
+      "def_sr": 121
+     }
+    },
+    "net": -0.0038,
+    "net_rank": 80,
+    "record": "8-4",
+    "last2_results": [
+     "L",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "W"
+    ],
+    "rest": 32,
+    "qb": {
+     "regular": "Kenny Minchey",
+     "dropbacks": 378,
+     "epa_db": 0.049,
+     "rank": 77
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 55,
+     "fpi": 35,
+     "own_net": 80,
+     "cfp": 24
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.467
+   },
+   "away": {
+    "code": 213,
+    "abbr": "PSU",
+    "name": "Penn State",
+    "display": "Penn State Nittany Lions",
+    "season": {
+     "off_epa": 0.0883,
+     "off_sr": 0.4373,
+     "def_epa": -0.0111,
+     "def_sr": 0.4065,
+     "games": 12,
+     "ranks": {
+      "off_epa": 50,
+      "off_sr": 78,
+      "def_epa": 44,
+      "def_sr": 40
+     }
+    },
+    "last3": {
+     "off_epa": 0.1401,
+     "off_sr": 0.4358,
+     "def_epa": 0.0479,
+     "def_sr": 0.3743,
+     "games": 3,
+     "ranks": {
+      "off_epa": 37,
+      "off_sr": 73,
+      "def_epa": 71,
+      "def_sr": 14
+     }
+    },
+    "net": 0.0995,
+    "net_rank": 38,
+    "record": "7-5",
+    "last2_results": [
+     "L",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "W"
+    ],
+    "rest": 31,
+    "qb": {
+     "regular": "Rocco Becht",
+     "dropbacks": 352,
+     "epa_db": 0.164,
+     "rank": 40
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 29,
+     "fpi": 27,
+     "own_net": 38
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.533
+   },
+   "fav": 96,
+   "dog": 213,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 14 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UK last-3 top 25 in 0 of 4 \u00b7 \u2717 PSU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 UK season outside 1-69: Def EPA allowed #96, Def success allowed #121 \u00b7 \u2713 PSU season top 25 in none"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "PSU: consensus #29, ESPN FPI #27"
+     }
+    ],
+    "fails": [
+     "Score 14 (watch list from 18, qualifies at 28)"
+    ],
+    "hero": {
+     "score": 14,
+     "band": "red",
+     "parts": {
+      "fav_strength": 1,
+      "dog_weakness": 7,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 1
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for UK yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC30PSUUK",
+    "fav_prob": 0.585,
+    "bid": 0.58,
+    "ask": 0.59
+   },
+   "locked_at": "2026-12-30T11:01:02-08:00",
+   "readout": {
+    "matchup": "PSU @ UK",
+    "fav": "UK",
+    "dog": "PSU",
+    "summary": "No track (hero 14): off the tracked list on score; a readout because every bowl game gets one. Music City Bowl in Nashville, a near pick'em: Kentucky opened -3, reached -5 (VSiN, Circa Dec 28) and fell to about -1 after reports (ESPN, LEX18, Dec 29) that QB Kenny Minchey will enter the portal and miss the game, so true freshman Matt Ponatoski would make his first start; coach Will Stein said Minchey was cleared and would not confirm. Penn State is without LB Tony Rojas, CB Audavion Collins, TE Andrew Rappleyea, C Brock Riker and G Cooper Cousins, likely OT Anthony Donkoh and WR Chase Sowell, but QB Rocco Becht plays. Picks written before the QB news lean Kentucky (CBS, VSiN, Oddspedia, Cappers, Pickswise, Dimers); since it, The Spread and all three Nittany Lions Wire writers back Penn State. ESPN FPI gives Penn State 53%.",
+    "picks": [
+     {
+      "source": "CBS Sports",
+      "side": "fav",
+      "bet": "Kentucky -4.5",
+      "note": "More players taking part; Penn State rebuilding (Dec 29)"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "fav",
+      "bet": "Kentucky -5",
+      "note": "Better team vs stronger schedule; before Minchey news (Dec 28)"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Kentucky -3.5; Kentucky ML; Under 44.5 (best bet)",
+      "price": "UK -150 / PSU +130",
+      "note": "Availability; Penn State OL problems (Dec 22)"
+     },
+     {
+      "source": "Cappers Picks",
+      "side": "fav",
+      "bet": "Kentucky -3 (27-23)",
+      "price": "UK -156 / PSU +128",
+      "note": "Penn State secondary; Skinner as RB backup (Dec 24)"
+     },
+     {
+      "source": "Pickswise (Aaron Taylor)",
+      "side": "fav",
+      "bet": "Over 45 (27-24 Kentucky)",
+      "note": "Assumed both starting QBs play; undated"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Kentucky (model)",
+      "price": "UK 53.6%",
+      "note": "Model, 23-21 (updated Dec 29)"
+     },
+     {
+      "source": "The Spread",
+      "side": "dog",
+      "bet": "Penn State ML (+100); Becht 175+ pass yards",
+      "price": "UK -120 / PSU +100",
+      "note": "Kentucky QB uncertainty, third-down D 135th (Dec 29)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "dog",
+      "bet": "Penn State +3",
+      "note": "Stats-only pick (Dec 21)"
+     },
+     {
+      "source": "Nittany Lions Wire (via Yahoo Sports)",
+      "side": "dog",
+      "bet": "Penn State, 3 of 3 staff",
+      "note": "Kentucky without Minchey (Dec 29)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 24,
+      "dog": 17
+     },
+     {
+      "source": "Cappers Picks",
+      "fav": 27,
+      "dog": 23
+     },
+     {
+      "source": "Pickswise",
+      "fav": 27,
+      "dog": 24
+     },
+     {
+      "source": "Dimers",
+      "fav": 23,
+      "dog": 21
+     },
+     {
+      "source": "Nittany Lions Wire (McGuire)",
+      "fav": 17,
+      "dog": 23
+     },
+     {
+      "source": "Nittany Lions Wire (White)",
+      "fav": 24,
+      "dog": 27
+     },
+     {
+      "source": "Nittany Lions Wire (Sheppard)",
+      "fav": 20,
+      "dog": 24
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Kenny Minchey",
+       "status": "Out (reported)",
+       "note": "starting QB; expected to enter the portal and miss the game per ESPN sources and LEX18 (Dec 29); Stein said he was cleared"
+      },
+      {
+       "player": "Matt Ponatoski",
+       "status": "Expected starter",
+       "note": "true freshman QB, first career start (ESPN, On3, Dec 29)"
+      },
+      {
+       "player": "CJ Baxter",
+       "status": "Questionable",
+       "note": "RB; ankle, uncertain (Dec 29)"
+      },
+      {
+       "player": "Jason Patterson",
+       "status": "Injured",
+       "note": "RB (Oddspedia, Dec 22)"
+      },
+      {
+       "player": "Lance Heard",
+       "status": "Monitor",
+       "note": "LT; named one to watch (Pickswise)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Tony Rojas",
+       "status": "Out",
+       "note": "LB; opted out (Dec 29)"
+      },
+      {
+       "player": "Audavion Collins",
+       "status": "Out",
+       "note": "CB (Dec 29)"
+      },
+      {
+       "player": "Andrew Rappleyea",
+       "status": "Out",
+       "note": "TE; pursuing the NFL (Dec 29)"
+      },
+      {
+       "player": "Anthony Donkoh",
+       "status": "Out",
+       "note": "OT; declared for the draft, not expected to play (On3, Dec 29)"
+      },
+      {
+       "player": "Brock Riker",
+       "status": "Out",
+       "note": "C; surgery (The Spread, Dec 29)"
+      },
+      {
+       "player": "Cooper Cousins",
+       "status": "Out",
+       "note": "G; surgery (The Spread, Dec 29)"
+      },
+      {
+       "player": "Chase Sowell",
+       "status": "Questionable",
+       "note": "WR; ankle, game-time decision (Pickswise); On3 says not expected to play (Dec 29)"
+      },
+      {
+       "player": "Koby Howard, Max Granville",
+       "status": "Out",
+       "note": "WR and DL reported out (Cappers Picks, Dec 24; team not stated)"
+      }
+     ],
+     "note": "No official availability report found; statuses from previews and reports. Kentucky has not announced its starting QB."
+    },
+    "sources": [
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/penn-state-kentucky-prediction-pick-odds-spread-where-to-watch-live-music-city-bowl/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/penn-state-vs-kentucky-prediction-music-city-bowl-december-30-2026/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/music-city-bowl-odds"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/penn-state-nittany-lions-vs-kentucky-wildcats-betting-prediction-12-30-2026/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_18_uk_psu"
+     },
+     {
+      "site": "The Spread",
+      "url": "https://www.thespread.com/ncaaf-articles/penn-state-vs-kentucky-prediction-december-30-2026/"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/penn-state-nittany-lions-vs-kentucky-wildcats-prediction-12-30-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Yahoo Sports (Nittany Lions Wire)",
+      "url": "https://sports.yahoo.com/college-football/articles/music-city-bowl-final-score-205511896.html"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://fanduel.com/research/kentucky-vs-penn-state-music-city-bowl-college-football-odds-picks-best-bets-for-12-30-2026"
+     },
+     {
+      "site": "Saturday Down South (ESPN FPI)",
+      "url": "https://saturdaydownsouth.com/news/college-football/espns-fpi-predicts-the-outcome-of-kentucky-vs-penn-state-in-the-music-city-bowl/"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/college-football/games/kentucky-penn-state-college-football-2026-12-30-1500/picks/"
+     },
+     {
+      "site": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50914241/sources-kentucky-kenny-minchey-likely-miss-bowl-transfer"
+     },
+     {
+      "site": "On3",
+      "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/massive-music-city-bowl-change-kentuckys-starting-qb-is-out-vs-penn-state-report-says/"
+     }
+    ],
+    "updated": "2026-12-30T06:05-08:00"
    }
   }
  }
