@@ -1,460 +1,16 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-29T17:16:40-08:00",
- "built_label": "Tue Dec 29, 5:16 PM PT",
+ "built_at": "2026-12-29T19:47:28-08:00",
+ "built_label": "Tue Dec 29, 7:47 PM PT",
  "games": [
-  {
-   "id": "401874425",
-   "kick_utc": "2026-12-29T22:30:00+00:00",
-   "kick_pt": "Tue 2:30 PM PT",
-   "day_et": "2026-12-29",
-   "state": "in",
-   "detail": "End of 3rd",
-   "neutral": true,
-   "venue": "Camping World Stadium",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -5.5,
-   "open_spread": 2.5,
-   "line_source": "DraftKings",
-   "total": 48.5,
-   "fav_ml": -218.0,
-   "movement": 8.0,
-   "home": {
-    "code": 228,
-    "abbr": "CLEM",
-    "name": "Clemson",
-    "display": "Clemson Tigers",
-    "season": {
-     "off_epa": -0.0864,
-     "off_sr": 0.3985,
-     "def_epa": -0.099,
-     "def_sr": 0.3852,
-     "games": 12,
-     "ranks": {
-      "off_epa": 131,
-      "off_sr": 120,
-      "def_epa": 15,
-      "def_sr": 13
-     }
-    },
-    "last3": {
-     "off_epa": -0.0831,
-     "off_sr": 0.3935,
-     "def_epa": -0.1322,
-     "def_sr": 0.3476,
-     "games": 3,
-     "ranks": {
-      "off_epa": 108,
-      "off_sr": 106,
-      "def_epa": 17,
-      "def_sr": 4
-     }
-    },
-    "net": 0.0126,
-    "net_rank": 74,
-    "record": "8-4",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "L",
-     "W",
-     "W"
-    ],
-    "rest": 31,
-    "qb": {
-     "regular": "Tait Reynolds",
-     "dropbacks": 269,
-     "epa_db": -0.141,
-     "rank": 132
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 57,
-     "fpi": 48,
-     "own_net": 74
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.386
-   },
-   "away": {
-    "code": 197,
-    "abbr": "OKST",
-    "name": "Oklahoma St",
-    "display": "Oklahoma State Cowboys",
-    "season": {
-     "off_epa": 0.2029,
-     "off_sr": 0.5006,
-     "def_epa": 0.063,
-     "def_sr": 0.4336,
-     "games": 12,
-     "ranks": {
-      "off_epa": 12,
-      "off_sr": 12,
-      "def_epa": 92,
-      "def_sr": 76
-     }
-    },
-    "last3": {
-     "off_epa": 0.1165,
-     "off_sr": 0.4459,
-     "def_epa": 0.0821,
-     "def_sr": 0.4266,
-     "games": 3,
-     "ranks": {
-      "off_epa": 45,
-      "off_sr": 59,
-      "def_epa": 88,
-      "def_sr": 67
-     }
-    },
-    "net": 0.1399,
-    "net_rank": 24,
-    "record": "8-4",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "L",
-     "W",
-     "W"
-    ],
-    "rest": 30,
-    "qb": {
-     "regular": "Drew Mestemaker",
-     "dropbacks": 449,
-     "epa_db": 0.285,
-     "rank": 16
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 21,
-     "fpi": 27,
-     "own_net": 24
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.614
-   },
-   "fav": 228,
-   "dog": 197,
-   "scoring": {
-    "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 18 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 CLEM last-3 top 25 in 2 of 4 \u00b7 \u2717 OKST last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 CLEM season outside 1-69: Off EPA/play #131, Off success #120 \u00b7 \u2717 OKST season top 25: Off EPA/play #12, Off success #12"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "OKST: consensus #21, ESPN FPI #27"
-     }
-    ],
-    "fails": [
-     "Watch list: score 18 (qualifies at 28)"
-    ],
-    "hero": {
-     "score": 18,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 5,
-      "dog_weakness": 6,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "Watch list",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for CLEM yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": true,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC29OKSTCLEM",
-    "fav_prob": 0.655,
-    "bid": 0.65,
-    "ask": 0.66
-   },
-   "locked_at": "2026-12-29T13:30:58-08:00",
-   "readout": {
-    "matchup": "OKST @ CLEM",
-    "fav": "CLEM",
-    "dog": "OKST",
-    "summary": "Watch list (hero 18), Pop-Tarts Bowl in Orlando. The line flipped from Oklahoma State -1.5 to Clemson -2.5 (-110, total 51-51.5) after Cowboys QB Drew Mestemaker opted out; true freshman Broderick Vehrs makes his first start. Most betting previews lean Clemson: VSiN (Clemson -2, 1.5 units), CFN's Fiutak (27-24), Oddspedia (24-20), Doc's Sports and Dimers (60.8%) point to Clemson's top-15 defense (11th in adjusted EPA allowed) and run game against a defense ranked 95th-120th. The models split the other way: SP+ gives Oklahoma State 77% (32-20) and ESPN Analytics 60.7%; ESPN's Zinno and Capper's Picks also back the Cowboys, citing RB Caleb Hawkins (back from a hand injury) and Clemson's losses: CB Ashton Hampton and DE Will Heldt opted out, LT Brayden Jacobs and RB Jarvis Green are hurt. LB Sammy Brown says he will play.",
-    "picks": [
-     {
-      "source": "VSiN",
-      "side": "fav",
-      "bet": "Clemson -2 (1.5 units)",
-      "price": "CLEM -2.5 (-110)",
-      "note": "Clemson D 11th adj. EPA allowed; OSU D 95th (Dec 27)"
-     },
-     {
-      "source": "College Football News (Fiutak, via Heavy)",
-      "side": "fav",
-      "bet": "Clemson 27-24 (ATS confidence 1 of 5)",
-      "note": "OSU run defense 100th; Clemson 8-0 rushing 135+ (Dec 24)"
-     },
-     {
-      "source": "Oddspedia",
-      "side": "fav",
-      "bet": "Clemson -2.5 (best bet); Under 51.5; Clemson ML",
-      "price": "CLEM -130 / OKST +110",
-      "note": "Clemson defense vs Oklahoma State's backup QB (Dec 21)"
-     },
-     {
-      "source": "Doc's Sports",
-      "side": "fav",
-      "bet": "Clemson -2.5",
-      "note": "OSU allows 30.9 ppg (120th); Clemson 19.4 (Dec 21)"
-     },
-     {
-      "source": "Dimers",
-      "side": "fav",
-      "bet": "Clemson (model)",
-      "price": "CLEM 60.8%",
-      "note": "Model projection; pro bets paywalled"
-     },
-     {
-      "source": "SI (Pat Forde, via Heavy)",
-      "side": "fav",
-      "bet": "Clemson 21-20",
-      "note": "Low-scoring defensive grind (Dec 14)"
-     },
-     {
-      "source": "ACC Network (Gramlich, via Heavy)",
-      "side": "fav",
-      "bet": "Clemson",
-      "note": "OSU QB uncertainty; Pearman's late spark (Dec 20)"
-     },
-     {
-      "source": "ACC Network (Mac Lain, via Heavy)",
-      "side": "fav",
-      "bet": "Clemson",
-      "note": "Pearman a pre-snap difference-maker (Dec 20)"
-     },
-     {
-      "source": "USA TODAY panel (via Heavy)",
-      "side": "fav",
-      "bet": "Clemson, 4-3 vote",
-      "note": "Seven-analyst panel"
-     },
-     {
-      "source": "ESPN (Mark Zinno, via Heavy)",
-      "side": "dog",
-      "bet": "Oklahoma State +2.5 (best bet)",
-      "note": "Vehrs knows Morris's system, mobile (Dec 22)"
-     },
-     {
-      "source": "The Athletic panel (via Heavy)",
-      "side": "dog",
-      "bet": "Oklahoma State, 7-4 vote",
-      "note": "Eleven-analyst panel"
-     },
-     {
-      "source": "Capper's Picks",
-      "side": "dog",
-      "bet": "Oklahoma State ATS (Cowboys +/-; page lists both -1.5 and -2.5)",
-      "note": "OSU allowed 14 sacks; Clemson 32.4% on third down (Dec 22)"
-     },
-     {
-      "source": "ESPN SP+ (via SI)",
-      "side": "dog",
-      "bet": "Oklahoma State (model)",
-      "price": "OKST 77%",
-      "note": "Model projection (Dec 22)"
-     },
-     {
-      "source": "ESPN Analytics (via SI)",
-      "side": "dog",
-      "bet": "Oklahoma State (model)",
-      "price": "OKST 60.7%",
-      "note": "Model projection (Dec 22)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "College Football News (Fiutak)",
-      "fav": 27,
-      "dog": 24
-     },
-     {
-      "source": "Oddspedia",
-      "fav": 24,
-      "dog": 20
-     },
-     {
-      "source": "SI (Pat Forde, via Heavy)",
-      "fav": 21,
-      "dog": 20
-     },
-     {
-      "source": "Dimers",
-      "fav": 28,
-      "dog": 23
-     },
-     {
-      "source": "Capper's Picks",
-      "fav": 28,
-      "dog": 34
-     },
-     {
-      "source": "ESPN SP+ (via SI)",
-      "fav": 20,
-      "dog": 32
-     },
-     {
-      "source": "CFBAnalytics (via SI)",
-      "fav": 23,
-      "dog": 31
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Ashton Hampton",
-       "status": "Out",
-       "note": "CB, ACC DPOY; opted out (Heavy, Dec 23)"
-      },
-      {
-       "player": "Will Heldt",
-       "status": "Out",
-       "note": "DE; opted out (Heavy, Dec 23)"
-      },
-      {
-       "player": "Brayden Jacobs",
-       "status": "Out",
-       "note": "LT; injured (Heavy, Dec 23)"
-      },
-      {
-       "player": "Jarvis Green",
-       "status": "Out",
-       "note": "RB; injured/unavailable (Heavy, Dec 23)"
-      },
-      {
-       "player": "Tait Reynolds",
-       "status": "Out",
-       "note": "knee (Capper's Picks, Dec 22)"
-      },
-      {
-       "player": "Sammy Brown",
-       "status": "Playing",
-       "note": "LB; confirmed he will play (VSiN / Heavy, Dec 27)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Drew Mestemaker",
-       "status": "Out",
-       "note": "QB; opted out for NFL Draft; Broderick Vehrs expected to start (Heavy, Dec 23)"
-      },
-      {
-       "player": "Caleb Hawkins",
-       "status": "Expected to play",
-       "note": "RB, 1,339 yds; recovered from hand injury, heavy workload expected (Heavy, Dec 27)"
-      },
-      {
-       "player": "Justin Bowick",
-       "status": "Unknown",
-       "note": "leading WR; 'worth monitoring', no status (Capper's Picks, Dec 22)"
-      },
-      {
-       "player": "Tate Romney, Carson Kolb, Landon Dean",
-       "status": "Uncertain",
-       "note": "availability concerns, no status given (Heavy, Dec 27)"
-      }
-     ],
-     "note": "No official availability report found; statuses from previews dated Dec 21-27. OSU OC Sean Brophy left for Arizona State; Eric Morris calls plays."
-    },
-    "sources": [
-     {
-      "site": "Oddspedia",
-      "url": "https://oddspedia.com/insights/college-football/pop-tarts-bowl-odds"
-     },
-     {
-      "site": "Doc's Sports",
-      "url": "https://www.docsports.com/free-picks/football/2026/oklahoma-state-cowboys-vs-clemson-tigers-prediction-12-29-2026-college-football-picks-best-bets-odds.html"
-     },
-     {
-      "site": "Heavy (analyst roundup)",
-      "url": "https://heavy.com/sports/college-football/clemson-tigers/drew-mestemakers-opt-out-flipped-the-spread-yet-analysts-still-cant-agree-on-clemson-vs-oklahoma-state/"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/cfb/predictions/2026_18_clem_okst"
-     },
-     {
-      "site": "Capper's Picks",
-      "url": "https://www.capperspicks.com/free-picks/college-football/oklahoma-state-cowboys-vs-clemson-tigers-betting-prediction-12-29-2026/"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/oklahoma-state-vs-clemson-prediction-pop-tarts-bowl-december-29-2026/"
-     },
-     {
-      "site": "Heavy (CFN projection)",
-      "url": "https://heavy.com/sports/college-football/clemson-tigers/physical-grind-and-potential-firefight-in-clemson-vs-oklahoma-state-pop-tarts-bowl/"
-     },
-     {
-      "site": "SI (Clemson analytics)",
-      "url": "https://www.si.com/college/clemson/football/what-advanced-analytics-say-about-clemson-s-pop-tarts-bowl-matchup"
-     }
-    ],
-    "updated": "2026-12-29T06:05-08:00"
-   },
-   "score": {
-    "home": 13,
-    "away": 34
-   }
-  },
   {
    "id": "401874426",
    "kick_utc": "2026-12-30T02:00:00+00:00",
    "kick_pt": "Tue 6:00 PM PT",
    "day_et": "2026-12-29",
-   "state": "pre",
-   "detail": "12/29 - 9:00 PM EST",
+   "state": "in",
+   "detail": "Halftime",
    "neutral": true,
    "venue": "Alamodome",
    "favorite": "home",
@@ -842,6 +398,10 @@
      }
     ],
     "updated": "2026-12-29T06:05-08:00"
+   },
+   "score": {
+    "home": 17,
+    "away": 10
    }
   },
   {
@@ -1061,6 +621,172 @@
     "fav_prob": 0.815,
     "bid": 0.81,
     "ask": 0.82
+   },
+   "readout": {
+    "matchup": "LOU @ AUB",
+    "fav": "AUB",
+    "dog": "LOU",
+    "summary": "No track (hero 16): off the tracked list on score; a readout because every bowl game gets one (postseason rule). Gator Bowl in Jacksonville. The line moved from Auburn -1.5 at open to -14 (Auburn about -440 to -480) after Louisville lost QB Lincoln Kienholz (out), RB Isaac Brown (injured), leading WR Tre Richardson and edge Clev Lubin (opted out); about eight Cardinals starters are expected to miss, and Davin Wydner and Briggs Cherry may share QB. Auburn is close to full strength with QB Byrum Brown playing after a four-game win streak that included Georgia and Alabama. Most picks back Auburn (Oddspedia 31-17, Roundtable/Yahoo 34-14, Dimers 84% at 33-17), but the value bettors split: VSiN, The Spread and Cappers Picks take Louisville plus the points, calling the move an overreaction for a team whose four losses were all by three. ESPN FPI (pre-move) favored Louisville 58%.",
+    "picks": [
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Auburn -7.5 (best bet); Auburn ML; Under 50.5",
+      "price": "AUB -280 / LOU +230",
+      "note": "QB edge; Louisville personnel losses (Dec 22)"
+     },
+     {
+      "source": "Roundtable (via Yahoo Sports)",
+      "side": "fav",
+      "bet": "Auburn 34-14",
+      "note": "Louisville without eight starters, inexperienced QB (Dec 24)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "Auburn -7.5",
+      "note": "Stats-only pick (Dec 21)"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Auburn (model, win and cover)",
+      "price": "AUB 84.4% (ML -440)",
+      "note": "Model projection at Auburn -14 (updated Dec 29)"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "dog",
+      "bet": "Louisville +10.5",
+      "note": "Line moved too far; Brohm teams play up (Dec 28)"
+     },
+     {
+      "source": "The Spread",
+      "side": "dog",
+      "bet": "Louisville +14 (-112); Under 50",
+      "price": "AUB -480 / LOU +365",
+      "note": "All four Louisville losses by three; spread only (Dec 29)"
+     },
+     {
+      "source": "Cappers Picks",
+      "side": "dog",
+      "bet": "Louisville +7.5 (28-24)",
+      "note": "Market over-adjusted; Auburn allowed 41 sacks (Dec 24)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 31,
+      "dog": 17
+     },
+     {
+      "source": "Roundtable (via Yahoo Sports)",
+      "fav": 34,
+      "dog": 14
+     },
+     {
+      "source": "Dimers",
+      "fav": 33,
+      "dog": 17
+     },
+     {
+      "source": "Cappers Picks",
+      "fav": 24,
+      "dog": 28
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Bryce Deas",
+       "status": "Injured",
+       "note": "LB; main Auburn concern, not in pads Sunday (The Spread, Dec 29)"
+      },
+      {
+       "player": "De'Marcus Riddick",
+       "status": "Injured",
+       "note": "LB (Cappers Picks, Dec 24)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Lincoln Kienholz",
+       "status": "Out",
+       "note": "starting QB; lower-leg injury (The Spread, Dec 29; Auburn Wire, Dec 29)"
+      },
+      {
+       "player": "Isaac Brown",
+       "status": "Out",
+       "note": "RB; hurt in the regular-season finale (VSiN, Dec 28)"
+      },
+      {
+       "player": "Tre Richardson",
+       "status": "Out",
+       "note": "WR, leading receiver; opted out for the draft (Dec 29)"
+      },
+      {
+       "player": "Clev Lubin",
+       "status": "Out",
+       "note": "edge, sack leader; opted out (Dec 29)"
+      },
+      {
+       "player": "Ben Perry",
+       "status": "Out",
+       "note": "LB (The Spread, Dec 29)"
+      },
+      {
+       "player": "Tayon Holloway",
+       "status": "Out",
+       "note": "CB (The Spread, Dec 29)"
+      },
+      {
+       "player": "Jaleel Skinner, Eryx Daugherty",
+       "status": "Out",
+       "note": "opt-outs listed by Cappers Picks (Dec 24)"
+      }
+     ],
+     "note": "No official availability report found. Louisville QB starter not named as of Tuesday (Wydner and Cherry expected to play). Auburn: no opt-outs beyond transfer-portal entrants."
+    },
+    "sources": [
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/gator-bowl-odds"
+     },
+     {
+      "site": "Yahoo Sports (Roundtable)",
+      "url": "https://sports.yahoo.com/college-football/articles/gator-bowl-auburn-vs-louisville-150924521.html"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/louisville-cardinals-vs-auburn-tigers-prediction-12-30-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_18_aub_lou"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/louisville-vs-auburn-prediction-gator-bowl-december-30-2026/"
+     },
+     {
+      "site": "The Spread",
+      "url": "https://www.thespread.com/ncaaf-articles/louisville-vs-auburn-odds-preview-december-30-2026/"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/louisville-cardinals-vs-auburn-tigers-betting-prediction-12-30-2026/"
+     },
+     {
+      "site": "Saturday Down South (ESPN FPI)",
+      "url": "https://saturdaydownsouth.com/news/college-football/espns-fpi-predicts-the-outcome-of-auburn-vs-louisville-in-the-gator-bowl/"
+     },
+     {
+      "site": "Yahoo Sports (Auburn Wire)",
+      "url": "https://sports.yahoo.com/college-football/articles/auburn-not-overlooking-louisville-quarterbacks-195227981.html"
+     }
+    ],
+    "updated": "2026-12-29T20:40-08:00"
    }
   },
   {
@@ -1275,6 +1001,193 @@
     "fav_prob": 0.525,
     "bid": 0.52,
     "ask": 0.53
+   },
+   "readout": {
+    "matchup": "PSU @ UK",
+    "fav": "UK",
+    "dog": "PSU",
+    "summary": "No track (hero 14): off the tracked list on score; a readout because every bowl game gets one. Music City Bowl in Nashville, a near pick'em: Kentucky opened -3, reached -4.5 and has fallen to about -1 after reports that QB Kenny Minchey will enter the portal and not play (true freshman Matt Ponatoski likely starts); RB CJ Baxter is uncertain (ankle). Penn State (7-5, four straight conference losses) is without LB Tony Rojas, CB Audavion Collins, TE Andrew Rappleyea, C Brock Riker, G Cooper Cousins and OT Anthony Donkoh, but QB Rocco Becht plays. Earlier betting picks leaned Kentucky (CBS, Oddspedia 24-17, Cappers 27-24, Dimers 54%); the newer QB news flipped others to Penn State (The Spread ML, all three Nittany Lions Wire scores). ESPN FPI gives Penn State 53%.",
+    "picks": [
+     {
+      "source": "CBS Sports",
+      "side": "fav",
+      "bet": "Kentucky -4.5",
+      "note": "More players taking part; Penn State rebuilding (Dec 29)"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Kentucky -3.5; Kentucky ML; Under 44.5 (best bet)",
+      "price": "UK -150 / PSU +130",
+      "note": "Availability; Penn State OL problems (Dec 22)"
+     },
+     {
+      "source": "Cappers Picks",
+      "side": "fav",
+      "bet": "Kentucky -3 (27-23)",
+      "price": "UK -156 / PSU +128",
+      "note": "Penn State secondary; Skinner as RB backup (Dec 24)"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Kentucky (model)",
+      "price": "UK 53.6%",
+      "note": "Model, 23-21 (updated Dec 29)"
+     },
+     {
+      "source": "The Spread",
+      "side": "dog",
+      "bet": "Penn State ML (+100); Becht 175+ pass yards",
+      "price": "UK -120 / PSU +100",
+      "note": "Kentucky QB uncertainty, third-down D 135th (Dec 29)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "dog",
+      "bet": "Penn State +3",
+      "note": "Stats-only pick (Dec 21)"
+     },
+     {
+      "source": "Nittany Lions Wire (via Yahoo Sports)",
+      "side": "dog",
+      "bet": "Penn State, 3 of 3 staff",
+      "note": "Kentucky without Minchey (Dec 29)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 24,
+      "dog": 17
+     },
+     {
+      "source": "Cappers Picks",
+      "fav": 27,
+      "dog": 23
+     },
+     {
+      "source": "Dimers",
+      "fav": 23,
+      "dog": 21
+     },
+     {
+      "source": "Nittany Lions Wire (McGuire)",
+      "fav": 17,
+      "dog": 23
+     },
+     {
+      "source": "Nittany Lions Wire (White)",
+      "fav": 24,
+      "dog": 27
+     },
+     {
+      "source": "Nittany Lions Wire (Sheppard)",
+      "fav": 20,
+      "dog": 24
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Kenny Minchey",
+       "status": "Out",
+       "note": "starting QB; reportedly entering the portal, not expected to play (The Spread, Nittany Lions Wire, Dec 29)"
+      },
+      {
+       "player": "CJ Baxter",
+       "status": "Questionable",
+       "note": "RB; ankle, uncertain (Dec 29)"
+      },
+      {
+       "player": "Jason Patterson",
+       "status": "Injured",
+       "note": "RB (Oddspedia, Dec 22)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Tony Rojas",
+       "status": "Out",
+       "note": "LB; opted out (Dec 29)"
+      },
+      {
+       "player": "Audavion Collins",
+       "status": "Out",
+       "note": "CB (Dec 29)"
+      },
+      {
+       "player": "Andrew Rappleyea",
+       "status": "Out",
+       "note": "TE; pursuing the NFL (Dec 29)"
+      },
+      {
+       "player": "Anthony Donkoh",
+       "status": "Out",
+       "note": "OT; declared for the draft (Dec 29)"
+      },
+      {
+       "player": "Brock Riker",
+       "status": "Out",
+       "note": "C; surgery (The Spread, Dec 29)"
+      },
+      {
+       "player": "Cooper Cousins",
+       "status": "Out",
+       "note": "G; surgery (The Spread, Dec 29)"
+      },
+      {
+       "player": "Chase Sowell",
+       "status": "Questionable",
+       "note": "WR; ankle, questionable to doubtful (The Spread, Dec 29)"
+      },
+      {
+       "player": "Koby Howard, Max Granville",
+       "status": "Out",
+       "note": "WR and DL reported out (Cappers Picks, Dec 24; team not stated)"
+      }
+     ],
+     "note": "No official availability report found; statuses from betting previews. Kentucky's starting QB not confirmed by the coach."
+    },
+    "sources": [
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/penn-state-kentucky-prediction-pick-odds-spread-where-to-watch-live-music-city-bowl/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/music-city-bowl-odds"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/penn-state-nittany-lions-vs-kentucky-wildcats-betting-prediction-12-30-2026/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_18_uk_psu"
+     },
+     {
+      "site": "The Spread",
+      "url": "https://www.thespread.com/ncaaf-articles/penn-state-vs-kentucky-prediction-december-30-2026/"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/penn-state-nittany-lions-vs-kentucky-wildcats-prediction-12-30-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Yahoo Sports (Nittany Lions Wire)",
+      "url": "https://sports.yahoo.com/college-football/articles/music-city-bowl-final-score-205511896.html"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://fanduel.com/research/kentucky-vs-penn-state-music-city-bowl-college-football-odds-picks-best-bets-for-12-30-2026"
+     },
+     {
+      "site": "Saturday Down South (ESPN FPI)",
+      "url": "https://saturdaydownsouth.com/news/college-football/espns-fpi-predicts-the-outcome-of-kentucky-vs-penn-state-in-the-music-city-bowl/"
+     }
+    ],
+    "updated": "2026-12-29T20:40-08:00"
    }
   },
   {
@@ -1496,6 +1409,163 @@
     "fav_prob": 0.495,
     "bid": 0.49,
     "ask": 0.5
+   },
+   "readout": {
+    "matchup": "MIA @ UTAH",
+    "fav": "UTAH",
+    "dog": "MIA",
+    "summary": "No track (hero 15): off the tracked list on score; a readout because every postseason game gets one. CFP quarterfinal, Fiesta Bowl. A coin flip: most previews had Miami -1.5 (about -120, total 59.5); the board's current line has Utah -1.5. Utah (13-0, Big 12 champion, 26 days of rest) is led by QB Devon Dampier (45 total TDs, most in the nation); Miami (12-2) needed double overtime to beat Texas Tech and ran for 2.3 yards a carry there, but leads the country in adjusted EPA per play. Picks split: SI Betting (Utah ML), Covers, Sports Betting Dime and Cappers back Utah, citing Miami's pass defense (97th in EPA per dropback); VSiN, Oddspedia and David Pollack back Miami's explosive passing game. Most expect a shootout (Over picks). Utah lists no injuries; Miami RB Javian Mallory is cleared, RB CharMar Brown is out.",
+    "picks": [
+     {
+      "source": "SI Betting (Peter Dewey)",
+      "side": "fav",
+      "bet": "Utah ML",
+      "price": "UTAH +100 / MIA -120",
+      "note": "Miami pass D 97th in EPA; Dampier (Dec 22)"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "fav",
+      "bet": "Utah +1.5; Over 59.5",
+      "price": "UTAH +100 / MIA -120",
+      "note": "Utah 8th in pass success; Miami D 97th (Dec 23)"
+     },
+     {
+      "source": "Sports Betting Dime",
+      "side": "fav",
+      "bet": "Utah +2.5 (31-28)",
+      "price": "UTAH +105 / MIA -125",
+      "note": "Dampier's legs; Miami 6 of 17 on third down (Dec 20)"
+     },
+     {
+      "source": "Cappers Picks",
+      "side": "fav",
+      "bet": "Utah +1.5 (34-31)",
+      "note": "Red-zone TD rate; Miami 28 net rush yards (Dec 26)"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "dog",
+      "bet": "Miami -1.5",
+      "note": "Utah allowed 28 plays of 30+ yards (Dec 28)"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "dog",
+      "bet": "Miami -1.5; Over 59.5 (best bet)",
+      "price": "MIA -120 / UTAH +100",
+      "note": "Mensah and Miami's passing game (Dec 22)"
+     },
+     {
+      "source": "David Pollack (via A to Z Sports)",
+      "side": "dog",
+      "bet": "Miami 34-31",
+      "note": "Expects Mensah to have the last possession (Dec 26)"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "dog",
+      "bet": "Miami (model)",
+      "price": "MIA 53.7%",
+      "note": "Model projection (Dec 20)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Sports Betting Dime",
+      "fav": 31,
+      "dog": 28
+     },
+     {
+      "source": "Cappers Picks",
+      "fav": 34,
+      "dog": 31
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 31,
+      "dog": 34
+     },
+     {
+      "source": "David Pollack (via A to Z Sports)",
+      "fav": 31,
+      "dog": 34
+     },
+     {
+      "source": "VSiN (Makinen projection)",
+      "fav": 29.1,
+      "dog": 30
+     }
+    ],
+    "injuries": {
+     "fav": [],
+     "dog": [
+      {
+       "player": "CharMar Brown",
+       "status": "Out",
+       "note": "RB; right knee (CFP availability report, Dec 29)"
+      },
+      {
+       "player": "OJ Frederique Jr.",
+       "status": "Doubtful",
+       "note": "DB; left shoulder (Dec 29 report)"
+      },
+      {
+       "player": "Joshua Moore",
+       "status": "Probable",
+       "note": "WR; back from upper-body injury (Dec 29 report)"
+      },
+      {
+       "player": "Javian Mallory",
+       "status": "Available",
+       "note": "RB; ankle, off the Dec 29 report after probable Dec 28"
+      }
+     ],
+     "note": "Official CFP availability reports (Dec 28 and Dec 29, via ACC Sports and EssentiallySports): Utah listed no players. Utah DL Kelvin Obot out since early November (season)."
+    },
+    "sources": [
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/miami-vs-utah-prediction-odds-and-key-player-to-watch-for-college-football-playoff-quarterfinal-2026"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/miami-vs-utah-prediction-picks-odds-early-leans-cfp-quarterfinal-2026"
+     },
+     {
+      "site": "Sports Betting Dime",
+      "url": "https://sportsbettingdime.com/news/college-football/opening-miami-vs-utah-odds-fiesta-bowl-betting-line-pick-2026"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/miami-hurricanes-vs-utah-utes-betting-prediction-12-30-2026/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/miami-vs-utah-cfp-prediction-fiesta-bowl-december-30-2026/"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/fiesta-bowl-odds"
+     },
+     {
+      "site": "A to Z Sports",
+      "url": "https://atozsports.com/college-football/miami-hurricanes-news/miami-football-news-fiesta-bowl-vs-utah-utes-game-predictions-former-espn-analyst-david-pollack-picks-hurricanes/"
+     },
+     {
+      "site": "FanDuel Research (numberFire)",
+      "url": "https://fanduel.com/research/miami-fl-vs-utah-fiesta-bowl-college-football-odds-picks-best-bets-12-30-2026"
+     },
+     {
+      "site": "ACC Sports",
+      "url": "https://accsports.com/news/miami-fiesta-bowl-injury-update-oj-frederique-josh-moore/"
+     },
+     {
+      "site": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/ncaa-college-football-news-miami-vs-utah-mario-cristobal-announces-double-injury-update-multiple-out-for-miami-utes-untouched/"
+     }
+    ],
+    "updated": "2026-12-29T20:40-08:00"
    }
   },
   {
@@ -1927,8 +1997,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-26DEC31SMUUCLA",
-    "fav_prob": 0.745,
-    "bid": 0.74,
+    "fav_prob": 0.74,
+    "bid": 0.73,
     "ask": 0.75
    }
   },
@@ -1946,7 +2016,7 @@
    "spread": -3.5,
    "open_spread": 1.5,
    "line_source": "Draft Kings",
-   "total": 66.5,
+   "total": 67.5,
    "fav_ml": -175.0,
    "movement": 5.0,
    "home": {
@@ -3246,9 +3316,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OKLAWIS",
-    "fav_prob": 0.555,
-    "bid": 0.55,
-    "ask": 0.56
+    "fav_prob": 0.565,
+    "bid": 0.56,
+    "ask": 0.57
    }
   },
   {
@@ -3672,9 +3742,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OHIONDSU",
-    "fav_prob": 0.77,
+    "fav_prob": 0.765,
     "bid": 0.76,
-    "ask": 0.78
+    "ask": 0.77
    }
   },
   {
@@ -15947,6 +16017,450 @@
     "home": 35,
     "away": 27
    }
+  },
+  {
+   "id": "401874425",
+   "kick_utc": "2026-12-29T22:30:00+00:00",
+   "kick_pt": "Tue 2:30 PM PT",
+   "day_et": "2026-12-29",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Camping World Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -5.5,
+   "open_spread": 2.5,
+   "line_source": "DraftKings",
+   "total": 48.5,
+   "fav_ml": -218.0,
+   "movement": 8.0,
+   "home": {
+    "code": 228,
+    "abbr": "CLEM",
+    "name": "Clemson",
+    "display": "Clemson Tigers",
+    "season": {
+     "off_epa": -0.0864,
+     "off_sr": 0.3985,
+     "def_epa": -0.099,
+     "def_sr": 0.3852,
+     "games": 12,
+     "ranks": {
+      "off_epa": 131,
+      "off_sr": 120,
+      "def_epa": 15,
+      "def_sr": 13
+     }
+    },
+    "last3": {
+     "off_epa": -0.0831,
+     "off_sr": 0.3935,
+     "def_epa": -0.1322,
+     "def_sr": 0.3476,
+     "games": 3,
+     "ranks": {
+      "off_epa": 108,
+      "off_sr": 106,
+      "def_epa": 17,
+      "def_sr": 4
+     }
+    },
+    "net": 0.0126,
+    "net_rank": 74,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 31,
+    "qb": {
+     "regular": "Tait Reynolds",
+     "dropbacks": 269,
+     "epa_db": -0.141,
+     "rank": 132
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 57,
+     "fpi": 48,
+     "own_net": 74
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.386
+   },
+   "away": {
+    "code": 197,
+    "abbr": "OKST",
+    "name": "Oklahoma St",
+    "display": "Oklahoma State Cowboys",
+    "season": {
+     "off_epa": 0.2029,
+     "off_sr": 0.5006,
+     "def_epa": 0.063,
+     "def_sr": 0.4336,
+     "games": 12,
+     "ranks": {
+      "off_epa": 12,
+      "off_sr": 12,
+      "def_epa": 92,
+      "def_sr": 76
+     }
+    },
+    "last3": {
+     "off_epa": 0.1165,
+     "off_sr": 0.4459,
+     "def_epa": 0.0821,
+     "def_sr": 0.4266,
+     "games": 3,
+     "ranks": {
+      "off_epa": 45,
+      "off_sr": 59,
+      "def_epa": 88,
+      "def_sr": 67
+     }
+    },
+    "net": 0.1399,
+    "net_rank": 24,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "L",
+     "W",
+     "W"
+    ],
+    "rest": 30,
+    "qb": {
+     "regular": "Drew Mestemaker",
+     "dropbacks": 449,
+     "epa_db": 0.285,
+     "rank": 16
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 21,
+     "fpi": 27,
+     "own_net": 24
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.614
+   },
+   "fav": 228,
+   "dog": 197,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 18 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 CLEM last-3 top 25 in 2 of 4 \u00b7 \u2717 OKST last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 CLEM season outside 1-69: Off EPA/play #131, Off success #120 \u00b7 \u2717 OKST season top 25: Off EPA/play #12, Off success #12"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "OKST: consensus #21, ESPN FPI #27"
+     }
+    ],
+    "fails": [
+     "Watch list: score 18 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 18,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 5,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for CLEM yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": true,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC29OKSTCLEM",
+    "fav_prob": 0.655,
+    "bid": 0.65,
+    "ask": 0.66
+   },
+   "locked_at": "2026-12-29T13:30:58-08:00",
+   "readout": {
+    "matchup": "OKST @ CLEM",
+    "fav": "CLEM",
+    "dog": "OKST",
+    "summary": "Watch list (hero 18), Pop-Tarts Bowl in Orlando. The line flipped from Oklahoma State -1.5 to Clemson -2.5 (-110, total 51-51.5) after Cowboys QB Drew Mestemaker opted out; true freshman Broderick Vehrs makes his first start. Most betting previews lean Clemson: VSiN (Clemson -2, 1.5 units), CFN's Fiutak (27-24), Oddspedia (24-20), Doc's Sports and Dimers (60.8%) point to Clemson's top-15 defense (11th in adjusted EPA allowed) and run game against a defense ranked 95th-120th. The models split the other way: SP+ gives Oklahoma State 77% (32-20) and ESPN Analytics 60.7%; ESPN's Zinno and Capper's Picks also back the Cowboys, citing RB Caleb Hawkins (back from a hand injury) and Clemson's losses: CB Ashton Hampton and DE Will Heldt opted out, LT Brayden Jacobs and RB Jarvis Green are hurt. LB Sammy Brown says he will play.",
+    "picks": [
+     {
+      "source": "VSiN",
+      "side": "fav",
+      "bet": "Clemson -2 (1.5 units)",
+      "price": "CLEM -2.5 (-110)",
+      "note": "Clemson D 11th adj. EPA allowed; OSU D 95th (Dec 27)"
+     },
+     {
+      "source": "College Football News (Fiutak, via Heavy)",
+      "side": "fav",
+      "bet": "Clemson 27-24 (ATS confidence 1 of 5)",
+      "note": "OSU run defense 100th; Clemson 8-0 rushing 135+ (Dec 24)"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Clemson -2.5 (best bet); Under 51.5; Clemson ML",
+      "price": "CLEM -130 / OKST +110",
+      "note": "Clemson defense vs Oklahoma State's backup QB (Dec 21)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "Clemson -2.5",
+      "note": "OSU allows 30.9 ppg (120th); Clemson 19.4 (Dec 21)"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Clemson (model)",
+      "price": "CLEM 60.8%",
+      "note": "Model projection; pro bets paywalled"
+     },
+     {
+      "source": "SI (Pat Forde, via Heavy)",
+      "side": "fav",
+      "bet": "Clemson 21-20",
+      "note": "Low-scoring defensive grind (Dec 14)"
+     },
+     {
+      "source": "ACC Network (Gramlich, via Heavy)",
+      "side": "fav",
+      "bet": "Clemson",
+      "note": "OSU QB uncertainty; Pearman's late spark (Dec 20)"
+     },
+     {
+      "source": "ACC Network (Mac Lain, via Heavy)",
+      "side": "fav",
+      "bet": "Clemson",
+      "note": "Pearman a pre-snap difference-maker (Dec 20)"
+     },
+     {
+      "source": "USA TODAY panel (via Heavy)",
+      "side": "fav",
+      "bet": "Clemson, 4-3 vote",
+      "note": "Seven-analyst panel"
+     },
+     {
+      "source": "ESPN (Mark Zinno, via Heavy)",
+      "side": "dog",
+      "bet": "Oklahoma State +2.5 (best bet)",
+      "note": "Vehrs knows Morris's system, mobile (Dec 22)"
+     },
+     {
+      "source": "The Athletic panel (via Heavy)",
+      "side": "dog",
+      "bet": "Oklahoma State, 7-4 vote",
+      "note": "Eleven-analyst panel"
+     },
+     {
+      "source": "Capper's Picks",
+      "side": "dog",
+      "bet": "Oklahoma State ATS (Cowboys +/-; page lists both -1.5 and -2.5)",
+      "note": "OSU allowed 14 sacks; Clemson 32.4% on third down (Dec 22)"
+     },
+     {
+      "source": "ESPN SP+ (via SI)",
+      "side": "dog",
+      "bet": "Oklahoma State (model)",
+      "price": "OKST 77%",
+      "note": "Model projection (Dec 22)"
+     },
+     {
+      "source": "ESPN Analytics (via SI)",
+      "side": "dog",
+      "bet": "Oklahoma State (model)",
+      "price": "OKST 60.7%",
+      "note": "Model projection (Dec 22)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "College Football News (Fiutak)",
+      "fav": 27,
+      "dog": 24
+     },
+     {
+      "source": "Oddspedia",
+      "fav": 24,
+      "dog": 20
+     },
+     {
+      "source": "SI (Pat Forde, via Heavy)",
+      "fav": 21,
+      "dog": 20
+     },
+     {
+      "source": "Dimers",
+      "fav": 28,
+      "dog": 23
+     },
+     {
+      "source": "Capper's Picks",
+      "fav": 28,
+      "dog": 34
+     },
+     {
+      "source": "ESPN SP+ (via SI)",
+      "fav": 20,
+      "dog": 32
+     },
+     {
+      "source": "CFBAnalytics (via SI)",
+      "fav": 23,
+      "dog": 31
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Ashton Hampton",
+       "status": "Out",
+       "note": "CB, ACC DPOY; opted out (Heavy, Dec 23)"
+      },
+      {
+       "player": "Will Heldt",
+       "status": "Out",
+       "note": "DE; opted out (Heavy, Dec 23)"
+      },
+      {
+       "player": "Brayden Jacobs",
+       "status": "Out",
+       "note": "LT; injured (Heavy, Dec 23)"
+      },
+      {
+       "player": "Jarvis Green",
+       "status": "Out",
+       "note": "RB; injured/unavailable (Heavy, Dec 23)"
+      },
+      {
+       "player": "Tait Reynolds",
+       "status": "Out",
+       "note": "knee (Capper's Picks, Dec 22)"
+      },
+      {
+       "player": "Sammy Brown",
+       "status": "Playing",
+       "note": "LB; confirmed he will play (VSiN / Heavy, Dec 27)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Drew Mestemaker",
+       "status": "Out",
+       "note": "QB; opted out for NFL Draft; Broderick Vehrs expected to start (Heavy, Dec 23)"
+      },
+      {
+       "player": "Caleb Hawkins",
+       "status": "Expected to play",
+       "note": "RB, 1,339 yds; recovered from hand injury, heavy workload expected (Heavy, Dec 27)"
+      },
+      {
+       "player": "Justin Bowick",
+       "status": "Unknown",
+       "note": "leading WR; 'worth monitoring', no status (Capper's Picks, Dec 22)"
+      },
+      {
+       "player": "Tate Romney, Carson Kolb, Landon Dean",
+       "status": "Uncertain",
+       "note": "availability concerns, no status given (Heavy, Dec 27)"
+      }
+     ],
+     "note": "No official availability report found; statuses from previews dated Dec 21-27. OSU OC Sean Brophy left for Arizona State; Eric Morris calls plays."
+    },
+    "sources": [
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/pop-tarts-bowl-odds"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/oklahoma-state-cowboys-vs-clemson-tigers-prediction-12-29-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Heavy (analyst roundup)",
+      "url": "https://heavy.com/sports/college-football/clemson-tigers/drew-mestemakers-opt-out-flipped-the-spread-yet-analysts-still-cant-agree-on-clemson-vs-oklahoma-state/"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_18_clem_okst"
+     },
+     {
+      "site": "Capper's Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/oklahoma-state-cowboys-vs-clemson-tigers-betting-prediction-12-29-2026/"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/oklahoma-state-vs-clemson-prediction-pop-tarts-bowl-december-29-2026/"
+     },
+     {
+      "site": "Heavy (CFN projection)",
+      "url": "https://heavy.com/sports/college-football/clemson-tigers/physical-grind-and-potential-firefight-in-clemson-vs-oklahoma-state-pop-tarts-bowl/"
+     },
+     {
+      "site": "SI (Clemson analytics)",
+      "url": "https://www.si.com/college/clemson/football/what-advanced-analytics-say-about-clemson-s-pop-tarts-bowl-matchup"
+     }
+    ],
+    "updated": "2026-12-29T06:05-08:00"
+   },
+   "score": {
+    "home": 21,
+    "away": 44
+   }
   }
  ],
  "notes": [],
@@ -15966,10 +16480,10 @@
   "week": 21,
   "games": 44,
   "range_short": "FBS games, any spread",
-  "upcoming": 15,
+  "upcoming": 14,
   "qualified": 0,
-  "watch": 3,
+  "watch": 2,
   "other_fbs_games": 0,
-  "built_label": "Tue Dec 29, 5:16 PM PT"
+  "built_label": "Tue Dec 29, 7:47 PM PT"
  }
 }
