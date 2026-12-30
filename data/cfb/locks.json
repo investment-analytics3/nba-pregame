@@ -13020,5 +13020,419 @@
     "away": 16
    }
   }
+ },
+ "401874427": {
+  "at": "2026-12-30T07:31:06-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874427",
+   "kick_utc": "2026-12-30T16:30:00+00:00",
+   "kick_pt": "Wed 8:30 AM PT",
+   "day_et": "2026-12-30",
+   "state": "pre",
+   "detail": "12/30 - 11:30 AM EST",
+   "neutral": true,
+   "venue": "EverBank Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -14.5,
+   "open_spread": -7.0,
+   "line_source": "DraftKings",
+   "total": 50.5,
+   "fav_ml": -575.0,
+   "movement": 7.5,
+   "home": {
+    "code": 2,
+    "abbr": "AUB",
+    "name": "Auburn",
+    "display": "Auburn Tigers",
+    "season": {
+     "off_epa": 0.0625,
+     "off_sr": 0.4477,
+     "def_epa": 0.0187,
+     "def_sr": 0.4295,
+     "games": 12,
+     "ranks": {
+      "off_epa": 66,
+      "off_sr": 54,
+      "def_epa": 61,
+      "def_sr": 71
+     }
+    },
+    "last3": {
+     "off_epa": 0.1591,
+     "off_sr": 0.5109,
+     "def_epa": -0.1055,
+     "def_sr": 0.3636,
+     "games": 3,
+     "ranks": {
+      "off_epa": 20,
+      "off_sr": 12,
+      "def_epa": 21,
+      "def_sr": 11
+     }
+    },
+    "net": 0.0438,
+    "net_rank": 60,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 31,
+    "qb": {
+     "regular": "Byrum Brown",
+     "dropbacks": 358,
+     "epa_db": -0.004,
+     "rank": 101
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 39,
+     "fpi": 26,
+     "own_net": 60,
+     "ap": 23,
+     "cfp": 23
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.426
+   },
+   "away": {
+    "code": 97,
+    "abbr": "LOU",
+    "name": "Louisville",
+    "display": "Louisville Cardinals",
+    "season": {
+     "off_epa": 0.2101,
+     "off_sr": 0.4948,
+     "def_epa": -0.0232,
+     "def_sr": 0.4017,
+     "games": 12,
+     "ranks": {
+      "off_epa": 11,
+      "off_sr": 15,
+      "def_epa": 37,
+      "def_sr": 35
+     }
+    },
+    "last3": {
+     "off_epa": 0.0525,
+     "off_sr": 0.4648,
+     "def_epa": -0.1659,
+     "def_sr": 0.3865,
+     "games": 3,
+     "ranks": {
+      "off_epa": 67,
+      "off_sr": 36,
+      "def_epa": 8,
+      "def_sr": 27
+     }
+    },
+    "net": 0.2333,
+    "net_rank": 7,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 31,
+    "qb": {
+     "regular": "Lincoln Kienholz",
+     "dropbacks": 361,
+     "epa_db": 0.216,
+     "rank": 28
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 11,
+     "fpi": 18,
+     "own_net": 7
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.574
+   },
+   "fav": 2,
+   "dog": 97,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 16 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2713 AUB last-3 top 25 in 4 of 4 \u00b7 \u2717 LOU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 AUB season outside 1-69: Def success allowed #71 \u00b7 \u2717 LOU season top 25: Off EPA/play #11, Off success #15"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "LOU ranked: ESPN FPI #18"
+     }
+    ],
+    "fails": [
+     "LOU ranked: ESPN FPI #18"
+    ],
+    "hero": {
+     "score": 16,
+     "band": "red",
+     "parts": {
+      "fav_strength": 4,
+      "dog_weakness": 5,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "LOU ranked: ESPN FPI #18 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for AUB yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC30LOUAUB",
+    "fav_prob": 0.835,
+    "bid": 0.83,
+    "ask": 0.84
+   },
+   "locked_at": "2026-12-30T07:31:06-08:00",
+   "readout": {
+    "matchup": "LOU @ AUB",
+    "fav": "AUB",
+    "dog": "LOU",
+    "summary": "No track (hero 16): off the tracked list on score; a readout because every bowl game gets one (postseason rule). Gator Bowl in Jacksonville. The line moved from Auburn -1.5 at open to about -14 (Covers this morning: Auburn -400, Louisville +325) after Louisville lost QB Lincoln Kienholz (lower leg), RB Isaac Brown (surgery), WR Tre Richardson and edge Clev Lubin (opt-outs), TE Jaleel Skinner and more; Brohm says two new QBs, Davin Wydner and Briggs Cherry, will both play. Auburn is near full strength with QB Byrum Brown in his last game, after a four-game win streak. Most picks back Auburn (Covers -7.5, Oddspedia 31-17, Roundtable 34-14, Dimers 84%), but VSiN, The Spread and Cappers take Louisville plus the points, calling the move an overreaction for a team whose four losses were all by three. Totals split: Covers and The Spread Under, CBS Over 49.5.",
+    "picks": [
+     {
+      "source": "Covers (Chris Hatfield)",
+      "side": "fav",
+      "bet": "Auburn -7.5 (-113); best bet Under 50.5 (+100)",
+      "price": "AUB -400 / LOU +325",
+      "note": "Louisville lost QB, RB, WR1; Auburn D forces turnovers (Dec 30)"
+     },
+     {
+      "source": "Oddspedia",
+      "side": "fav",
+      "bet": "Auburn -7.5 (best bet); Auburn ML; Under 50.5",
+      "price": "AUB -280 / LOU +230",
+      "note": "QB edge; Louisville personnel losses (Dec 22)"
+     },
+     {
+      "source": "Roundtable (via Yahoo Sports)",
+      "side": "fav",
+      "bet": "Auburn 34-14",
+      "note": "Louisville without eight starters, inexperienced QB (Dec 24)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "fav",
+      "bet": "Auburn -7.5",
+      "note": "Stats-only pick (Dec 21)"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Auburn (model, win and cover)",
+      "price": "AUB 84.4% (ML -440)",
+      "note": "Model projection at Auburn -14 (updated Dec 29)"
+     },
+     {
+      "source": "VSiN (Adam Burke)",
+      "side": "dog",
+      "bet": "Louisville +10.5",
+      "note": "Line moved too far; Brohm teams play up (Dec 28)"
+     },
+     {
+      "source": "The Spread",
+      "side": "dog",
+      "bet": "Louisville +14 (-112); Under 50",
+      "price": "AUB -480 / LOU +365",
+      "note": "All four Louisville losses by three; spread only (Dec 29)"
+     },
+     {
+      "source": "Cappers Picks",
+      "side": "dog",
+      "bet": "Louisville +7.5 (28-24)",
+      "note": "Market over-adjusted; Auburn allowed 41 sacks (Dec 24)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Oddspedia",
+      "fav": 31,
+      "dog": 17
+     },
+     {
+      "source": "Roundtable (via Yahoo Sports)",
+      "fav": 34,
+      "dog": 14
+     },
+     {
+      "source": "Dimers",
+      "fav": 33,
+      "dog": 17
+     },
+     {
+      "source": "Cappers Picks",
+      "fav": 24,
+      "dog": 28
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Byrum Brown",
+       "status": "Available",
+       "note": "QB; listed starter on the depth chart (CBS Sports, Dec 29)"
+      },
+      {
+       "player": "Bryce Deas",
+       "status": "Injured",
+       "note": "LB; main Auburn concern, not in pads Sunday (The Spread, Dec 29)"
+      },
+      {
+       "player": "De'Marcus Riddick",
+       "status": "Injured",
+       "note": "LB (Cappers Picks, Dec 24)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Lincoln Kienholz",
+       "status": "Out",
+       "note": "starting QB; lower-leg injury (The Spread, Dec 29; Auburn Wire, Dec 29)"
+      },
+      {
+       "player": "Isaac Brown",
+       "status": "Out",
+       "note": "RB; surgery after injury on the opening kickoff vs Kentucky (EssentiallySports, Dec 28)"
+      },
+      {
+       "player": "Tre Richardson",
+       "status": "Out",
+       "note": "WR, leading receiver; opted out for the draft (Dec 29)"
+      },
+      {
+       "player": "Clev Lubin",
+       "status": "Out",
+       "note": "edge, sack leader; opted out (Dec 29)"
+      },
+      {
+       "player": "Ben Perry",
+       "status": "Out",
+       "note": "LB (The Spread, Dec 29)"
+      },
+      {
+       "player": "Tayon Holloway",
+       "status": "Out",
+       "note": "CB (The Spread, Dec 29)"
+      },
+      {
+       "player": "Jaleel Skinner, Eryx Daugherty",
+       "status": "Out",
+       "note": "TE Skinner season-ending injury (EssentiallySports, Dec 28); OL Daugherty to the portal (Covers, Dec 30)"
+      }
+     ],
+     "note": "No official availability report found. Louisville: Wydner and Cherry both expected to play QB, no single starter named (Brohm, Dec 28). Auburn: two LBs injured and out since October (Covers, Dec 30); otherwise near full strength."
+    },
+    "sources": [
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/louisville-vs-auburn-prediction-picks-odds-dec-30-2026"
+     },
+     {
+      "site": "Oddspedia",
+      "url": "https://oddspedia.com/insights/college-football/gator-bowl-odds"
+     },
+     {
+      "site": "Yahoo Sports (Roundtable)",
+      "url": "https://sports.yahoo.com/college-football/articles/gator-bowl-auburn-vs-louisville-150924521.html"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/louisville-cardinals-vs-auburn-tigers-prediction-12-30-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_18_aub_lou"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/louisville-vs-auburn-prediction-gator-bowl-december-30-2026/"
+     },
+     {
+      "site": "The Spread",
+      "url": "https://www.thespread.com/ncaaf-articles/louisville-vs-auburn-odds-preview-december-30-2026/"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/louisville-cardinals-vs-auburn-tigers-betting-prediction-12-30-2026/"
+     },
+     {
+      "site": "Saturday Down South (ESPN FPI)",
+      "url": "https://saturdaydownsouth.com/news/college-football/espns-fpi-predicts-the-outcome-of-auburn-vs-louisville-in-the-gator-bowl/"
+     },
+     {
+      "site": "Yahoo Sports (Auburn Wire)",
+      "url": "https://sports.yahoo.com/college-football/articles/auburn-not-overlooking-louisville-quarterbacks-195227981.html"
+     },
+     {
+      "site": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/louisville-auburn-prediction-pick-odds-spread-where-to-watch-live-gator-bowl/"
+     },
+     {
+      "site": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/ncaa-college-football-news-acc-program-loses-starting-qb-wr-te-rb-in-massive-bowl-game-loss-louisville/"
+     }
+    ],
+    "updated": "2026-12-30T06:05-08:00"
+   }
+  }
  }
 }
