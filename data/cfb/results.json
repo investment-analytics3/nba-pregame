@@ -1393,43 +1393,89 @@
    "period_label": "Bowls & CFP",
    "date": "2026-12-30",
    "start_utc": "2026-12-31T00:30:00+00:00",
-   "favorite": "UTAH",
-   "opponent": "MIA",
+   "favorite": "MIA",
+   "opponent": "UTAH",
    "fav_site": "neutral",
-   "fav_side": "home",
+   "fav_side": "away",
    "line": "-1.5",
    "line_num": 1.5,
    "tier": "out",
    "tier_label": "No track",
    "route": "",
-   "score": 15,
+   "score": 16,
    "band": "red",
    "flag": "No",
    "fav_team": {
-    "record": "13-0",
-    "form": "WW",
-    "pr": 11,
-    "rest": "25 days",
-    "rest_days": 25
-   },
-   "opp_team": {
     "record": "12-2",
     "form": "LW",
     "pr": 4,
     "rest": "11 days",
     "rest_days": 11
    },
+   "opp_team": {
+    "record": "13-0",
+    "form": "WW",
+    "pr": 11,
+    "rest": "25 days",
+    "rest_days": 25
+   },
    "fav_metrics": {
+    "season": {
+     "off_epa": {
+      "v": "+0.285",
+      "r": 2,
+      "c": "green"
+     },
+     "off_sr": {
+      "v": "52.0%",
+      "r": 3,
+      "c": "green"
+     },
+     "def_epa": {
+      "v": "+0.035",
+      "r": 70,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "39.6%",
+      "r": 26,
+      "c": "yellow"
+     }
+    },
+    "last3": {
+     "off_epa": {
+      "v": "+0.247",
+      "r": 9,
+      "c": "green"
+     },
+     "off_sr": {
+      "v": "50.2%",
+      "r": 16,
+      "c": "green"
+     },
+     "def_epa": {
+      "v": "+0.040",
+      "r": 63,
+      "c": "yellow"
+     },
+     "def_sr": {
+      "v": "38.6%",
+      "r": 28,
+      "c": "yellow"
+     }
+    }
+   },
+   "opp_metrics": {
     "season": {
      "off_epa": {
       "v": "+0.167",
       "r": 21,
-      "c": "green"
+      "c": "red"
      },
      "off_sr": {
       "v": "49.1%",
       "r": 19,
-      "c": "green"
+      "c": "red"
      },
      "def_epa": {
       "v": "-0.008",
@@ -1439,7 +1485,7 @@
      "def_sr": {
       "v": "39.0%",
       "r": 17,
-      "c": "green"
+      "c": "red"
      }
     },
     "last3": {
@@ -1461,53 +1507,7 @@
      "def_sr": {
       "v": "36.4%",
       "r": 12,
-      "c": "green"
-     }
-    }
-   },
-   "opp_metrics": {
-    "season": {
-     "off_epa": {
-      "v": "+0.285",
-      "r": 2,
-      "c": "deep-red"
-     },
-     "off_sr": {
-      "v": "52.0%",
-      "r": 3,
-      "c": "deep-red"
-     },
-     "def_epa": {
-      "v": "+0.035",
-      "r": 70,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "39.6%",
-      "r": 26,
-      "c": "yellow"
-     }
-    },
-    "last3": {
-     "off_epa": {
-      "v": "+0.247",
-      "r": 9,
-      "c": "deep-red"
-     },
-     "off_sr": {
-      "v": "50.2%",
-      "r": 16,
       "c": "red"
-     },
-     "def_epa": {
-      "v": "+0.040",
-      "r": 63,
-      "c": "yellow"
-     },
-     "def_sr": {
-      "v": "38.6%",
-      "r": 28,
-      "c": "yellow"
      }
     }
    },
