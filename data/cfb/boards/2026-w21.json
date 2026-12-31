@@ -1,484 +1,16 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-31T11:49:02-08:00",
- "built_label": "Thu Dec 31, 11:49 AM PT",
+ "built_at": "2026-12-31T12:46:14-08:00",
+ "built_label": "Thu Dec 31, 12:46 PM PT",
  "games": [
-  {
-   "id": "401874429",
-   "kick_utc": "2026-12-31T17:00:00+00:00",
-   "kick_pt": "Thu 9:00 AM PT",
-   "day_et": "2026-12-31",
-   "state": "in",
-   "detail": "10:10 - 4th",
-   "neutral": true,
-   "venue": "Raymond James Stadium",
-   "favorite": "away",
-   "fav_home": false,
-   "spread": -1.5,
-   "open_spread": -2.5,
-   "line_source": "Draft Kings",
-   "total": 47.5,
-   "fav_ml": -125.0,
-   "movement": -1.0,
-   "home": {
-    "code": 158,
-    "abbr": "NEB",
-    "name": "Nebraska",
-    "display": "Nebraska Cornhuskers",
-    "season": {
-     "off_epa": 0.0854,
-     "off_sr": 0.4636,
-     "def_epa": -0.0739,
-     "def_sr": 0.3833,
-     "games": 12,
-     "ranks": {
-      "off_epa": 52,
-      "off_sr": 35,
-      "def_epa": 21,
-      "def_sr": 11
-     }
-    },
-    "last3": {
-     "off_epa": 0.0592,
-     "off_sr": 0.48,
-     "def_epa": 0.0421,
-     "def_sr": 0.4295,
-     "games": 3,
-     "ranks": {
-      "off_epa": 64,
-      "off_sr": 25,
-      "def_epa": 66,
-      "def_sr": 70
-     }
-    },
-    "net": 0.1593,
-    "net_rank": 22,
-    "record": "7-5",
-    "last2_results": [
-     "W",
-     "L"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "L"
-    ],
-    "rest": 33,
-    "qb": {
-     "regular": "Anthony Colandrea",
-     "dropbacks": 408,
-     "epa_db": 0.105,
-     "rank": 55
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 16,
-     "fpi": 21,
-     "own_net": 22
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.474
-   },
-   "away": {
-    "code": 57,
-    "abbr": "FLA",
-    "name": "Florida",
-    "display": "Florida Gators",
-    "season": {
-     "off_epa": 0.07,
-     "off_sr": 0.4599,
-     "def_epa": 0.0271,
-     "def_sr": 0.4365,
-     "games": 12,
-     "ranks": {
-      "off_epa": 59,
-      "off_sr": 37,
-      "def_epa": 66,
-      "def_sr": 79
-     }
-    },
-    "last3": {
-     "off_epa": -0.0113,
-     "off_sr": 0.4742,
-     "def_epa": -0.1403,
-     "def_sr": 0.383,
-     "games": 3,
-     "ranks": {
-      "off_epa": 89,
-      "off_sr": 29,
-      "def_epa": 11,
-      "def_sr": 23
-     }
-    },
-    "net": 0.043,
-    "net_rank": 61,
-    "record": "8-4",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 33,
-    "qb": {
-     "regular": "Aaron Philo",
-     "dropbacks": 232,
-     "epa_db": 0.217,
-     "rank": 27
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 37,
-     "fpi": 22,
-     "own_net": 61,
-     "ap": 18,
-     "cfp": 19
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.526
-   },
-   "fav": 57,
-   "dog": 158,
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 14 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 FLA last-3 top 25 in 2 of 4 \u00b7 \u2717 NEB last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 FLA season outside 1-69: Def success allowed #79 \u00b7 \u2717 NEB season top 25: Def EPA allowed #21, Def success allowed #11"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": false,
-      "detail": "NEB ranked: ESPN FPI #21"
-     }
-    ],
-    "fails": [
-     "NEB ranked: ESPN FPI #21"
-    ],
-    "hero": {
-     "score": 14,
-     "band": "red",
-     "parts": {
-      "fav_strength": 2,
-      "dog_weakness": 5,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "No track",
-    "flags": [
-     {
-      "level": "red",
-      "text": "NEB ranked: ESPN FPI #21 (no track)"
-     },
-     {
-      "level": "yellow",
-      "text": "No injury report for FLA yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC31FLANEB",
-    "fav_prob": 0.545,
-    "bid": 0.54,
-    "ask": 0.55
-   },
-   "locked_at": "2026-12-31T08:01:13-08:00",
-   "readout": {
-    "matchup": "FLA @ NEB",
-    "fav": "FLA",
-    "dog": "NEB",
-    "summary": "No track: hero score 14 (postseason readout for every game). The ReliaQuest Bowl at Raymond James Stadium in Tampa, effectively a Florida home crowd. It is close to a coin flip, and the morning refresh tilts the picks slightly toward Florida: VSiN (Florida ML -135), Pickdawgz, Covers' Chris Vasile and two of three Sports Gambling Podcast hosts cite the venue, Jon Sumrall's staff and a thin Nebraska linebacker group. The models split (numberFire 53.1% and Dimers 52.1% Florida, Statz 51% Nebraska). Nebraska backers (Doc's, Cappers, Bleacher Report, Covers' Rob Paul) point to a defense allowing 17.3 points a game and a top-15 havoc rate. Florida (8-4, three straight wins) loses RB Jadan Baugh to an opt-out; Nebraska (7-5) is without LB Owen Chambliss, CB Andrew Marshall and DT Jahsear Whittington, and DL Dylan Berymon is suspended.",
-    "picks": [
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "Gators win (53.1%)",
-      "price": "FLA -137 / 53.1%",
-      "note": "Model projection only, no best bet (Dec 7)"
-     },
-     {
-      "source": "Dimers",
-      "side": "fav",
-      "bet": "Florida to win (model)",
-      "price": "FLA 52.1% (ML -132)",
-      "note": "Model; projects 24-23 Florida (updated Dec 30)"
-     },
-     {
-      "source": "Statz",
-      "side": "dog",
-      "bet": "Nebraska to win; lean Nebraska +2.5",
-      "price": "NEB 51%",
-      "note": "Model has its own line at pick'em (updated Dec 30)"
-     },
-     {
-      "source": "Doc's Sports",
-      "side": "dog",
-      "bet": "Take the Cornhuskers +2.5",
-      "note": "Nebraska D allows 17.3 PPG vs Florida's 24.9 scored (Dec 21)"
-     },
-     {
-      "source": "Cappers Picks",
-      "side": "dog",
-      "bet": "Cornhuskers +3.5 (projects Florida 24-21)",
-      "note": "Better defense; Florida missing Baugh and others (Dec 26)"
-     },
-     {
-      "source": "VSiN (Zachary Cohen)",
-      "side": "fav",
-      "bet": "Florida ML",
-      "price": "FLA -135",
-      "note": "More talented, battle-tested; Nebraska LB group thin (Dec 30)"
-     },
-     {
-      "source": "Sports Gambling Podcast (Colby Dant, Sean Green)",
-      "side": "fav",
-      "bet": "Florida -2.5 (2 of 3 hosts)",
-      "note": "Home-state game, Florida staff; fade Rhule (Dec 29)"
-     },
-     {
-      "source": "Sports Gambling Podcast (Ryan Kramer)",
-      "side": "dog",
-      "bet": "Nebraska +2.5",
-      "note": "Nebraska fans will travel; neutral-ish crowd (Dec 29)"
-     },
-     {
-      "source": "Pickdawgz (Andrew Jett)",
-      "side": "fav",
-      "bet": "Florida -3 (table shows -2.5)",
-      "price": "FLA -135 / NEB +114",
-      "note": "Florida scored 21+ in each of its last three wins (Dec 29)"
-     },
-     {
-      "source": "Covers (Chris Vasile)",
-      "side": "fav",
-      "bet": "Florida ML",
-      "price": "FLA -147",
-      "note": "Venue and availability favor Florida (Dec 28)"
-     },
-     {
-      "source": "Covers (Rob Paul)",
-      "side": "dog",
-      "bet": "Nebraska ML",
-      "price": "NEB +125",
-      "note": "Nebraska defense top 15 in havoc rate (19.1%) (Dec 28)"
-     },
-     {
-      "source": "Bleacher Report (Adam Kramer)",
-      "side": "dog",
-      "bet": "Nebraska +3.5",
-      "note": "Could win outright (Dec 10)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Dimers",
-      "fav": 24,
-      "dog": 23
-     },
-     {
-      "source": "Statz",
-      "fav": 24,
-      "dog": 25
-     },
-     {
-      "source": "Cappers Picks",
-      "fav": 24,
-      "dog": 21
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Jadan Baugh (RB)",
-       "status": "Out",
-       "note": "Bowl opt-out for the NFL Draft (Newsweek; Cappers Picks Dec 26)"
-      },
-      {
-       "player": "Vernell Brown III (WR/PR)",
-       "status": "Out",
-       "note": "Season-ending knee surgery (SBR tracker, Dec 29)"
-      },
-      {
-       "player": "TJ Abrams (WR)",
-       "status": "Out",
-       "note": "Transfer portal (SBR tracker)"
-      },
-      {
-       "player": "Caden Jones (RT)",
-       "status": "Out",
-       "note": "Transfer portal (SBR tracker)"
-      },
-      {
-       "player": "Dijon Johnson (CB)",
-       "status": "Out",
-       "note": "Transfer portal (SBR tracker)"
-      },
-      {
-       "player": "Jaden Robinson (LB)",
-       "status": "Questionable",
-       "note": "Missed late-season games (SBR tracker)"
-      },
-      {
-       "player": "Emeka Ugorji (RT)",
-       "status": "Questionable",
-       "note": "Ankle (SBR tracker)"
-      },
-      {
-       "player": "DJ Coleman (S)",
-       "status": "Questionable",
-       "note": "Ankle (SBR tracker)"
-      },
-      {
-       "player": "Aaron Philo (QB)",
-       "status": "Expected to play",
-       "note": "Left the Florida State game injured (Cappers Picks Dec 26)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Owen Chambliss (LB)",
-       "status": "Out",
-       "note": "Declared for the 2027 NFL Draft; injured since Week 11 (Saturday Down South; SBR)"
-      },
-      {
-       "player": "Andrew Marshall (CB)",
-       "status": "Out",
-       "note": "Season-ending foot surgery (SBR; Huskers.com Dec 21)"
-      },
-      {
-       "player": "Jahsear Whittington (DT)",
-       "status": "Out",
-       "note": "Season-ending knee surgery (SBR tracker)"
-      },
-      {
-       "player": "Dylan Berymon (DL)",
-       "status": "Suspended",
-       "note": "Suspended indefinitely (SBR tracker)"
-      },
-      {
-       "player": "Anthony Jones Jr. (EDGE)",
-       "status": "Questionable",
-       "note": "Out since Week 8 (SBR tracker)"
-      }
-     ],
-     "note": "No official availability report. Statuses from the Sportsbook Review bowl opt-out tracker (updated Dec 29), Newsweek, Saturday Down South, Cappers Picks (Dec 26) and Huskers.com (Dec 21). Nebraska fired OC Dana Holgorsen midseason (interim OC Glenn Thomas); Florida is in Jon Sumrall's first year. VSiN (Dec 30) also names Nebraska LBs Vincent Shavers and Dexter Foster as key losses without stating their status; Duke Clark expected to carry the load for Florida."
-    },
-    "sources": [
-     {
-      "site": "FanDuel Research",
-      "url": "https://fanduel.com/research/florida-vs-nebraska-reliaquest-bowl-college-football-odds-picks-best-bets-for-12-31-2026"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/cfb/predictions/2026_18_neb_fla"
-     },
-     {
-      "site": "Statz",
-      "url": "https://statz.ai/college-football/news/florida-vs-nebraska-prediction-picks-odds-december-31-2026"
-     },
-     {
-      "site": "Doc's Sports",
-      "url": "https://www.docsports.com/free-picks/football/2026/florida-gators-vs-nebraska-cornhuskers-prediction-12-31-2026-college-football-picks-best-bets-odds.html"
-     },
-     {
-      "site": "Cappers Picks",
-      "url": "https://www.capperspicks.com/free-picks/college-football/florida-gators-vs-nebraska-cornhuskers-betting-prediction-12-31-2026/"
-     },
-     {
-      "site": "Sports Chat Place",
-      "url": "https://sportschatplace.com/college-football-picks/florida-vs-nebraska-prediction/"
-     },
-     {
-      "site": "Sportsbook Review opt-out tracker",
-      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
-     },
-     {
-      "site": "Newsweek",
-      "url": "https://newsweek.com/sports/ncaa/star-sec-running-back-opts-out-of-bowl-game-ahead-of-nfl-draft-decision-12883531"
-     },
-     {
-      "site": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/nebraska-to-be-without-key-defender-against-florida-as-standout-lb-declares-for-nfl-draft/"
-     },
-     {
-      "site": "Huskers.com",
-      "url": "https://huskers.com/news/2026/12/21/huskers-set-for-reliaquest-bowl-against-no-18-florida"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/florida-vs-nebraska-prediction-pop-tarts-bowl-december-31-2026/"
-     },
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/florida-vs-nebraska-prediction-bowl-games-2026/"
-     },
-     {
-      "site": "Pickdawgz",
-      "url": "https://pickdawgz.com/college-football-picks/florida-vs-nebraska-prediction-12-31-2026-todays-college-football-picks/"
-     },
-     {
-      "site": "Covers (bowl moneyline picks)",
-      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-29-to-jan-2-2026"
-     },
-     {
-      "site": "Bleacher Report",
-      "url": "https://bleacherreport.com/articles/25542768-expert-college-football-betting-locks-2026-27-non-playoff-bowls"
-     }
-    ],
-    "updated": "2026-12-31T05:58-08:00"
-   },
-   "score": {
-    "home": 8,
-    "away": 18
-   }
-  },
   {
    "id": "401874396",
    "kick_utc": "2026-12-31T19:00:00+00:00",
    "kick_pt": "Thu 11:00 AM PT",
    "day_et": "2026-12-31",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "Halftime",
    "neutral": true,
    "venue": "Sun Bowl",
    "favorite": "home",
@@ -1015,7 +547,7 @@
     "updated": "2026-12-31T05:58-08:00"
    },
    "score": {
-    "home": 7,
+    "home": 17,
     "away": 0
    }
   },
@@ -1487,6 +1019,10 @@
      }
     ],
     "updated": "2026-12-31T05:58-08:00"
+   },
+   "score": {
+    "home": 0,
+    "away": 0
    }
   },
   {
@@ -1502,7 +1038,7 @@
    "fav_home": true,
    "spread": -3.5,
    "open_spread": -7.0,
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "total": 45.5,
    "fav_ml": -175.0,
    "movement": -3.5,
@@ -1947,7 +1483,7 @@
    "fav_home": true,
    "spread": -10.5,
    "open_spread": -10.0,
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "total": 43.5,
    "fav_ml": -395.0,
    "movement": 0.5,
@@ -2169,7 +1705,7 @@
    "fav_home": true,
    "spread": -17.5,
    "open_spread": -16.5,
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "total": 49.5,
    "fav_ml": -900.0,
    "movement": 1.0,
@@ -2391,7 +1927,7 @@
    "fav_home": false,
    "spread": -3.5,
    "open_spread": -3.5,
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "total": 43.5,
    "fav_ml": -175.0,
    "movement": 0.0,
@@ -2612,7 +2148,7 @@
    "fav_home": false,
    "spread": -2.5,
    "open_spread": -5.5,
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "total": 38.5,
    "fav_ml": -135.0,
    "movement": -3.0,
@@ -2814,9 +2350,9 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OKLAWIS",
-    "fav_prob": 0.555,
-    "bid": 0.55,
-    "ask": 0.56
+    "fav_prob": 0.545,
+    "bid": 0.54,
+    "ask": 0.55
    }
   },
   {
@@ -2832,9 +2368,9 @@
    "fav_home": false,
    "spread": -10.5,
    "open_spread": 2.5,
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "total": 55.5,
-   "fav_ml": -410.0,
+   "fav_ml": -425.0,
    "movement": 13.0,
    "home": {
     "code": 2348,
@@ -3027,8 +2563,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02MEMLT",
-    "fav_prob": 0.8,
-    "bid": 0.79,
+    "fav_prob": 0.805,
+    "bid": 0.8,
     "ask": 0.81
    }
   },
@@ -3045,7 +2581,7 @@
    "fav_home": true,
    "spread": -10.0,
    "open_spread": -10.0,
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "total": 44.5,
    "fav_ml": -395.0,
    "movement": 0.0,
@@ -3258,7 +2794,7 @@
    "fav_home": true,
    "spread": -7.0,
    "open_spread": -6.5,
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "total": 52.5,
    "fav_ml": -278.0,
    "movement": 0.5,
@@ -17650,6 +17186,474 @@
     "home": 35,
     "away": 18
    }
+  },
+  {
+   "id": "401874429",
+   "kick_utc": "2026-12-31T17:00:00+00:00",
+   "kick_pt": "Thu 9:00 AM PT",
+   "day_et": "2026-12-31",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Raymond James Stadium",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -1.5,
+   "open_spread": -2.5,
+   "line_source": "Draft Kings",
+   "total": 47.5,
+   "fav_ml": -125.0,
+   "movement": -1.0,
+   "home": {
+    "code": 158,
+    "abbr": "NEB",
+    "name": "Nebraska",
+    "display": "Nebraska Cornhuskers",
+    "season": {
+     "off_epa": 0.0854,
+     "off_sr": 0.4636,
+     "def_epa": -0.0739,
+     "def_sr": 0.3833,
+     "games": 12,
+     "ranks": {
+      "off_epa": 52,
+      "off_sr": 35,
+      "def_epa": 21,
+      "def_sr": 11
+     }
+    },
+    "last3": {
+     "off_epa": 0.0592,
+     "off_sr": 0.48,
+     "def_epa": 0.0421,
+     "def_sr": 0.4295,
+     "games": 3,
+     "ranks": {
+      "off_epa": 64,
+      "off_sr": 25,
+      "def_epa": 66,
+      "def_sr": 70
+     }
+    },
+    "net": 0.1593,
+    "net_rank": 22,
+    "record": "7-5",
+    "last2_results": [
+     "W",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "L"
+    ],
+    "rest": 33,
+    "qb": {
+     "regular": "Anthony Colandrea",
+     "dropbacks": 408,
+     "epa_db": 0.105,
+     "rank": 55
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 16,
+     "fpi": 21,
+     "own_net": 22
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.474
+   },
+   "away": {
+    "code": 57,
+    "abbr": "FLA",
+    "name": "Florida",
+    "display": "Florida Gators",
+    "season": {
+     "off_epa": 0.07,
+     "off_sr": 0.4599,
+     "def_epa": 0.0271,
+     "def_sr": 0.4365,
+     "games": 12,
+     "ranks": {
+      "off_epa": 59,
+      "off_sr": 37,
+      "def_epa": 66,
+      "def_sr": 79
+     }
+    },
+    "last3": {
+     "off_epa": -0.0113,
+     "off_sr": 0.4742,
+     "def_epa": -0.1403,
+     "def_sr": 0.383,
+     "games": 3,
+     "ranks": {
+      "off_epa": 89,
+      "off_sr": 29,
+      "def_epa": 11,
+      "def_sr": 23
+     }
+    },
+    "net": 0.043,
+    "net_rank": 61,
+    "record": "8-4",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 33,
+    "qb": {
+     "regular": "Aaron Philo",
+     "dropbacks": 232,
+     "epa_db": 0.217,
+     "rank": 27
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 37,
+     "fpi": 22,
+     "own_net": 61,
+     "ap": 18,
+     "cfp": 19
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.526
+   },
+   "fav": 57,
+   "dog": 158,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 14 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 FLA last-3 top 25 in 2 of 4 \u00b7 \u2717 NEB last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 FLA season outside 1-69: Def success allowed #79 \u00b7 \u2717 NEB season top 25: Def EPA allowed #21, Def success allowed #11"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "NEB ranked: ESPN FPI #21"
+     }
+    ],
+    "fails": [
+     "NEB ranked: ESPN FPI #21"
+    ],
+    "hero": {
+     "score": 14,
+     "band": "red",
+     "parts": {
+      "fav_strength": 2,
+      "dog_weakness": 5,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "NEB ranked: ESPN FPI #21 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for FLA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC31FLANEB",
+    "fav_prob": 0.545,
+    "bid": 0.54,
+    "ask": 0.55
+   },
+   "locked_at": "2026-12-31T08:01:13-08:00",
+   "readout": {
+    "matchup": "FLA @ NEB",
+    "fav": "FLA",
+    "dog": "NEB",
+    "summary": "No track: hero score 14 (postseason readout for every game). The ReliaQuest Bowl at Raymond James Stadium in Tampa, effectively a Florida home crowd. It is close to a coin flip, and the morning refresh tilts the picks slightly toward Florida: VSiN (Florida ML -135), Pickdawgz, Covers' Chris Vasile and two of three Sports Gambling Podcast hosts cite the venue, Jon Sumrall's staff and a thin Nebraska linebacker group. The models split (numberFire 53.1% and Dimers 52.1% Florida, Statz 51% Nebraska). Nebraska backers (Doc's, Cappers, Bleacher Report, Covers' Rob Paul) point to a defense allowing 17.3 points a game and a top-15 havoc rate. Florida (8-4, three straight wins) loses RB Jadan Baugh to an opt-out; Nebraska (7-5) is without LB Owen Chambliss, CB Andrew Marshall and DT Jahsear Whittington, and DL Dylan Berymon is suspended.",
+    "picks": [
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Gators win (53.1%)",
+      "price": "FLA -137 / 53.1%",
+      "note": "Model projection only, no best bet (Dec 7)"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "Florida to win (model)",
+      "price": "FLA 52.1% (ML -132)",
+      "note": "Model; projects 24-23 Florida (updated Dec 30)"
+     },
+     {
+      "source": "Statz",
+      "side": "dog",
+      "bet": "Nebraska to win; lean Nebraska +2.5",
+      "price": "NEB 51%",
+      "note": "Model has its own line at pick'em (updated Dec 30)"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "dog",
+      "bet": "Take the Cornhuskers +2.5",
+      "note": "Nebraska D allows 17.3 PPG vs Florida's 24.9 scored (Dec 21)"
+     },
+     {
+      "source": "Cappers Picks",
+      "side": "dog",
+      "bet": "Cornhuskers +3.5 (projects Florida 24-21)",
+      "note": "Better defense; Florida missing Baugh and others (Dec 26)"
+     },
+     {
+      "source": "VSiN (Zachary Cohen)",
+      "side": "fav",
+      "bet": "Florida ML",
+      "price": "FLA -135",
+      "note": "More talented, battle-tested; Nebraska LB group thin (Dec 30)"
+     },
+     {
+      "source": "Sports Gambling Podcast (Colby Dant, Sean Green)",
+      "side": "fav",
+      "bet": "Florida -2.5 (2 of 3 hosts)",
+      "note": "Home-state game, Florida staff; fade Rhule (Dec 29)"
+     },
+     {
+      "source": "Sports Gambling Podcast (Ryan Kramer)",
+      "side": "dog",
+      "bet": "Nebraska +2.5",
+      "note": "Nebraska fans will travel; neutral-ish crowd (Dec 29)"
+     },
+     {
+      "source": "Pickdawgz (Andrew Jett)",
+      "side": "fav",
+      "bet": "Florida -3 (table shows -2.5)",
+      "price": "FLA -135 / NEB +114",
+      "note": "Florida scored 21+ in each of its last three wins (Dec 29)"
+     },
+     {
+      "source": "Covers (Chris Vasile)",
+      "side": "fav",
+      "bet": "Florida ML",
+      "price": "FLA -147",
+      "note": "Venue and availability favor Florida (Dec 28)"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "dog",
+      "bet": "Nebraska ML",
+      "price": "NEB +125",
+      "note": "Nebraska defense top 15 in havoc rate (19.1%) (Dec 28)"
+     },
+     {
+      "source": "Bleacher Report (Adam Kramer)",
+      "side": "dog",
+      "bet": "Nebraska +3.5",
+      "note": "Could win outright (Dec 10)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Dimers",
+      "fav": 24,
+      "dog": 23
+     },
+     {
+      "source": "Statz",
+      "fav": 24,
+      "dog": 25
+     },
+     {
+      "source": "Cappers Picks",
+      "fav": 24,
+      "dog": 21
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Jadan Baugh (RB)",
+       "status": "Out",
+       "note": "Bowl opt-out for the NFL Draft (Newsweek; Cappers Picks Dec 26)"
+      },
+      {
+       "player": "Vernell Brown III (WR/PR)",
+       "status": "Out",
+       "note": "Season-ending knee surgery (SBR tracker, Dec 29)"
+      },
+      {
+       "player": "TJ Abrams (WR)",
+       "status": "Out",
+       "note": "Transfer portal (SBR tracker)"
+      },
+      {
+       "player": "Caden Jones (RT)",
+       "status": "Out",
+       "note": "Transfer portal (SBR tracker)"
+      },
+      {
+       "player": "Dijon Johnson (CB)",
+       "status": "Out",
+       "note": "Transfer portal (SBR tracker)"
+      },
+      {
+       "player": "Jaden Robinson (LB)",
+       "status": "Questionable",
+       "note": "Missed late-season games (SBR tracker)"
+      },
+      {
+       "player": "Emeka Ugorji (RT)",
+       "status": "Questionable",
+       "note": "Ankle (SBR tracker)"
+      },
+      {
+       "player": "DJ Coleman (S)",
+       "status": "Questionable",
+       "note": "Ankle (SBR tracker)"
+      },
+      {
+       "player": "Aaron Philo (QB)",
+       "status": "Expected to play",
+       "note": "Left the Florida State game injured (Cappers Picks Dec 26)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Owen Chambliss (LB)",
+       "status": "Out",
+       "note": "Declared for the 2027 NFL Draft; injured since Week 11 (Saturday Down South; SBR)"
+      },
+      {
+       "player": "Andrew Marshall (CB)",
+       "status": "Out",
+       "note": "Season-ending foot surgery (SBR; Huskers.com Dec 21)"
+      },
+      {
+       "player": "Jahsear Whittington (DT)",
+       "status": "Out",
+       "note": "Season-ending knee surgery (SBR tracker)"
+      },
+      {
+       "player": "Dylan Berymon (DL)",
+       "status": "Suspended",
+       "note": "Suspended indefinitely (SBR tracker)"
+      },
+      {
+       "player": "Anthony Jones Jr. (EDGE)",
+       "status": "Questionable",
+       "note": "Out since Week 8 (SBR tracker)"
+      }
+     ],
+     "note": "No official availability report. Statuses from the Sportsbook Review bowl opt-out tracker (updated Dec 29), Newsweek, Saturday Down South, Cappers Picks (Dec 26) and Huskers.com (Dec 21). Nebraska fired OC Dana Holgorsen midseason (interim OC Glenn Thomas); Florida is in Jon Sumrall's first year. VSiN (Dec 30) also names Nebraska LBs Vincent Shavers and Dexter Foster as key losses without stating their status; Duke Clark expected to carry the load for Florida."
+    },
+    "sources": [
+     {
+      "site": "FanDuel Research",
+      "url": "https://fanduel.com/research/florida-vs-nebraska-reliaquest-bowl-college-football-odds-picks-best-bets-for-12-31-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_18_neb_fla"
+     },
+     {
+      "site": "Statz",
+      "url": "https://statz.ai/college-football/news/florida-vs-nebraska-prediction-picks-odds-december-31-2026"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/florida-gators-vs-nebraska-cornhuskers-prediction-12-31-2026-college-football-picks-best-bets-odds.html"
+     },
+     {
+      "site": "Cappers Picks",
+      "url": "https://www.capperspicks.com/free-picks/college-football/florida-gators-vs-nebraska-cornhuskers-betting-prediction-12-31-2026/"
+     },
+     {
+      "site": "Sports Chat Place",
+      "url": "https://sportschatplace.com/college-football-picks/florida-vs-nebraska-prediction/"
+     },
+     {
+      "site": "Sportsbook Review opt-out tracker",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     },
+     {
+      "site": "Newsweek",
+      "url": "https://newsweek.com/sports/ncaa/star-sec-running-back-opts-out-of-bowl-game-ahead-of-nfl-draft-decision-12883531"
+     },
+     {
+      "site": "Saturday Down South",
+      "url": "https://www.saturdaydownsouth.com/news/college-football/nebraska-to-be-without-key-defender-against-florida-as-standout-lb-declares-for-nfl-draft/"
+     },
+     {
+      "site": "Huskers.com",
+      "url": "https://huskers.com/news/2026/12/21/huskers-set-for-reliaquest-bowl-against-no-18-florida"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/florida-vs-nebraska-prediction-pop-tarts-bowl-december-31-2026/"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/florida-vs-nebraska-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Pickdawgz",
+      "url": "https://pickdawgz.com/college-football-picks/florida-vs-nebraska-prediction-12-31-2026-todays-college-football-picks/"
+     },
+     {
+      "site": "Covers (bowl moneyline picks)",
+      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-29-to-jan-2-2026"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25542768-expert-college-football-betting-locks-2026-27-non-playoff-bowls"
+     }
+    ],
+    "updated": "2026-12-31T05:58-08:00"
+   },
+   "score": {
+    "home": 22,
+    "away": 18
+   }
   }
  ],
  "notes": [],
@@ -17673,6 +17677,6 @@
   "qualified": 0,
   "watch": 2,
   "other_fbs_games": 0,
-  "built_label": "Thu Dec 31, 11:49 AM PT"
+  "built_label": "Thu Dec 31, 12:46 PM PT"
  }
 }
