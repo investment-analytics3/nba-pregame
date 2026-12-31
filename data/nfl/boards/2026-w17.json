@@ -1,8 +1,8 @@
 {
  "season": 2026,
  "week": 17,
- "built_at": "2026-12-31T13:00:52-08:00",
- "built_label": "Thu Dec 31, 1:00 PM PT",
+ "built_at": "2026-12-31T14:01:10-08:00",
+ "built_label": "Thu Dec 31, 2:01 PM PT",
  "games": [
   {
    "id": "401873156",
@@ -20,11 +20,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 51.5,
    "total_open": 51.5,
-   "fav_ml": -620.0,
+   "fav_ml": -598.0,
    "favorite": "home",
    "spread": -10.5,
    "movement": 9.0,
@@ -470,7 +470,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 43.5,
    "total_open": 48.5,
@@ -548,9 +548,10 @@
      "rank": 8
     },
     "injuries_known": true,
-    "key_out": [],
+    "key_out": [
+     "Brian Thomas"
+    ],
     "key_questionable": [
-     "Brian Thomas",
      "Travis Hunter"
     ],
     "key_long_term": [],
@@ -559,17 +560,17 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "Travis Hunter",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Nate Boerkircher",
-      "pos": "TE",
-      "status": "Questionable"
+      "name": "Wyatt Milum",
+      "pos": "G",
+      "status": "Out"
      },
      {
       "name": "Brian Thomas Jr.",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Travis Hunter",
       "pos": "WR",
       "status": "Questionable"
      },
@@ -664,7 +665,7 @@
      "Treylon Burks"
     ],
     "key_questionable": [
-     "Amik Robertson",
+     "Lucas Patrick",
      "Stefon Diggs"
     ],
     "key_long_term": [],
@@ -672,6 +673,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Stefon Diggs",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Treylon Burks",
       "pos": "WR",
@@ -688,13 +694,8 @@
       "status": "Out"
      },
      {
-      "name": "Stefon Diggs",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "name": "Amik Robertson",
-      "pos": "CB",
+      "name": "Lucas Patrick",
+      "pos": "G",
       "status": "Questionable"
      }
     ],
@@ -709,9 +710,9 @@
    "dog": "WAS",
    "scoring": {
     "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
     "alerts": false,
     "routes": [],
     "route": "",
@@ -720,7 +721,7 @@
       "rule": "A",
       "name": "Hero score 28+",
       "pass": false,
-      "detail": "Score 23 of 40"
+      "detail": "Score 22 of 40"
      },
      {
       "rule": "B",
@@ -731,8 +732,8 @@
      {
       "rule": "Injury",
       "name": "No key starter newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "Clear"
+      "pass": false,
+      "detail": "JAX key starter out: Brian Thomas"
      },
      {
       "rule": "Power",
@@ -772,18 +773,20 @@
      "def_sr"
     ],
     "fails": [
-     "Watch list: score 23 (qualifies at 28)"
+     "JAX key starter out: Brian Thomas",
+     "Would be on the watch list otherwise (score 22)"
     ],
     "failed": [
-     "Watch list: score 23 (qualifies at 28)"
+     "JAX key starter out: Brian Thomas",
+     "Would be on the watch list otherwise (score 22)"
     ],
     "hero": {
-     "score": 23,
+     "score": 22,
      "band": "yellow",
      "parts": {
       "fav_strength": 8,
       "dog_weakness": 8,
-      "health": 4,
+      "health": 3,
       "home": 1,
       "rest": 0,
       "form": 2
@@ -801,11 +804,11 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Brian Thomas, Travis Hunter"
+      "text": "Favorite questionable: Travis Hunter"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Amik Robertson, Stefon Diggs"
+      "text": "Underdog questionable: Lucas Patrick, Stefon Diggs"
      }
     ],
     "under": {
@@ -817,7 +820,7 @@
      "total_move": -5.0,
      "note": ""
     },
-    "call": "Watch list",
+    "call": "No track",
     "matchups": [
      {
       "key": "def_def",
@@ -919,14 +922,14 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 44.5,
    "total_open": 45.5,
-   "fav_ml": -413.0,
+   "fav_ml": -403.0,
    "favorite": "away",
-   "spread": -7.5,
-   "movement": 9.0,
+   "spread": -7.0,
+   "movement": 8.5,
    "total_move": -1.0,
    "fav_home": false,
    "home": {
@@ -1249,7 +1252,7 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Line moved +9 toward the favorite (4+): downgrade"
+      "text": "Line moved +8.5 toward the favorite (4+): downgrade"
      },
      {
       "level": "yellow",
@@ -1365,7 +1368,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 45.5,
    "total_open": 44.5,
@@ -1445,7 +1448,9 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Gervon Dexter",
+     "Cameron Thomas",
+     "Drake London",
+     "Kendal Daniels",
      "Kyle Pitts"
     ],
     "key_long_term": [],
@@ -1454,28 +1459,28 @@
     "qb_active": true,
     "injury_list": [
      {
-      "name": "DeMarcco Hellams",
-      "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Zach Harrison",
+      "name": "Za'Darius Smith",
       "pos": "DE",
       "status": "Questionable"
      },
      {
-      "name": "Corey Levin",
-      "pos": "G",
-      "status": "Questionable"
-     },
-     {
-      "name": "Gervon Dexter Sr.",
-      "pos": "DT",
+      "name": "Cameron Thomas",
+      "pos": "DE",
       "status": "Questionable"
      },
      {
       "name": "Kyle Pitts Sr.",
       "pos": "TE",
+      "status": "Questionable"
+     },
+     {
+      "name": "Drake London",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Kendal Daniels",
+      "pos": "LB",
       "status": "Questionable"
      }
     ],
@@ -1699,7 +1704,7 @@
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Gervon Dexter, Kyle Pitts"
+      "text": "Underdog questionable: Cameron Thomas, Drake London, Kendal Daniels, Kyle Pitts"
      }
     ],
     "under": {
@@ -1748,8 +1753,8 @@
    "fav_defense_top10": false,
    "kalshi": {
     "event": "KXNFLGAME-27JAN03NOATL",
-    "fav_prob": 0.555,
-    "bid": 0.55,
+    "fav_prob": 0.55,
+    "bid": 0.54,
     "ask": 0.56
    },
    "votes": {
@@ -1801,7 +1806,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -5.5,
    "total": 45.5,
    "total_open": 42.5,
@@ -2250,11 +2255,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 1.5,
    "total": 41.5,
    "total_open": 43.5,
-   "fav_ml": -299.0,
+   "fav_ml": -304.0,
    "favorite": "home",
    "spread": -6.5,
    "movement": 8.0,
@@ -2694,7 +2699,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -4.5,
    "total": 53.5,
    "total_open": 49.5,
@@ -2774,13 +2779,23 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
-     "Quinnen Williams"
+     "CeeDee Lamb"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Ameer Speed",
+      "pos": "CB",
+      "status": "Questionable"
+     },
+     {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Jonathan Mingo",
       "pos": "WR",
@@ -2795,16 +2810,6 @@
       "name": "Luke Schoonmaker",
       "pos": "TE",
       "status": "Injured Reserve"
-     },
-     {
-      "name": "Quinnen Williams",
-      "pos": "DT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Tyler Goodson",
-      "pos": "RB",
-      "status": "Questionable"
      }
     ],
     "power": {
@@ -2885,7 +2890,7 @@
     "key_out": [],
     "key_questionable": [
      "Deonte Banks",
-     "Francis Mauigoa"
+     "Jon Runyan Jr."
     ],
     "key_long_term": [
      "Greg Newsome II"
@@ -2894,6 +2899,16 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Elijah Campbell",
+      "pos": "S",
+      "status": "Questionable"
+     },
+     {
+      "name": "Jon Runyan",
+      "pos": "G",
+      "status": "Questionable"
+     },
      {
       "name": "Greg Newsome II",
       "pos": "CB",
@@ -2908,16 +2923,6 @@
       "name": "Dawuane Smoot",
       "pos": "LB",
       "status": "Questionable"
-     },
-     {
-      "name": "Francis Mauigoa",
-      "pos": "OT",
-      "status": "Questionable"
-     },
-     {
-      "name": "Jaxson Dart",
-      "pos": "QB",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -3026,11 +3031,11 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Quinnen Williams"
+      "text": "Favorite questionable: CeeDee Lamb"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Deonte Banks, Francis Mauigoa"
+      "text": "Underdog questionable: Deonte Banks, Jon Runyan Jr."
      }
     ],
     "under": {
@@ -3138,11 +3143,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -7.5,
    "total": 43.5,
    "total_open": 48.5,
-   "fav_ml": -1700.0,
+   "fav_ml": -1640.0,
    "favorite": "away",
    "spread": -16.5,
    "movement": 9.0,
@@ -3589,7 +3594,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 38.5,
    "total_open": 40.5,
@@ -3670,8 +3675,7 @@
     "key_out": [],
     "key_questionable": [
      "Dylan Parham",
-     "Geno Smith",
-     "Josh Myers"
+     "Geno Smith"
     ],
     "key_long_term": [],
     "interior_ol_out": [],
@@ -3681,11 +3685,6 @@
      {
       "name": "Geno Smith",
       "pos": "QB",
-      "status": "Questionable"
-     },
-     {
-      "name": "Josh Myers",
-      "pos": "C",
       "status": "Questionable"
      },
      {
@@ -3702,6 +3701,11 @@
       "name": "Tyler Baron",
       "pos": "DE",
       "status": "Out"
+     },
+     {
+      "name": "Blake Freeland",
+      "pos": "OT",
+      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -3781,6 +3785,7 @@
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [
+     "Christian Darrisaw",
      "Tyrion Ingram-Dawkins"
     ],
     "key_long_term": [],
@@ -3788,6 +3793,11 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Christian Darrisaw",
+      "pos": "OT",
+      "status": "Questionable"
+     },
      {
       "name": "James Pierre",
       "pos": "CB",
@@ -3807,11 +3817,6 @@
       "name": "DeeJay Dallas",
       "pos": "RB",
       "status": "Questionable"
-     },
-     {
-      "name": "Bo Richter",
-      "pos": "LB",
-      "status": "Injured Reserve"
      }
     ],
     "power": {
@@ -3917,11 +3922,11 @@
     "flags": [
      {
       "level": "yellow",
-      "text": "Favorite questionable: Tyrion Ingram-Dawkins"
+      "text": "Favorite questionable: Christian Darrisaw, Tyrion Ingram-Dawkins"
      },
      {
       "level": "yellow",
-      "text": "Underdog questionable: Dylan Parham, Geno Smith, Josh Myers"
+      "text": "Underdog questionable: Dylan Parham, Geno Smith"
      }
     ],
     "under": {
@@ -4029,7 +4034,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -3.5,
    "total": 40.5,
    "total_open": 48.5,
@@ -4458,7 +4463,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 38.5,
    "total_open": 42.5,
@@ -4899,7 +4904,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 46.5,
    "total_open": 42.5,
@@ -5343,11 +5348,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 49.5,
    "total_open": 49.5,
-   "fav_ml": -243.0,
+   "fav_ml": -244.0,
    "favorite": "home",
    "spread": -6.0,
    "movement": 4.5,
@@ -5796,11 +5801,11 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -1.5,
    "total": 41.5,
    "total_open": 45.5,
-   "fav_ml": -1720.0,
+   "fav_ml": -1760.0,
    "favorite": "home",
    "spread": -16.5,
    "movement": 15.0,
@@ -5878,6 +5883,7 @@
     "key_questionable": [
      "Dominick Puni",
      "Ji'Ayir Brown",
+     "Mike Evans",
      "Upton Stout"
     ],
     "key_long_term": [],
@@ -5885,6 +5891,16 @@
     "qb_out": [],
     "qb_active": true,
     "injury_list": [
+     {
+      "name": "Mike Evans",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "name": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "status": "Questionable"
+     },
      {
       "name": "Upton Stout",
       "pos": "CB",
@@ -5898,16 +5914,6 @@
      {
       "name": "Ji'Ayir Brown",
       "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Siran Neal",
-      "pos": "S",
-      "status": "Questionable"
-     },
-     {
-      "name": "Nate Hobbs",
-      "pos": "CB",
       "status": "Questionable"
      }
     ],
@@ -6134,7 +6140,7 @@
      },
      {
       "level": "yellow",
-      "text": "Favorite questionable: Dominick Puni, Ji'Ayir Brown, Upton Stout"
+      "text": "Favorite questionable: Dominick Puni, Ji'Ayir Brown, Mike Evans, Upton Stout"
      },
      {
       "level": "yellow",
@@ -6240,7 +6246,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": 2.5,
    "total": 38.5,
    "total_open": 43.5,
@@ -6676,7 +6682,7 @@
     "home": 0,
     "away": 0
    },
-   "line_source": "DraftKings",
+   "line_source": "Draft Kings",
    "open_spread": -2.5,
    "total": 40.5,
    "total_open": 42.5,
@@ -7142,9 +7148,9 @@
   "upcoming": 16,
   "tracked": 1,
   "qualified": 1,
-  "watch": 8,
+  "watch": 7,
   "green": 1,
   "edge_clears": 0,
-  "built_label": "Thu Dec 31, 1:00 PM PT"
+  "built_label": "Thu Dec 31, 2:01 PM PT"
  }
 }
