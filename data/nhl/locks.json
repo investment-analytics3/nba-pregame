@@ -9710,7 +9710,7 @@
    "tip_pt": "4:00 PM PT",
    "day_et": "2026-12-30",
    "state": "in",
-   "detail": "1:08 - 2nd",
+   "detail": "End of 2nd",
    "neutral": false,
    "venue": "Amerant Bank Arena",
    "favorite": "home",
@@ -10506,7 +10506,7 @@
    "tip_pt": "4:30 PM PT",
    "day_et": "2026-12-30",
    "state": "in",
-   "detail": "18:56 - 2nd",
+   "detail": "10:54 - 2nd",
    "neutral": false,
    "venue": "TD Garden",
    "favorite": "away",
@@ -12143,6 +12143,802 @@
     "ask": 0.53
    },
    "locked_at": "2026-12-30T17:31:12-08:00"
+  }
+ },
+ "401893034": {
+  "at": "2026-12-30T18:00:59-08:00",
+  "day": "2026-12-30",
+  "game": {
+   "id": "401893034",
+   "tip_utc": "2026-12-31T03:00:00+00:00",
+   "tip_pt": "7:00 PM PT",
+   "day_et": "2026-12-30",
+   "state": "pre",
+   "detail": "12/30 - 10:00 PM EST",
+   "neutral": false,
+   "venue": "crypto.com Arena",
+   "favorite": "home",
+   "line": {
+    "details": "LA -155",
+    "provider": "DraftKings",
+    "ml_home": -155,
+    "ml_away": null,
+    "puck_line": -1.5,
+    "total": 6.5,
+    "fav_price": 0.6078
+   },
+   "spread": {
+    "details": "LA -155",
+    "provider": "DraftKings",
+    "puck_line": -1.5
+   },
+   "home": {
+    "id": "8",
+    "abbr": "LAK",
+    "espn_abbr": "LA",
+    "name": "Los Angeles",
+    "display": "Los Angeles Kings",
+    "record": "17-17-3",
+    "l3_record": "3-0-0",
+    "games": 37,
+    "pts_pct": 0.5,
+    "season": {
+     "xgf": 49.63,
+     "xga60": 2.458,
+     "xgf60": 2.423,
+     "cf": 49.77,
+     "gsax": -0.188,
+     "st": 99.8,
+     "pp": 24.6,
+     "pk": 75.2,
+     "ranks": {
+      "xgf": 17,
+      "xga60": 10,
+      "gsax": 25,
+      "st": 15,
+      "xgf60": 25
+     }
+    },
+    "last5": {
+     "xgf": 44.63,
+     "xga60": 3.405,
+     "xgf60": 2.745,
+     "cf": 49.6,
+     "gsax": 0.644,
+     "st": 142.9,
+     "pp": 42.9,
+     "pk": 100.0,
+     "ranks": {
+      "xgf": 26,
+      "xga60": 32,
+      "gsax": 2,
+      "st": 1,
+      "xgf60": 12
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 2026020625,
+      "date": "2026-12-28",
+      "site": "away",
+      "opp": "VAN",
+      "pts": 3,
+      "opp_pts": 2,
+      "extra": false,
+      "opp_power_rank": 32
+     },
+     {
+      "game_id": 2026020610,
+      "date": "2026-12-26",
+      "site": "home",
+      "opp": "UTA",
+      "pts": 4,
+      "opp_pts": 0,
+      "extra": false,
+      "opp_power_rank": 11
+     },
+     {
+      "game_id": 2026020598,
+      "date": "2026-12-22",
+      "site": "away",
+      "opp": "MIN",
+      "pts": 9,
+      "opp_pts": 3,
+      "extra": false,
+      "opp_power_rank": 3
+     }
+    ],
+    "trend_games": [
+     {
+      "date": "2026-12-19",
+      "opp": "CBJ",
+      "metrics": {
+       "xgf": 62.6,
+       "xga60": 2.328,
+       "xgf60": 3.896,
+       "gsax": -2.391,
+       "st": 150.0
+      }
+     },
+     {
+      "date": "2026-12-20",
+      "opp": "BUF",
+      "metrics": {
+       "xgf": 33.55,
+       "xga60": 4.752,
+       "xgf60": 2.399,
+       "gsax": 1.149,
+       "st": 150.0
+      }
+     },
+     {
+      "date": "2026-12-22",
+      "opp": "MIN",
+      "metrics": {
+       "xgf": 34.04,
+       "xga60": 3.821,
+       "xgf60": 1.972,
+       "gsax": 0.856,
+       "st": 175.0
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "UTA",
+      "metrics": {
+       "xgf": 40.88,
+       "xga60": 3.246,
+       "xgf60": 2.244,
+       "gsax": 3.084,
+       "st": 133.3
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "opp": "VAN",
+      "metrics": {
+       "xgf": 53.29,
+       "xga60": 2.821,
+       "xgf60": 3.219,
+       "gsax": 0.523,
+       "st": 100.0
+      }
+     }
+    ],
+    "is_fav": true,
+    "b2b": false,
+    "power": {
+     "rank": 22,
+     "own": 22,
+     "avg": 22.0,
+     "nhl_com": null
+    },
+    "goalie": {
+     "name": "Anton Forsberg",
+     "last": "Forsberg",
+     "espn_id": "3036851",
+     "confirmed": true
+    },
+    "goalie_status": "backup",
+    "regular_goalie_name": "D. Kuemper",
+    "goalies": [
+     {
+      "id": "8475311",
+      "name": "D. Kuemper",
+      "starts": 21
+     },
+     {
+      "id": "8476341",
+      "name": "A. Forsberg",
+      "starts": 15
+     },
+     {
+      "id": "8484857",
+      "name": "C. George",
+      "starts": 1
+     }
+    ],
+    "key_skaters": [
+     "D. Doughty",
+     "A. Panarin",
+     "B. Clarke",
+     "Q. Byfield",
+     "M. Anderson",
+     "A. Laferriere"
+    ],
+    "injuries": [
+     {
+      "name": "Mikey Anderson",
+      "last": "Anderson",
+      "status": "Injured Reserve",
+      "date": "2026-12-28T18:54Z",
+      "comment": "Anderson (lower body) is considered week-to-week; Zach Dooley of the Kings' official site reports Monday."
+     },
+     {
+      "name": "Darcy Kuemper",
+      "last": "Kuemper",
+      "status": "Injured Reserve",
+      "date": "2026-12-18T19:06Z",
+      "comment": "Kuemper (undisclosed) was placed on injured reserve Friday."
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [],
+    "key_long_term": [
+     "Mikey Anderson"
+    ],
+    "spread_text": "-155"
+   },
+   "away": {
+    "id": "21",
+    "abbr": "TOR",
+    "espn_abbr": "TOR",
+    "name": "Toronto",
+    "display": "Toronto Maple Leafs",
+    "record": "13-21-7",
+    "l3_record": "1-1-1",
+    "games": 41,
+    "pts_pct": 0.402,
+    "season": {
+     "xgf": 48.32,
+     "xga60": 2.535,
+     "xgf60": 2.37,
+     "cf": 50.48,
+     "gsax": -0.019,
+     "st": 106.4,
+     "pp": 24.7,
+     "pk": 81.7,
+     "ranks": {
+      "xgf": 22,
+      "xga60": 15,
+      "gsax": 16,
+      "st": 9,
+      "xgf60": 26
+     }
+    },
+    "last5": {
+     "xgf": 53.11,
+     "xga60": 2.806,
+     "xgf60": 3.179,
+     "cf": 50.81,
+     "gsax": 0.278,
+     "st": 88.0,
+     "pp": 11.1,
+     "pk": 76.9,
+     "ranks": {
+      "xgf": 10,
+      "xga60": 20,
+      "gsax": 16,
+      "st": 27,
+      "xgf60": 6
+     }
+    },
+    "last3_games": [
+     {
+      "game_id": 2026020636,
+      "date": "2026-12-29",
+      "site": "away",
+      "opp": "ANA",
+      "pts": 5,
+      "opp_pts": 2,
+      "extra": false,
+      "opp_power_rank": 27
+     },
+     {
+      "game_id": 2026020604,
+      "date": "2026-12-26",
+      "site": "away",
+      "opp": "MTL",
+      "pts": 2,
+      "opp_pts": 3,
+      "extra": true,
+      "opp_power_rank": 15
+     },
+     {
+      "game_id": 2026020595,
+      "date": "2026-12-22",
+      "site": "away",
+      "opp": "DET",
+      "pts": 3,
+      "opp_pts": 6,
+      "extra": false,
+      "opp_power_rank": 24
+     }
+    ],
+    "trend_games": [
+     {
+      "date": "2026-12-19",
+      "opp": "TBL",
+      "metrics": {
+       "xgf": 66.95,
+       "xga60": 2.26,
+       "xgf60": 4.577,
+       "gsax": -0.505,
+       "st": 66.7
+      }
+     },
+     {
+      "date": "2026-12-21",
+      "opp": "WSH",
+      "metrics": {
+       "xgf": 40.12,
+       "xga60": 3.472,
+       "xgf60": 2.326,
+       "gsax": 0.097,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-12-22",
+      "opp": "DET",
+      "metrics": {
+       "xgf": 36.6,
+       "xga60": 3.458,
+       "xgf60": 1.996,
+       "gsax": 0.511,
+       "st": 50.0
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "MTL",
+      "metrics": {
+       "xgf": 60.89,
+       "xga60": 2.288,
+       "xgf60": 3.563,
+       "gsax": 0.522,
+       "st": 100.0
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "opp": "ANA",
+      "metrics": {
+       "xgf": 58.84,
+       "xga60": 2.5,
+       "xgf60": 3.574,
+       "gsax": 0.765,
+       "st": 133.3
+      }
+     }
+    ],
+    "is_fav": false,
+    "b2b": true,
+    "power": {
+     "rank": 29,
+     "own": 29,
+     "avg": 29.0,
+     "nhl_com": null
+    },
+    "goalie": {
+     "name": "Sergei Bobrovsky",
+     "last": "Bobrovsky",
+     "espn_id": "5571",
+     "confirmed": true
+    },
+    "goalie_status": "backup",
+    "regular_goalie_name": "A. Stolarz",
+    "goalies": [
+     {
+      "id": "8476932",
+      "name": "A. Stolarz",
+      "starts": 21
+     },
+     {
+      "id": "8475683",
+      "name": "S. Bobrovsky",
+      "starts": 20
+     }
+    ],
+    "key_skaters": [
+     "D. Raddysh",
+     "A. Matthews",
+     "J. McCabe",
+     "M. Rielly",
+     "T. Stecher",
+     "W. Nylander"
+    ],
+    "injuries": [
+     {
+      "name": "Miles Wood",
+      "last": "Wood",
+      "status": "Injured Reserve",
+      "date": "2026-10-29T00:11Z",
+      "comment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+     },
+     {
+      "name": "Marshall Rifai",
+      "last": "Rifai",
+      "status": "Injured Reserve",
+      "date": "2026-10-23T02:22Z",
+      "comment": "ir"
+     },
+     {
+      "name": "Max Domi",
+      "last": "Domi",
+      "status": "Injured Reserve",
+      "date": "2026-09-30T18:51Z",
+      "comment": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
+     },
+     {
+      "name": "Elvis Merzlikins",
+      "last": "Merzlikins",
+      "status": "Injured Reserve",
+      "date": "2026-09-29T14:24Z",
+      "comment": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet."
+     },
+     {
+      "name": "William Villeneuve",
+      "last": "Villeneuve",
+      "status": "Injured Reserve",
+      "date": "2026-09-29T04:30Z",
+      "comment": "ir-nr"
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [],
+    "key_long_term": [],
+    "spread_text": ""
+   },
+   "scoring": {
+    "scored": true,
+    "fav": "LAK",
+    "dog": "TOR",
+    "in_range": false,
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "qualifiers": [],
+    "would_qualify": false,
+    "rules": [
+     {
+      "rule": "Range",
+      "name": "Top-7 team vs bottom-7 team (consensus power rank)",
+      "pass": false,
+      "detail": "LAK #22 vs TOR #29"
+     },
+     {
+      "rule": "A",
+      "name": "Analysis Score 22+",
+      "pass": false,
+      "detail": "Score 18 of 40"
+     },
+     {
+      "rule": "Goalie",
+      "name": "LAK's regular goalie starts",
+      "pass": false,
+      "detail": "Anton Forsberg listed instead of D. Kuemper: capped at the Watch list"
+     },
+     {
+      "rule": "Matchup",
+      "name": "LAK top 7 vs TOR bottom 7 in a matchup (last 5)",
+      "pass": false,
+      "detail": "None: offense vs offense, defense vs defense or defense vs offense (xGF/60, xGA/60): capped at the Watch list"
+     }
+    ],
+    "fails": [
+     "Not a top-7 vs bottom-7 matchup (LAK #22, TOR #29)"
+    ],
+    "warnings": [
+     "Info: TOR starting its backup goalie (Sergei Bobrovsky)"
+    ],
+    "flags": [
+     "LAK backup goalie starting (Anton Forsberg)"
+    ],
+    "score": 18,
+    "max": 40,
+    "band": "yellow",
+    "parts": [
+     {
+      "key": "fav_metrics",
+      "label": "Favorite metrics",
+      "points": 5,
+      "max": 16
+     },
+     {
+      "key": "dog_metrics",
+      "label": "Underdog metrics",
+      "points": 7,
+      "max": 16
+     },
+     {
+      "key": "goalies",
+      "label": "Goalies + health",
+      "points": 2,
+      "max": 4
+     },
+     {
+      "key": "home",
+      "label": "Home ice",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "form",
+      "label": "Last-3 form",
+      "points": 2,
+      "max": 2
+     }
+    ],
+    "grid": [
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xga60",
+      "scored": false,
+      "cells": [
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 25,
+        "color": "red"
+       },
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 12,
+        "color": "yellow"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 15,
+        "color": "yellow"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 20,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "xga60",
+      "dog_metric": "xgf60",
+      "scored": false,
+      "cells": [
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "season",
+        "metric": "xga60",
+        "rank": 10,
+        "color": "green"
+       },
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 32,
+        "color": "red"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf60",
+        "rank": 26,
+        "color": "green"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf60",
+        "rank": 6,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "key": "share",
+      "label": "Shot share",
+      "fav_metric": "xgf",
+      "dog_metric": "xgf",
+      "scored": true,
+      "cells": [
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 17,
+        "color": "yellow"
+       },
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 26,
+        "color": "red"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 22,
+        "color": "yellow"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 10,
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "key": "goalie",
+      "label": "Goaltending",
+      "fav_metric": "gsax",
+      "dog_metric": "gsax",
+      "scored": true,
+      "cells": [
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 25,
+        "color": "red"
+       },
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 2,
+        "color": "green"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 16,
+        "color": "yellow"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 16,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "st",
+      "label": "Special teams",
+      "fav_metric": "st",
+      "dog_metric": "st",
+      "scored": true,
+      "cells": [
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "season",
+        "metric": "st",
+        "rank": 15,
+        "color": "yellow"
+       },
+       {
+        "team": "LAK",
+        "role": "fav",
+        "window": "last5",
+        "metric": "st",
+        "rank": 1,
+        "color": "green"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "season",
+        "metric": "st",
+        "rank": 9,
+        "color": "red"
+       },
+       {
+        "team": "TOR",
+        "role": "dog",
+        "window": "last5",
+        "metric": "st",
+        "rank": 27,
+        "color": "green"
+       }
+      ]
+     }
+    ],
+    "matchups": [
+     {
+      "key": "off_off",
+      "label": "Offense vs offense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xgf60",
+      "fav_rank": 12,
+      "dog_rank": 6,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "xga60",
+      "dog_metric": "xga60",
+      "fav_rank": 32,
+      "dog_rank": 20,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "xga60",
+      "dog_metric": "xgf60",
+      "fav_rank": 32,
+      "dog_rank": 6,
+      "counts": true,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "xgf60",
+      "dog_metric": "xga60",
+      "fav_rank": 12,
+      "dog_rank": 20,
+      "counts": false,
+      "met": false
+     }
+    ],
+    "labels": {
+     "xgf60": "xGF/60 5v5",
+     "xgf": "xGF% 5v5",
+     "xga60": "xGA/60 5v5",
+     "gsax": "GSAx/gm",
+     "st": "PP%+PK%",
+     "pts": "Points %"
+    }
+   },
+   "summary": "Not a top-7 vs bottom-7 matchup (LAK #22, TOR #29). LAK start their backup goalie, Anton Forsberg (regular: D. Kuemper). Biggest edge over the last 5: PP%+PK% (LAK #1, TOR #27). LAK 3-0-0 in its last 3, TOR 1-1-1; TOR played yesterday.",
+   "lean": "No lean",
+   "kalshi": {
+    "event": "KXNHLGAME-26DEC30TORLA",
+    "fav_prob": 0.595,
+    "bid": 0.59,
+    "ask": 0.6
+   },
+   "locked_at": "2026-12-30T18:00:59-08:00"
   }
  }
 }
