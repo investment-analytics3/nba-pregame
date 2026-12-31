@@ -1,100 +1,192 @@
 {
- "date": "2026-12-30",
- "built_at": "2026-12-30T17:30:38-05:00",
+ "date": "2026-12-31",
+ "built_at": "2026-12-31T00:30:36-05:00",
  "games": [
   {
-   "id": "401910222",
+   "id": "401910228",
    "fav_defense": {
     "season": {
      "opp_efg": {
-      "v": 50.66,
-      "r": 3
+      "v": 55.22,
+      "r": 25
      },
      "def": {
-      "v": 103.93,
-      "r": 1
+      "v": 114.98,
+      "r": 28
      }
     },
     "last3": {
      "opp_efg": {
-      "v": 48.84,
-      "r": 5
+      "v": 57.65,
+      "r": 25
      },
      "def": {
-      "v": 97.87,
-      "r": 2
+      "v": 114.5,
+      "r": 20
      }
     }
    },
    "fav_b2b": false,
-   "tip_utc": "2026-12-31T01:00Z",
-   "tip_pt": "5:00 PM PT",
-   "fav": "BOS",
-   "dog": "CHI",
+   "tip_utc": "2026-12-31T20:00Z",
+   "tip_pt": "12:00 PM PT",
+   "fav": "CLE",
+   "dog": "LAC",
    "qualifiers": [
-    "Off Eff",
-    "Opp eFG%",
-    "Def Eff"
+    "eFG%",
+    "Off Eff"
    ],
    "tier": "watch",
    "route": "",
-   "score": 20,
+   "score": 22,
    "band": "yellow",
-   "spread": "BOS -12.5",
+   "spread": "CLE -11.5",
    "away": {
-    "id": "2",
-    "abbr": "BOS",
-    "name": "Celtics",
-    "display": "Boston Celtics",
-    "record": "24-8"
+    "id": "12",
+    "abbr": "LAC",
+    "name": "Clippers",
+    "display": "LA Clippers",
+    "record": "6-26"
    },
    "home": {
-    "id": "4",
-    "abbr": "CHI",
-    "name": "Bulls",
-    "display": "Chicago Bulls",
-    "record": "13-19"
+    "id": "5",
+    "abbr": "CLE",
+    "name": "Cavaliers",
+    "display": "Cleveland Cavaliers",
+    "record": "15-18"
+   }
+  },
+  {
+   "id": "401910232",
+   "fav_defense": {
+    "season": {
+     "opp_efg": {
+      "v": 54.11,
+      "r": 15
+     },
+     "def": {
+      "v": 110.76,
+      "r": 12
+     }
+    },
+    "last3": {
+     "opp_efg": {
+      "v": 53.8,
+      "r": 17
+     },
+     "def": {
+      "v": 114.27,
+      "r": 19
+     }
+    }
+   },
+   "fav_b2b": false,
+   "tip_utc": "2027-01-01T01:00Z",
+   "tip_pt": "5:00 PM PT",
+   "fav": "LAL",
+   "dog": "NO",
+   "qualifiers": [
+    "eFG%",
+    "Off Eff"
+   ],
+   "tier": "watch",
+   "route": "",
+   "score": 21,
+   "band": "yellow",
+   "spread": "LAL -12.5",
+   "away": {
+    "id": "13",
+    "abbr": "LAL",
+    "name": "Lakers",
+    "display": "Los Angeles Lakers",
+    "record": "25-8"
+   },
+   "home": {
+    "id": "3",
+    "abbr": "NO",
+    "name": "Pelicans",
+    "display": "New Orleans Pelicans",
+    "record": "8-27"
    }
   }
  ],
  "closers": {
-  "CHI": {
+  "NO": {
    "closers": [
-    "Caleb Wilson",
-    "Josh Giddey"
+    "Zion Williamson",
+    "Jeremiah Fears"
    ],
    "elite": [],
    "source": "draft",
    "season": {
-    "Caleb Wilson": {
-     "ppm": 0.589,
-     "ppg": 17.1,
-     "gp": 12
+    "Zion Williamson": {
+     "ppm": 0.657,
+     "ppg": 22.2,
+     "gp": 31
     },
-    "Josh Giddey": {
-     "ppm": 0.367,
-     "ppg": 10.5,
-     "gp": 30
+    "Jeremiah Fears": {
+     "ppm": 0.48,
+     "ppg": 14.9,
+     "gp": 35
     }
    }
   },
-  "BOS": {
+  "LAL": {
    "closers": [
-    "Jayson Tatum",
-    "Paul George"
+    "Luka Doncic",
+    "Austin Reaves"
    ],
    "elite": [],
    "source": "draft",
    "season": {
-    "Jayson Tatum": {
-     "ppm": 0.77,
-     "ppg": 27.1,
-     "gp": 30
+    "Luka Doncic": {
+     "ppm": 1.009,
+     "ppg": 36.2,
+     "gp": 26
     },
-    "Paul George": {
-     "ppm": 0.607,
-     "ppg": 18.7,
+    "Austin Reaves": {
+     "ppm": 0.711,
+     "ppg": 25.4,
      "gp": 27
+    }
+   }
+  },
+  "CLE": {
+   "closers": [
+    "Donovan Mitchell",
+    "James Harden"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Donovan Mitchell": {
+     "ppm": 0.739,
+     "ppg": 25.2,
+     "gp": 32
+    },
+    "James Harden": {
+     "ppm": 0.579,
+     "ppg": 19.7,
+     "gp": 31
+    }
+   }
+  },
+  "LAC": {
+   "closers": [
+    "Darius Garland",
+    "Rui Hachimura"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Darius Garland": {
+     "ppm": 0.603,
+     "ppg": 18.9,
+     "gp": 28
+    },
+    "Rui Hachimura": {
+     "ppm": 0.472,
+     "ppg": 14.0,
+     "gp": 22
     }
    }
   }
@@ -102,62 +194,62 @@
  "league": {
   "opp_efg": [
    49.88,
+   50.42,
    50.65,
-   50.66,
    50.74,
-   51.96,
+   51.95,
    52.01,
-   52.46,
+   52.27,
    52.65,
+   52.94,
    53.07,
-   53.12,
-   53.57,
-   53.76,
+   53.62,
+   53.77,
    53.82,
-   53.96,
    54.08,
    54.11,
-   54.18,
+   54.16,
+   54.17,
    54.19,
    54.37,
-   54.63,
-   54.65,
+   54.4,
    54.66,
-   54.98,
+   54.76,
    55.01,
+   55.03,
    55.22,
    55.53,
    55.59,
    55.64,
-   55.73,
+   55.65,
    55.93
   ],
   "def": [
-   103.93,
+   103.91,
    104.05,
    105.6,
    107.95,
-   108.38,
-   108.49,
+   108.05,
+   108.42,
    108.57,
    108.71,
    109.31,
-   110.05,
+   109.92,
    110.28,
    110.76,
    110.9,
-   111.31,
+   111.34,
    111.48,
-   111.54,
+   111.76,
    111.77,
+   111.86,
    111.91,
-   112.07,
    113.41,
-   113.47,
-   113.59,
-   114.03,
-   114.09,
-   114.12,
+   113.69,
+   113.74,
+   114.05,
+   114.08,
+   114.14,
    114.36,
    114.37,
    114.98,
