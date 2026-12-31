@@ -1,563 +1,16 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2026-12-31T13:46:04-08:00",
- "built_label": "Thu Dec 31, 1:46 PM PT",
+ "built_at": "2026-12-31T14:45:53-08:00",
+ "built_label": "Thu Dec 31, 2:45 PM PT",
  "games": [
-  {
-   "id": "401874396",
-   "kick_utc": "2026-12-31T19:00:00+00:00",
-   "kick_pt": "Thu 11:00 AM PT",
-   "day_et": "2026-12-31",
-   "state": "in",
-   "detail": "3:06 - 3rd",
-   "neutral": true,
-   "venue": "Sun Bowl",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -10.5,
-   "open_spread": -4.5,
-   "line_source": "DraftKings",
-   "total": 48.5,
-   "fav_ml": -375.0,
-   "movement": 6.0,
-   "home": {
-    "code": 26,
-    "abbr": "UCLA",
-    "name": "UCLA",
-    "display": "UCLA Bruins",
-    "season": {
-     "off_epa": 0.0132,
-     "off_sr": 0.4225,
-     "def_epa": -0.1707,
-     "def_sr": 0.3483,
-     "games": 13,
-     "ranks": {
-      "off_epa": 94,
-      "off_sr": 100,
-      "def_epa": 3,
-      "def_sr": 2
-     }
-    },
-    "last3": {
-     "off_epa": -0.1784,
-     "off_sr": 0.3687,
-     "def_epa": -0.0162,
-     "def_sr": 0.385,
-     "games": 3,
-     "ranks": {
-      "off_epa": 127,
-      "off_sr": 122,
-      "def_epa": 42,
-      "def_sr": 25
-     }
-    },
-    "net": 0.1839,
-    "net_rank": 15,
-    "record": "10-3",
-    "last2_results": [
-     "L",
-     "L"
-    ],
-    "last3_results": [
-     "L",
-     "L",
-     "L"
-    ],
-    "rest": 25,
-    "qb": {
-     "regular": "Ty Dieffenbach",
-     "dropbacks": 257,
-     "epa_db": 0.076,
-     "rank": 67
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 19,
-     "fpi": 33,
-     "own_net": 15,
-     "ap": 15,
-     "cfp": 15
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.574
-   },
-   "away": {
-    "code": 2567,
-    "abbr": "SMU",
-    "name": "SMU",
-    "display": "SMU Mustangs",
-    "season": {
-     "off_epa": 0.1464,
-     "off_sr": 0.4804,
-     "def_epa": 0.085,
-     "def_sr": 0.448,
-     "games": 12,
-     "ranks": {
-      "off_epa": 26,
-      "off_sr": 24,
-      "def_epa": 104,
-      "def_sr": 94
-     }
-    },
-    "last3": {
-     "off_epa": -0.076,
-     "off_sr": 0.3951,
-     "def_epa": 0.2625,
-     "def_sr": 0.5425,
-     "games": 3,
-     "ranks": {
-      "off_epa": 105,
-      "off_sr": 105,
-      "def_epa": 133,
-      "def_sr": 137
-     }
-    },
-    "net": 0.0614,
-    "net_rank": 52,
-    "record": "7-5",
-    "last2_results": [
-     "L",
-     "L"
-    ],
-    "last3_results": [
-     "L",
-     "L",
-     "L"
-    ],
-    "rest": 32,
-    "qb": {
-     "regular": "Kevin Jennings",
-     "dropbacks": 420,
-     "epa_db": 0.283,
-     "rank": 17
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 47,
-     "fpi": 41,
-     "own_net": 52
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.426
-   },
-   "fav": 26,
-   "dog": 2567,
-   "scoring": {
-    "qualified": false,
-    "tier": "watch",
-    "tier_label": "Watch list",
-    "tracked": true,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 19 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 UCLA last-3 top 25 in 1 of 4 \u00b7 \u2717 SMU last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2717 UCLA season outside 1-69: Off EPA/play #94, Off success #100 \u00b7 \u2717 SMU season top 25: Off success #24"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "SMU: consensus #47, ESPN FPI #41"
-     }
-    ],
-    "fails": [
-     "Watch list: score 19 (qualifies at 28)"
-    ],
-    "hero": {
-     "score": 19,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 5,
-      "dog_weakness": 9,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 0
-     },
-     "max": 40
-    },
-    "call": "Watch list",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for UCLA yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-26DEC31SMUUCLA",
-    "fav_prob": 0.775,
-    "bid": 0.77,
-    "ask": 0.78
-   },
-   "locked_at": "2026-12-31T10:00:52-08:00",
-   "readout": {
-    "matchup": "SMU @ UCLA",
-    "fav": "UCLA",
-    "dog": "SMU",
-    "summary": "The Sun Bowl in El Paso (Dec 31, 2 PM ET, CBS). Most sources expect UCLA to win: VSiN, all three Sports Gambling Podcast hosts and Bleacher Report lay the points, and the models give UCLA 59-74%. UCLA opened 10-0 under Bob Chesney, then lost its last three with backup QB Ty Dieffenbach (11 turnovers in four starts), who is now reported healthier. The key matchup is UCLA's run game against an SMU run defense VSiN ranks 128th in success rate. SMU (lost four of five) is the more depleted side: QB Kevin Jennings is \"not 100 percent\" (Lashlee, Dec 30) and may give way to Ty Hawkins, leading rusher Kendrick Raphael is in the portal, and DTs Kevin Allen and Woo Spencer are out. Dissent: VegasOdds and Covers' Chris Vasile take SMU (+165) on UCLA's late slide.",
-    "picks": [
-     {
-      "source": "El Paso Times (Bret Bloomquist) via Yahoo Sports",
-      "side": "fav",
-      "bet": "UCLA 27, SMU 10",
-      "note": "UCLA less hit by opt-outs; Jennings ankles uncertain (Dec 29)"
-     },
-     {
-      "source": "El Paso Times (Felix F. Chavez) via Yahoo Sports",
-      "side": "fav",
-      "bet": "UCLA 38, SMU 27",
-      "note": "Score prediction only (Dec 29)"
-     },
-     {
-      "source": "ESPN (via Yahoo/El Paso Times roundup)",
-      "side": "fav",
-      "bet": "UCLA 33, SMU 24",
-      "note": "UCLA shorthanded, Dieffenbach needs time to heal (Dec 29)"
-     },
-     {
-      "source": "Athlon Sports experts (via Yahoo roundup)",
-      "side": "fav",
-      "bet": "Lassan UCLA, Wood UCLA, Schuster SMU",
-      "note": "2 of 3 Athlon experts pick UCLA (Dec 29)"
-     },
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "UCLA win probability",
-      "price": "UCLA 74.4%; ML UCLA -315 / SMU +250",
-      "note": "Model only; UCLA 10-3 ATS (page dated Dec 7)"
-     },
-     {
-      "source": "Dimers",
-      "side": "fav",
-      "bet": "UCLA (model)",
-      "price": "UCLA 72.7% / SMU 27.3%",
-      "note": "Projected UCLA 28-20 (updated Dec 30)"
-     },
-     {
-      "source": "TheRx",
-      "side": "fav",
-      "bet": "UCLA -7 (-112); Under 48.5",
-      "price": "UCLA -270 / SMU +220 (Bovada)",
-      "note": "Run game vs depleted SMU interior (Dec 29)"
-     },
-     {
-      "source": "Statz",
-      "side": "fav",
-      "bet": "UCLA",
-      "price": "UCLA 59% / SMU 41%",
-      "note": "Model has UCLA -4; leans over (updated Dec 30)"
-     },
-     {
-      "source": "VegasOdds",
-      "side": "dog",
-      "bet": "SMU +4.5 (lean SMU ML ~+165)",
-      "note": "Line reflects UCLA's 10-0 start, not its late slide (Dec 21)"
-     },
-     {
-      "source": "VSiN (Zachary Cohen)",
-      "side": "fav",
-      "bet": "UCLA -7.5 (-108, 1.5u); alt UCLA -13.5 (+163)",
-      "note": "UCLA run game vs SMU run D 128th in success rate (Dec 29)"
-     },
-     {
-      "source": "Sports Gambling Podcast",
-      "side": "fav",
-      "bet": "UCLA -7.5 (all three hosts)",
-      "note": "UCLA has no opt-outs; SMU lost players to the portal (Dec 29)"
-     },
-     {
-      "source": "Covers (Chris Vasile)",
-      "side": "dog",
-      "bet": "SMU ML",
-      "price": "SMU +165",
-      "note": "UCLA lost three straight, QB health questions (Dec 28)"
-     },
-     {
-      "source": "Covers (Rob Paul)",
-      "side": "fav",
-      "bet": "UCLA ML",
-      "price": "UCLA -200",
-      "note": "SMU missing a half-dozen starters, maybe Jennings (Dec 28)"
-     },
-     {
-      "source": "Bleacher Report (Adam Kramer)",
-      "side": "fav",
-      "bet": "UCLA -4.5",
-      "note": "\"We just don't trust this team\" (SMU) (Dec 10)"
-     }
-    ],
-    "scores": [
-     {
-      "source": "El Paso Times (Bloomquist)",
-      "fav": 27,
-      "dog": 10
-     },
-     {
-      "source": "El Paso Times (Chavez)",
-      "fav": 38,
-      "dog": 27
-     },
-     {
-      "source": "ESPN (via Yahoo roundup)",
-      "fav": 33,
-      "dog": 24
-     },
-     {
-      "source": "Sporting News (via Yahoo roundup)",
-      "fav": 26,
-      "dog": 24
-     },
-     {
-      "source": "College Football News (via Yahoo roundup)",
-      "fav": 34,
-      "dog": 17
-     },
-     {
-      "source": "Blue Chip Analytics (via Yahoo roundup)",
-      "fav": 28,
-      "dog": 20
-     },
-     {
-      "source": "Sharp Football Analysis (via Yahoo roundup)",
-      "fav": 35,
-      "dog": 31
-     },
-     {
-      "source": "Dimers",
-      "fav": 28,
-      "dog": 20
-     },
-     {
-      "source": "TheRx",
-      "fav": 27,
-      "dog": 17
-     },
-     {
-      "source": "Statz",
-      "fav": 28,
-      "dog": 24
-     },
-     {
-      "source": "VegasOdds",
-      "fav": 23,
-      "dog": 24
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Nico Iamaleava (QB)",
-       "status": "Out",
-       "note": "Season-ending injury; Ty Dieffenbach starts (SBR tracker Dec 29; TheRx Dec 29)"
-      },
-      {
-       "player": "Mikey Matthews (WR)",
-       "status": "Out",
-       "note": "Season-ending foot surgery (SBR, Dec 29)"
-      },
-      {
-       "player": "Hall Schmidt (RT)",
-       "status": "Questionable",
-       "note": "Missed the final 4 games (SBR, Dec 29)"
-      },
-      {
-       "player": "Jalen Woods (LB)",
-       "status": "Questionable",
-       "note": "Knee (SBR, Dec 29)"
-      },
-      {
-       "player": "Ryan McCulloch (EDGE)",
-       "status": "Questionable",
-       "note": "Missed the final 5 games (SBR, Dec 29)"
-      },
-      {
-       "player": "Cole Martin (S/KR)",
-       "status": "Transfer portal",
-       "note": "Entered the portal (SBR, Dec 29)"
-      },
-      {
-       "player": "Ty Dieffenbach (QB)",
-       "status": "Expected to start",
-       "note": "Banged up late in the season, reportedly 'moving very well again' (VSiN Dec 29)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Kevin Jennings (QB)",
-       "status": "Questionable",
-       "note": "Both ankles; Lashlee Dec 30: \"He's not 100 percent\", will play if he can (Yahoo/Heavy Dec 31 UTC; On3 Dec 30). Ty Hawkins would start"
-      },
-      {
-       "player": "Kendrick Raphael (RB)",
-       "status": "Transfer portal",
-       "note": "Leading rusher (954 yds, 10 TD); not expected to play (SI Dec 17; VegasOdds Dec 21)"
-      },
-      {
-       "player": "Theo Melin \u00d6hrstr\u00f6m (TE)",
-       "status": "Opt-out",
-       "note": "Senior Bowl / draft prep (Roundtable, Dec 21)"
-      },
-      {
-       "player": "Kevin Allen (DT)",
-       "status": "Out",
-       "note": "Per TheRx (Dec 29)"
-      },
-      {
-       "player": "Woo Spencer (DT)",
-       "status": "Out",
-       "note": "Per TheRx (Dec 29)"
-      },
-      {
-       "player": "Jimmy Wyrick (S)",
-       "status": "Out",
-       "note": "Season-ending (SBR, Dec 29)"
-      },
-      {
-       "player": "Ty Hawkins (QB)",
-       "status": "Questionable",
-       "note": "Missed the regular-season finale (SBR, Dec 29)"
-      },
-      {
-       "player": "Addison Nichols (RG)",
-       "status": "Questionable",
-       "note": "Ankle (SBR, Dec 29)"
-      },
-      {
-       "player": "Carterrious Brown (WR)",
-       "status": "Questionable",
-       "note": "Missed the regular-season finale (SBR, Dec 29)"
-      },
-      {
-       "player": "Josh Bates (C), Jarvis Lee (NB), Jahkai Lang (DE), Jaylen Moses (S), Daylon Singleton (WR)",
-       "status": "Transfer portal",
-       "note": "Bowl absence not confirmed for all (SBR Dec 29; Roundtable Dec 21)"
-      },
-      {
-       "player": "PJ Williams (OL), Randy Pittman (TE)",
-       "status": "Reported missing",
-       "note": "TheRx (Dec 29) lists both missing; Roundtable (Dec 21) says unconfirmed"
-      }
-     ],
-     "note": "No official availability report. Statuses from the SportsbookReview bowl opt-out tracker (Dec 29), Roundtable (Dec 21), TheRx (Dec 29), BVM Sports (Dec 30), SI UCLA (Dec 17) and VegasOdds (Dec 21). No confirmed UCLA opt-outs found. Morning refresh adds Lashlee's Dec 30 comments (On3, Yahoo/Heavy) and VSiN (Dec 29)."
-    },
-    "sources": [
-     {
-      "site": "Yahoo Sports (El Paso Times roundup)",
-      "url": "https://sports.yahoo.com/college-football/articles/ucla-vs-smu-sun-bowl-192129312.html"
-     },
-     {
-      "site": "FanDuel Research",
-      "url": "https://fanduel.com/research/ucla-vs-smu-sun-bowl-college-football-odds-picks-best-bets-for-12-31-2026"
-     },
-     {
-      "site": "Dimers",
-      "url": "https://www.dimers.com/cfb/predictions/2026_18_ucla_smu"
-     },
-     {
-      "site": "TheRx",
-      "url": "https://www.therx.com/college-football/smu-ucla-sun-bowl-prediction-2026/58409/"
-     },
-     {
-      "site": "VegasOdds",
-      "url": "https://www.vegasodds.com/ncaaf/picks/sun-bowl/"
-     },
-     {
-      "site": "Statz",
-      "url": "https://statz.ai/college-football/news/smu-vs-ucla-prediction-picks-odds-december-31-2026"
-     },
-     {
-      "site": "BVM Sports",
-      "url": "https://bvmsports.com/2026/12/30/smu-vs-ucla-sun-bowl-prediction-odds-and-under-48-5-pick/"
-     },
-     {
-      "site": "SportsbookReview opt-out tracker",
-      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
-     },
-     {
-      "site": "Roundtable (SMU)",
-      "url": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain"
-     },
-     {
-      "site": "SI (UCLA On SI): advantages vs SMU",
-      "url": "https://www.si.com/college/ucla/bruins-ranking-biggest-advantages-against-smu-old-el-paso-bowl"
-     },
-     {
-      "site": "SI (UCLA On SI): 3 things to know about SMU",
-      "url": "https://si.com/college/ucla/bruins-bowl-matchup-3-things-know-about-smu"
-     },
-     {
-      "site": "SI (UCLA On SI): Raphael to the portal",
-      "url": "https://www.si.com/college/ucla/bruins-receives-timely-boost-before-upcoming-bowl-game"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/smu-vs-ucla-prediction-sun-bowl-december-31-2026/"
-     },
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/smu-vs-ucla-prediction-bowl-games-2026/"
-     },
-     {
-      "site": "Covers (bowl moneyline picks)",
-      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-29-to-jan-2-2026"
-     },
-     {
-      "site": "Bleacher Report",
-      "url": "https://bleacherreport.com/articles/25542768-expert-college-football-betting-locks-2026-27-non-playoff-bowls"
-     },
-     {
-      "site": "On3 (Jennings update)",
-      "url": "https://www.on3.com/teams/smu-mustangs/news/rhett-lashlee-provides-update-on-smu-qb-kevin-jennings-injury-ahead-of-sun-bowl/"
-     },
-     {
-      "site": "Yahoo Sports / Heavy (Jennings update)",
-      "url": "https://sports.yahoo.com/college-football/articles/smu-gets-injury-record-setting-020116156.html"
-     }
-    ],
-    "updated": "2026-12-31T05:58-08:00"
-   },
-   "score": {
-    "home": 27,
-    "away": 0
-   }
-  },
   {
    "id": "401874430",
    "kick_utc": "2026-12-31T20:45:00+00:00",
    "kick_pt": "Thu 12:45 PM PT",
    "day_et": "2026-12-31",
    "state": "in",
-   "detail": "9:35 - 2nd",
+   "detail": "Halftime",
    "neutral": true,
    "venue": "Allegiant Stadium",
    "favorite": "home",
@@ -1021,8 +474,8 @@
     "updated": "2026-12-31T05:58-08:00"
    },
    "score": {
-    "home": 7,
-    "away": 10
+    "home": 14,
+    "away": 17
    }
   },
   {
@@ -17654,6 +17107,553 @@
     "home": 22,
     "away": 18
    }
+  },
+  {
+   "id": "401874396",
+   "kick_utc": "2026-12-31T19:00:00+00:00",
+   "kick_pt": "Thu 11:00 AM PT",
+   "day_et": "2026-12-31",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Sun Bowl",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -10.5,
+   "open_spread": -4.5,
+   "line_source": "DraftKings",
+   "total": 48.5,
+   "fav_ml": -375.0,
+   "movement": 6.0,
+   "home": {
+    "code": 26,
+    "abbr": "UCLA",
+    "name": "UCLA",
+    "display": "UCLA Bruins",
+    "season": {
+     "off_epa": 0.0132,
+     "off_sr": 0.4225,
+     "def_epa": -0.1707,
+     "def_sr": 0.3483,
+     "games": 13,
+     "ranks": {
+      "off_epa": 94,
+      "off_sr": 100,
+      "def_epa": 3,
+      "def_sr": 2
+     }
+    },
+    "last3": {
+     "off_epa": -0.1784,
+     "off_sr": 0.3687,
+     "def_epa": -0.0162,
+     "def_sr": 0.385,
+     "games": 3,
+     "ranks": {
+      "off_epa": 127,
+      "off_sr": 122,
+      "def_epa": 42,
+      "def_sr": 25
+     }
+    },
+    "net": 0.1839,
+    "net_rank": 15,
+    "record": "10-3",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "L"
+    ],
+    "rest": 25,
+    "qb": {
+     "regular": "Ty Dieffenbach",
+     "dropbacks": 257,
+     "epa_db": 0.076,
+     "rank": 67
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 19,
+     "fpi": 33,
+     "own_net": 15,
+     "ap": 15,
+     "cfp": 15
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.574
+   },
+   "away": {
+    "code": 2567,
+    "abbr": "SMU",
+    "name": "SMU",
+    "display": "SMU Mustangs",
+    "season": {
+     "off_epa": 0.1464,
+     "off_sr": 0.4804,
+     "def_epa": 0.085,
+     "def_sr": 0.448,
+     "games": 12,
+     "ranks": {
+      "off_epa": 26,
+      "off_sr": 24,
+      "def_epa": 104,
+      "def_sr": 94
+     }
+    },
+    "last3": {
+     "off_epa": -0.076,
+     "off_sr": 0.3951,
+     "def_epa": 0.2625,
+     "def_sr": 0.5425,
+     "games": 3,
+     "ranks": {
+      "off_epa": 105,
+      "off_sr": 105,
+      "def_epa": 133,
+      "def_sr": 137
+     }
+    },
+    "net": 0.0614,
+    "net_rank": 52,
+    "record": "7-5",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "L",
+     "L",
+     "L"
+    ],
+    "rest": 32,
+    "qb": {
+     "regular": "Kevin Jennings",
+     "dropbacks": 420,
+     "epa_db": 0.283,
+     "rank": 17
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 47,
+     "fpi": 41,
+     "own_net": 52
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.426
+   },
+   "fav": 26,
+   "dog": 2567,
+   "scoring": {
+    "qualified": false,
+    "tier": "watch",
+    "tier_label": "Watch list",
+    "tracked": true,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 19 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 UCLA last-3 top 25 in 1 of 4 \u00b7 \u2717 SMU last-3 bottom 25 (114+) in 2 of 4 \u00b7 \u2717 UCLA season outside 1-69: Off EPA/play #94, Off success #100 \u00b7 \u2717 SMU season top 25: Off success #24"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "SMU: consensus #47, ESPN FPI #41"
+     }
+    ],
+    "fails": [
+     "Watch list: score 19 (qualifies at 28)"
+    ],
+    "hero": {
+     "score": 19,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 5,
+      "dog_weakness": 9,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 0
+     },
+     "max": 40
+    },
+    "call": "Watch list",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for UCLA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-26DEC31SMUUCLA",
+    "fav_prob": 0.775,
+    "bid": 0.77,
+    "ask": 0.78
+   },
+   "locked_at": "2026-12-31T10:00:52-08:00",
+   "readout": {
+    "matchup": "SMU @ UCLA",
+    "fav": "UCLA",
+    "dog": "SMU",
+    "summary": "The Sun Bowl in El Paso (Dec 31, 2 PM ET, CBS). Most sources expect UCLA to win: VSiN, all three Sports Gambling Podcast hosts and Bleacher Report lay the points, and the models give UCLA 59-74%. UCLA opened 10-0 under Bob Chesney, then lost its last three with backup QB Ty Dieffenbach (11 turnovers in four starts), who is now reported healthier. The key matchup is UCLA's run game against an SMU run defense VSiN ranks 128th in success rate. SMU (lost four of five) is the more depleted side: QB Kevin Jennings is \"not 100 percent\" (Lashlee, Dec 30) and may give way to Ty Hawkins, leading rusher Kendrick Raphael is in the portal, and DTs Kevin Allen and Woo Spencer are out. Dissent: VegasOdds and Covers' Chris Vasile take SMU (+165) on UCLA's late slide.",
+    "picks": [
+     {
+      "source": "El Paso Times (Bret Bloomquist) via Yahoo Sports",
+      "side": "fav",
+      "bet": "UCLA 27, SMU 10",
+      "note": "UCLA less hit by opt-outs; Jennings ankles uncertain (Dec 29)"
+     },
+     {
+      "source": "El Paso Times (Felix F. Chavez) via Yahoo Sports",
+      "side": "fav",
+      "bet": "UCLA 38, SMU 27",
+      "note": "Score prediction only (Dec 29)"
+     },
+     {
+      "source": "ESPN (via Yahoo/El Paso Times roundup)",
+      "side": "fav",
+      "bet": "UCLA 33, SMU 24",
+      "note": "UCLA shorthanded, Dieffenbach needs time to heal (Dec 29)"
+     },
+     {
+      "source": "Athlon Sports experts (via Yahoo roundup)",
+      "side": "fav",
+      "bet": "Lassan UCLA, Wood UCLA, Schuster SMU",
+      "note": "2 of 3 Athlon experts pick UCLA (Dec 29)"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "UCLA win probability",
+      "price": "UCLA 74.4%; ML UCLA -315 / SMU +250",
+      "note": "Model only; UCLA 10-3 ATS (page dated Dec 7)"
+     },
+     {
+      "source": "Dimers",
+      "side": "fav",
+      "bet": "UCLA (model)",
+      "price": "UCLA 72.7% / SMU 27.3%",
+      "note": "Projected UCLA 28-20 (updated Dec 30)"
+     },
+     {
+      "source": "TheRx",
+      "side": "fav",
+      "bet": "UCLA -7 (-112); Under 48.5",
+      "price": "UCLA -270 / SMU +220 (Bovada)",
+      "note": "Run game vs depleted SMU interior (Dec 29)"
+     },
+     {
+      "source": "Statz",
+      "side": "fav",
+      "bet": "UCLA",
+      "price": "UCLA 59% / SMU 41%",
+      "note": "Model has UCLA -4; leans over (updated Dec 30)"
+     },
+     {
+      "source": "VegasOdds",
+      "side": "dog",
+      "bet": "SMU +4.5 (lean SMU ML ~+165)",
+      "note": "Line reflects UCLA's 10-0 start, not its late slide (Dec 21)"
+     },
+     {
+      "source": "VSiN (Zachary Cohen)",
+      "side": "fav",
+      "bet": "UCLA -7.5 (-108, 1.5u); alt UCLA -13.5 (+163)",
+      "note": "UCLA run game vs SMU run D 128th in success rate (Dec 29)"
+     },
+     {
+      "source": "Sports Gambling Podcast",
+      "side": "fav",
+      "bet": "UCLA -7.5 (all three hosts)",
+      "note": "UCLA has no opt-outs; SMU lost players to the portal (Dec 29)"
+     },
+     {
+      "source": "Covers (Chris Vasile)",
+      "side": "dog",
+      "bet": "SMU ML",
+      "price": "SMU +165",
+      "note": "UCLA lost three straight, QB health questions (Dec 28)"
+     },
+     {
+      "source": "Covers (Rob Paul)",
+      "side": "fav",
+      "bet": "UCLA ML",
+      "price": "UCLA -200",
+      "note": "SMU missing a half-dozen starters, maybe Jennings (Dec 28)"
+     },
+     {
+      "source": "Bleacher Report (Adam Kramer)",
+      "side": "fav",
+      "bet": "UCLA -4.5",
+      "note": "\"We just don't trust this team\" (SMU) (Dec 10)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "El Paso Times (Bloomquist)",
+      "fav": 27,
+      "dog": 10
+     },
+     {
+      "source": "El Paso Times (Chavez)",
+      "fav": 38,
+      "dog": 27
+     },
+     {
+      "source": "ESPN (via Yahoo roundup)",
+      "fav": 33,
+      "dog": 24
+     },
+     {
+      "source": "Sporting News (via Yahoo roundup)",
+      "fav": 26,
+      "dog": 24
+     },
+     {
+      "source": "College Football News (via Yahoo roundup)",
+      "fav": 34,
+      "dog": 17
+     },
+     {
+      "source": "Blue Chip Analytics (via Yahoo roundup)",
+      "fav": 28,
+      "dog": 20
+     },
+     {
+      "source": "Sharp Football Analysis (via Yahoo roundup)",
+      "fav": 35,
+      "dog": 31
+     },
+     {
+      "source": "Dimers",
+      "fav": 28,
+      "dog": 20
+     },
+     {
+      "source": "TheRx",
+      "fav": 27,
+      "dog": 17
+     },
+     {
+      "source": "Statz",
+      "fav": 28,
+      "dog": 24
+     },
+     {
+      "source": "VegasOdds",
+      "fav": 23,
+      "dog": 24
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Nico Iamaleava (QB)",
+       "status": "Out",
+       "note": "Season-ending injury; Ty Dieffenbach starts (SBR tracker Dec 29; TheRx Dec 29)"
+      },
+      {
+       "player": "Mikey Matthews (WR)",
+       "status": "Out",
+       "note": "Season-ending foot surgery (SBR, Dec 29)"
+      },
+      {
+       "player": "Hall Schmidt (RT)",
+       "status": "Questionable",
+       "note": "Missed the final 4 games (SBR, Dec 29)"
+      },
+      {
+       "player": "Jalen Woods (LB)",
+       "status": "Questionable",
+       "note": "Knee (SBR, Dec 29)"
+      },
+      {
+       "player": "Ryan McCulloch (EDGE)",
+       "status": "Questionable",
+       "note": "Missed the final 5 games (SBR, Dec 29)"
+      },
+      {
+       "player": "Cole Martin (S/KR)",
+       "status": "Transfer portal",
+       "note": "Entered the portal (SBR, Dec 29)"
+      },
+      {
+       "player": "Ty Dieffenbach (QB)",
+       "status": "Expected to start",
+       "note": "Banged up late in the season, reportedly 'moving very well again' (VSiN Dec 29)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Kevin Jennings (QB)",
+       "status": "Questionable",
+       "note": "Both ankles; Lashlee Dec 30: \"He's not 100 percent\", will play if he can (Yahoo/Heavy Dec 31 UTC; On3 Dec 30). Ty Hawkins would start"
+      },
+      {
+       "player": "Kendrick Raphael (RB)",
+       "status": "Transfer portal",
+       "note": "Leading rusher (954 yds, 10 TD); not expected to play (SI Dec 17; VegasOdds Dec 21)"
+      },
+      {
+       "player": "Theo Melin \u00d6hrstr\u00f6m (TE)",
+       "status": "Opt-out",
+       "note": "Senior Bowl / draft prep (Roundtable, Dec 21)"
+      },
+      {
+       "player": "Kevin Allen (DT)",
+       "status": "Out",
+       "note": "Per TheRx (Dec 29)"
+      },
+      {
+       "player": "Woo Spencer (DT)",
+       "status": "Out",
+       "note": "Per TheRx (Dec 29)"
+      },
+      {
+       "player": "Jimmy Wyrick (S)",
+       "status": "Out",
+       "note": "Season-ending (SBR, Dec 29)"
+      },
+      {
+       "player": "Ty Hawkins (QB)",
+       "status": "Questionable",
+       "note": "Missed the regular-season finale (SBR, Dec 29)"
+      },
+      {
+       "player": "Addison Nichols (RG)",
+       "status": "Questionable",
+       "note": "Ankle (SBR, Dec 29)"
+      },
+      {
+       "player": "Carterrious Brown (WR)",
+       "status": "Questionable",
+       "note": "Missed the regular-season finale (SBR, Dec 29)"
+      },
+      {
+       "player": "Josh Bates (C), Jarvis Lee (NB), Jahkai Lang (DE), Jaylen Moses (S), Daylon Singleton (WR)",
+       "status": "Transfer portal",
+       "note": "Bowl absence not confirmed for all (SBR Dec 29; Roundtable Dec 21)"
+      },
+      {
+       "player": "PJ Williams (OL), Randy Pittman (TE)",
+       "status": "Reported missing",
+       "note": "TheRx (Dec 29) lists both missing; Roundtable (Dec 21) says unconfirmed"
+      }
+     ],
+     "note": "No official availability report. Statuses from the SportsbookReview bowl opt-out tracker (Dec 29), Roundtable (Dec 21), TheRx (Dec 29), BVM Sports (Dec 30), SI UCLA (Dec 17) and VegasOdds (Dec 21). No confirmed UCLA opt-outs found. Morning refresh adds Lashlee's Dec 30 comments (On3, Yahoo/Heavy) and VSiN (Dec 29)."
+    },
+    "sources": [
+     {
+      "site": "Yahoo Sports (El Paso Times roundup)",
+      "url": "https://sports.yahoo.com/college-football/articles/ucla-vs-smu-sun-bowl-192129312.html"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://fanduel.com/research/ucla-vs-smu-sun-bowl-college-football-odds-picks-best-bets-for-12-31-2026"
+     },
+     {
+      "site": "Dimers",
+      "url": "https://www.dimers.com/cfb/predictions/2026_18_ucla_smu"
+     },
+     {
+      "site": "TheRx",
+      "url": "https://www.therx.com/college-football/smu-ucla-sun-bowl-prediction-2026/58409/"
+     },
+     {
+      "site": "VegasOdds",
+      "url": "https://www.vegasodds.com/ncaaf/picks/sun-bowl/"
+     },
+     {
+      "site": "Statz",
+      "url": "https://statz.ai/college-football/news/smu-vs-ucla-prediction-picks-odds-december-31-2026"
+     },
+     {
+      "site": "BVM Sports",
+      "url": "https://bvmsports.com/2026/12/30/smu-vs-ucla-sun-bowl-prediction-odds-and-under-48-5-pick/"
+     },
+     {
+      "site": "SportsbookReview opt-out tracker",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     },
+     {
+      "site": "Roundtable (SMU)",
+      "url": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain"
+     },
+     {
+      "site": "SI (UCLA On SI): advantages vs SMU",
+      "url": "https://www.si.com/college/ucla/bruins-ranking-biggest-advantages-against-smu-old-el-paso-bowl"
+     },
+     {
+      "site": "SI (UCLA On SI): 3 things to know about SMU",
+      "url": "https://si.com/college/ucla/bruins-bowl-matchup-3-things-know-about-smu"
+     },
+     {
+      "site": "SI (UCLA On SI): Raphael to the portal",
+      "url": "https://www.si.com/college/ucla/bruins-receives-timely-boost-before-upcoming-bowl-game"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/smu-vs-ucla-prediction-sun-bowl-december-31-2026/"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/smu-vs-ucla-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Covers (bowl moneyline picks)",
+      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-29-to-jan-2-2026"
+     },
+     {
+      "site": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25542768-expert-college-football-betting-locks-2026-27-non-playoff-bowls"
+     },
+     {
+      "site": "On3 (Jennings update)",
+      "url": "https://www.on3.com/teams/smu-mustangs/news/rhett-lashlee-provides-update-on-smu-qb-kevin-jennings-injury-ahead-of-sun-bowl/"
+     },
+     {
+      "site": "Yahoo Sports / Heavy (Jennings update)",
+      "url": "https://sports.yahoo.com/college-football/articles/smu-gets-injury-record-setting-020116156.html"
+     }
+    ],
+    "updated": "2026-12-31T05:58-08:00"
+   },
+   "score": {
+    "home": 30,
+    "away": 0
+   }
   }
  ],
  "notes": [],
@@ -17675,8 +17675,8 @@
   "range_short": "FBS games, any spread",
   "upcoming": 8,
   "qualified": 0,
-  "watch": 2,
+  "watch": 1,
   "other_fbs_games": 0,
-  "built_label": "Thu Dec 31, 1:46 PM PT"
+  "built_label": "Thu Dec 31, 2:45 PM PT"
  }
 }
