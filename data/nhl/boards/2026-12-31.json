@@ -3,8 +3,8 @@
  "date_label": "Thursday, December 31",
  "kind": "board",
  "season": 2027,
- "built_at": "2026-12-31T07:01:11-08:00",
- "built_label": "Thu Dec 31, 7:01 AM PT",
+ "built_at": "2026-12-31T08:01:15-08:00",
+ "built_label": "Thu Dec 31, 8:01 AM PT",
  "metrics_through": "2026-12-30",
  "metrics_through_label": "Dec 30",
  "max": 40,
@@ -2802,16 +2802,16 @@
    "venue": "Nationwide Arena",
    "favorite": "away",
    "line": {
-    "details": "WSH -118",
+    "details": "WSH -112",
     "provider": "DraftKings",
     "ml_home": null,
-    "ml_away": -118,
+    "ml_away": -112,
     "puck_line": 1.5,
     "total": 6.5,
-    "fav_price": 0.5413
+    "fav_price": 0.5283
    },
    "spread": {
-    "details": "WSH -118",
+    "details": "WSH -112",
     "provider": "DraftKings",
     "puck_line": 1.5
    },
@@ -3186,7 +3186,7 @@
     "key_out": [],
     "key_questionable": [],
     "key_long_term": [],
-    "spread_text": "-118"
+    "spread_text": "-112"
    },
    "scoring": {
     "scored": true,
@@ -5195,20 +5195,20 @@
    "detail": "12/31 - 2:00 PM EST",
    "neutral": false,
    "venue": "Benchmark International Arena",
-   "favorite": "home",
+   "favorite": "away",
    "line": {
-    "details": "TB -108",
+    "details": "MTL -112",
     "provider": "DraftKings",
-    "ml_home": -108,
-    "ml_away": null,
-    "puck_line": -1.5,
+    "ml_home": null,
+    "ml_away": -112,
+    "puck_line": 1.5,
     "total": 5.5,
-    "fav_price": 0.5192
+    "fav_price": 0.5283
    },
    "spread": {
-    "details": "TB -108",
+    "details": "MTL -112",
     "provider": "DraftKings",
-    "puck_line": -1.5
+    "puck_line": 1.5
    },
    "home": {
     "id": "20",
@@ -5343,7 +5343,7 @@
       }
      }
     ],
-    "is_fav": true,
+    "is_fav": false,
     "b2b": false,
     "power": {
      "rank": 12,
@@ -5458,7 +5458,7 @@
     "key_long_term": [
      "Nikita Kucherov"
     ],
-    "spread_text": "-108"
+    "spread_text": ""
    },
    "away": {
     "id": "10",
@@ -5593,7 +5593,7 @@
       }
      }
     ],
-    "is_fav": false,
+    "is_fav": true,
     "b2b": false,
     "power": {
      "rank": 14,
@@ -5665,12 +5665,12 @@
     "key_long_term": [
      "Kaiden Guhle"
     ],
-    "spread_text": ""
+    "spread_text": "-112"
    },
    "scoring": {
     "scored": true,
-    "fav": "TBL",
-    "dog": "MTL",
+    "fav": "MTL",
+    "dog": "TBL",
     "in_range": false,
     "qualified": false,
     "tier": "out",
@@ -5686,33 +5686,33 @@
       "rule": "Range",
       "name": "Top-7 team vs bottom-7 team (consensus power rank)",
       "pass": false,
-      "detail": "TBL #12 vs MTL #14"
+      "detail": "MTL #14 vs TBL #12"
      },
      {
       "rule": "A",
       "name": "Analysis Score 22+",
       "pass": false,
-      "detail": "Score 16 of 40"
+      "detail": "Score 17 of 40"
      },
      {
       "rule": "Goalie",
-      "name": "TBL's regular goalie starts",
+      "name": "MTL's regular goalie starts",
       "pass": true,
-      "detail": "Andrei Vasilevskiy (probable)"
+      "detail": "Jacob Fowler (probable)"
      },
      {
       "rule": "Matchup",
-      "name": "TBL top 7 vs MTL bottom 7 in a matchup (last 5)",
+      "name": "MTL top 7 vs TBL bottom 7 in a matchup (last 5)",
       "pass": false,
       "detail": "None: offense vs offense, defense vs defense or defense vs offense (xGF/60, xGA/60): capped at the Watch list"
      }
     ],
     "fails": [
-     "Not a top-7 vs bottom-7 matchup (TBL #12, MTL #14)"
+     "Not a top-7 vs bottom-7 matchup (MTL #14, TBL #12)"
     ],
     "warnings": [],
     "flags": [],
-    "score": 16,
+    "score": 17,
     "max": 40,
     "band": "red",
     "parts": [
@@ -5725,7 +5725,7 @@
      {
       "key": "dog_metrics",
       "label": "Underdog metrics",
-      "points": 10,
+      "points": 11,
       "max": 16
      },
      {
@@ -5737,7 +5737,7 @@
      {
       "key": "home",
       "label": "Home ice",
-      "points": 1,
+      "points": 0,
       "max": 1
      },
      {
@@ -5749,7 +5749,7 @@
      {
       "key": "form",
       "label": "Last-3 form",
-      "points": 0,
+      "points": 1,
       "max": 2
      }
     ],
@@ -5762,36 +5762,36 @@
       "scored": false,
       "cells": [
        {
-        "team": "TBL",
+        "team": "MTL",
         "role": "fav",
         "window": "season",
         "metric": "xgf60",
-        "rank": 7,
+        "rank": 10,
         "color": "green"
        },
        {
-        "team": "TBL",
+        "team": "MTL",
         "role": "fav",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 30,
+        "rank": 23,
         "color": "red"
        },
        {
-        "team": "MTL",
+        "team": "TBL",
         "role": "dog",
         "window": "season",
         "metric": "xga60",
-        "rank": 16,
+        "rank": 11,
         "color": "yellow"
        },
        {
-        "team": "MTL",
+        "team": "TBL",
         "role": "dog",
         "window": "last5",
         "metric": "xga60",
-        "rank": 21,
-        "color": "yellow"
+        "rank": 29,
+        "color": "green"
        }
       ]
      },
@@ -5803,35 +5803,35 @@
       "scored": false,
       "cells": [
        {
-        "team": "TBL",
+        "team": "MTL",
         "role": "fav",
         "window": "season",
         "metric": "xga60",
-        "rank": 11,
+        "rank": 16,
+        "color": "yellow"
+       },
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "last5",
+        "metric": "xga60",
+        "rank": 21,
         "color": "yellow"
        },
        {
         "team": "TBL",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xga60",
-        "rank": 29,
-        "color": "red"
-       },
-       {
-        "team": "MTL",
         "role": "dog",
         "window": "season",
         "metric": "xgf60",
-        "rank": 10,
+        "rank": 7,
         "color": "red"
        },
        {
-        "team": "MTL",
+        "team": "TBL",
         "role": "dog",
         "window": "last5",
         "metric": "xgf60",
-        "rank": 23,
+        "rank": 30,
         "color": "green"
        }
       ]
@@ -5844,24 +5844,8 @@
       "scored": true,
       "cells": [
        {
-        "team": "TBL",
-        "role": "fav",
-        "window": "season",
-        "metric": "xgf",
-        "rank": 10,
-        "color": "green"
-       },
-       {
-        "team": "TBL",
-        "role": "fav",
-        "window": "last5",
-        "metric": "xgf",
-        "rank": 31,
-        "color": "red"
-       },
-       {
         "team": "MTL",
-        "role": "dog",
+        "role": "fav",
         "window": "season",
         "metric": "xgf",
         "rank": 11,
@@ -5869,10 +5853,26 @@
        },
        {
         "team": "MTL",
-        "role": "dog",
+        "role": "fav",
         "window": "last5",
         "metric": "xgf",
         "rank": 23,
+        "color": "red"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "season",
+        "metric": "xgf",
+        "rank": 10,
+        "color": "red"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "last5",
+        "metric": "xgf",
+        "rank": 31,
         "color": "green"
        }
       ]
@@ -5885,8 +5885,24 @@
       "scored": true,
       "cells": [
        {
-        "team": "TBL",
+        "team": "MTL",
         "role": "fav",
+        "window": "season",
+        "metric": "gsax",
+        "rank": 7,
+        "color": "green"
+       },
+       {
+        "team": "MTL",
+        "role": "fav",
+        "window": "last5",
+        "metric": "gsax",
+        "rank": 17,
+        "color": "yellow"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
         "window": "season",
         "metric": "gsax",
         "rank": 11,
@@ -5894,26 +5910,10 @@
        },
        {
         "team": "TBL",
-        "role": "fav",
+        "role": "dog",
         "window": "last5",
         "metric": "gsax",
         "rank": 16,
-        "color": "yellow"
-       },
-       {
-        "team": "MTL",
-        "role": "dog",
-        "window": "season",
-        "metric": "gsax",
-        "rank": 7,
-        "color": "red"
-       },
-       {
-        "team": "MTL",
-        "role": "dog",
-        "window": "last5",
-        "metric": "gsax",
-        "rank": 17,
         "color": "yellow"
        }
       ]
@@ -5926,35 +5926,35 @@
       "scored": true,
       "cells": [
        {
-        "team": "TBL",
-        "role": "fav",
-        "window": "season",
-        "metric": "st",
-        "rank": 24,
-        "color": "red"
-       },
-       {
-        "team": "TBL",
-        "role": "fav",
-        "window": "last5",
-        "metric": "st",
-        "rank": 27,
-        "color": "red"
-       },
-       {
         "team": "MTL",
-        "role": "dog",
+        "role": "fav",
         "window": "season",
         "metric": "st",
         "rank": 23,
-        "color": "green"
+        "color": "red"
        },
        {
         "team": "MTL",
-        "role": "dog",
+        "role": "fav",
         "window": "last5",
         "metric": "st",
         "rank": 32,
+        "color": "red"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "season",
+        "metric": "st",
+        "rank": 24,
+        "color": "green"
+       },
+       {
+        "team": "TBL",
+        "role": "dog",
+        "window": "last5",
+        "metric": "st",
+        "rank": 27,
         "color": "green"
        }
       ]
@@ -5966,8 +5966,8 @@
       "label": "Offense vs offense",
       "fav_metric": "xgf60",
       "dog_metric": "xgf60",
-      "fav_rank": 30,
-      "dog_rank": 23,
+      "fav_rank": 23,
+      "dog_rank": 30,
       "counts": true,
       "met": false
      },
@@ -5976,8 +5976,8 @@
       "label": "Defense vs defense",
       "fav_metric": "xga60",
       "dog_metric": "xga60",
-      "fav_rank": 29,
-      "dog_rank": 21,
+      "fav_rank": 21,
+      "dog_rank": 29,
       "counts": true,
       "met": false
      },
@@ -5986,8 +5986,8 @@
       "label": "Defense vs offense",
       "fav_metric": "xga60",
       "dog_metric": "xgf60",
-      "fav_rank": 29,
-      "dog_rank": 23,
+      "fav_rank": 21,
+      "dog_rank": 30,
       "counts": true,
       "met": false
      },
@@ -5996,8 +5996,8 @@
       "label": "Offense vs defense",
       "fav_metric": "xgf60",
       "dog_metric": "xga60",
-      "fav_rank": 30,
-      "dog_rank": 21,
+      "fav_rank": 23,
+      "dog_rank": 29,
       "counts": false,
       "met": false
      }
@@ -6011,13 +6011,13 @@
      "pts": "Points %"
     }
    },
-   "summary": "Not a top-7 vs bottom-7 matchup (TBL #12, MTL #14). Andrei Vasilevskiy in goal for TBL (probable). TBL 0-2-1 in its last 3, MTL 2-1-0.",
+   "summary": "Not a top-7 vs bottom-7 matchup (MTL #14, TBL #12). Jacob Fowler in goal for MTL (probable). MTL 2-1-0 in its last 3, TBL 0-2-1.",
    "lean": "No lean",
    "kalshi": {
     "event": "KXNHLGAME-26DEC31MTLTB",
-    "fav_prob": 0.485,
-    "bid": 0.48,
-    "ask": 0.49
+    "fav_prob": 0.52,
+    "bid": 0.51,
+    "ask": 0.53
    }
   },
   {
@@ -6798,7 +6798,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Thu Dec 31, 7:01 AM PT"
+  "built_label": "Thu Dec 31, 8:01 AM PT"
  },
  "power_table": [
   {
