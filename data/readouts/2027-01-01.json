@@ -1,108 +1,464 @@
 {
   "date": "2027-01-01",
-  "updated": "2026-12-31T22:55-08:00",
+  "updated": "2027-01-01T09:55-08:00",
   "games": {
     "401910235": {
       "matchup": "SA @ WSH",
       "fav": "SA",
       "dog": "WSH",
-      "summary": "Watch list. The models that have posted all make San Antonio a clear winner: numberFire gives the Spurs 80.8%, Dimers 82.8% and OG.com's market read about 85%. The Spurs (30-6) come in on a 3-0 run, but this is the second night of a back-to-back and De'Aaron Fox (hamstring), Keldon Johnson and Jayden Quaintance are out. Washington just traded Anthony Davis to Golden State, which leaves Alex Sarr to carry the frontcourt; Sarr scored 24 on 10-of-13 in the first game after the trade but is a game-time decision with a thumb injury, and Kyshawn George is out. The only posted bet is contrarian on the spread: Dimers' model likes Wizards +12.5 (54.8% to cover), while still picking San Antonio to win.",
+      "summary": "Watch list. Every source expects San Antonio to win: Dimers' model makes it 114-103 (82.7%), numberFire 80.8% and Covers' Quinn Allen takes Spurs -12.5 (play to -14.5), citing a 17-2 road record and a seven-game win streak. The Spurs are on the second night of a back-to-back (third game in four nights) with De'Aaron Fox and Keldon Johnson out, and their Friday injury report wasn't filed by mid-morning; Wembanyama played twice since his Christmas ankle sprain. Washington, without Anthony Davis (traded) and Kyshawn George, hopes for Alex Sarr (questionable, thumb). The split is on the margin: Dimers, TheSpread, On Tap Bets and Sports Mole all take Wizards +12.5/+13, expecting a win of about 8-11 points.",
       "picks": [
-        {"source": "Dimers", "side": "fav", "bet": "WSH +12.5 (spread only; model has SA winning)", "price": "SA 82.8% to win", "note": "Sims give Washington 54.8% to cover, a 3.6% edge"},
-        {"source": "FanDuel Research (numberFire)", "side": "fav", "bet": "SA to win (projection, no bet)", "price": "SA 80.84%", "note": "Projected favorite"},
-        {"source": "OG.com", "side": "fav", "bet": "Lean SA (no bet listed)", "price": "SA ~85% (market, Dec 30)", "note": "Rebounding edge 47.2 to 42.4; Wizards lose Davis' size"}
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "SA -12.5 (play to -14.5)",
+          "price": "SA 87% implied",
+          "note": "17-2 on road, 7 straight wins; Wizards lost 7 of 10"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "WSH +12.5 (50c), spread only",
+          "price": "SA 82.7% to win",
+          "note": "Model 55.1% to cover, 5.1% edge; projects 114-103"
+        },
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "SA to win (projection, no bet)",
+          "price": "SA 80.84%",
+          "note": "Projected favorite"
+        },
+        {
+          "source": "TheSpread",
+          "side": "fav",
+          "bet": "WSH +13 (-110), Strong; lean Over 218",
+          "note": "Model has Spurs by about 8; SA 3rd game in 4 nights"
+        },
+        {
+          "source": "On Tap Bets",
+          "side": "fav",
+          "bet": "WSH +12.5 (-112), 1 unit",
+          "price": "SA -820",
+          "note": "Spurs on zero rest, Wembanyama on tired legs"
+        },
+        {
+          "source": "Sports Mole",
+          "side": "fav",
+          "bet": "WSH +12.5",
+          "note": "Spurs' 9.7-point road margin is short of the line"
+        },
+        {
+          "source": "OG.com",
+          "side": "fav",
+          "bet": "Lean SA (no bet listed)",
+          "price": "SA ~85% (market, Dec 30)",
+          "note": "Rebounding edge 47.2 to 42.4; Wizards lose Davis' size"
+        }
       ],
-      "scores": [],
+      "scores": [
+        {
+          "source": "Dimers",
+          "fav": 114,
+          "dog": 103
+        }
+      ],
       "injuries": {
         "fav": [
-          {"player": "De'Aaron Fox", "status": "Out", "note": "right hamstring (Yahoo/OG.com, Dec 31)"},
-          {"player": "Keldon Johnson", "status": "Out", "note": "hamstring (Yahoo, Dec 31)"},
-          {"player": "Jayden Quaintance", "status": "Out", "note": "knee (Yahoo, Dec 31)"},
-          {"player": "Maliq Brown", "status": "Out", "note": "lower leg (Yahoo, Dec 31)"}
+          {
+            "player": "De'Aaron Fox",
+            "status": "Out",
+            "note": "right hamstring, missed 11 straight (TheSpread/Covers, Jan 1)"
+          },
+          {
+            "player": "Keldon Johnson",
+            "status": "Out",
+            "note": "right hamstring (TheSpread/Covers, Jan 1)"
+          },
+          {
+            "player": "Victor Wembanyama",
+            "status": "Not yet listed",
+            "note": "left ankle sprain Dec 25, has played since; Spurs report not filed as of Jan 1 10:15 AM ET (TalkBasket)"
+          },
+          {
+            "player": "Jayden Quaintance",
+            "status": "Out",
+            "note": "knee (Yahoo, Dec 31)"
+          }
         ],
         "dog": [
-          {"player": "Alex Sarr", "status": "Game-time decision", "note": "thumb (Yahoo, Dec 31)"},
-          {"player": "Will Riley", "status": "Game-time decision", "note": "migraine (Yahoo, Dec 31)"},
-          {"player": "Kyshawn George", "status": "Out", "note": "groin (Yahoo, Dec 31)"},
-          {"player": "Draymond Green", "status": "Out", "note": "not injury related, hasn't played for Washington (Yahoo, Dec 31)"},
-          {"player": "Kristaps Porzingis", "status": "Out", "note": "illness, est. return Jan 15 (OG.com)"}
+          {
+            "player": "Alex Sarr",
+            "status": "Questionable",
+            "note": "right thumb sprain (NBA report via TalkBasket, Jan 1 10:15 AM ET)"
+          },
+          {
+            "player": "Will Riley",
+            "status": "Questionable",
+            "note": "migraine (Jan 1 report)"
+          },
+          {
+            "player": "Kyshawn George",
+            "status": "Out",
+            "note": "right groin, 4th straight game (Jan 1 report)"
+          },
+          {
+            "player": "Draymond Green",
+            "status": "Out",
+            "note": "trade pending (Jan 1 report)"
+          },
+          {
+            "player": "Kristaps Porzingis",
+            "status": "Out",
+            "note": "trade pending (Jan 1 report)"
+          },
+          {
+            "player": "Moses Moody",
+            "status": "Out",
+            "note": "trade pending (Jan 1 report)"
+          }
         ],
-        "note": "Anthony Davis traded to Golden State Dec 29 (Yahoo). Wembanyama returned from an ankle sprain vs Memphis; no status listed (OG.com). Spurs are on the second night of a back-to-back."
+        "note": "Anthony Davis traded to Golden State Dec 29. San Antonio's Jan 1 report was not yet submitted at the morning check; recheck before the 2 PM PT tip."
       },
       "sources": [
-        {"site": "Yahoo Sports", "url": "https://sports.yahoo.com/nba/articles/preview-wizards-host-spurs-day-231950643.html"},
-        {"site": "FanDuel Research (numberFire)", "url": "https://www.fanduel.com/research/nba-predictions-odds-1-1-2027"},
-        {"site": "Dimers", "url": "https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac"},
-        {"site": "OG.com", "url": "https://og.com/learn/spurs-at-wizards-prediction-jan-1-2027"}
+        {
+          "site": "Covers",
+          "url": "https://www.covers.com/nba/spurs-vs-wizards-prediction-picks-jan-1-2027"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://dimers.com/nba/news/san-antonio-spurs-vs-washington-wizards-prediction-01-01-2027-ac"
+        },
+        {
+          "site": "FanDuel Research (numberFire)",
+          "url": "https://www.fanduel.com/research/nba-predictions-odds-1-1-2027"
+        },
+        {
+          "site": "TheSpread",
+          "url": "https://www.thespread.com/nba-articles/spurs-vs-wizards-prediction-picks-01-01-2027/"
+        },
+        {
+          "site": "On Tap Bets",
+          "url": "https://ontapsportsnet.com/gambling/nba-new-years-day-odds-picks-january-1-2027/"
+        },
+        {
+          "site": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--friday-1-january_612275.html"
+        },
+        {
+          "site": "OG.com",
+          "url": "https://og.com/learn/spurs-at-wizards-prediction-jan-1-2027"
+        },
+        {
+          "site": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/preview-wizards-host-spurs-day-231950643.html"
+        },
+        {
+          "site": "TalkBasket (NBA injury report)",
+          "url": "https://www.talkbasket.net/237701-nba-injury-report-flagg-tatum-listed-on-friday-january-1"
+        }
       ]
     },
     "401910240": {
       "matchup": "BOS @ UTAH",
       "fav": "BOS",
       "dog": "UTAH",
-      "summary": "Watch list. numberFire makes Boston the projected winner at 80.9% (Celtics -6.5, -270 at FanDuel; the board line is -7.5). The Celtics are 3-0 in their last three and rank first in our power consensus, while Utah (9-25) is missing Ace Bailey, Josh Green, Jaxson Hayes and Jusuf Nurkic. The swing factor is rest: Jayson Tatum and Mitchell Robinson are both questionable for rest reasons, and Devin Carter is doubtful with a wrist sprain. Dimers' model takes the other side on the spread, Jazz +6.5 (55% to cover). No predicted scores were posted for this game yet.",
+      "summary": "Watch list. Boston is the clear pick to win: Predictem projects 118-106 and takes Celtics -8.5, Dimers has Boston 116-109 (73.8%) and numberFire 80.9%. The Celtics have won 13 straight, went unbeaten in December and allow the fewest points in the league, while Utah (9-25, 3-14 at home) is without Ace Bailey, Darryn Peterson, Jaxson Hayes, Josh Green and Jusuf Nurkic. The swing is rest: Jayson Tatum and Mitchell Robinson are questionable on the front end of a back-to-back (Portland Saturday), with no decision by mid-morning. Dimers' model and On Tap Bets lean Jazz +8.5, On Tap only before Tatum's status is known; Sports Mole likes the Under 225.5.",
       "picks": [
-        {"source": "FanDuel Research (numberFire)", "side": "fav", "bet": "BOS to win (projection, no bet)", "price": "BOS 80.89%; BOS -270", "note": "Projected favorite, spread BOS -6.5"},
-        {"source": "Dimers", "side": "dog", "bet": "UTAH +6.5 (+102), spread only", "note": "Model: 55% to cover, 5.5% edge"}
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "BOS -8.5 (to -10.5; -8.5 or better if Tatum out)",
+          "note": "Utah allows 117.3 ppg; Boston net +10.8 vs -5.5"
+        },
+        {
+          "source": "Dimers",
+          "side": "dog",
+          "bet": "UTAH +8.5 (50c), spread only",
+          "price": "BOS 73.8% to win",
+          "note": "Model 54.2% to cover, 4.2% edge; projects 116-109"
+        },
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "BOS to win (projection, no bet)",
+          "price": "BOS 80.89%",
+          "note": "Projected favorite"
+        },
+        {
+          "source": "On Tap Bets",
+          "side": "dog",
+          "bet": "Lean UTAH +8.5 only before Tatum decision (no official play)",
+          "price": "BOS -285",
+          "note": "Boston plays again Saturday; leave it at +6.5"
+        },
+        {
+          "source": "Sports Mole",
+          "side": "fav",
+          "bet": "Under 225.5 (total only)",
+          "note": "Celtics road games average 212.4 points"
+        }
       ],
-      "scores": [],
+      "scores": [
+        {
+          "source": "Predictem",
+          "fav": 118,
+          "dog": 106
+        },
+        {
+          "source": "Dimers",
+          "fav": 116,
+          "dog": 109
+        }
+      ],
       "injuries": {
         "fav": [
-          {"player": "Jayson Tatum", "status": "Questionable", "note": "rest, not injury; not ruled out (Yahoo, Jan 1 early)"},
-          {"player": "Mitchell Robinson", "status": "Questionable", "note": "rest (Yahoo, Jan 1 early)"},
-          {"player": "Devin Carter", "status": "Doubtful", "note": "right wrist sprain (Yahoo, Jan 1 early)"}
+          {
+            "player": "Jayson Tatum",
+            "status": "Questionable",
+            "note": "rest; no decision (NBA report via TalkBasket, Jan 1 10:15 AM ET)"
+          },
+          {
+            "player": "Mitchell Robinson",
+            "status": "Questionable",
+            "note": "rest (Jan 1 report)"
+          },
+          {
+            "player": "Devin Carter",
+            "status": "Doubtful",
+            "note": "right wrist sprain (Jan 1 report)"
+          }
         ],
         "dog": [
-          {"player": "Ace Bailey", "status": "Out", "note": "(Yahoo, Jan 1 early)"},
-          {"player": "Josh Green", "status": "Out", "note": "(Yahoo, Jan 1 early)"},
-          {"player": "Jaxson Hayes", "status": "Out", "note": "(Yahoo, Jan 1 early)"},
-          {"player": "Jusuf Nurkic", "status": "Out", "note": "(Yahoo, Jan 1 early)"}
+          {
+            "player": "Ace Bailey",
+            "status": "Out",
+            "note": "right hip (Jan 1 report)"
+          },
+          {
+            "player": "Darryn Peterson",
+            "status": "Out",
+            "note": "right adductor (Jan 1 report)"
+          },
+          {
+            "player": "Jaxson Hayes",
+            "status": "Out",
+            "note": "left knee (Jan 1 report)"
+          },
+          {
+            "player": "Josh Green",
+            "status": "Out",
+            "note": "right ankle (Jan 1 report)"
+          },
+          {
+            "player": "Jusuf Nurkic",
+            "status": "Out",
+            "note": "right foot/heel, injury management (Jan 1 report)"
+          }
         ],
-        "note": "Statuses from the Celtics' report as quoted by Yahoo Sports; Tatum's status is the one to recheck in the morning."
+        "note": "Lauri Markkanen and Jaren Jackson Jr. not listed (TalkBasket). Tatum's status is the one to watch before the 6:30 PM PT tip."
       },
       "sources": [
-        {"site": "Yahoo Sports", "url": "https://sports.yahoo.com/nba/articles/celtics-jayson-tatum-announcement-ahead-050556580.html"},
-        {"site": "Yahoo Sports", "url": "https://sports.yahoo.com/nba/articles/boston-celtics-two-key-players-002827450.html"},
-        {"site": "FanDuel Research (numberFire)", "url": "https://www.fanduel.com/research/nba-predictions-odds-1-1-2027"},
-        {"site": "Dimers", "url": "https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac"}
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/celtics-at-jazz-nba-preview-odds-and-picks-january-1/"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/boston-celtics-vs-utah-jazz-prediction-01-01-2027-ac"
+        },
+        {
+          "site": "FanDuel Research (numberFire)",
+          "url": "https://www.fanduel.com/research/nba-predictions-odds-1-1-2027"
+        },
+        {
+          "site": "FanDuel Research (Tatum status)",
+          "url": "https://www.fanduel.com/research/nba/player-news/injuries/jayson-tatum-dtd-january-1-2027-against-jazz-rest"
+        },
+        {
+          "site": "On Tap Bets",
+          "url": "https://ontapsportsnet.com/gambling/nba-new-years-day-odds-picks-january-1-2027/"
+        },
+        {
+          "site": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--friday-1-january_612275.html"
+        },
+        {
+          "site": "Boston Globe",
+          "url": "https://www.bostonglobe.com/2027/01/01/sports/celtics-jazz-january-1-preview/"
+        },
+        {
+          "site": "TalkBasket (NBA injury report)",
+          "url": "https://www.talkbasket.net/237701-nba-injury-report-flagg-tatum-listed-on-friday-january-1"
+        },
+        {
+          "site": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/boston-celtics-two-key-players-002827450.html"
+        }
       ]
     },
     "401910238": {
       "matchup": "PHI @ MIL",
       "fav": "PHI",
       "dog": "MIL",
-      "summary": "Watch list. Every posted model has Philadelphia winning: numberFire 78.5%, Dimers 81.2%, OG.com's market read about 84%, and the Fox Sports/iHeart model takes the 76ers moneyline (-602). Milwaukee is 5-30, has lost 12 straight and is on the second night of a back-to-back, with Myles Turner, Jaime Jaquez Jr., Kyle Kuzma and Ryan Rollins out. The 76ers won 128-85 at Sacramento and have won the last six meetings. Both Dimers (Bucks +10.5) and the iHeart model (Bucks +11.5, projecting 116-110) think the spread is too big, so expect a win but not necessarily a blowout. LeBron James and Joel Embiid carry management tags but started at Sacramento.",
+      "summary": "Watch list. Every source expects Philadelphia to win: Predictem projects 120-105 and takes 76ers -11.5, Dimers has 120-108 (83.5%), numberFire 78.5% and the iHeart model takes the moneyline. Milwaukee (5-30) has lost 12 straight, allows the most points in the league and is on the second night of a back-to-back after losing 128-111 in Atlanta, with Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Ryan Rollins out. LeBron James and Joel Embiid sat in Phoenix but are off the Jan 1 injury report; VJ Edgecombe and Kentavious Caldwell-Pope are questionable. The split is the margin: Dimers, Sports Mole, Bleacher Nation and the iHeart model like the Bucks with 10.5-12.5 points, noting both earlier meetings were within 11.",
       "picks": [
-        {"source": "Fox Sports / iHeart model", "side": "fav", "bet": "PHI ML (-602); also MIL +11.5 and Over 224.5", "price": "PHI -602", "note": "Projects 116-110; 76ers won last six meetings"},
-        {"source": "Dimers", "side": "fav", "bet": "MIL +10.5 (-105), spread only", "price": "PHI 81.2% to win", "note": "Model: 55.6% to cover, 4.4% edge"},
-        {"source": "FanDuel Research (numberFire)", "side": "fav", "bet": "PHI to win (projection, no bet)", "price": "PHI 78.48%; PHI -590", "note": "Projected favorite, spread PHI -10.5"},
-        {"source": "OG.com", "side": "fav", "bet": "Lean PHI (no bet listed)", "price": "PHI ~84% (market, Dec 30)", "note": "Bucks turnovers (15 at OKC) and 76ers' fast-break edge"}
+        {
+          "source": "Predictem",
+          "side": "fav",
+          "bet": "PHI -11.5 (to -12.5)",
+          "note": "Bucks on B2B, allow ~120 ppg; drop if James/Embiid sit"
+        },
+        {
+          "source": "Dimers",
+          "side": "fav",
+          "bet": "MIL +12.5 (-105), spread only",
+          "price": "PHI 83.5% to win",
+          "note": "Model 57.1% to cover, 5.9% edge; projects 120-108"
+        },
+        {
+          "source": "Fox Sports / iHeart model",
+          "side": "fav",
+          "bet": "PHI ML (-602); also MIL +11.5 and Over 224.5",
+          "price": "PHI -602",
+          "note": "Projects 116-110; 76ers won last six meetings"
+        },
+        {
+          "source": "Bleacher Nation",
+          "side": "fav",
+          "bet": "PHI ML (-621); also MIL +10.5 and Under 226.5",
+          "price": "PHI -621 (86.1%)",
+          "note": "76ers 16-4 as ML favorite; Bucks 10-6 ATS as 10.5+ dogs"
+        },
+        {
+          "source": "Sports Mole",
+          "side": "fav",
+          "bet": "MIL +11.5 (spread only)",
+          "note": "Both earlier meetings within 11; Bucks home margin -8.2"
+        },
+        {
+          "source": "FanDuel Research (numberFire)",
+          "side": "fav",
+          "bet": "PHI to win (projection, no bet)",
+          "price": "PHI 78.48%; PHI -590",
+          "note": "Projected favorite"
+        },
+        {
+          "source": "On Tap Bets",
+          "side": "fav",
+          "bet": "PHI in a 0.25u parlay (~+106) with TOR and DET",
+          "price": "PHI -620",
+          "note": "Bucks lost 12 straight, zero rest"
+        }
       ],
-      "scores": [{"source": "Fox Sports / iHeart model", "fav": 116, "dog": 110}],
+      "scores": [
+        {
+          "source": "Predictem",
+          "fav": 120,
+          "dog": 105
+        },
+        {
+          "source": "Dimers",
+          "fav": 120,
+          "dog": 108
+        },
+        {
+          "source": "Fox Sports / iHeart model",
+          "fav": 116,
+          "dog": 110
+        }
+      ],
       "injuries": {
         "fav": [
-          {"player": "LeBron James", "status": "Day-to-day", "note": "injury management, started at SAC Dec 29 (iHeart/OG.com)"},
-          {"player": "Joel Embiid", "status": "Day-to-day", "note": "ankle management, started at SAC Dec 29 (iHeart/OG.com)"},
-          {"player": "VJ Edgecombe", "status": "Day-to-day", "note": "spine (iHeart injury report, Jan 1)"},
-          {"player": "Kentavious Caldwell-Pope", "status": "Day-to-day", "note": "toe (iHeart injury report, Jan 1)"},
-          {"player": "Ariel Hukporti", "status": "Out", "note": "Achilles, out for season"}
+          {
+            "player": "LeBron James",
+            "status": "Not listed",
+            "note": "sat Dec 30 at PHX (back); off the Jan 1 report (TalkBasket/Predictem)"
+          },
+          {
+            "player": "Joel Embiid",
+            "status": "Not listed",
+            "note": "sat Dec 30 at PHX (ankle); off the Jan 1 report"
+          },
+          {
+            "player": "VJ Edgecombe",
+            "status": "Questionable",
+            "note": "lumbar spine contusion (Jan 1 report)"
+          },
+          {
+            "player": "Kentavious Caldwell-Pope",
+            "status": "Questionable",
+            "note": "left toe sprain (Jan 1 report)"
+          },
+          {
+            "player": "Ariel Hukporti",
+            "status": "Out",
+            "note": "right Achilles (Jan 1 report)"
+          }
         ],
         "dog": [
-          {"player": "Myles Turner", "status": "Out", "note": "knee (iHeart injury report, Jan 1)"},
-          {"player": "Jaime Jaquez Jr.", "status": "Out", "note": "ankle (iHeart injury report, Jan 1)"},
-          {"player": "Kyle Kuzma", "status": "Out", "note": "abdominal (iHeart injury report, Jan 1)"},
-          {"player": "Ryan Rollins", "status": "Out", "note": "back (iHeart injury report, Jan 1)"}
+          {
+            "player": "Myles Turner",
+            "status": "Out",
+            "note": "right knee (IBTimes/Predictem, Jan 1)"
+          },
+          {
+            "player": "Kyle Kuzma",
+            "status": "Out",
+            "note": "right oblique strain (IBTimes, Jan 1)"
+          },
+          {
+            "player": "Jaime Jaquez Jr.",
+            "status": "Out",
+            "note": "left ankle (IBTimes, Jan 1)"
+          },
+          {
+            "player": "Ryan Rollins",
+            "status": "Out",
+            "note": "back (IBTimes, Jan 1)"
+          }
         ],
-        "note": "OG.com also lists Jaylen Brown (hamstring) day-to-day with an estimated Dec 30 return; not on the iHeart Jan 1 report."
+        "note": "Milwaukee's Jan 1 report wasn't filed at the morning check; Bucks statuses are from Thursday's game and previews."
       },
       "sources": [
-        {"site": "Fox Sports / iHeart", "url": "https://foxsports1070.iheart.com/content/2027-01-01-76ers-vs-bucks-predictions-odds-stats-jan-1/"},
-        {"site": "Fox Sports / iHeart (injury report)", "url": "https://foxsports1070.iheart.com/content/2027-01-01-76ers-vs-bucks-injury-report-jan-1/"},
-        {"site": "FanDuel Research (numberFire)", "url": "https://www.fanduel.com/research/nba-predictions-odds-1-1-2027"},
-        {"site": "Dimers", "url": "https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac"},
-        {"site": "OG.com", "url": "https://og.com/learn/76ers-at-bucks-prediction-jan-1-2027"}
+        {
+          "site": "Predictem",
+          "url": "https://www.predictem.com/nba/nba-picks-jan-1-76ers-at-bucks-preview-and-prediction/"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nba/news/philadelphia-76ers-vs-milwaukee-bucks-prediction-01-01-2027-ac"
+        },
+        {
+          "site": "Fox Sports / iHeart",
+          "url": "https://foxsports1070.iheart.com/content/2027-01-01-76ers-vs-bucks-predictions-odds-stats-jan-1/"
+        },
+        {
+          "site": "Bleacher Nation",
+          "url": "https://www.bleachernation.com/picks/2027/01/01/76ers-vs-bucks-predictions-best-bets-and-odds-friday-january-1-2027/"
+        },
+        {
+          "site": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--friday-1-january_612275.html"
+        },
+        {
+          "site": "FanDuel Research (numberFire)",
+          "url": "https://www.fanduel.com/research/nba-predictions-odds-1-1-2027"
+        },
+        {
+          "site": "On Tap Bets",
+          "url": "https://ontapsportsnet.com/gambling/nba-new-years-day-odds-picks-january-1-2027/"
+        },
+        {
+          "site": "IBTimes (injury report)",
+          "url": "https://www.ibtimes.com.au/76ers-bucks-preview-odds-injuries-january-1-1882619"
+        },
+        {
+          "site": "TalkBasket (NBA injury report)",
+          "url": "https://www.talkbasket.net/237701-nba-injury-report-flagg-tatum-listed-on-friday-january-1"
+        }
       ]
     }
   },
-  "notes": "Night-before pass (written 10:55 PM PT Dec 31); the morning run will refresh it. Covered the three Watch list games; no game today is over 20 and off the list (LAC@TOR 17, ORL@DET 12, DAL@HOU 12). SI Betting, Action Network, Sports Betting Dime, Rotoworld and Covers had no Jan 1 picks for these games yet (Covers: 'no Expert or Computer Picks'). numberFire's daily page gives win probabilities but no projected scores. BOS@UTAH has only two picking sources and no predicted score. OG.com's probabilities are market figures from Dec 30 and do not add to 100%."
+  "notes": "Morning game-day refresh (9:55 AM PT Jan 1) of the night-before pass. Covered the three Watch list games (ordered by score 26, 25, 21); no other game is over 20 (LAC@TOR 17, ORL@DET 12, DAL@HOU 12). Added Covers, TheSpread, On Tap Bets, Sports Mole, Predictem, Bleacher Nation and Dimers' game pages (these replace Dimers' Dec 31 best-bets numbers). Action Network and DraftKings Network pages failed to load; SI Betting and Rotoworld had no Jan 1 article for these games. Injury statuses from the NBA report as of 10:15 AM ET (via TalkBasket); San Antonio and Milwaukee had not filed yet, and Tatum (rest) had no decision. OG.com figures are Dec 30 market reads."
 }
