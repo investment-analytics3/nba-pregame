@@ -16288,7 +16288,7 @@
    "kick_pt": "Fri 9:00 AM PT",
    "day_et": "2027-01-01",
    "state": "in",
-   "detail": "1:41 - 3rd",
+   "detail": "10:56 - 4th",
    "neutral": true,
    "venue": "AT&T Stadium",
    "favorite": "home",
@@ -16708,8 +16708,404 @@
     "updated": "2027-01-01T06:10-08:00"
    },
    "score": {
-    "home": 28,
+    "home": 31,
     "away": 21
+   }
+  }
+ },
+ "401874342": {
+  "at": "2027-01-01T12:00:47-08:00",
+  "week": 21,
+  "game": {
+   "id": "401874342",
+   "kick_utc": "2027-01-01T21:00:00+00:00",
+   "kick_pt": "Fri 1:00 PM PT",
+   "day_et": "2027-01-01",
+   "state": "pre",
+   "detail": "1/1 - 4:00 PM EST",
+   "neutral": true,
+   "venue": "Mercedes-Benz Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -18.5,
+   "open_spread": -16.5,
+   "line_source": "DraftKings",
+   "total": 49.5,
+   "fav_ml": -1000.0,
+   "movement": 2.0,
+   "home": {
+    "code": 61,
+    "abbr": "UGA",
+    "name": "Georgia",
+    "display": "Georgia Bulldogs",
+    "season": {
+     "off_epa": 0.2139,
+     "off_sr": 0.5222,
+     "def_epa": -0.0705,
+     "def_sr": 0.3914,
+     "games": 13,
+     "ranks": {
+      "off_epa": 10,
+      "off_sr": 2,
+      "def_epa": 24,
+      "def_sr": 21
+     }
+    },
+    "last3": {
+     "off_epa": 0.2302,
+     "off_sr": 0.5355,
+     "def_epa": -0.157,
+     "def_sr": 0.3571,
+     "games": 3,
+     "ranks": {
+      "off_epa": 11,
+      "off_sr": 5,
+      "def_epa": 10,
+      "def_sr": 8
+     }
+    },
+    "net": 0.2844,
+    "net_rank": 3,
+    "record": "12-1",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 27,
+    "qb": {
+     "regular": "Gunner Stockton",
+     "dropbacks": 308,
+     "epa_db": 0.318,
+     "rank": 9
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 1,
+     "fpi": 1,
+     "own_net": 3,
+     "ap": 1,
+     "cfp": 1
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.823
+   },
+   "away": {
+    "code": 252,
+    "abbr": "BYU",
+    "name": "BYU",
+    "display": "BYU Cougars",
+    "season": {
+     "off_epa": 0.1444,
+     "off_sr": 0.4793,
+     "def_epa": -0.0178,
+     "def_sr": 0.4087,
+     "games": 12,
+     "ranks": {
+      "off_epa": 27,
+      "off_sr": 25,
+      "def_epa": 41,
+      "def_sr": 43
+     }
+    },
+    "last3": {
+     "off_epa": 0.1435,
+     "off_sr": 0.45,
+     "def_epa": -0.0399,
+     "def_sr": 0.3789,
+     "games": 3,
+     "ranks": {
+      "off_epa": 35,
+      "off_sr": 52,
+      "def_epa": 36,
+      "def_sr": 21
+     }
+    },
+    "net": 0.1622,
+    "net_rank": 21,
+    "record": "11-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 13,
+    "qb": {
+     "regular": "Bear Bachmeier",
+     "dropbacks": 338,
+     "epa_db": 0.131,
+     "rank": 49
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 15,
+     "fpi": 15,
+     "own_net": 21,
+     "ap": 10,
+     "cfp": 8
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.177
+   },
+   "fav": 61,
+   "dog": 252,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 26 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2713 UGA last-3 top 25 in 4 of 4 \u00b7 \u2717 BYU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 UGA season top half (1-69) in all four \u00b7 \u2717 BYU season top 25: Off success #25"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15"
+     }
+    ],
+    "fails": [
+     "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15",
+     "Would be on the watch list otherwise (score 26)"
+    ],
+    "hero": {
+     "score": 26,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 13,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for UGA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": true,
+   "kalshi": {
+    "event": "KXNCAAFGAME-27JAN01BYUUGA",
+    "fav_prob": 0.885,
+    "bid": 0.88,
+    "ask": 0.89
+   },
+   "locked_at": "2027-01-01T12:00:47-08:00",
+   "readout": {
+    "matchup": "BYU @ UGA",
+    "fav": "UGA",
+    "dog": "BYU",
+    "summary": "No track: power gate (BYU is AP #10, CFP #8, ESPN FPI #15); hero 26. Peach Bowl CFP quarterfinal in Atlanta (Jan 1, 4 PM ET). Every source expects Georgia to win: numberFire 75%, Statz 78% (32-19), and Covers and VSiN think it covers about -17. Georgia ranks top five in adjusted EPA per play on both sides, Gunner Stockton leads the nation in QBR, and it has covered 11 of 13. BYU runs well with Bachmeier and LJ Martin but is 90th in third/fourth-down defense. The split is on the number: ESPN's Maldonado, two Sports Gambling Podcast hosts and the Statz lean take BYU +17.5. Injury news helps Georgia: RB Nate Frazier is off the availability report, while BYU is without starting RT Bott Mulitalo and DE Bodie Schoonover is doubtful.",
+    "picks": [
+     {
+      "source": "Covers (Dec 23)",
+      "side": "fav",
+      "bet": "UGA -17 (-111); Over 49.5",
+      "price": "UGA -909 / BYU +625 (BetMGM)",
+      "note": "UGA top-5 EPA both sides; BYU weak on third/fourth down"
+     },
+     {
+      "source": "VSiN (Adam Burke, Dec 30)",
+      "side": "fav",
+      "bet": "Over 50 (expects UGA to cover -17)",
+      "note": "UGA too athletic; BYU offense can score; possible backdoor"
+     },
+     {
+      "source": "Sports Gambling Podcast (Ryan Kramer)",
+      "side": "fav",
+      "bet": "UGA -17.5",
+      "note": "BYU falls apart once trailing and forced to throw"
+     },
+     {
+      "source": "Sports Gambling Podcast (Sean Green)",
+      "side": "dog",
+      "bet": "BYU +17.5 (spread pick)",
+      "note": "Georgia hasn't played in a long time"
+     },
+     {
+      "source": "Sports Gambling Podcast (Colby Dant)",
+      "side": "dog",
+      "bet": "BYU +17.5 (spread pick)",
+      "note": "Too many points; UGA struggles after long layoffs"
+     },
+     {
+      "source": "Statz model",
+      "side": "fav",
+      "bet": "UGA to win; leans BYU +17.5 and Over 49.5",
+      "price": "UGA 78%",
+      "note": "Model line UGA -13, total 51"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Georgia wins",
+      "price": "UGA -1050 (75.1%)",
+      "note": "Model win probability only"
+     },
+     {
+      "source": "ESPN via ABC7 (Pamela Maldonado, Dec 29)",
+      "side": "fav",
+      "bet": "BYU +17.5 (spread pick)",
+      "price": "UGA -900 / BYU +600",
+      "note": "Still sees Georgia advancing; Bachmeier's legs keep drives alive"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Statz",
+      "fav": 32,
+      "dog": 19
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Amaris Williams",
+       "status": "Questionable",
+       "note": "EDGE; torn ACL in spring, out all season (Peach Bowl availability report, EssentiallySports Dec 30)"
+      },
+      {
+       "player": "AJ Kruah",
+       "status": "Out",
+       "note": "LB; reason not given (availability report, Dec 30)"
+      },
+      {
+       "player": "Nick Abrams",
+       "status": "Out",
+       "note": "LB; reason not given (availability report, Dec 30)"
+      },
+      {
+       "player": "Kyron Jones",
+       "status": "Out",
+       "note": "S; reason not given (availability report, Dec 30)"
+      },
+      {
+       "player": "Nate Frazier",
+       "status": "Not listed",
+       "note": "RB; off the availability report after a high ankle sprain (EssentiallySports, Dec 30)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Bott Mulitalo",
+       "status": "Out",
+       "note": "RT, starter; leg injury vs Indiana (availability report, Dec 29-30)"
+      },
+      {
+       "player": "Bodie Schoonover",
+       "status": "Doubtful",
+       "note": "DE; also missed Indiana (availability report, Dec 29)"
+      },
+      {
+       "player": "Roger Saleapaga II",
+       "status": "Questionable",
+       "note": "TE; missed about two months (availability report, Dec 29)"
+      },
+      {
+       "player": "Sione Moa",
+       "status": "Out",
+       "note": "RB (availability report, Dec 29)"
+      },
+      {
+       "player": "Reggie Frischknecht",
+       "status": "Out",
+       "note": "WR (availability report, Dec 29)"
+      },
+      {
+       "player": "Vincent Tautua",
+       "status": "Out",
+       "note": "DE (availability report, Dec 29)"
+      },
+      {
+       "player": "Trevin Ostler",
+       "status": "Out",
+       "note": "OL (availability report, Dec 29)"
+      }
+     ],
+     "note": "Statuses from the Peach Bowl availability reports (Deseret News Dec 29, EssentiallySports Dec 30). Georgia's Nate Frazier, Drew Bobo, Valdin Sone and Chauncey Bowens are not on the report."
+    },
+    "sources": [
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/byu-vs-georgia-prediction-picks-odds-early-leans-cfp-quarterfinal-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/byu-vs-georgia-cfp-prediction-peach-bowl-january-1-2027/"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/byu-vs-georgia-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Statz",
+      "url": "https://statz.ai/college-football/news/byu-vs-georgia-prediction-picks-odds-january-1-2027"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027"
+     },
+     {
+      "site": "ABC7 Chicago (ESPN)",
+      "url": "https://abc7chicago.com/post/picks-predictions-best-bets-every-cfp-quarterfinal-game/20204137/"
+     },
+     {
+      "site": "Deseret News",
+      "url": "https://deseret.com/sports/2026/12/29/byu-cougars-football-injury-report-ahead-of-peach-bowl-against-georgia"
+     },
+     {
+      "site": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/ncaa-college-football-news-peach-bowl-injury-report-great-news-for-georgia-major-setbacks-for-byu-nate-frazier-drew-bobo-valdin-sone-amaris-williams/"
+     }
+    ],
+    "updated": "2027-01-01T06:10-08:00"
    }
   }
  }
