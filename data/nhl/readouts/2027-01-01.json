@@ -1,90 +1,201 @@
 {
   "date": "2027-01-01",
-  "updated": "2026-12-31T22:25-08:00",
+  "updated": "2027-01-01T11:40-08:00",
   "games": {
     "401893046": {
       "matchup": "MIN @ PIT",
       "fav": "MIN",
       "dog": "PIT",
-      "summary": "No track: not a top-7 vs bottom-7 game (MIN #3, PIT #22 in the consensus power rank), though it scores 26. All four sources back Minnesota: Bang the Book and Picks and Parlays on the moneyline, Pick Dawgz on the -1.5 puck line, and BettingNews' model gives MIN 58.6% but calls PIT +1.5 its only value bet. The case is the goal-differential gap: Minnesota (25-9-7, first in the Central) scores about 3.4-3.5 a game while Pittsburgh (15-21-3, last in the Metropolitan) allows about 3.4-3.6 and ranks 28th in goals allowed. Both arrive cold (MIN 2-3, PIT 1-4 in their last five), and Pittsburgh is on the second night of a back-to-back after Ottawa. Jesper Wallstedt is confirmed for Minnesota; Arturs Silovs is listed but unconfirmed for Pittsburgh, which is without Rakell, Lizotte, Chinakhov and Pickering.",
+      "summary": "No track: not a top-7 vs bottom-7 game (MIN #3, PIT #22 in the consensus power rank), though it scores 25. Every source expects Minnesota to win: Action Network (on Yahoo) takes MIN -1.5 at +120, Bang the Book and Picks and Parlays the moneyline, and Last Word predicts 6-4; the Dimers and BettingNews models (61% and 59% MIN) see value only in PIT +1.5. The case: Minnesota (25-9-7, first in the Central, 14-5-3 on the road) is top 10 in goals for and against, while Pittsburgh (15-22-3) has lost four straight and allows among the most goals in the league. Pittsburgh played in Ottawa yesterday (6-3 loss), so Sergei Murashov is expected in goal; Wallstedt is confirmed for Minnesota, though Covers notes he is last in GSAx since Nov 21. Several previews (Covers, Bleacher Nation, Picks and Parlays, Last Word) lean to the Over.",
       "picks": [
-        {"source": "Bang the Book", "side": "fav", "bet": "MIN ML", "price": "MIN -180", "note": "MIN 3.44 goals a game vs a PIT defense allowing 3.62"},
-        {"source": "Picks and Parlays", "side": "fav", "bet": "MIN ML (also Over 6.5)", "price": "MIN -193", "note": "Kaprizov, Boldy, Hughes vs PIT defense 28th in goals allowed"},
-        {"source": "Pick Dawgz", "side": "fav", "bet": "MIN -1.5", "price": "MIN -192, puck line +120", "note": "goal differential +0.95 vs -0.31; puck-line favorite system"},
-        {"source": "BettingNews (model)", "side": "fav", "bet": "PIT +1.5 (value bet)", "price": "model MIN 58.6%", "note": "model projects MIN win, but only PIT +1.5 shows an edge"}
+        {
+          "source": "Action Network (Yahoo Sports)",
+          "side": "fav",
+          "bet": "MIN -1.5 (best bet)",
+          "price": "MIN -215, puck line +120",
+          "note": "MIN top 10 in goals for/against; PIT lost four straight by 3.25 avg"
+        },
+        {
+          "source": "Bang the Book",
+          "side": "fav",
+          "bet": "MIN ML",
+          "price": "MIN -180",
+          "note": "MIN 3.44 goals a game vs a PIT defense allowing 3.62"
+        },
+        {
+          "source": "Picks and Parlays",
+          "side": "fav",
+          "bet": "MIN ML (also Over 6.5)",
+          "price": "MIN -193",
+          "note": "Kaprizov, Boldy, Hughes vs PIT defense 28th in goals allowed"
+        },
+        {
+          "source": "Pick Dawgz",
+          "side": "fav",
+          "bet": "MIN -1.5",
+          "price": "MIN -192, puck line +120",
+          "note": "goal differential +0.95 vs -0.31"
+        },
+        {
+          "source": "Last Word On Sports",
+          "side": "fav",
+          "bet": "MIN to win; Over 8 (+310), Boldy goal (+125)",
+          "note": "MIN power play vs PIT defense; PIT on a four-game skid"
+        },
+        {
+          "source": "Bleacher Nation",
+          "side": "fav",
+          "bet": "Over 6.5; projected MIN win",
+          "price": "MIN -205",
+          "note": "computer projection 4-3 MIN; both teams' games go over often"
+        },
+        {
+          "source": "Covers",
+          "side": "fav",
+          "bet": "Kaprizov goal (top pick); Over 6.5",
+          "price": "MIN 67% implied",
+          "note": "no side pick; both goalies struggling, PIT 3.85 GA/60 last month"
+        },
+        {
+          "source": "Dimers (model)",
+          "side": "fav",
+          "bet": "PIT +1.5 (best bet)",
+          "price": "model MIN 61.1%; PIT +1.5 -135",
+          "note": "model projects MIN win; edge only on PIT +1.5"
+        },
+        {
+          "source": "BettingNews (model)",
+          "side": "fav",
+          "bet": "PIT +1.5 (value bet)",
+          "price": "model MIN 58.6%",
+          "note": "model projects MIN win; only PIT +1.5 shows an edge"
+        }
       ],
       "scores": [
-        {"source": "Bang the Book", "fav": 4, "dog": 3},
-        {"source": "Picks and Parlays", "fav": 5, "dog": 3}
+        {
+          "source": "Bang the Book",
+          "fav": 4,
+          "dog": 3
+        },
+        {
+          "source": "Picks and Parlays",
+          "fav": 5,
+          "dog": 3
+        },
+        {
+          "source": "Bleacher Nation",
+          "fav": 4,
+          "dog": 3
+        },
+        {
+          "source": "Last Word On Sports",
+          "fav": 6,
+          "dog": 4
+        }
       ],
       "goalies": {
-        "fav": {"name": "Jesper Wallstedt", "status": "Confirmed"},
-        "dog": {"name": "Arturs Silovs", "status": "Unknown"}
+        "fav": {
+          "name": "Jesper Wallstedt",
+          "status": "Confirmed"
+        },
+        "dog": {
+          "name": "Sergei Murashov",
+          "status": "Expected"
+        }
       },
       "injuries": {
         "fav": [
-          {"player": "Zach Bogosian", "status": "Out", "note": "injured reserve, lower body (Dec 31 report)"},
-          {"player": "Yakov Trenin", "status": "Out", "note": "injured reserve, lower body (Dec 31 report)"}
+          {
+            "player": "Zach Bogosian",
+            "status": "Out",
+            "note": "lower body (NHL.com, Dec 31)"
+          },
+          {
+            "player": "Yakov Trenin",
+            "status": "Out",
+            "note": "lower body (NHL.com, Dec 31)"
+          }
         ],
         "dog": [
-          {"player": "Rickard Rakell", "status": "Out", "note": "injured reserve, upper body (Dec 31 report)"},
-          {"player": "Egor Chinakhov", "status": "Out", "note": "injured reserve, lower body (Dec 31 report)"},
-          {"player": "Blake Lizotte", "status": "Out", "note": "injured reserve, lower body (Dec 31 report)"},
-          {"player": "Owen Pickering", "status": "Out", "note": "shoulder (Dec 31 report)"},
-          {"player": "Samuel Girard", "status": "Out", "note": "listed by Picks and Parlays only"},
-          {"player": "Evgeni Malkin", "status": "Out", "note": "Pick Dawgz says PIT is without him; not on the other lists"}
+          {
+            "player": "Rickard Rakell",
+            "status": "Out",
+            "note": "IR, upper body, 5 games missed (Pittsburgh Hockey Now, Jan 1)"
+          },
+          {
+            "player": "Egor Chinakhov",
+            "status": "Out",
+            "note": "IR, lower body, 17 games missed (Jan 1)"
+          },
+          {
+            "player": "Blake Lizotte",
+            "status": "Out",
+            "note": "IR, lower body, 8 games missed (Jan 1)"
+          },
+          {
+            "player": "Ryan Graves",
+            "status": "Out",
+            "note": "knee (NHL.com, Dec 31)"
+          },
+          {
+            "player": "Owen Pickering",
+            "status": "Out",
+            "note": "shoulder (Bang the Book, Dec 31); not on the Jan 1 lists"
+          }
         ],
-        "note": "Statuses from Bang the Book (checked Dec 31) and Picks and Parlays; Pick Dawgz also lists Malkin out. Goalies from Daily Faceoff (Wallstedt confirmed Dec 31; Silovs unconfirmed)."
+        "note": "Kaprizov missed Wednesday's practice but was full Thursday and will play (NHL.com). Malkin and Girard, listed out by single sources last night, are in Pittsburgh's Jan 1 projected lineup, so they were removed."
       },
       "sources": [
-        {"site": "Bang the Book", "url": "https://bangthebook.com/minnesota-wild-vs-pittsburgh-penguins-prediction-2027-01-01/"},
-        {"site": "Picks and Parlays", "url": "https://picksandparlays.net/free-picks/nhl/minnesota-wild-vs-pittsburgh-penguins-prediction-and-picks-for-friday-january-1-2027"},
-        {"site": "Pick Dawgz", "url": "https://pickdawgz.com/nhl-picks/wild-vs-penguins-prediction-1-1-2027-todays-nhl-picks/"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nhl/matchup/2027-01-01-minnesota_wild-pittsburgh_penguins-n-1/"},
-        {"site": "Daily Faceoff", "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-01"}
-      ]
-    },
-    "401893044": {
-      "matchup": "NJD @ ANA",
-      "fav": "NJD",
-      "dog": "ANA",
-      "summary": "No track: score 21, one short of the 22 needed. Bang the Book and Picks and Parlays take the Devils on the moneyline and BettingNews' model makes them a slight favorite (58%), but its value bet is ANA +1.5, and Scores24's editor leans Anaheim (Ducks or a tie in regulation). The case for New Jersey (27-14, second in the Metropolitan) is defense: 2.93 goals allowed a game against Anaheim's 3.63, with the Ducks 30th in goals allowed. The worry is form: the Devils have lost five straight, scoring eight goals. Anaheim's Ville Husso is out four to six weeks, and Daily Faceoff lists recalled Laurent Brossoit as confirmed; Hellebuyck is listed but unconfirmed for New Jersey. Luke Hughes is day-to-day.",
-      "picks": [
-        {"source": "Bang the Book", "side": "fav", "bet": "NJD ML", "price": "NJD -148", "note": "NJD allows 2.93 goals a game vs ANA's 3.63"},
-        {"source": "Picks and Parlays", "side": "fav", "bet": "NJD ML (also Over 6.5)", "price": "NJD -141", "note": "ANA defense 30th in goals allowed"},
-        {"source": "BettingNews (model)", "side": "fav", "bet": "ANA +1.5 (value bet)", "price": "model NJD 58.1%", "note": "model projects NJD win, but only ANA +1.5 shows an edge"},
-        {"source": "Scores24", "side": "dog", "bet": "ANA or tie in regulation (1X)", "note": "NJD struggling to score and blowing late leads"}
-      ],
-      "scores": [
-        {"source": "Bang the Book", "fav": 4, "dog": 3},
-        {"source": "Picks and Parlays", "fav": 5, "dog": 3}
-      ],
-      "goalies": {
-        "fav": {"name": "Connor Hellebuyck", "status": "Unknown"},
-        "dog": {"name": "Laurent Brossoit", "status": "Confirmed"}
-      },
-      "injuries": {
-        "fav": [
-          {"player": "Luke Hughes", "status": "Day-to-day", "note": "lower body (Dec 31 report); Picks and Parlays lists him questionable"},
-          {"player": "Brett Pesce", "status": "Out", "note": "injured reserve, neck (Dec 31 report)"},
-          {"player": "Anton Silaev", "status": "Out", "note": "injured reserve, concussion (Dec 31 report)"}
-        ],
-        "dog": [
-          {"player": "Ville Husso", "status": "Out", "note": "goalie, lower body, 4-6 weeks (Dec 31 report)"},
-          {"player": "Troy Terry", "status": "Out", "note": "injured reserve, lower body (Dec 31 report)"},
-          {"player": "Jeff Malott", "status": "Out", "note": "injured reserve, lower body (Dec 31 report)"},
-          {"player": "Tim Washe", "status": "Out", "note": "injured reserve, hamstring (Dec 31 report)"}
-        ],
-        "note": "Statuses from Bang the Book (checked Dec 31), Picks and Parlays and Scores24. Goalies from Daily Faceoff (Brossoit confirmed Dec 31; Hellebuyck unconfirmed). Picks and Parlays and Scores24 describe Lukas Dostal as Anaheim's main goalie, so Brossoit's start should be rechecked in the morning."
-      },
-      "sources": [
-        {"site": "Bang the Book", "url": "https://bangthebook.com/new-jersey-devils-vs-anaheim-ducks-prediction-2027-01-01/"},
-        {"site": "Picks and Parlays", "url": "https://picksandparlays.net/free-picks/nhl/new-jersey-devils-vs-anaheim-ducks-prediction-and-picks-for-friday-january-1-2027"},
-        {"site": "BettingNews", "url": "https://www.bettingnews.com/nhl/matchup/2027-01-01-new_jersey_devils-anaheim_ducks-n-1/"},
-        {"site": "Scores24", "url": "https://scores24.live/en/ice-hockey/m-01-01-2027-anaheim-ducks-new-jersey-devils-prediction"},
-        {"site": "Daily Faceoff", "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-01"}
+        {
+          "site": "Action Network (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nhl/articles/wild-vs-penguins-prediction-pick-141910027.html"
+        },
+        {
+          "site": "Covers",
+          "url": "https://www.covers.com/nhl/wild-vs-penguins-prediction-picks-jan-1-2027"
+        },
+        {
+          "site": "Dimers",
+          "url": "https://www.dimers.com/nhl/news/minnesota-wild-vs-pittsburgh-penguins-prediction-01-01-2027-ac"
+        },
+        {
+          "site": "Bleacher Nation",
+          "url": "https://www.bleachernation.com/picks/2027/01/01/wild-vs-penguins-nhl-best-bets-odds-prediction-and-pick-jan-1/"
+        },
+        {
+          "site": "Last Word On Sports",
+          "url": "https://lastwordonsports.com/hockey/2027/01/01/nhl-predictions-wild-pens/"
+        },
+        {
+          "site": "NHL.com",
+          "url": "https://www.nhl.com/news/minnesota-wild-pittsburgh-penguins-game-preview-january-1-2027"
+        },
+        {
+          "site": "Pittsburgh Hockey Now",
+          "url": "https://pittsburghhockeynow.com/pittsburgh-penguins-game-41-another-toughie-lines-notes-how-to-watch-vs-wild/"
+        },
+        {
+          "site": "Bang the Book",
+          "url": "https://bangthebook.com/minnesota-wild-vs-pittsburgh-penguins-prediction-2027-01-01/"
+        },
+        {
+          "site": "Picks and Parlays",
+          "url": "https://picksandparlays.net/free-picks/nhl/minnesota-wild-vs-pittsburgh-penguins-prediction-and-picks-for-friday-january-1-2027"
+        },
+        {
+          "site": "Pick Dawgz",
+          "url": "https://pickdawgz.com/nhl-picks/wild-vs-penguins-prediction-1-1-2027-todays-nhl-picks/"
+        },
+        {
+          "site": "BettingNews",
+          "url": "https://www.bettingnews.com/nhl/matchup/2027-01-01-minnesota_wild-pittsburgh_penguins-n-1/"
+        },
+        {
+          "site": "Daily Faceoff",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-01"
+        }
       ]
     }
   },
-  "notes": "Night-before pass (Dec 31, evening); the morning run will refresh it with game-day previews and goalies. Covered: MIN@PIT (No track, score 26, out of range) and NJD@ANA (No track, score 21). Not covered: FLA@NSH (20, not over 20), BOS@CHI (16), PHI@SJS (14). None of the owner's preferred sources (Yahoo/NBC, FanDuel Research, SI Betting, Action Network, Sports Betting Dime) had a preview for these games yet. BettingNews 'side' = the team its model expects to win; its value bet is in 'bet'. Goalie conflict at ANA: Daily Faceoff lists Brossoit confirmed, while other previews call Dostal the main goalie. Malkin and Girard appear on only one source's list each."
+  "notes": "Morning game-day refresh (Jan 1). Covered: MIN@PIT only (No track, score 25, out of range). NJD@ANA dropped: its score is now 20, not over 20, and it hasn't started. Not covered: FLA@NSH (18), PHI@SJS (17), BOS@CHI (16). Preferred sources: Action Network (syndicated on Yahoo) found; no FanDuel Research, SI Betting, NBC/Rotoworld or Sports Betting Dime preview found. Action Network's main article page would not load; its Yahoo copy was used. Goalies: Daily Faceoff lists Wallstedt confirmed (Dec 31); Last Word lists Gustavsson as expected, which conflicts. Pittsburgh: Murashov expected (Action Network, Pittsburgh Hockey Now, NHL.com) after Silovs started in Ottawa Thursday; Daily Faceoff's unconfirmed Silovs entry looks stale. Night-before prices (Bang the Book, Picks and Parlays, Pick Dawgz, BettingNews) kept from Dec 31. Model sources' 'side' = the team the model expects to win."
 }
