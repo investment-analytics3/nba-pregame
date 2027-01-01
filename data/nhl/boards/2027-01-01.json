@@ -3,8 +3,8 @@
  "date_label": "Friday, January 1",
  "kind": "board",
  "season": 2027,
- "built_at": "2027-01-01T12:00:48-08:00",
- "built_label": "Fri Jan 1, 12:00 PM PT",
+ "built_at": "2027-01-01T13:01:40-08:00",
+ "built_label": "Fri Jan 1, 1:01 PM PT",
  "metrics_through": "2026-12-31",
  "metrics_through_label": "Dec 31",
  "max": 40,
@@ -31,7 +31,7 @@
    "favorite": "away",
    "line": {
     "details": "MIN -230",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -230,
     "puck_line": 1.5,
@@ -40,7 +40,7 @@
    },
    "spread": {
     "details": "MIN -230",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -214,6 +214,13 @@
     ],
     "injuries": [
      {
+      "name": "Evgeni Malkin",
+      "last": "Malkin",
+      "status": "Out",
+      "date": "2027-01-01T20:55Z",
+      "comment": "out"
+     },
+     {
       "name": "Rickard Rakell",
       "last": "Rakell",
       "status": "Injured Reserve",
@@ -240,6 +247,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-16T16:58Z",
       "comment": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas."
+     },
+     {
+      "name": "Ryan Graves",
+      "last": "Graves",
+      "status": "Injured Reserve",
+      "date": "2026-09-27T15:21Z",
+      "comment": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
      }
     ],
     "injuries_known": true,
@@ -1799,7 +1813,7 @@
    "tip_pt": "11:00 AM PT",
    "day_et": "2027-01-01",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "End of 2nd",
    "neutral": false,
    "venue": "Bridgestone Arena",
    "favorite": "away",
@@ -3317,8 +3331,8 @@
    "tip_utc": "2027-01-01T20:00:00+00:00",
    "tip_pt": "12:00 PM PT",
    "day_et": "2027-01-01",
-   "state": "pre",
-   "detail": "1/1 - 3:00 PM EST",
+   "state": "in",
+   "detail": "End of 1st",
    "neutral": false,
    "venue": "United Center",
    "favorite": "away",
@@ -4094,7 +4108,11 @@
     "bid": 0.54,
     "ask": 0.55
    },
-   "locked_at": "2027-01-01T11:00:55-08:00"
+   "locked_at": "2027-01-01T11:00:55-08:00",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
   }
  ],
  "notes": [],
@@ -4106,7 +4124,7 @@
   "in_range": 1,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Fri Jan 1, 12:00 PM PT"
+  "built_label": "Fri Jan 1, 1:01 PM PT"
  },
  "power_table": [
   {
