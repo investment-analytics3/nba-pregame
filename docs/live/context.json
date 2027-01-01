@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "built_at": "2027-01-01T01:50:44-05:00",
+ "built_at": "2027-01-01T06:00:30-05:00",
  "games": [
   {
    "id": "401910235",
@@ -95,7 +95,7 @@
    "route": "",
    "score": 25,
    "band": "yellow",
-   "spread": "BOS -7.5",
+   "spread": "BOS -8.5",
    "away": {
     "id": "2",
     "abbr": "BOS",
@@ -163,6 +163,26 @@
   }
  ],
  "closers": {
+  "MIL": {
+   "closers": [
+    "Tyler Herro",
+    "Jaime Jaquez Jr."
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Tyler Herro": {
+     "ppm": 0.641,
+     "ppg": 20.4,
+     "gp": 29
+    },
+    "Jaime Jaquez Jr.": {
+     "ppm": 0.537,
+     "ppg": 14.9,
+     "gp": 24
+    }
+   }
+  },
   "BOS": {
    "closers": [
     "Jayson Tatum",
@@ -180,66 +200,6 @@
      "ppm": 0.613,
      "ppg": 18.9,
      "gp": 28
-    }
-   }
-  },
-  "WSH": {
-   "closers": [
-    "Trae Young",
-    "Kyshawn George"
-   ],
-   "elite": [],
-   "source": "draft",
-   "season": {
-    "Trae Young": {
-     "ppm": 0.511,
-     "ppg": 17.4,
-     "gp": 34
-    },
-    "Kyshawn George": {
-     "ppm": 0.521,
-     "ppg": 17.6,
-     "gp": 31
-    }
-   }
-  },
-  "SA": {
-   "closers": [
-    "Victor Wembanyama",
-    "Dylan Harper"
-   ],
-   "elite": [],
-   "source": "draft",
-   "season": {
-    "Victor Wembanyama": {
-     "ppm": 0.992,
-     "ppg": 31.6,
-     "gp": 33
-    },
-    "Dylan Harper": {
-     "ppm": 0.596,
-     "ppg": 18.4,
-     "gp": 30
-    }
-   }
-  },
-  "UTAH": {
-   "closers": [
-    "Keyonte George",
-    "Darryn Peterson"
-   ],
-   "elite": [],
-   "source": "draft",
-   "season": {
-    "Keyonte George": {
-     "ppm": 0.589,
-     "ppg": 20.2,
-     "gp": 33
-    },
-    "Darryn Peterson": {
-     "ppm": 0.51,
-     "ppg": 15.6,
-     "gp": 27
     }
    }
   },
@@ -263,23 +223,63 @@
     }
    }
   },
-  "MIL": {
+  "WSH": {
    "closers": [
-    "Tyler Herro",
-    "Jaime Jaquez Jr."
+    "Trae Young",
+    "Kyshawn George"
    ],
    "elite": [],
    "source": "draft",
    "season": {
-    "Tyler Herro": {
-     "ppm": 0.641,
-     "ppg": 20.4,
-     "gp": 29
+    "Trae Young": {
+     "ppm": 0.511,
+     "ppg": 17.4,
+     "gp": 34
     },
-    "Jaime Jaquez Jr.": {
-     "ppm": 0.537,
-     "ppg": 14.9,
-     "gp": 24
+    "Kyshawn George": {
+     "ppm": 0.521,
+     "ppg": 17.6,
+     "gp": 31
+    }
+   }
+  },
+  "UTAH": {
+   "closers": [
+    "Keyonte George",
+    "Darryn Peterson"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Keyonte George": {
+     "ppm": 0.589,
+     "ppg": 20.2,
+     "gp": 33
+    },
+    "Darryn Peterson": {
+     "ppm": 0.51,
+     "ppg": 15.6,
+     "gp": 27
+    }
+   }
+  },
+  "SA": {
+   "closers": [
+    "Victor Wembanyama",
+    "Dylan Harper"
+   ],
+   "elite": [],
+   "source": "draft",
+   "season": {
+    "Victor Wembanyama": {
+     "ppm": 0.992,
+     "ppg": 31.6,
+     "gp": 33
+    },
+    "Dylan Harper": {
+     "ppm": 0.596,
+     "ppg": 18.4,
+     "gp": 30
     }
    }
   }
