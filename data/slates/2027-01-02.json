@@ -1,11 +1,11 @@
 {
  "date": "2027-01-02",
- "built_at": "2027-01-01T21:00:38-08:00",
+ "built_at": "2027-01-01T22:43:54-08:00",
  "retro": false,
  "metrics_through": "2027-01-01",
  "injury_source": "NBA official injury report",
- "injury_report_time": "2027-01-02T00:00:00-05:00",
- "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-02_12_00AM.pdf",
+ "injury_report_time": "2027-01-02T01:30:00-05:00",
+ "injury_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-02_01_30AM.pdf",
  "first_tip_utc": "2027-01-02T18:00Z",
  "games": [
   {
@@ -111,7 +111,7 @@
        "def": 103.22,
        "net": 12.64
       },
-      "opp_power_rank": 10
+      "opp_power_rank": 11
      }
     ],
     "injuries": [
@@ -204,7 +204,7 @@
      "rank": 23,
      "split": false,
      "own_net": 23,
-     "bpi": 24,
+     "bpi": 23,
      "nba_com": 22
     },
     "last3_games": [
@@ -374,7 +374,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "Underdog: consensus #23, our net rating #23, ESPN BPI #24, NBA.com #22"
+      "detail": "Underdog: consensus #23, our net rating #23, ESPN BPI #23, NBA.com #22"
      }
     ],
     "context": [
@@ -857,7 +857,7 @@
        "def": 118.39,
        "net": -39.77
       },
-      "opp_power_rank": 14
+      "opp_power_rank": 15
      },
      {
       "game_id": "401910200",
@@ -987,7 +987,7 @@
        "def": 110.08,
        "net": 20.51
       },
-      "opp_power_rank": 11
+      "opp_power_rank": 12
      },
      {
       "game_id": "401910223",
@@ -1004,7 +1004,7 @@
        "def": 120.89,
        "net": 6.2
       },
-      "opp_power_rank": 14
+      "opp_power_rank": 15
      },
      {
       "game_id": "401910209",
@@ -1506,6 +1506,745 @@
    }
   },
   {
+   "id": "401910250",
+   "state": "pre",
+   "neutral": false,
+   "tip_utc": "2027-01-03T03:00Z",
+   "tip_pt": "7:00 PM PT",
+   "away": {
+    "id": "2",
+    "abbr": "BOS",
+    "name": "Celtics",
+    "display": "Boston Celtics",
+    "record": "26-8",
+    "l3_record": "3-0",
+    "games_played": 35,
+    "b2b": true,
+    "b2b_record": "4-3",
+    "season": {
+     "efg": 54.66,
+     "opp_efg": 50.44,
+     "off": 114.64,
+     "def": 103.99,
+     "net": 10.65,
+     "poss_per_game": 99.8,
+     "ranks": {
+      "efg": 9,
+      "opp_efg": 2,
+      "off": 3,
+      "def": 2,
+      "net": 1
+     }
+    },
+    "last3": {
+     "efg": 57.38,
+     "opp_efg": 49.81,
+     "off": 123.43,
+     "def": 109.09,
+     "net": 14.34,
+     "poss_per_game": 99.9,
+     "ranks": {
+      "efg": 9,
+      "opp_efg": 5,
+      "off": 2,
+      "def": 10,
+      "net": 4
+     }
+    },
+    "power": {
+     "rank": 1,
+     "split": false,
+     "own_net": 1,
+     "bpi": 2,
+     "nba_com": 1
+    },
+    "last3_games": [
+     {
+      "game_id": "401910240",
+      "date": "2027-01-01",
+      "site": "away",
+      "opp_id": "26",
+      "opp": "UTAH",
+      "pts": 121,
+      "opp_pts": 107,
+      "metrics": {
+       "efg": 57.47,
+       "opp_efg": 51.16,
+       "off": 120.52,
+       "def": 106.57,
+       "net": 13.94
+      },
+      "opp_power_rank": 25
+     },
+     {
+      "game_id": "401910222",
+      "date": "2026-12-30",
+      "site": "away",
+      "opp_id": "4",
+      "opp": "CHI",
+      "pts": 115,
+      "opp_pts": 100,
+      "metrics": {
+       "efg": 53.33,
+       "opp_efg": 42.7,
+       "off": 118.9,
+       "def": 103.39,
+       "net": 15.51
+      },
+      "opp_power_rank": 23
+     },
+     {
+      "game_id": "401910208",
+      "date": "2026-12-28",
+      "site": "home",
+      "opp_id": "5",
+      "opp": "CLE",
+      "pts": 134,
+      "opp_pts": 120,
+      "metrics": {
+       "efg": 61.17,
+       "opp_efg": 55.95,
+       "off": 130.55,
+       "def": 116.91,
+       "net": 13.64
+      },
+      "opp_power_rank": 19
+     }
+    ],
+    "injuries": [],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": []
+   },
+   "home": {
+    "id": "22",
+    "abbr": "POR",
+    "name": "Trail Blazers",
+    "display": "Portland Trail Blazers",
+    "record": "18-15",
+    "l3_record": "1-2",
+    "games_played": 33,
+    "b2b": false,
+    "b2b_record": "1-3",
+    "season": {
+     "efg": 52.78,
+     "opp_efg": 50.74,
+     "off": 110.08,
+     "def": 107.95,
+     "net": 2.13,
+     "poss_per_game": 102.6,
+     "ranks": {
+      "efg": 22,
+      "opp_efg": 3,
+      "off": 23,
+      "def": 4,
+      "net": 10
+     }
+    },
+    "last3": {
+     "efg": 52.77,
+     "opp_efg": 52.6,
+     "off": 109.71,
+     "def": 110.68,
+     "net": -0.96,
+     "poss_per_game": 103.9,
+     "ranks": {
+      "efg": 22,
+      "opp_efg": 12,
+      "off": 22,
+      "def": 12,
+      "net": 16
+     }
+    },
+    "power": {
+     "rank": 10,
+     "split": true,
+     "own_net": 10,
+     "bpi": 10,
+     "nba_com": 16
+    },
+    "last3_games": [
+     {
+      "game_id": "401910217",
+      "date": "2026-12-29",
+      "site": "home",
+      "opp_id": "17",
+      "opp": "BKN",
+      "pts": 132,
+      "opp_pts": 118,
+      "metrics": {
+       "efg": 66.86,
+       "opp_efg": 53.12,
+       "off": 132.64,
+       "def": 118.57,
+       "net": 14.07
+      },
+      "opp_power_rank": 24
+     },
+     {
+      "game_id": "401910201",
+      "date": "2026-12-27",
+      "site": "away",
+      "opp_id": "8",
+      "opp": "DET",
+      "pts": 97,
+      "opp_pts": 104,
+      "metrics": {
+       "efg": 49.36,
+       "opp_efg": 47.19,
+       "off": 94.54,
+       "def": 101.36,
+       "net": -6.82
+      },
+      "opp_power_rank": 5
+     },
+     {
+      "game_id": "401910187",
+      "date": "2026-12-26",
+      "site": "away",
+      "opp_id": "27",
+      "opp": "WSH",
+      "pts": 113,
+      "opp_pts": 123,
+      "metrics": {
+       "efg": 43.93,
+       "opp_efg": 57.74,
+       "off": 103.1,
+       "def": 112.23,
+       "net": -9.12
+      },
+      "opp_power_rank": 27
+     }
+    ],
+    "injuries": [
+     {
+      "player": "Ja Morant",
+      "status": "Questionable",
+      "reason": "Injury: Illness",
+      "is_key": true,
+      "key_info": {
+       "name": "Ja Morant",
+       "starts": 17,
+       "team_games": 33,
+       "mpg": 30.8,
+       "ppg": 18.4,
+       "why": "starter"
+      },
+      "counts_as_out": false
+     },
+     {
+      "player": "Chris Youngblood",
+      "status": "Out",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Shaedon Sharpe",
+      "status": "Out",
+      "reason": "Injury: Right Meniscus Surgery",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Vit Krejci",
+      "status": "Out",
+      "reason": "Injury: Left Ankle Fracture",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": true
+     },
+     {
+      "player": "Branden Carlson",
+      "status": "Questionable",
+      "reason": "GLeague-On Assignment",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Hansen Yang",
+      "status": "Questionable",
+      "reason": "GLeague-On Assignment",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "Jayson Kent",
+      "status": "Questionable",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     },
+     {
+      "player": "John Tonje",
+      "status": "Questionable",
+      "reason": "G League two-way",
+      "is_key": false,
+      "key_info": null,
+      "counts_as_out": false
+     }
+    ],
+    "injuries_known": true,
+    "key_out": [],
+    "key_questionable": [
+     "Ja Morant"
+    ]
+   },
+   "spread": {
+    "favorite_id": "2",
+    "spread": 1.5,
+    "details": "BOS -1.5",
+    "provider": "DraftKings",
+    "ml_home": 108,
+    "ml_away": -128
+   },
+   "favorite": "away",
+   "scoring": {
+    "scored": true,
+    "favorite_side": "away",
+    "fav": "BOS",
+    "dog": "POR",
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "routes": [],
+    "route": "",
+    "fails": [
+     "POR top 10 in power ranking: consensus #10, our net rating #10, ESPN BPI #10",
+     "Would be on the watch list otherwise (score 22)"
+    ],
+    "warnings": [
+     "POR power rank: NBA.com disagrees enough to change its top/bottom-10 group"
+    ],
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Analysis Score 28+",
+      "pass": false,
+      "detail": "Score 22 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2713 BOS last-3 top 10 in 4 of 4 \u00b7 \u2717 POR last-3 bottom 10 in 2 of 4 \u00b7 \u2713 BOS season top 15 in all four \u00b7 \u2717 POR season top 10: Opp eFG% #3, Def Eff #4"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player out for the favorite",
+      "pass": true,
+      "detail": "Clear"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not top 10 in any power ranking",
+      "pass": false,
+      "detail": "POR top 10 in power ranking: consensus #10, our net rating #10, ESPN BPI #10"
+     }
+    ],
+    "context": [
+     {
+      "check": "Favorite top 10 in a metric, season and last 3",
+      "pass": true,
+      "detail": "eFG%, Off Eff, Opp eFG%, Def Eff"
+     },
+     {
+      "check": "Underdog not top 10 in any metric over its last 3",
+      "pass": true,
+      "detail": "none"
+     },
+     {
+      "check": "Underdog not 3-0 in its last 3",
+      "pass": true,
+      "detail": "1-2"
+     }
+    ],
+    "qualifiers": [
+     "eFG%",
+     "Off Eff",
+     "Opp eFG%",
+     "Def Eff"
+    ],
+    "score": 22,
+    "max": 40,
+    "band": "yellow",
+    "parts": [
+     {
+      "key": "fav_metrics",
+      "label": "Favorite metrics",
+      "points": 13,
+      "max": 16
+     },
+     {
+      "key": "dog_metrics",
+      "label": "Underdog metrics",
+      "points": 4,
+      "max": 16
+     },
+     {
+      "key": "net",
+      "label": "Net rating",
+      "points": 2,
+      "max": 2
+     },
+     {
+      "key": "form",
+      "label": "Last-3 form",
+      "points": 2,
+      "max": 2
+     },
+     {
+      "key": "power",
+      "label": "Power rank",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "home",
+      "label": "Home court",
+      "points": 0,
+      "max": 1
+     },
+     {
+      "key": "health",
+      "label": "Health",
+      "points": 1,
+      "max": 1
+     },
+     {
+      "key": "rest",
+      "label": "Rest",
+      "points": 0,
+      "max": 1
+     }
+    ],
+    "pills": [
+     {
+      "team": "BOS",
+      "role": "fav",
+      "window": "season",
+      "cells": [
+       {
+        "metric": "efg",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "metric": "off",
+        "rank": 3,
+        "color": "green"
+       },
+       {
+        "metric": "opp_efg",
+        "rank": 2,
+        "color": "green"
+       },
+       {
+        "metric": "def",
+        "rank": 2,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "team": "BOS",
+      "role": "fav",
+      "window": "last3",
+      "cells": [
+       {
+        "metric": "efg",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "metric": "off",
+        "rank": 2,
+        "color": "green"
+       },
+       {
+        "metric": "opp_efg",
+        "rank": 5,
+        "color": "green"
+       },
+       {
+        "metric": "def",
+        "rank": 10,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "team": "POR",
+      "role": "dog",
+      "window": "season",
+      "cells": [
+       {
+        "metric": "opp_efg",
+        "rank": 3,
+        "color": "deep-red"
+       },
+       {
+        "metric": "def",
+        "rank": 4,
+        "color": "deep-red"
+       },
+       {
+        "metric": "efg",
+        "rank": 22,
+        "color": "green"
+       },
+       {
+        "metric": "off",
+        "rank": 23,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "team": "POR",
+      "role": "dog",
+      "window": "last3",
+      "cells": [
+       {
+        "metric": "opp_efg",
+        "rank": 12,
+        "color": "yellow"
+       },
+       {
+        "metric": "def",
+        "rank": 12,
+        "color": "yellow"
+       },
+       {
+        "metric": "efg",
+        "rank": 22,
+        "color": "green"
+       },
+       {
+        "metric": "off",
+        "rank": 22,
+        "color": "green"
+       }
+      ]
+     }
+    ],
+    "grid": [
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off",
+      "dog_metric": "def",
+      "cells": [
+       {
+        "team": "BOS",
+        "role": "fav",
+        "window": "season",
+        "metric": "off",
+        "rank": 3,
+        "color": "green"
+       },
+       {
+        "team": "BOS",
+        "role": "fav",
+        "window": "last3",
+        "metric": "off",
+        "rank": 2,
+        "color": "green"
+       },
+       {
+        "team": "POR",
+        "role": "dog",
+        "window": "season",
+        "metric": "def",
+        "rank": 4,
+        "color": "deep-red"
+       },
+       {
+        "team": "POR",
+        "role": "dog",
+        "window": "last3",
+        "metric": "def",
+        "rank": 12,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "shoot",
+      "label": "Shooting vs shot defense",
+      "fav_metric": "efg",
+      "dog_metric": "opp_efg",
+      "cells": [
+       {
+        "team": "BOS",
+        "role": "fav",
+        "window": "season",
+        "metric": "efg",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "team": "BOS",
+        "role": "fav",
+        "window": "last3",
+        "metric": "efg",
+        "rank": 9,
+        "color": "green"
+       },
+       {
+        "team": "POR",
+        "role": "dog",
+        "window": "season",
+        "metric": "opp_efg",
+        "rank": 3,
+        "color": "deep-red"
+       },
+       {
+        "team": "POR",
+        "role": "dog",
+        "window": "last3",
+        "metric": "opp_efg",
+        "rank": 12,
+        "color": "yellow"
+       }
+      ]
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def",
+      "dog_metric": "off",
+      "cells": [
+       {
+        "team": "BOS",
+        "role": "fav",
+        "window": "season",
+        "metric": "def",
+        "rank": 2,
+        "color": "green"
+       },
+       {
+        "team": "BOS",
+        "role": "fav",
+        "window": "last3",
+        "metric": "def",
+        "rank": 10,
+        "color": "green"
+       },
+       {
+        "team": "POR",
+        "role": "dog",
+        "window": "season",
+        "metric": "off",
+        "rank": 23,
+        "color": "green"
+       },
+       {
+        "team": "POR",
+        "role": "dog",
+        "window": "last3",
+        "metric": "off",
+        "rank": 22,
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "key": "shotd",
+      "label": "Shot defense vs shooting",
+      "fav_metric": "opp_efg",
+      "dog_metric": "efg",
+      "cells": [
+       {
+        "team": "BOS",
+        "role": "fav",
+        "window": "season",
+        "metric": "opp_efg",
+        "rank": 2,
+        "color": "green"
+       },
+       {
+        "team": "BOS",
+        "role": "fav",
+        "window": "last3",
+        "metric": "opp_efg",
+        "rank": 5,
+        "color": "green"
+       },
+       {
+        "team": "POR",
+        "role": "dog",
+        "window": "season",
+        "metric": "efg",
+        "rank": 22,
+        "color": "green"
+       },
+       {
+        "team": "POR",
+        "role": "dog",
+        "window": "last3",
+        "metric": "efg",
+        "rank": 22,
+        "color": "green"
+       }
+      ]
+     }
+    ],
+    "matchups": [
+     {
+      "key": "off_off",
+      "label": "Offense vs offense",
+      "fav_metric": "off",
+      "dog_metric": "off",
+      "fav_rank": 2,
+      "dog_rank": 22,
+      "counts": true,
+      "in_range": false,
+      "met": false
+     },
+     {
+      "key": "def_def",
+      "label": "Defense vs defense",
+      "fav_metric": "def",
+      "dog_metric": "def",
+      "fav_rank": 10,
+      "dog_rank": 12,
+      "counts": true,
+      "in_range": false,
+      "met": false
+     },
+     {
+      "key": "def_off",
+      "label": "Defense vs offense",
+      "fav_metric": "def",
+      "dog_metric": "off",
+      "fav_rank": 10,
+      "dog_rank": 22,
+      "counts": true,
+      "in_range": false,
+      "met": false
+     },
+     {
+      "key": "off_def",
+      "label": "Offense vs defense",
+      "fav_metric": "off",
+      "dog_metric": "def",
+      "fav_rank": 2,
+      "dog_rank": 12,
+      "counts": true,
+      "in_range": false,
+      "met": false
+     }
+    ]
+   }
+  },
+  {
    "id": "401910243",
    "state": "pre",
    "neutral": false,
@@ -1745,7 +2484,7 @@
        "def": 131.84,
        "net": -24.41
       },
-      "opp_power_rank": 15
+      "opp_power_rank": 14
      },
      {
       "game_id": "401910213",
@@ -2463,7 +3202,7 @@
      "rank": 26,
      "split": false,
      "own_net": 26,
-     "bpi": 27,
+     "bpi": 26,
      "nba_com": 28
     },
     "last3_games": [
@@ -2607,11 +3346,11 @@
    },
    "spread": {
     "favorite_id": "14",
-    "spread": 5.5,
-    "details": "MIA -5.5",
+    "spread": 6.5,
+    "details": "MIA -6.5",
     "provider": "DraftKings",
-    "ml_home": 186,
-    "ml_away": -225
+    "ml_home": 196,
+    "ml_away": -238
    },
    "favorite": "away",
    "scoring": {
@@ -2652,7 +3391,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "Underdog: consensus #26, our net rating #26, ESPN BPI #27, NBA.com #28"
+      "detail": "Underdog: consensus #26, our net rating #26, ESPN BPI #26, NBA.com #28"
      }
     ],
     "context": [
@@ -3098,7 +3837,7 @@
      "rank": 25,
      "split": false,
      "own_net": 25,
-     "bpi": 23,
+     "bpi": 24,
      "nba_com": 26
     },
     "last3_games": [
@@ -3134,7 +3873,7 @@
        "def": 113.57,
        "net": -3.95
       },
-      "opp_power_rank": 11
+      "opp_power_rank": 12
      },
      {
       "game_id": "401910200",
@@ -3335,7 +4074,7 @@
     "spread": 11.5,
     "details": "OKC -11.5",
     "provider": "DraftKings",
-    "ml_home": -571,
+    "ml_home": -572,
     "ml_away": 427
    },
    "favorite": "home",
@@ -3377,7 +4116,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": true,
-      "detail": "Underdog: consensus #25, our net rating #25, ESPN BPI #23, NBA.com #26"
+      "detail": "Underdog: consensus #25, our net rating #25, ESPN BPI #24, NBA.com #26"
      }
     ],
     "context": [
@@ -4022,7 +4761,7 @@
        "def": 85.59,
        "net": 24.92
       },
-      "opp_power_rank": 15
+      "opp_power_rank": 14
      },
      {
       "game_id": "401910197",
@@ -4091,8 +4830,8 @@
    },
    "spread": {
     "favorite_id": "5",
-    "spread": 2.5,
-    "details": "CLE -2.5",
+    "spread": 3.5,
+    "details": "CLE -3.5",
     "provider": "DraftKings",
     "ml_home": 124,
     "ml_away": -147
@@ -4622,7 +5361,7 @@
        "def": 132.64,
        "net": -14.07
       },
-      "opp_power_rank": 12
+      "opp_power_rank": 10
      },
      {
       "game_id": "401910198",
@@ -4639,7 +5378,7 @@
        "def": 118.53,
        "net": -9.28
       },
-      "opp_power_rank": 11
+      "opp_power_rank": 12
      }
     ],
     "injuries": [
@@ -4855,8 +5594,8 @@
     "spread": 8.5,
     "details": "GS -8.5",
     "provider": "DraftKings",
-    "ml_home": -322,
-    "ml_away": 260
+    "ml_home": -334,
+    "ml_away": 268
    },
    "favorite": "home",
    "scoring": {
@@ -5338,7 +6077,7 @@
      }
     },
     "power": {
-     "rank": 11,
+     "rank": 12,
      "split": false,
      "own_net": 13,
      "bpi": 8,
@@ -5496,7 +6235,7 @@
      "rank": 9,
      "split": false,
      "own_net": 11,
-     "bpi": 10,
+     "bpi": 9,
      "nba_com": 9
     },
     "last3_games": [
@@ -6091,7 +6830,7 @@
      "rank": 8,
      "split": false,
      "own_net": 9,
-     "bpi": 9,
+     "bpi": 11,
      "nba_com": 6
     },
     "last3_games": [
@@ -6360,7 +7099,7 @@
     "routes": [],
     "route": "",
     "fails": [
-     "DAL top 10 in power ranking: consensus #8, our net rating #9, ESPN BPI #9, NBA.com #6",
+     "DAL top 10 in power ranking: consensus #8, our net rating #9, NBA.com #6",
      "Favorite key player out: Jalen Johnson"
     ],
     "warnings": [],
@@ -6387,7 +7126,7 @@
       "rule": "Power",
       "name": "Underdog not top 10 in any power ranking",
       "pass": false,
-      "detail": "DAL top 10 in power ranking: consensus #8, our net rating #9, ESPN BPI #9, NBA.com #6"
+      "detail": "DAL top 10 in power ranking: consensus #8, our net rating #9, NBA.com #6"
      }
     ],
     "context": [
@@ -6779,314 +7518,6 @@
       "met": false
      }
     ]
-   }
-  },
-  {
-   "id": "401910250",
-   "state": "pre",
-   "neutral": false,
-   "tip_utc": "2027-01-03T03:00Z",
-   "tip_pt": "7:00 PM PT",
-   "away": {
-    "id": "2",
-    "abbr": "BOS",
-    "name": "Celtics",
-    "display": "Boston Celtics",
-    "record": "26-8",
-    "l3_record": "3-0",
-    "games_played": 35,
-    "b2b": true,
-    "b2b_record": "4-3",
-    "season": {
-     "efg": 54.66,
-     "opp_efg": 50.44,
-     "off": 114.64,
-     "def": 103.99,
-     "net": 10.65,
-     "poss_per_game": 99.8,
-     "ranks": {
-      "efg": 9,
-      "opp_efg": 2,
-      "off": 3,
-      "def": 2,
-      "net": 1
-     }
-    },
-    "last3": {
-     "efg": 57.38,
-     "opp_efg": 49.81,
-     "off": 123.43,
-     "def": 109.09,
-     "net": 14.34,
-     "poss_per_game": 99.9,
-     "ranks": {
-      "efg": 9,
-      "opp_efg": 5,
-      "off": 2,
-      "def": 10,
-      "net": 4
-     }
-    },
-    "power": {
-     "rank": 1,
-     "split": false,
-     "own_net": 1,
-     "bpi": 2,
-     "nba_com": 1
-    },
-    "last3_games": [
-     {
-      "game_id": "401910240",
-      "date": "2027-01-01",
-      "site": "away",
-      "opp_id": "26",
-      "opp": "UTAH",
-      "pts": 121,
-      "opp_pts": 107,
-      "metrics": {
-       "efg": 57.47,
-       "opp_efg": 51.16,
-       "off": 120.52,
-       "def": 106.57,
-       "net": 13.94
-      },
-      "opp_power_rank": 25
-     },
-     {
-      "game_id": "401910222",
-      "date": "2026-12-30",
-      "site": "away",
-      "opp_id": "4",
-      "opp": "CHI",
-      "pts": 115,
-      "opp_pts": 100,
-      "metrics": {
-       "efg": 53.33,
-       "opp_efg": 42.7,
-       "off": 118.9,
-       "def": 103.39,
-       "net": 15.51
-      },
-      "opp_power_rank": 23
-     },
-     {
-      "game_id": "401910208",
-      "date": "2026-12-28",
-      "site": "home",
-      "opp_id": "5",
-      "opp": "CLE",
-      "pts": 134,
-      "opp_pts": 120,
-      "metrics": {
-       "efg": 61.17,
-       "opp_efg": 55.95,
-       "off": 130.55,
-       "def": 116.91,
-       "net": 13.64
-      },
-      "opp_power_rank": 19
-     }
-    ],
-    "injuries": [],
-    "injuries_known": true,
-    "key_out": [],
-    "key_questionable": []
-   },
-   "home": {
-    "id": "22",
-    "abbr": "POR",
-    "name": "Trail Blazers",
-    "display": "Portland Trail Blazers",
-    "record": "18-15",
-    "l3_record": "1-2",
-    "games_played": 33,
-    "b2b": false,
-    "b2b_record": "1-3",
-    "season": {
-     "efg": 52.78,
-     "opp_efg": 50.74,
-     "off": 110.08,
-     "def": 107.95,
-     "net": 2.13,
-     "poss_per_game": 102.6,
-     "ranks": {
-      "efg": 22,
-      "opp_efg": 3,
-      "off": 23,
-      "def": 4,
-      "net": 10
-     }
-    },
-    "last3": {
-     "efg": 52.77,
-     "opp_efg": 52.6,
-     "off": 109.71,
-     "def": 110.68,
-     "net": -0.96,
-     "poss_per_game": 103.9,
-     "ranks": {
-      "efg": 22,
-      "opp_efg": 12,
-      "off": 22,
-      "def": 12,
-      "net": 16
-     }
-    },
-    "power": {
-     "rank": 12,
-     "split": false,
-     "own_net": 10,
-     "bpi": 12,
-     "nba_com": 16
-    },
-    "last3_games": [
-     {
-      "game_id": "401910217",
-      "date": "2026-12-29",
-      "site": "home",
-      "opp_id": "17",
-      "opp": "BKN",
-      "pts": 132,
-      "opp_pts": 118,
-      "metrics": {
-       "efg": 66.86,
-       "opp_efg": 53.12,
-       "off": 132.64,
-       "def": 118.57,
-       "net": 14.07
-      },
-      "opp_power_rank": 24
-     },
-     {
-      "game_id": "401910201",
-      "date": "2026-12-27",
-      "site": "away",
-      "opp_id": "8",
-      "opp": "DET",
-      "pts": 97,
-      "opp_pts": 104,
-      "metrics": {
-       "efg": 49.36,
-       "opp_efg": 47.19,
-       "off": 94.54,
-       "def": 101.36,
-       "net": -6.82
-      },
-      "opp_power_rank": 5
-     },
-     {
-      "game_id": "401910187",
-      "date": "2026-12-26",
-      "site": "away",
-      "opp_id": "27",
-      "opp": "WSH",
-      "pts": 113,
-      "opp_pts": 123,
-      "metrics": {
-       "efg": 43.93,
-       "opp_efg": 57.74,
-       "off": 103.1,
-       "def": 112.23,
-       "net": -9.12
-      },
-      "opp_power_rank": 27
-     }
-    ],
-    "injuries": [
-     {
-      "player": "Ja Morant",
-      "status": "Questionable",
-      "reason": "Injury: Illness",
-      "is_key": true,
-      "key_info": {
-       "name": "Ja Morant",
-       "starts": 17,
-       "team_games": 33,
-       "mpg": 30.8,
-       "ppg": 18.4,
-       "why": "starter"
-      },
-      "counts_as_out": false
-     },
-     {
-      "player": "Chris Youngblood",
-      "status": "Out",
-      "reason": "G League two-way",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Shaedon Sharpe",
-      "status": "Out",
-      "reason": "Injury: Right Meniscus Surgery",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Vit Krejci",
-      "status": "Out",
-      "reason": "Injury: Left Ankle Fracture",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": true
-     },
-     {
-      "player": "Branden Carlson",
-      "status": "Questionable",
-      "reason": "GLeague-On Assignment",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": false
-     },
-     {
-      "player": "Hansen Yang",
-      "status": "Questionable",
-      "reason": "GLeague-On Assignment",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": false
-     },
-     {
-      "player": "Jayson Kent",
-      "status": "Questionable",
-      "reason": "G League two-way",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": false
-     },
-     {
-      "player": "John Tonje",
-      "status": "Questionable",
-      "reason": "G League two-way",
-      "is_key": false,
-      "key_info": null,
-      "counts_as_out": false
-     }
-    ],
-    "injuries_known": true,
-    "key_out": [],
-    "key_questionable": [
-     "Ja Morant"
-    ]
-   },
-   "spread": null,
-   "favorite": null,
-   "scoring": {
-    "scored": false,
-    "qualified": false,
-    "tracked": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "routes": [],
-    "route": "",
-    "reason": "No spread posted yet",
-    "fails": [
-     "No spread posted yet"
-    ],
-    "warnings": [],
-    "score": null
    }
   }
  ]
