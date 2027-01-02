@@ -1,831 +1,9 @@
 {
  "season": 2026,
  "week": 21,
- "built_at": "2027-01-01T12:00:47-08:00",
- "built_label": "Fri Jan 1, 12:00 PM PT",
+ "built_at": "2027-01-01T19:48:26-08:00",
+ "built_label": "Fri Jan 1, 7:48 PM PT",
  "games": [
-  {
-   "id": "401874320",
-   "kick_utc": "2027-01-01T17:00:00+00:00",
-   "kick_pt": "Fri 9:00 AM PT",
-   "day_et": "2027-01-01",
-   "state": "in",
-   "detail": "10:56 - 4th",
-   "neutral": true,
-   "venue": "AT&T Stadium",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -10.5,
-   "open_spread": -10.0,
-   "line_source": "DraftKings",
-   "total": 44.5,
-   "fav_ml": -410.0,
-   "movement": 0.5,
-   "home": {
-    "code": 87,
-    "abbr": "ND",
-    "name": "Notre Dame",
-    "display": "Notre Dame Fighting Irish",
-    "season": {
-     "off_epa": 0.2305,
-     "off_sr": 0.507,
-     "def_epa": -0.1092,
-     "def_sr": 0.3906,
-     "games": 12,
-     "ranks": {
-      "off_epa": 6,
-      "off_sr": 7,
-      "def_epa": 8,
-      "def_sr": 18
-     }
-    },
-    "last3": {
-     "off_epa": 0.2451,
-     "off_sr": 0.5156,
-     "def_epa": -0.1907,
-     "def_sr": 0.352,
-     "games": 3,
-     "ranks": {
-      "off_epa": 10,
-      "off_sr": 11,
-      "def_epa": 7,
-      "def_sr": 5
-     }
-    },
-    "net": 0.3397,
-    "net_rank": 2,
-    "record": "11-1",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 34,
-    "qb": {
-     "regular": "CJ Carr",
-     "dropbacks": 348,
-     "epa_db": 0.322,
-     "rank": 8
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 2,
-     "fpi": 2,
-     "own_net": 2,
-     "ap": 3,
-     "cfp": 3
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.733
-   },
-   "away": {
-    "code": 2294,
-    "abbr": "IOWA",
-    "name": "Iowa",
-    "display": "Iowa Hawkeyes",
-    "season": {
-     "off_epa": 0.0859,
-     "off_sr": 0.4638,
-     "def_epa": -0.0964,
-     "def_sr": 0.3951,
-     "games": 12,
-     "ranks": {
-      "off_epa": 51,
-      "off_sr": 34,
-      "def_epa": 16,
-      "def_sr": 25
-     }
-    },
-    "last3": {
-     "off_epa": 0.182,
-     "off_sr": 0.5,
-     "def_epa": -0.1262,
-     "def_sr": 0.4244,
-     "games": 3,
-     "ranks": {
-      "off_epa": 17,
-      "off_sr": 17,
-      "def_epa": 20,
-      "def_sr": 64
-     }
-    },
-    "net": 0.1823,
-    "net_rank": 16,
-    "record": "11-2",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 13,
-    "qb": {
-     "regular": "Hank Brown",
-     "dropbacks": 276,
-     "epa_db": 0.14,
-     "rank": 45
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 12,
-     "fpi": 16,
-     "own_net": 16,
-     "ap": 11,
-     "cfp": 11
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.267
-   },
-   "fav": 87,
-   "dog": 2294,
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 24 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2713 ND last-3 top 25 in 4 of 4 \u00b7 \u2717 IOWA last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 ND season top half (1-69) in all four \u00b7 \u2717 IOWA season top 25: Def EPA allowed #16, Def success allowed #25"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": false,
-      "detail": "IOWA ranked: AP Top 25 #11, CFP #11, ESPN FPI #16"
-     }
-    ],
-    "fails": [
-     "IOWA ranked: AP Top 25 #11, CFP #11, ESPN FPI #16",
-     "Would be on the watch list otherwise (score 24)"
-    ],
-    "hero": {
-     "score": 24,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 14,
-      "dog_weakness": 3,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "No track",
-    "flags": [
-     {
-      "level": "red",
-      "text": "IOWA ranked: AP Top 25 #11, CFP #11, ESPN FPI #16 (no track)"
-     },
-     {
-      "level": "yellow",
-      "text": "No injury report for ND yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": true,
-   "kalshi": {
-    "event": "KXNCAAFGAME-27JAN01IOWAND",
-    "fav_prob": 0.785,
-    "bid": 0.78,
-    "ask": 0.79
-   },
-   "locked_at": "2027-01-01T08:00:55-08:00",
-   "readout": {
-    "matchup": "IOWA @ ND",
-    "fav": "ND",
-    "dog": "IOWA",
-    "summary": "No track: power gate (Iowa is AP #11, CFP #11, ESPN FPI #16); hero 24. Cotton Bowl CFP quarterfinal in Arlington (Jan 1, noon ET). Every model and score prediction has Notre Dame winning (numberFire 74%, Statz 68%; VSiN 27-14, Covers 24-17, six A to Z Sports writers all ND). The split is the spread (~-10): VSiN lays it, citing ND's top-5 offense and Iowa's 35% success rate vs Tennessee, while Covers, ESPN's Maldonado, all three Sports Gambling Podcast hosts and the Statz lean take Iowa +9.5/+10 in a low-total (43.5) game between two top-10 defenses. Iowa's line allowed no sacks vs Tennessee. Notre Dame gets LB Drayk Bowen and CB DJ McKinney back, but is without S Luke Talich, LB Madden Faraimo, TE Ty Washington and two OL.",
-    "picks": [
-     {
-      "source": "VSiN (Adam Burke, Dec 30)",
-      "side": "fav",
-      "bet": "ND -10",
-      "note": "ND offense far better than Tennessee's; Iowa's turnover luck won't repeat"
-     },
-     {
-      "source": "Covers (Rob Paul, Dec 23)",
-      "side": "fav",
-      "bet": "IOWA +9.5 (-108); Under 43.5",
-      "price": "ND -357 / IOWA +290 (BetMGM)",
-      "note": "Predicts ND 24-17; Iowa OL and defense keep it close"
-     },
-     {
-      "source": "Sports Gambling Podcast (Ryan Kramer)",
-      "side": "dog",
-      "bet": "IOWA +9.5 (spread pick)",
-      "note": "9.5 is too many; trusts Iowa's coaching"
-     },
-     {
-      "source": "Sports Gambling Podcast (Sean Green)",
-      "side": "dog",
-      "bet": "IOWA +9.5 (spread pick)",
-      "note": "No separate reason given"
-     },
-     {
-      "source": "Sports Gambling Podcast (Colby Dant)",
-      "side": "dog",
-      "bet": "IOWA +9.5 + small IOWA ML",
-      "note": "ND's soft schedule, weak road wins, loss at BYU"
-     },
-     {
-      "source": "Statz model",
-      "side": "fav",
-      "bet": "ND to win; leans IOWA +10 and Over 43.5",
-      "price": "ND 68%",
-      "note": "Model line ND -8"
-     },
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "Notre Dame wins",
-      "price": "ND -410 (74.4%)",
-      "note": "Model win probability only (Dec 20)"
-     },
-     {
-      "source": "A to Z Sports (6 writers, Dec 29)",
-      "side": "fav",
-      "bet": "All six pick ND (scores below)",
-      "note": "Margins from 3 to 18 points"
-     },
-     {
-      "source": "ESPN via ABC7 (Pamela Maldonado, Dec 29)",
-      "side": "dog",
-      "bet": "IOWA +10 (spread pick)",
-      "price": "ND -395 / IOWA +310",
-      "note": "Iowa defense keeps it close; ND has 25 takeaways"
-     }
-    ],
-    "scores": [
-     {
-      "source": "VSiN",
-      "fav": 27,
-      "dog": 14
-     },
-     {
-      "source": "Covers",
-      "fav": 24,
-      "dog": 17
-     },
-     {
-      "source": "Statz",
-      "fav": 26,
-      "dog": 18
-     },
-     {
-      "source": "A to Z Sports (Churchill)",
-      "fav": 21,
-      "dog": 17
-     },
-     {
-      "source": "A to Z Sports (Forness)",
-      "fav": 34,
-      "dog": 16
-     },
-     {
-      "source": "A to Z Sports (Gregson)",
-      "fav": 27,
-      "dog": 17
-     },
-     {
-      "source": "A to Z Sports (Smith)",
-      "fav": 26,
-      "dog": 23
-     },
-     {
-      "source": "A to Z Sports (Little)",
-      "fav": 24,
-      "dog": 13
-     },
-     {
-      "source": "A to Z Sports (Roberts)",
-      "fav": 27,
-      "dog": 13
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Luke Talich",
-       "status": "Out",
-       "note": "S; torn Achilles, out for season (ABC7/EssentiallySports, Dec 21-25)"
-      },
-      {
-       "player": "Madden Faraimo",
-       "status": "Out",
-       "note": "LB; shoulder, out for this game only (Dec 25)"
-      },
-      {
-       "player": "Ty Washington",
-       "status": "Out",
-       "note": "TE; knee, this game (Dec 25)"
-      },
-      {
-       "player": "Cam Herron",
-       "status": "Out",
-       "note": "OL; shoulder, this game (Dec 25)"
-      },
-      {
-       "player": "Owen Strebig",
-       "status": "Out",
-       "note": "OL; knee, this game (Dec 25)"
-      },
-      {
-       "player": "Quincy Porter",
-       "status": "Out",
-       "note": "WR; knee, season (Dec 25)"
-      },
-      {
-       "player": "Chaz Smith",
-       "status": "Out",
-       "note": "CB; knee, season (Dec 25)"
-      },
-      {
-       "player": "Drayk Bowen",
-       "status": "Expected to play",
-       "note": "LB; ankle, first game since Oct 31 (Dec 21)"
-      },
-      {
-       "player": "DJ McKinney",
-       "status": "Expected to play",
-       "note": "CB; ankle, missed last five regular-season games (Dec 21)"
-      }
-     ],
-     "dog": [],
-     "note": "Notre Dame statuses from team availability news Dec 21-25. No Iowa injury or opt-out news found in the sources."
-    },
-    "sources": [
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/iowa-vs-notre-dame-cfp-prediction-cotton-bowl-january-1-2027/"
-     },
-     {
-      "site": "Covers",
-      "url": "https://www.covers.com/ncaaf/iowa-vs-notre-dame-prediction-picks-odds-early-leans-cfp-quarterfinal-2026"
-     },
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/iowa-vs-notre-dame-prediction-bowl-games-2026/"
-     },
-     {
-      "site": "Statz",
-      "url": "https://statz.ai/college-football/news/iowa-vs-notre-dame-prediction-picks-odds-january-1-2027"
-     },
-     {
-      "site": "FanDuel Research",
-      "url": "https://fanduel.com/research/notre-dame-vs-iowa-cotton-bowl-college-football-odds-picks-best-bets-1-1-2027"
-     },
-     {
-      "site": "A to Z Sports",
-      "url": "https://atozsports.com/college-football/notre-dame-fighting-irish-news/notre-dame-football-vs-iowa-hawkeyes-final-score-predictions-cj-carr-marcus-freeman/"
-     },
-     {
-      "site": "ABC7 Chicago (AP)",
-      "url": "https://abc7chicago.com/post/notre-dame-gets-defensive-starters-bowen-mckinney-back-cfp-iowa/20185458/"
-     },
-     {
-      "site": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/ncaa-college-football-news-notre-dame-athlete-who-never-missed-a-game-for-marcus-freeman-ruled-out-for-cotton-bowl/"
-     },
-     {
-      "site": "ABC7 Chicago (ESPN)",
-      "url": "https://abc7chicago.com/post/picks-predictions-best-bets-every-cfp-quarterfinal-game/20204137/"
-     }
-    ],
-    "updated": "2027-01-01T06:10-08:00"
-   },
-   "score": {
-    "home": 31,
-    "away": 21
-   }
-  },
-  {
-   "id": "401874342",
-   "kick_utc": "2027-01-01T21:00:00+00:00",
-   "kick_pt": "Fri 1:00 PM PT",
-   "day_et": "2027-01-01",
-   "state": "pre",
-   "detail": "1/1 - 4:00 PM EST",
-   "neutral": true,
-   "venue": "Mercedes-Benz Stadium",
-   "favorite": "home",
-   "fav_home": true,
-   "spread": -18.5,
-   "open_spread": -16.5,
-   "line_source": "DraftKings",
-   "total": 49.5,
-   "fav_ml": -1000.0,
-   "movement": 2.0,
-   "home": {
-    "code": 61,
-    "abbr": "UGA",
-    "name": "Georgia",
-    "display": "Georgia Bulldogs",
-    "season": {
-     "off_epa": 0.2139,
-     "off_sr": 0.5222,
-     "def_epa": -0.0705,
-     "def_sr": 0.3914,
-     "games": 13,
-     "ranks": {
-      "off_epa": 10,
-      "off_sr": 2,
-      "def_epa": 24,
-      "def_sr": 21
-     }
-    },
-    "last3": {
-     "off_epa": 0.2302,
-     "off_sr": 0.5355,
-     "def_epa": -0.157,
-     "def_sr": 0.3571,
-     "games": 3,
-     "ranks": {
-      "off_epa": 11,
-      "off_sr": 5,
-      "def_epa": 10,
-      "def_sr": 8
-     }
-    },
-    "net": 0.2844,
-    "net_rank": 3,
-    "record": "12-1",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 27,
-    "qb": {
-     "regular": "Gunner Stockton",
-     "dropbacks": 308,
-     "epa_db": 0.318,
-     "rank": 9
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 1,
-     "fpi": 1,
-     "own_net": 3,
-     "ap": 1,
-     "cfp": 1
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.823
-   },
-   "away": {
-    "code": 252,
-    "abbr": "BYU",
-    "name": "BYU",
-    "display": "BYU Cougars",
-    "season": {
-     "off_epa": 0.1444,
-     "off_sr": 0.4793,
-     "def_epa": -0.0178,
-     "def_sr": 0.4087,
-     "games": 12,
-     "ranks": {
-      "off_epa": 27,
-      "off_sr": 25,
-      "def_epa": 41,
-      "def_sr": 43
-     }
-    },
-    "last3": {
-     "off_epa": 0.1435,
-     "off_sr": 0.45,
-     "def_epa": -0.0399,
-     "def_sr": 0.3789,
-     "games": 3,
-     "ranks": {
-      "off_epa": 35,
-      "off_sr": 52,
-      "def_epa": 36,
-      "def_sr": 21
-     }
-    },
-    "net": 0.1622,
-    "net_rank": 21,
-    "record": "11-2",
-    "last2_results": [
-     "W",
-     "W"
-    ],
-    "last3_results": [
-     "W",
-     "W",
-     "W"
-    ],
-    "rest": 13,
-    "qb": {
-     "regular": "Bear Bachmeier",
-     "dropbacks": 338,
-     "epa_db": 0.131,
-     "rank": 49
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 15,
-     "fpi": 15,
-     "own_net": 21,
-     "ap": 10,
-     "cfp": 8
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.177
-   },
-   "fav": 61,
-   "dog": 252,
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 26 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2713 UGA last-3 top 25 in 4 of 4 \u00b7 \u2717 BYU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 UGA season top half (1-69) in all four \u00b7 \u2717 BYU season top 25: Off success #25"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": false,
-      "detail": "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15"
-     }
-    ],
-    "fails": [
-     "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15",
-     "Would be on the watch list otherwise (score 26)"
-    ],
-    "hero": {
-     "score": 26,
-     "band": "yellow",
-     "parts": {
-      "fav_strength": 13,
-      "dog_weakness": 6,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 2
-     },
-     "max": 40
-    },
-    "call": "No track",
-    "flags": [
-     {
-      "level": "red",
-      "text": "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15 (no track)"
-     },
-     {
-      "level": "yellow",
-      "text": "No injury report for UGA yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": true,
-   "kalshi": {
-    "event": "KXNCAAFGAME-27JAN01BYUUGA",
-    "fav_prob": 0.885,
-    "bid": 0.88,
-    "ask": 0.89
-   },
-   "locked_at": "2027-01-01T12:00:47-08:00",
-   "readout": {
-    "matchup": "BYU @ UGA",
-    "fav": "UGA",
-    "dog": "BYU",
-    "summary": "No track: power gate (BYU is AP #10, CFP #8, ESPN FPI #15); hero 26. Peach Bowl CFP quarterfinal in Atlanta (Jan 1, 4 PM ET). Every source expects Georgia to win: numberFire 75%, Statz 78% (32-19), and Covers and VSiN think it covers about -17. Georgia ranks top five in adjusted EPA per play on both sides, Gunner Stockton leads the nation in QBR, and it has covered 11 of 13. BYU runs well with Bachmeier and LJ Martin but is 90th in third/fourth-down defense. The split is on the number: ESPN's Maldonado, two Sports Gambling Podcast hosts and the Statz lean take BYU +17.5. Injury news helps Georgia: RB Nate Frazier is off the availability report, while BYU is without starting RT Bott Mulitalo and DE Bodie Schoonover is doubtful.",
-    "picks": [
-     {
-      "source": "Covers (Dec 23)",
-      "side": "fav",
-      "bet": "UGA -17 (-111); Over 49.5",
-      "price": "UGA -909 / BYU +625 (BetMGM)",
-      "note": "UGA top-5 EPA both sides; BYU weak on third/fourth down"
-     },
-     {
-      "source": "VSiN (Adam Burke, Dec 30)",
-      "side": "fav",
-      "bet": "Over 50 (expects UGA to cover -17)",
-      "note": "UGA too athletic; BYU offense can score; possible backdoor"
-     },
-     {
-      "source": "Sports Gambling Podcast (Ryan Kramer)",
-      "side": "fav",
-      "bet": "UGA -17.5",
-      "note": "BYU falls apart once trailing and forced to throw"
-     },
-     {
-      "source": "Sports Gambling Podcast (Sean Green)",
-      "side": "dog",
-      "bet": "BYU +17.5 (spread pick)",
-      "note": "Georgia hasn't played in a long time"
-     },
-     {
-      "source": "Sports Gambling Podcast (Colby Dant)",
-      "side": "dog",
-      "bet": "BYU +17.5 (spread pick)",
-      "note": "Too many points; UGA struggles after long layoffs"
-     },
-     {
-      "source": "Statz model",
-      "side": "fav",
-      "bet": "UGA to win; leans BYU +17.5 and Over 49.5",
-      "price": "UGA 78%",
-      "note": "Model line UGA -13, total 51"
-     },
-     {
-      "source": "FanDuel Research (numberFire)",
-      "side": "fav",
-      "bet": "Georgia wins",
-      "price": "UGA -1050 (75.1%)",
-      "note": "Model win probability only"
-     },
-     {
-      "source": "ESPN via ABC7 (Pamela Maldonado, Dec 29)",
-      "side": "fav",
-      "bet": "BYU +17.5 (spread pick)",
-      "price": "UGA -900 / BYU +600",
-      "note": "Still sees Georgia advancing; Bachmeier's legs keep drives alive"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Statz",
-      "fav": 32,
-      "dog": 19
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Amaris Williams",
-       "status": "Questionable",
-       "note": "EDGE; torn ACL in spring, out all season (Peach Bowl availability report, EssentiallySports Dec 30)"
-      },
-      {
-       "player": "AJ Kruah",
-       "status": "Out",
-       "note": "LB; reason not given (availability report, Dec 30)"
-      },
-      {
-       "player": "Nick Abrams",
-       "status": "Out",
-       "note": "LB; reason not given (availability report, Dec 30)"
-      },
-      {
-       "player": "Kyron Jones",
-       "status": "Out",
-       "note": "S; reason not given (availability report, Dec 30)"
-      },
-      {
-       "player": "Nate Frazier",
-       "status": "Not listed",
-       "note": "RB; off the availability report after a high ankle sprain (EssentiallySports, Dec 30)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Bott Mulitalo",
-       "status": "Out",
-       "note": "RT, starter; leg injury vs Indiana (availability report, Dec 29-30)"
-      },
-      {
-       "player": "Bodie Schoonover",
-       "status": "Doubtful",
-       "note": "DE; also missed Indiana (availability report, Dec 29)"
-      },
-      {
-       "player": "Roger Saleapaga II",
-       "status": "Questionable",
-       "note": "TE; missed about two months (availability report, Dec 29)"
-      },
-      {
-       "player": "Sione Moa",
-       "status": "Out",
-       "note": "RB (availability report, Dec 29)"
-      },
-      {
-       "player": "Reggie Frischknecht",
-       "status": "Out",
-       "note": "WR (availability report, Dec 29)"
-      },
-      {
-       "player": "Vincent Tautua",
-       "status": "Out",
-       "note": "DE (availability report, Dec 29)"
-      },
-      {
-       "player": "Trevin Ostler",
-       "status": "Out",
-       "note": "OL (availability report, Dec 29)"
-      }
-     ],
-     "note": "Statuses from the Peach Bowl availability reports (Deseret News Dec 29, EssentiallySports Dec 30). Georgia's Nate Frazier, Drew Bobo, Valdin Sone and Chauncey Bowens are not on the report."
-    },
-    "sources": [
-     {
-      "site": "Covers",
-      "url": "https://www.covers.com/ncaaf/byu-vs-georgia-prediction-picks-odds-early-leans-cfp-quarterfinal-2026"
-     },
-     {
-      "site": "VSiN",
-      "url": "https://vsin.com/college-football/byu-vs-georgia-cfp-prediction-peach-bowl-january-1-2027/"
-     },
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/byu-vs-georgia-prediction-bowl-games-2026/"
-     },
-     {
-      "site": "Statz",
-      "url": "https://statz.ai/college-football/news/byu-vs-georgia-prediction-picks-odds-january-1-2027"
-     },
-     {
-      "site": "FanDuel Research",
-      "url": "https://fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027"
-     },
-     {
-      "site": "ABC7 Chicago (ESPN)",
-      "url": "https://abc7chicago.com/post/picks-predictions-best-bets-every-cfp-quarterfinal-game/20204137/"
-     },
-     {
-      "site": "Deseret News",
-      "url": "https://deseret.com/sports/2026/12/29/byu-cougars-football-injury-report-ahead-of-peach-bowl-against-georgia"
-     },
-     {
-      "site": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/ncaa-college-football-news-peach-bowl-injury-report-great-news-for-georgia-major-setbacks-for-byu-nate-frazier-drew-bobo-valdin-sone-amaris-williams/"
-     }
-    ],
-    "updated": "2027-01-01T06:10-08:00"
-   }
-  },
   {
    "id": "401874432",
    "kick_utc": "2027-01-02T17:00:00+00:00",
@@ -840,7 +18,7 @@
    "spread": -1.5,
    "open_spread": -5.5,
    "line_source": "DraftKings",
-   "total": 37.5,
+   "total": 38.5,
    "fav_ml": -130.0,
    "movement": -4.0,
    "home": {
@@ -1041,8 +219,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OKLAWIS",
-    "fav_prob": 0.535,
-    "bid": 0.53,
+    "fav_prob": 0.53,
+    "bid": 0.52,
     "ask": 0.54
    },
    "readout": {
@@ -1102,6 +280,13 @@
       "bet": "Sooners -4.5",
       "price": "OU -217",
       "note": "Dec 9 line; OU 20-5 SU as favorite"
+     },
+     {
+      "source": "Dimers",
+      "side": "dog",
+      "bet": "Wisconsin (model lean)",
+      "price": "WIS 51.4% / OU 48.6%",
+      "note": "Projects 20-20 (updated Jan 1)"
      }
     ],
     "scores": [
@@ -1231,389 +416,7 @@
       "url": "https://el-balad.com/17078871"
      }
     ],
-    "updated": "2027-01-01T06:20-08:00"
-   }
-  },
-  {
-   "id": "401874433",
-   "kick_utc": "2027-01-02T21:00:00+00:00",
-   "kick_pt": "Sat 1:00 PM PT",
-   "day_et": "2027-01-02",
-   "state": "pre",
-   "detail": "1/2 - 3:30 PM EST",
-   "neutral": true,
-   "venue": "Gerald J. Ford Stadium",
-   "favorite": "away",
-   "fav_home": false,
-   "spread": -11.5,
-   "open_spread": 2.5,
-   "line_source": "DraftKings",
-   "total": 54.5,
-   "fav_ml": -440.0,
-   "movement": 14.0,
-   "home": {
-    "code": 2348,
-    "abbr": "LT",
-    "name": "Louisiana Tech",
-    "display": "Louisiana Tech Bulldogs",
-    "season": {
-     "off_epa": 0.0576,
-     "off_sr": 0.4335,
-     "def_epa": -0.0712,
-     "def_sr": 0.391,
-     "games": 13,
-     "ranks": {
-      "off_epa": 68,
-      "off_sr": 84,
-      "def_epa": 23,
-      "def_sr": 20
-     }
-    },
-    "last3": {
-     "off_epa": 0.0215,
-     "off_sr": 0.4607,
-     "def_epa": 0.1007,
-     "def_sr": 0.4327,
-     "games": 3,
-     "ranks": {
-      "off_epa": 77,
-      "off_sr": 39,
-      "def_epa": 96,
-      "def_sr": 73
-     }
-    },
-    "net": 0.1288,
-    "net_rank": 28,
-    "record": "9-4",
-    "last2_results": [
-     "L",
-     "L"
-    ],
-    "last3_results": [
-     "W",
-     "L",
-     "L"
-    ],
-    "rest": 28,
-    "qb": {
-     "regular": "Blake Baker",
-     "dropbacks": 287,
-     "epa_db": 0.143,
-     "rank": 44
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 51,
-     "fpi": 77,
-     "own_net": 28
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.449
-   },
-   "away": {
-    "code": 235,
-    "abbr": "MEM",
-    "name": "Memphis",
-    "display": "Memphis Tigers",
-    "season": {
-     "off_epa": 0.1736,
-     "off_sr": 0.4774,
-     "def_epa": 0.0777,
-     "def_sr": 0.4195,
-     "games": 12,
-     "ranks": {
-      "off_epa": 19,
-      "off_sr": 27,
-      "def_epa": 98,
-      "def_sr": 52
-     }
-    },
-    "last3": {
-     "off_epa": 0.1506,
-     "off_sr": 0.4384,
-     "def_epa": 0.1641,
-     "def_sr": 0.4561,
-     "games": 3,
-     "ranks": {
-      "off_epa": 28,
-      "off_sr": 69,
-      "def_epa": 123,
-      "def_sr": 91
-     }
-    },
-    "net": 0.0959,
-    "net_rank": 40,
-    "record": "8-4",
-    "last2_results": [
-     "L",
-     "L"
-    ],
-    "last3_results": [
-     "W",
-     "L",
-     "L"
-    ],
-    "rest": 36,
-    "qb": {
-     "regular": "Marcus Stokes",
-     "dropbacks": 363,
-     "epa_db": 0.203,
-     "rank": 30
-    },
-    "injuries_known": false,
-    "power": {
-     "consensus": 50,
-     "fpi": 62,
-     "own_net": 40
-    },
-    "key_out": [],
-    "key_long_term": [],
-    "key_questionable": [],
-    "qb_out": [],
-    "qb_active": true,
-    "injury_list": [],
-    "fpi_win": 0.551
-   },
-   "fav": 235,
-   "dog": 2348,
-   "scoring": {
-    "qualified": false,
-    "tier": "out",
-    "tier_label": "No track",
-    "tracked": false,
-    "alerts": false,
-    "routes": [],
-    "route": "",
-    "rules": [
-     {
-      "rule": "A",
-      "name": "Hero score 28+",
-      "pass": false,
-      "detail": "Score 12 of 40"
-     },
-     {
-      "rule": "B",
-      "name": "Last-3 mismatch (3 of 4) with a season floor",
-      "pass": false,
-      "detail": "\u2717 MEM last-3 top 25 in 0 of 4 \u00b7 \u2717 LT last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 MEM season outside 1-69: Def EPA allowed #98 \u00b7 \u2717 LT season top 25: Def EPA allowed #23, Def success allowed #20"
-     },
-     {
-      "rule": "Injury",
-      "name": "No key player newly out or doubtful for the favorite",
-      "pass": true,
-      "detail": "No injury report (warning only; health assumed full)"
-     },
-     {
-      "rule": "Power",
-      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
-      "pass": true,
-      "detail": "LT: consensus #51, ESPN FPI #77"
-     }
-    ],
-    "fails": [
-     "Score 12 (watch list from 18, qualifies at 28)"
-    ],
-    "hero": {
-     "score": 12,
-     "band": "red",
-     "parts": {
-      "fav_strength": 1,
-      "dog_weakness": 6,
-      "health": 4,
-      "home": 0,
-      "rest": 1,
-      "form": 0
-     },
-     "max": 40
-    },
-    "call": "No track",
-    "flags": [
-     {
-      "level": "yellow",
-      "text": "No injury report for MEM yet: check before betting"
-     }
-    ]
-   },
-   "fav_defense_top25": false,
-   "kalshi": {
-    "event": "KXNCAAFGAME-27JAN02MEMLT",
-    "fav_prob": 0.805,
-    "bid": 0.8,
-    "ask": 0.81
-   },
-   "readout": {
-    "matchup": "MEM @ LT",
-    "fav": "MEM",
-    "dog": "LT",
-    "summary": "No track: hero 12 (postseason readout). First Responder Bowl at Gerald J. Ford Stadium, Dallas (neutral; Jan 2, ABC); lines range from Memphis -8.5 to -10.5, total 55.5. All five sources pick Memphis, citing its No. 3 total offense (511.6 yards a game) and RB Jaylin Carter (1,370 yards, 17 TD) against a Louisiana Tech roster gutted by the portal. LT (9-4, eight straight wins) lost head coach Sonny Cumbie to New Mexico, both QBs (Blake Baker, Trey Kukuk) to the portal and TE Eli Finley to the draft. Memphis (8-4) gives Air Noland his first college start after Marcus Stokes entered the portal, and it fired its DC. The split: Statz's model has Memphis only 34-32 (lean LT +9.5) and YouWager 31-28; The GameHaus has 42-17.",
-    "picks": [
-     {
-      "source": "Sports Gambling Podcast (3 hosts)",
-      "side": "fav",
-      "bet": "Memphis -10.5",
-      "note": "LT coach gone, opt-outs"
-     },
-     {
-      "source": "Pickdawgz",
-      "side": "fav",
-      "bet": "Memphis -9.5",
-      "note": "Neither starting QB plays; LT also missing backup"
-     },
-     {
-      "source": "Statz",
-      "side": "fav",
-      "bet": "Memphis to win (spread lean LT +9.5)",
-      "price": "MEM 55%",
-      "note": "Model spread -2, lean Over 55.5"
-     },
-     {
-      "source": "YouWager",
-      "side": "fav",
-      "bet": "Memphis ML",
-      "price": "-325",
-      "note": "Projects a close 31-28 game"
-     },
-     {
-      "source": "The GameHaus",
-      "side": "fav",
-      "bet": "Memphis to win",
-      "note": "LT depth tested more than Memphis's"
-     }
-    ],
-    "scores": [
-     {
-      "source": "Statz",
-      "fav": 34,
-      "dog": 32
-     },
-     {
-      "source": "YouWager",
-      "fav": 31,
-      "dog": 28
-     },
-     {
-      "source": "The GameHaus",
-      "fav": 42,
-      "dog": 17
-     }
-    ],
-    "injuries": {
-     "fav": [
-      {
-       "player": "Marcus Stokes",
-       "status": "Out",
-       "note": "QB; transfer portal, Air Noland starts (SBR, Dec 29; Sports Betting Dime, Dec 28)"
-      },
-      {
-       "player": "Stonka Burnside",
-       "status": "Out",
-       "note": "WR; transfer portal (SBR, Dec 29)"
-      },
-      {
-       "player": "Brady Kluse",
-       "status": "Out",
-       "note": "WR; transfer portal (SBR, Dec 29)"
-      },
-      {
-       "player": "Philippe LaForge",
-       "status": "Out",
-       "note": "K; transfer portal (SBR, Dec 29)"
-      },
-      {
-       "player": "Hunter Tipton",
-       "status": "Questionable",
-       "note": "TE; injury, missed finale (SBR, Dec 29)"
-      }
-     ],
-     "dog": [
-      {
-       "player": "Blake Baker",
-       "status": "Out",
-       "note": "QB; transfer portal (SBR; The GameHaus)"
-      },
-      {
-       "player": "Trey Kukuk",
-       "status": "Out",
-       "note": "QB; transfer portal; Jackson Bradley may start (The GameHaus, Dec 18)"
-      },
-      {
-       "player": "Eli Finley",
-       "status": "Out",
-       "note": "TE; declared for NFL Draft (The GameHaus; SBR says bowl status TBD)"
-      },
-      {
-       "player": "Jalen Mickens",
-       "status": "Out",
-       "note": "WR/KR; transfer portal (SBR; The GameHaus)"
-      },
-      {
-       "player": "Alonzo Jackson Jr.",
-       "status": "Out",
-       "note": "LB, leading tackler; transfer portal (SBR; The GameHaus)"
-      },
-      {
-       "player": "Roy Brackins III",
-       "status": "Out",
-       "note": "C; transfer portal (SBR, Dec 29)"
-      },
-      {
-       "player": "Jordan McRae",
-       "status": "Out",
-       "note": "S; transfer portal (SBR, Dec 29)"
-      },
-      {
-       "player": "Kam Franklin",
-       "status": "Out",
-       "note": "S; transfer portal (SBR, Dec 29)"
-      },
-      {
-       "player": "Kaleb Coleman",
-       "status": "Out",
-       "note": "EDGE; transfer portal (SBR, Dec 29)"
-      }
-     ],
-     "note": "No official availability report. LT's bowl coach differs by source: Dan Sharp as interim (Sports Betting Dime, SBR) or Luke Olson, promoted Dec 18 (WAFB). Memphis fired DC Lance Guidry and the special teams coach. SGP counts 12 LT starters in the portal. LT's starting QB is unconfirmed."
-    },
-    "sources": [
-     {
-      "site": "Sports Gambling Podcast",
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/memphis-vs-louisiana-tech-prediction-bowl-games-2026/"
-     },
-     {
-      "site": "Pickdawgz",
-      "url": "https://pickdawgz.com/college-football-picks/memphis-vs-louisiana-tech-prediction-1-2-2027-todays-college-football-picks/"
-     },
-     {
-      "site": "Statz",
-      "url": "https://statz.ai/college-football/news/memphis-vs-louisiana-tech-prediction-picks-odds-january-2-2027"
-     },
-     {
-      "site": "YouWager",
-      "url": "https://blog.youwager.lv/2026/12/23/memphis-vs-louisiana-tech-betting-prediction-january-2-2027/"
-     },
-     {
-      "site": "The GameHaus",
-      "url": "https://thegamehaus.com/college-football/2027-servpro-first-responder-bowl-preview/2026/12/18/"
-     },
-     {
-      "site": "Sports Betting Dime (opt-out tracker)",
-      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
-     },
-     {
-      "site": "Sportsbook Review (opt-out tracker)",
-      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
-     },
-     {
-      "site": "WAFB",
-      "url": "https://www.wafb.com/2026/12/30/how-watch-louisiana-tech-vs-memphis-first-responder-bowl/"
-     }
-    ],
-    "updated": "2027-01-01T06:20-08:00"
+    "updated": "2027-01-01T20:20-08:00"
    }
   },
   {
@@ -1630,8 +433,8 @@
    "spread": -3.5,
    "open_spread": -3.5,
    "line_source": "DraftKings",
-   "total": 50.5,
-   "fav_ml": -170.0,
+   "total": 49.5,
+   "fav_ml": -185.0,
    "movement": 0.0,
    "home": {
     "code": 154,
@@ -1829,7 +632,486 @@
      }
     ]
    },
-   "fav_defense_top25": false
+   "fav_defense_top25": false,
+   "readout": {
+    "matchup": "TEX @ WAKE",
+    "fav": "TEX",
+    "dog": "WAKE",
+    "summary": "No track: Wake Forest is AP/CFP #4 and FPI #9 (power gate); score 17. CFP quarterfinal at the Rose Bowl, POSTPONED from Friday night by flooding to Saturday 4 PM ET (CBS Sports, Jan 1). Most sources back Texas (-3 to -3.5, about -167): SI Betting, Covers (27-20), PFF and Statz (55%, 26-24) point to a Texas defense top five in success rate and EPA/play, Wake Forest's pass-protection problems, and Wake's coaching turmoil (Jake Dickert left for Michigan; interim Justin Kramer). VSiN dissents with Wake +3, citing Wake's top-ranked offensive efficiency and Texas at 100th in yards per play. The total fell to about 43.5 on weather. Arch Manning was seen in a sling before the Boise State game but threw for 248 yards and 3 TDs in it.",
+    "picks": [
+     {
+      "source": "SI Betting",
+      "side": "fav",
+      "bet": "Texas -3 (-115)",
+      "price": "TEX -166 / WAKE +140",
+      "note": "Low-scoring game favors Texas's top-5 defense (Dec 22)"
+     },
+     {
+      "source": "Covers",
+      "side": "fav",
+      "bet": "Texas -3.5 (-102); Under 51.5",
+      "price": "TEX -167 / WAKE +140",
+      "note": "Wake coaching exodus; Texas 7-1 ATS since Week 8 (Dec 23)"
+     },
+     {
+      "source": "PFF",
+      "side": "fav",
+      "bet": "Texas -3.5 (-110)",
+      "note": "Texas D vs Wake's pass protection; PFF line Texas -1.8 (Dec 30)"
+     },
+     {
+      "source": "Statz",
+      "side": "fav",
+      "bet": "Texas",
+      "price": "TEX 55% / WAKE 45%",
+      "note": "Model projects 26-24 (updated Jan 1)"
+     },
+     {
+      "source": "VSiN (Zachary Cohen)",
+      "side": "dog",
+      "bet": "Wake Forest +3",
+      "note": "Wake's top offensive efficiency; coordinators stayed for the game (Dec 31)"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Covers",
+      "fav": 27,
+      "dog": 20
+     },
+     {
+      "source": "Statz",
+      "fav": 26,
+      "dog": 24
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Arch Manning",
+       "status": "Playing",
+       "note": "QB; seen in a sling before the Boise State game, then 22-of-31, 248 yds, 3 TD (VSiN, Dec 31)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Jake Dickert (head coach)",
+       "status": "Departed",
+       "note": "Left for Michigan; interim Justin Kramer (Covers, Dec 23); VSiN says coordinators Ezell and Hazelton stay for the game"
+      }
+     ],
+     "note": "No formal injury report in any source; the Jan 1 postponement articles add no availability news."
+    },
+    "sources": [
+     {
+      "site": "CBS Sports (postponement)",
+      "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-postponed-rainfall-texas-wake-forest-college-football-playoff/"
+     },
+     {
+      "site": "SI Betting",
+      "url": "https://www.si.com/betting/texas-vs-wake-forest-prediction-odds-and-key-player-to-watch-for-college-football-playoff-quarterfinal-2026"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/texas-vs-wake-forest-prediction-picks-odds-early-leans-cfp-quarterfinal-2026"
+     },
+     {
+      "site": "PFF",
+      "url": "https://www.pff.com/news/college-football-playoff-texas-wake-forest-rose-bowl-betting-preview/"
+     },
+     {
+      "site": "Statz",
+      "url": "https://statz.ai/college-football/news/texas-vs-wake-forest-prediction-picks-odds-january-1-2027"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/texas-vs-wake-forest-cfp-prediction-rose-bowl-january-1-2027/"
+     }
+    ],
+    "updated": "2027-01-01T20:20-08:00"
+   }
+  },
+  {
+   "id": "401874433",
+   "kick_utc": "2027-01-02T21:00:00+00:00",
+   "kick_pt": "Sat 1:00 PM PT",
+   "day_et": "2027-01-02",
+   "state": "pre",
+   "detail": "1/2 - 4:00 PM EST",
+   "neutral": true,
+   "venue": "Gerald J. Ford Stadium",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -12.5,
+   "open_spread": 2.5,
+   "line_source": "DraftKings",
+   "total": 54.5,
+   "fav_ml": -470.0,
+   "movement": 15.0,
+   "home": {
+    "code": 2348,
+    "abbr": "LT",
+    "name": "Louisiana Tech",
+    "display": "Louisiana Tech Bulldogs",
+    "season": {
+     "off_epa": 0.0576,
+     "off_sr": 0.4335,
+     "def_epa": -0.0712,
+     "def_sr": 0.391,
+     "games": 13,
+     "ranks": {
+      "off_epa": 68,
+      "off_sr": 84,
+      "def_epa": 23,
+      "def_sr": 20
+     }
+    },
+    "last3": {
+     "off_epa": 0.0215,
+     "off_sr": 0.4607,
+     "def_epa": 0.1007,
+     "def_sr": 0.4327,
+     "games": 3,
+     "ranks": {
+      "off_epa": 77,
+      "off_sr": 39,
+      "def_epa": 96,
+      "def_sr": 73
+     }
+    },
+    "net": 0.1288,
+    "net_rank": 28,
+    "record": "9-4",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "L"
+    ],
+    "rest": 28,
+    "qb": {
+     "regular": "Blake Baker",
+     "dropbacks": 287,
+     "epa_db": 0.143,
+     "rank": 44
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 51,
+     "fpi": 77,
+     "own_net": 28
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.449
+   },
+   "away": {
+    "code": 235,
+    "abbr": "MEM",
+    "name": "Memphis",
+    "display": "Memphis Tigers",
+    "season": {
+     "off_epa": 0.1736,
+     "off_sr": 0.4774,
+     "def_epa": 0.0777,
+     "def_sr": 0.4195,
+     "games": 12,
+     "ranks": {
+      "off_epa": 19,
+      "off_sr": 27,
+      "def_epa": 98,
+      "def_sr": 52
+     }
+    },
+    "last3": {
+     "off_epa": 0.1506,
+     "off_sr": 0.4384,
+     "def_epa": 0.1641,
+     "def_sr": 0.4561,
+     "games": 3,
+     "ranks": {
+      "off_epa": 28,
+      "off_sr": 69,
+      "def_epa": 123,
+      "def_sr": 91
+     }
+    },
+    "net": 0.0959,
+    "net_rank": 40,
+    "record": "8-4",
+    "last2_results": [
+     "L",
+     "L"
+    ],
+    "last3_results": [
+     "W",
+     "L",
+     "L"
+    ],
+    "rest": 36,
+    "qb": {
+     "regular": "Marcus Stokes",
+     "dropbacks": 363,
+     "epa_db": 0.203,
+     "rank": 30
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 50,
+     "fpi": 62,
+     "own_net": 40
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.551
+   },
+   "fav": 235,
+   "dog": 2348,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 12 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2717 MEM last-3 top 25 in 0 of 4 \u00b7 \u2717 LT last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2717 MEM season outside 1-69: Def EPA allowed #98 \u00b7 \u2717 LT season top 25: Def EPA allowed #23, Def success allowed #20"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": true,
+      "detail": "LT: consensus #51, ESPN FPI #77"
+     }
+    ],
+    "fails": [
+     "Score 12 (watch list from 18, qualifies at 28)"
+    ],
+    "hero": {
+     "score": 12,
+     "band": "red",
+     "parts": {
+      "fav_strength": 1,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 0
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "yellow",
+      "text": "No injury report for MEM yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": false,
+   "kalshi": {
+    "event": "KXNCAAFGAME-27JAN02MEMLT",
+    "fav_prob": 0.815,
+    "bid": 0.81,
+    "ask": 0.82
+   },
+   "readout": {
+    "matchup": "MEM @ LT",
+    "fav": "MEM",
+    "dog": "LT",
+    "summary": "No track: hero 12 (postseason readout). First Responder Bowl at Gerald J. Ford Stadium, Dallas (neutral; Jan 2, ABC); lines range from Memphis -8.5 to -10.5, total 55.5. All five sources pick Memphis, citing its No. 3 total offense (511.6 yards a game) and RB Jaylin Carter (1,370 yards, 17 TD) against a Louisiana Tech roster gutted by the portal. LT (9-4, eight straight wins) lost head coach Sonny Cumbie to New Mexico, both QBs (Blake Baker, Trey Kukuk) to the portal and TE Eli Finley to the draft. Memphis (8-4) gives Air Noland his first college start after Marcus Stokes entered the portal, and it fired its DC. The split: Statz's model has Memphis only 34-32 (lean LT +9.5) and YouWager 31-28; The GameHaus has 42-17.",
+    "picks": [
+     {
+      "source": "Sports Gambling Podcast (3 hosts)",
+      "side": "fav",
+      "bet": "Memphis -10.5",
+      "note": "LT coach gone, opt-outs"
+     },
+     {
+      "source": "Pickdawgz",
+      "side": "fav",
+      "bet": "Memphis -9.5",
+      "note": "Neither starting QB plays; LT also missing backup"
+     },
+     {
+      "source": "Statz",
+      "side": "fav",
+      "bet": "Memphis to win (spread lean LT +9.5)",
+      "price": "MEM 55%",
+      "note": "Model spread -2, lean Over 55.5"
+     },
+     {
+      "source": "YouWager",
+      "side": "fav",
+      "bet": "Memphis ML",
+      "price": "-325",
+      "note": "Projects a close 31-28 game"
+     },
+     {
+      "source": "The GameHaus",
+      "side": "fav",
+      "bet": "Memphis to win",
+      "note": "LT depth tested more than Memphis's"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Statz",
+      "fav": 34,
+      "dog": 32
+     },
+     {
+      "source": "YouWager",
+      "fav": 31,
+      "dog": 28
+     },
+     {
+      "source": "The GameHaus",
+      "fav": 42,
+      "dog": 17
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Marcus Stokes",
+       "status": "Out",
+       "note": "QB; transfer portal, Air Noland starts (SBR, Dec 29; Sports Betting Dime, Dec 28)"
+      },
+      {
+       "player": "Stonka Burnside",
+       "status": "Out",
+       "note": "WR; transfer portal (SBR, Dec 29)"
+      },
+      {
+       "player": "Brady Kluse",
+       "status": "Out",
+       "note": "WR; transfer portal (SBR, Dec 29)"
+      },
+      {
+       "player": "Philippe LaForge",
+       "status": "Out",
+       "note": "K; transfer portal (SBR, Dec 29)"
+      },
+      {
+       "player": "Hunter Tipton",
+       "status": "Questionable",
+       "note": "TE; injury, missed finale (SBR, Dec 29)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Blake Baker",
+       "status": "Out",
+       "note": "QB; transfer portal (SBR; The GameHaus)"
+      },
+      {
+       "player": "Trey Kukuk",
+       "status": "Out",
+       "note": "QB; transfer portal; Jackson Bradley may start (The GameHaus, Dec 18)"
+      },
+      {
+       "player": "Eli Finley",
+       "status": "Out",
+       "note": "TE; declared for NFL Draft (The GameHaus; SBR says bowl status TBD)"
+      },
+      {
+       "player": "Jalen Mickens",
+       "status": "Out",
+       "note": "WR/KR; transfer portal (SBR; The GameHaus)"
+      },
+      {
+       "player": "Alonzo Jackson Jr.",
+       "status": "Out",
+       "note": "LB, leading tackler; transfer portal (SBR; The GameHaus)"
+      },
+      {
+       "player": "Roy Brackins III",
+       "status": "Out",
+       "note": "C; transfer portal (SBR, Dec 29)"
+      },
+      {
+       "player": "Jordan McRae",
+       "status": "Out",
+       "note": "S; transfer portal (SBR, Dec 29)"
+      },
+      {
+       "player": "Kam Franklin",
+       "status": "Out",
+       "note": "S; transfer portal (SBR, Dec 29)"
+      },
+      {
+       "player": "Kaleb Coleman",
+       "status": "Out",
+       "note": "EDGE; transfer portal (SBR, Dec 29)"
+      }
+     ],
+     "note": "No official availability report. LT's bowl coach differs by source: Dan Sharp as interim (Sports Betting Dime, SBR) or Luke Olson, promoted Dec 18 (WAFB). Memphis fired DC Lance Guidry and the special teams coach. SGP counts 12 LT starters in the portal. LT's starting QB is unconfirmed."
+    },
+    "sources": [
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/memphis-vs-louisiana-tech-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Pickdawgz",
+      "url": "https://pickdawgz.com/college-football-picks/memphis-vs-louisiana-tech-prediction-1-2-2027-todays-college-football-picks/"
+     },
+     {
+      "site": "Statz",
+      "url": "https://statz.ai/college-football/news/memphis-vs-louisiana-tech-prediction-picks-odds-january-2-2027"
+     },
+     {
+      "site": "YouWager",
+      "url": "https://blog.youwager.lv/2026/12/23/memphis-vs-louisiana-tech-betting-prediction-january-2-2027/"
+     },
+     {
+      "site": "The GameHaus",
+      "url": "https://thegamehaus.com/college-football/2027-servpro-first-responder-bowl-preview/2026/12/18/"
+     },
+     {
+      "site": "Sports Betting Dime (opt-out tracker)",
+      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+     },
+     {
+      "site": "Sportsbook Review (opt-out tracker)",
+      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+     },
+     {
+      "site": "WAFB",
+      "url": "https://www.wafb.com/2026/12/30/how-watch-louisiana-tech-vs-memphis-first-responder-bowl/"
+     }
+    ],
+    "updated": "2027-01-01T20:20-08:00"
+   }
   },
   {
    "id": "401923399",
@@ -1845,8 +1127,8 @@
    "spread": -10.0,
    "open_spread": -10.0,
    "line_source": "DraftKings",
-   "total": 44.5,
-   "fav_ml": -395.0,
+   "total": 43.5,
+   "fav_ml": -410.0,
    "movement": 0.0,
    "home": {
     "code": 2449,
@@ -2039,8 +1321,8 @@
    "fav_defense_top25": false,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02OHIONDSU",
-    "fav_prob": 0.77,
-    "bid": 0.76,
+    "fav_prob": 0.775,
+    "bid": 0.77,
     "ask": 0.78
    },
    "readout": {
@@ -2174,7 +1456,7 @@
       "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
      }
     ],
-    "updated": "2027-01-01T06:20-08:00"
+    "updated": "2027-01-01T20:20-08:00"
    }
   },
   {
@@ -2188,12 +1470,12 @@
    "venue": "Simmons Bank Liberty Stadium",
    "favorite": "home",
    "fav_home": true,
-   "spread": -7.0,
+   "spread": -6.5,
    "open_spread": -6.5,
    "line_source": "DraftKings",
    "total": 52.5,
-   "fav_ml": -278.0,
-   "movement": 0.5,
+   "fav_ml": -258.0,
+   "movement": 0.0,
    "home": {
     "code": 99,
     "abbr": "LSU",
@@ -2385,9 +1667,9 @@
    "fav_defense_top25": true,
    "kalshi": {
     "event": "KXNCAAFGAME-27JAN02ISULSU",
-    "fav_prob": 0.695,
-    "bid": 0.69,
-    "ask": 0.7
+    "fav_prob": 0.685,
+    "bid": 0.68,
+    "ask": 0.69
    },
    "readout": {
     "matchup": "ISU @ LSU",
@@ -2439,6 +1721,12 @@
       "side": "dog",
       "bet": "Iowa State +6.5 (spread pick)",
       "note": "LSU opt-outs, unsure Leavitt plays"
+     },
+     {
+      "source": "Doc's Sports",
+      "side": "dog",
+      "bet": "Iowa State +7.5",
+      "note": "No reason given beyond stats (Dec 21)"
      }
     ],
     "scores": [
@@ -2595,9 +1883,233 @@
      {
       "site": "ClutchPoints",
       "url": "https://clutchpoints.com/ncaa-football/lsu-football-rumors-sam-leavitt-transfer-watch-before-liberty-bowl"
+     },
+     {
+      "site": "Doc's Sports",
+      "url": "https://www.docsports.com/free-picks/football/2026/iowa-state-cyclones-vs-lsu-tigers-prediction-1-2-2026-college-football-picks-best-bets-odds.html"
      }
     ],
-    "updated": "2027-01-01T06:20-08:00"
+    "updated": "2027-01-01T20:20-08:00"
+   }
+  },
+  {
+   "id": "401874301",
+   "kick_utc": "2027-01-16T00:30:00+00:00",
+   "kick_pt": "Fri 4:30 PM PT",
+   "day_et": "2027-01-15",
+   "state": "pre",
+   "detail": "1/15 - 7:30 PM EST",
+   "neutral": true,
+   "venue": "Caesars Superdome",
+   "favorite": "away",
+   "fav_home": false,
+   "spread": -6.0,
+   "open_spread": -7.0,
+   "line_source": "DraftKings",
+   "total": 57.5,
+   "fav_ml": -225.0,
+   "movement": -1.0,
+   "home": {
+    "code": 254,
+    "abbr": "UTAH",
+    "name": "Utah",
+    "display": "Utah Utes",
+    "season": {
+     "off_epa": 0.1668,
+     "off_sr": 0.491,
+     "def_epa": -0.0083,
+     "def_sr": 0.3896,
+     "games": 13,
+     "ranks": {
+      "off_epa": 21,
+      "off_sr": 19,
+      "def_epa": 45,
+      "def_sr": 17
+     }
+    },
+    "last3": {
+     "off_epa": 0.1473,
+     "off_sr": 0.4583,
+     "def_epa": 0.0568,
+     "def_sr": 0.3641,
+     "games": 3,
+     "ranks": {
+      "off_epa": 31,
+      "off_sr": 42,
+      "def_epa": 76,
+      "def_sr": 12
+     }
+    },
+    "net": 0.1751,
+    "net_rank": 18,
+    "record": "14-0",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 16,
+    "qb": {
+     "regular": "Devon Dampier",
+     "dropbacks": 393,
+     "epa_db": 0.255,
+     "rank": 21
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 10,
+     "fpi": 7,
+     "own_net": 18,
+     "ap": 2,
+     "cfp": 2
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": []
+   },
+   "away": {
+    "code": 87,
+    "abbr": "ND",
+    "name": "Notre Dame",
+    "display": "Notre Dame Fighting Irish",
+    "season": {
+     "off_epa": 0.2305,
+     "off_sr": 0.507,
+     "def_epa": -0.1092,
+     "def_sr": 0.3906,
+     "games": 12,
+     "ranks": {
+      "off_epa": 6,
+      "off_sr": 7,
+      "def_epa": 8,
+      "def_sr": 18
+     }
+    },
+    "last3": {
+     "off_epa": 0.2451,
+     "off_sr": 0.5156,
+     "def_epa": -0.1907,
+     "def_sr": 0.352,
+     "games": 3,
+     "ranks": {
+      "off_epa": 10,
+      "off_sr": 11,
+      "def_epa": 7,
+      "def_sr": 5
+     }
+    },
+    "net": 0.3397,
+    "net_rank": 2,
+    "record": "12-1",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 48,
+    "qb": {
+     "regular": "CJ Carr",
+     "dropbacks": 348,
+     "epa_db": 0.322,
+     "rank": 8
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 2,
+     "fpi": 2,
+     "own_net": 2,
+     "ap": 3,
+     "cfp": 3
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": []
+   },
+   "fav": 87,
+   "dog": 254,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 25 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2713 ND last-3 top 25 in 4 of 4 \u00b7 \u2717 UTAH last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 ND season top half (1-69) in all four \u00b7 \u2717 UTAH season top 25: Off EPA/play #21, Off success #19, Def success allowed #17"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "UTAH ranked: AP Top 25 #2, CFP #2, ESPN FPI #7"
+     }
+    ],
+    "fails": [
+     "UTAH ranked: AP Top 25 #2, CFP #2, ESPN FPI #7",
+     "Would be on the watch list otherwise (score 25)"
+    ],
+    "hero": {
+     "score": 25,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 14,
+      "dog_weakness": 4,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "UTAH ranked: AP Top 25 #2, CFP #2, ESPN FPI #7 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for ND yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": true,
+   "kalshi": {
+    "event": "KXNCAAFGAME-27JAN15NDUTAH",
+    "fav_prob": 0.665,
+    "bid": 0.66,
+    "ask": 0.67
    }
   },
   {
@@ -18731,6 +18243,832 @@
     "home": 31,
     "away": 28
    }
+  },
+  {
+   "id": "401874320",
+   "kick_utc": "2027-01-01T17:00:00+00:00",
+   "kick_pt": "Fri 9:00 AM PT",
+   "day_et": "2027-01-01",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "AT&T Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -10.5,
+   "open_spread": -10.0,
+   "line_source": "DraftKings",
+   "total": 44.5,
+   "fav_ml": -410.0,
+   "movement": 0.5,
+   "home": {
+    "code": 87,
+    "abbr": "ND",
+    "name": "Notre Dame",
+    "display": "Notre Dame Fighting Irish",
+    "season": {
+     "off_epa": 0.2305,
+     "off_sr": 0.507,
+     "def_epa": -0.1092,
+     "def_sr": 0.3906,
+     "games": 12,
+     "ranks": {
+      "off_epa": 6,
+      "off_sr": 7,
+      "def_epa": 8,
+      "def_sr": 18
+     }
+    },
+    "last3": {
+     "off_epa": 0.2451,
+     "off_sr": 0.5156,
+     "def_epa": -0.1907,
+     "def_sr": 0.352,
+     "games": 3,
+     "ranks": {
+      "off_epa": 10,
+      "off_sr": 11,
+      "def_epa": 7,
+      "def_sr": 5
+     }
+    },
+    "net": 0.3397,
+    "net_rank": 2,
+    "record": "11-1",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 34,
+    "qb": {
+     "regular": "CJ Carr",
+     "dropbacks": 348,
+     "epa_db": 0.322,
+     "rank": 8
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 2,
+     "fpi": 2,
+     "own_net": 2,
+     "ap": 3,
+     "cfp": 3
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.733
+   },
+   "away": {
+    "code": 2294,
+    "abbr": "IOWA",
+    "name": "Iowa",
+    "display": "Iowa Hawkeyes",
+    "season": {
+     "off_epa": 0.0859,
+     "off_sr": 0.4638,
+     "def_epa": -0.0964,
+     "def_sr": 0.3951,
+     "games": 12,
+     "ranks": {
+      "off_epa": 51,
+      "off_sr": 34,
+      "def_epa": 16,
+      "def_sr": 25
+     }
+    },
+    "last3": {
+     "off_epa": 0.182,
+     "off_sr": 0.5,
+     "def_epa": -0.1262,
+     "def_sr": 0.4244,
+     "games": 3,
+     "ranks": {
+      "off_epa": 17,
+      "off_sr": 17,
+      "def_epa": 20,
+      "def_sr": 64
+     }
+    },
+    "net": 0.1823,
+    "net_rank": 16,
+    "record": "11-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 13,
+    "qb": {
+     "regular": "Hank Brown",
+     "dropbacks": 276,
+     "epa_db": 0.14,
+     "rank": 45
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 12,
+     "fpi": 16,
+     "own_net": 16,
+     "ap": 11,
+     "cfp": 11
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.267
+   },
+   "fav": 87,
+   "dog": 2294,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 24 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2713 ND last-3 top 25 in 4 of 4 \u00b7 \u2717 IOWA last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 ND season top half (1-69) in all four \u00b7 \u2717 IOWA season top 25: Def EPA allowed #16, Def success allowed #25"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "IOWA ranked: AP Top 25 #11, CFP #11, ESPN FPI #16"
+     }
+    ],
+    "fails": [
+     "IOWA ranked: AP Top 25 #11, CFP #11, ESPN FPI #16",
+     "Would be on the watch list otherwise (score 24)"
+    ],
+    "hero": {
+     "score": 24,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 14,
+      "dog_weakness": 3,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "IOWA ranked: AP Top 25 #11, CFP #11, ESPN FPI #16 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for ND yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": true,
+   "kalshi": {
+    "event": "KXNCAAFGAME-27JAN01IOWAND",
+    "fav_prob": 0.785,
+    "bid": 0.78,
+    "ask": 0.79
+   },
+   "locked_at": "2027-01-01T08:00:55-08:00",
+   "readout": {
+    "matchup": "IOWA @ ND",
+    "fav": "ND",
+    "dog": "IOWA",
+    "summary": "No track: power gate (Iowa is AP #11, CFP #11, ESPN FPI #16); hero 24. Cotton Bowl CFP quarterfinal in Arlington (Jan 1, noon ET). Every model and score prediction has Notre Dame winning (numberFire 74%, Statz 68%; VSiN 27-14, Covers 24-17, six A to Z Sports writers all ND). The split is the spread (~-10): VSiN lays it, citing ND's top-5 offense and Iowa's 35% success rate vs Tennessee, while Covers, ESPN's Maldonado, all three Sports Gambling Podcast hosts and the Statz lean take Iowa +9.5/+10 in a low-total (43.5) game between two top-10 defenses. Iowa's line allowed no sacks vs Tennessee. Notre Dame gets LB Drayk Bowen and CB DJ McKinney back, but is without S Luke Talich, LB Madden Faraimo, TE Ty Washington and two OL.",
+    "picks": [
+     {
+      "source": "VSiN (Adam Burke, Dec 30)",
+      "side": "fav",
+      "bet": "ND -10",
+      "note": "ND offense far better than Tennessee's; Iowa's turnover luck won't repeat"
+     },
+     {
+      "source": "Covers (Rob Paul, Dec 23)",
+      "side": "fav",
+      "bet": "IOWA +9.5 (-108); Under 43.5",
+      "price": "ND -357 / IOWA +290 (BetMGM)",
+      "note": "Predicts ND 24-17; Iowa OL and defense keep it close"
+     },
+     {
+      "source": "Sports Gambling Podcast (Ryan Kramer)",
+      "side": "dog",
+      "bet": "IOWA +9.5 (spread pick)",
+      "note": "9.5 is too many; trusts Iowa's coaching"
+     },
+     {
+      "source": "Sports Gambling Podcast (Sean Green)",
+      "side": "dog",
+      "bet": "IOWA +9.5 (spread pick)",
+      "note": "No separate reason given"
+     },
+     {
+      "source": "Sports Gambling Podcast (Colby Dant)",
+      "side": "dog",
+      "bet": "IOWA +9.5 + small IOWA ML",
+      "note": "ND's soft schedule, weak road wins, loss at BYU"
+     },
+     {
+      "source": "Statz model",
+      "side": "fav",
+      "bet": "ND to win; leans IOWA +10 and Over 43.5",
+      "price": "ND 68%",
+      "note": "Model line ND -8"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Notre Dame wins",
+      "price": "ND -410 (74.4%)",
+      "note": "Model win probability only (Dec 20)"
+     },
+     {
+      "source": "A to Z Sports (6 writers, Dec 29)",
+      "side": "fav",
+      "bet": "All six pick ND (scores below)",
+      "note": "Margins from 3 to 18 points"
+     },
+     {
+      "source": "ESPN via ABC7 (Pamela Maldonado, Dec 29)",
+      "side": "dog",
+      "bet": "IOWA +10 (spread pick)",
+      "price": "ND -395 / IOWA +310",
+      "note": "Iowa defense keeps it close; ND has 25 takeaways"
+     }
+    ],
+    "scores": [
+     {
+      "source": "VSiN",
+      "fav": 27,
+      "dog": 14
+     },
+     {
+      "source": "Covers",
+      "fav": 24,
+      "dog": 17
+     },
+     {
+      "source": "Statz",
+      "fav": 26,
+      "dog": 18
+     },
+     {
+      "source": "A to Z Sports (Churchill)",
+      "fav": 21,
+      "dog": 17
+     },
+     {
+      "source": "A to Z Sports (Forness)",
+      "fav": 34,
+      "dog": 16
+     },
+     {
+      "source": "A to Z Sports (Gregson)",
+      "fav": 27,
+      "dog": 17
+     },
+     {
+      "source": "A to Z Sports (Smith)",
+      "fav": 26,
+      "dog": 23
+     },
+     {
+      "source": "A to Z Sports (Little)",
+      "fav": 24,
+      "dog": 13
+     },
+     {
+      "source": "A to Z Sports (Roberts)",
+      "fav": 27,
+      "dog": 13
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Luke Talich",
+       "status": "Out",
+       "note": "S; torn Achilles, out for season (ABC7/EssentiallySports, Dec 21-25)"
+      },
+      {
+       "player": "Madden Faraimo",
+       "status": "Out",
+       "note": "LB; shoulder, out for this game only (Dec 25)"
+      },
+      {
+       "player": "Ty Washington",
+       "status": "Out",
+       "note": "TE; knee, this game (Dec 25)"
+      },
+      {
+       "player": "Cam Herron",
+       "status": "Out",
+       "note": "OL; shoulder, this game (Dec 25)"
+      },
+      {
+       "player": "Owen Strebig",
+       "status": "Out",
+       "note": "OL; knee, this game (Dec 25)"
+      },
+      {
+       "player": "Quincy Porter",
+       "status": "Out",
+       "note": "WR; knee, season (Dec 25)"
+      },
+      {
+       "player": "Chaz Smith",
+       "status": "Out",
+       "note": "CB; knee, season (Dec 25)"
+      },
+      {
+       "player": "Drayk Bowen",
+       "status": "Expected to play",
+       "note": "LB; ankle, first game since Oct 31 (Dec 21)"
+      },
+      {
+       "player": "DJ McKinney",
+       "status": "Expected to play",
+       "note": "CB; ankle, missed last five regular-season games (Dec 21)"
+      }
+     ],
+     "dog": [],
+     "note": "Notre Dame statuses from team availability news Dec 21-25. No Iowa injury or opt-out news found in the sources."
+    },
+    "sources": [
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/iowa-vs-notre-dame-cfp-prediction-cotton-bowl-january-1-2027/"
+     },
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/iowa-vs-notre-dame-prediction-picks-odds-early-leans-cfp-quarterfinal-2026"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/iowa-vs-notre-dame-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Statz",
+      "url": "https://statz.ai/college-football/news/iowa-vs-notre-dame-prediction-picks-odds-january-1-2027"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://fanduel.com/research/notre-dame-vs-iowa-cotton-bowl-college-football-odds-picks-best-bets-1-1-2027"
+     },
+     {
+      "site": "A to Z Sports",
+      "url": "https://atozsports.com/college-football/notre-dame-fighting-irish-news/notre-dame-football-vs-iowa-hawkeyes-final-score-predictions-cj-carr-marcus-freeman/"
+     },
+     {
+      "site": "ABC7 Chicago (AP)",
+      "url": "https://abc7chicago.com/post/notre-dame-gets-defensive-starters-bowen-mckinney-back-cfp-iowa/20185458/"
+     },
+     {
+      "site": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/ncaa-college-football-news-notre-dame-athlete-who-never-missed-a-game-for-marcus-freeman-ruled-out-for-cotton-bowl/"
+     },
+     {
+      "site": "ABC7 Chicago (ESPN)",
+      "url": "https://abc7chicago.com/post/picks-predictions-best-bets-every-cfp-quarterfinal-game/20204137/"
+     }
+    ],
+    "updated": "2027-01-01T06:10-08:00"
+   },
+   "score": {
+    "home": 34,
+    "away": 21
+   }
+  },
+  {
+   "id": "401874342",
+   "kick_utc": "2027-01-01T21:00:00+00:00",
+   "kick_pt": "Fri 1:00 PM PT",
+   "day_et": "2027-01-01",
+   "state": "post",
+   "detail": "Final",
+   "neutral": true,
+   "venue": "Mercedes-Benz Stadium",
+   "favorite": "home",
+   "fav_home": true,
+   "spread": -18.5,
+   "open_spread": -16.5,
+   "line_source": "DraftKings",
+   "total": 49.5,
+   "fav_ml": -1000.0,
+   "movement": 2.0,
+   "home": {
+    "code": 61,
+    "abbr": "UGA",
+    "name": "Georgia",
+    "display": "Georgia Bulldogs",
+    "season": {
+     "off_epa": 0.2139,
+     "off_sr": 0.5222,
+     "def_epa": -0.0705,
+     "def_sr": 0.3914,
+     "games": 13,
+     "ranks": {
+      "off_epa": 10,
+      "off_sr": 2,
+      "def_epa": 24,
+      "def_sr": 21
+     }
+    },
+    "last3": {
+     "off_epa": 0.2302,
+     "off_sr": 0.5355,
+     "def_epa": -0.157,
+     "def_sr": 0.3571,
+     "games": 3,
+     "ranks": {
+      "off_epa": 11,
+      "off_sr": 5,
+      "def_epa": 10,
+      "def_sr": 8
+     }
+    },
+    "net": 0.2844,
+    "net_rank": 3,
+    "record": "12-1",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 27,
+    "qb": {
+     "regular": "Gunner Stockton",
+     "dropbacks": 308,
+     "epa_db": 0.318,
+     "rank": 9
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 1,
+     "fpi": 1,
+     "own_net": 3,
+     "ap": 1,
+     "cfp": 1
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.823
+   },
+   "away": {
+    "code": 252,
+    "abbr": "BYU",
+    "name": "BYU",
+    "display": "BYU Cougars",
+    "season": {
+     "off_epa": 0.1444,
+     "off_sr": 0.4793,
+     "def_epa": -0.0178,
+     "def_sr": 0.4087,
+     "games": 12,
+     "ranks": {
+      "off_epa": 27,
+      "off_sr": 25,
+      "def_epa": 41,
+      "def_sr": 43
+     }
+    },
+    "last3": {
+     "off_epa": 0.1435,
+     "off_sr": 0.45,
+     "def_epa": -0.0399,
+     "def_sr": 0.3789,
+     "games": 3,
+     "ranks": {
+      "off_epa": 35,
+      "off_sr": 52,
+      "def_epa": 36,
+      "def_sr": 21
+     }
+    },
+    "net": 0.1622,
+    "net_rank": 21,
+    "record": "11-2",
+    "last2_results": [
+     "W",
+     "W"
+    ],
+    "last3_results": [
+     "W",
+     "W",
+     "W"
+    ],
+    "rest": 13,
+    "qb": {
+     "regular": "Bear Bachmeier",
+     "dropbacks": 338,
+     "epa_db": 0.131,
+     "rank": 49
+    },
+    "injuries_known": false,
+    "power": {
+     "consensus": 15,
+     "fpi": 15,
+     "own_net": 21,
+     "ap": 10,
+     "cfp": 8
+    },
+    "key_out": [],
+    "key_long_term": [],
+    "key_questionable": [],
+    "qb_out": [],
+    "qb_active": true,
+    "injury_list": [],
+    "fpi_win": 0.177
+   },
+   "fav": 61,
+   "dog": 252,
+   "scoring": {
+    "qualified": false,
+    "tier": "out",
+    "tier_label": "No track",
+    "tracked": false,
+    "alerts": false,
+    "routes": [],
+    "route": "",
+    "rules": [
+     {
+      "rule": "A",
+      "name": "Hero score 28+",
+      "pass": false,
+      "detail": "Score 26 of 40"
+     },
+     {
+      "rule": "B",
+      "name": "Last-3 mismatch (3 of 4) with a season floor",
+      "pass": false,
+      "detail": "\u2713 UGA last-3 top 25 in 4 of 4 \u00b7 \u2717 BYU last-3 bottom 25 (114+) in 0 of 4 \u00b7 \u2713 UGA season top half (1-69) in all four \u00b7 \u2717 BYU season top 25: Off success #25"
+     },
+     {
+      "rule": "Injury",
+      "name": "No key player newly out or doubtful for the favorite",
+      "pass": true,
+      "detail": "No injury report (warning only; health assumed full)"
+     },
+     {
+      "rule": "Power",
+      "name": "Underdog not in the AP Top 25, the CFP rankings or FPI top 25",
+      "pass": false,
+      "detail": "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15"
+     }
+    ],
+    "fails": [
+     "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15",
+     "Would be on the watch list otherwise (score 26)"
+    ],
+    "hero": {
+     "score": 26,
+     "band": "yellow",
+     "parts": {
+      "fav_strength": 13,
+      "dog_weakness": 6,
+      "health": 4,
+      "home": 0,
+      "rest": 1,
+      "form": 2
+     },
+     "max": 40
+    },
+    "call": "No track",
+    "flags": [
+     {
+      "level": "red",
+      "text": "BYU ranked: AP Top 25 #10, CFP #8, ESPN FPI #15 (no track)"
+     },
+     {
+      "level": "yellow",
+      "text": "No injury report for UGA yet: check before betting"
+     }
+    ]
+   },
+   "fav_defense_top25": true,
+   "kalshi": {
+    "event": "KXNCAAFGAME-27JAN01BYUUGA",
+    "fav_prob": 0.885,
+    "bid": 0.88,
+    "ask": 0.89
+   },
+   "locked_at": "2027-01-01T12:00:47-08:00",
+   "readout": {
+    "matchup": "BYU @ UGA",
+    "fav": "UGA",
+    "dog": "BYU",
+    "summary": "No track: power gate (BYU is AP #10, CFP #8, ESPN FPI #15); hero 26. Peach Bowl CFP quarterfinal in Atlanta (Jan 1, 4 PM ET). Every source expects Georgia to win: numberFire 75%, Statz 78% (32-19), and Covers and VSiN think it covers about -17. Georgia ranks top five in adjusted EPA per play on both sides, Gunner Stockton leads the nation in QBR, and it has covered 11 of 13. BYU runs well with Bachmeier and LJ Martin but is 90th in third/fourth-down defense. The split is on the number: ESPN's Maldonado, two Sports Gambling Podcast hosts and the Statz lean take BYU +17.5. Injury news helps Georgia: RB Nate Frazier is off the availability report, while BYU is without starting RT Bott Mulitalo and DE Bodie Schoonover is doubtful.",
+    "picks": [
+     {
+      "source": "Covers (Dec 23)",
+      "side": "fav",
+      "bet": "UGA -17 (-111); Over 49.5",
+      "price": "UGA -909 / BYU +625 (BetMGM)",
+      "note": "UGA top-5 EPA both sides; BYU weak on third/fourth down"
+     },
+     {
+      "source": "VSiN (Adam Burke, Dec 30)",
+      "side": "fav",
+      "bet": "Over 50 (expects UGA to cover -17)",
+      "note": "UGA too athletic; BYU offense can score; possible backdoor"
+     },
+     {
+      "source": "Sports Gambling Podcast (Ryan Kramer)",
+      "side": "fav",
+      "bet": "UGA -17.5",
+      "note": "BYU falls apart once trailing and forced to throw"
+     },
+     {
+      "source": "Sports Gambling Podcast (Sean Green)",
+      "side": "dog",
+      "bet": "BYU +17.5 (spread pick)",
+      "note": "Georgia hasn't played in a long time"
+     },
+     {
+      "source": "Sports Gambling Podcast (Colby Dant)",
+      "side": "dog",
+      "bet": "BYU +17.5 (spread pick)",
+      "note": "Too many points; UGA struggles after long layoffs"
+     },
+     {
+      "source": "Statz model",
+      "side": "fav",
+      "bet": "UGA to win; leans BYU +17.5 and Over 49.5",
+      "price": "UGA 78%",
+      "note": "Model line UGA -13, total 51"
+     },
+     {
+      "source": "FanDuel Research (numberFire)",
+      "side": "fav",
+      "bet": "Georgia wins",
+      "price": "UGA -1050 (75.1%)",
+      "note": "Model win probability only"
+     },
+     {
+      "source": "ESPN via ABC7 (Pamela Maldonado, Dec 29)",
+      "side": "fav",
+      "bet": "BYU +17.5 (spread pick)",
+      "price": "UGA -900 / BYU +600",
+      "note": "Still sees Georgia advancing; Bachmeier's legs keep drives alive"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Statz",
+      "fav": 32,
+      "dog": 19
+     }
+    ],
+    "injuries": {
+     "fav": [
+      {
+       "player": "Amaris Williams",
+       "status": "Questionable",
+       "note": "EDGE; torn ACL in spring, out all season (Peach Bowl availability report, EssentiallySports Dec 30)"
+      },
+      {
+       "player": "AJ Kruah",
+       "status": "Out",
+       "note": "LB; reason not given (availability report, Dec 30)"
+      },
+      {
+       "player": "Nick Abrams",
+       "status": "Out",
+       "note": "LB; reason not given (availability report, Dec 30)"
+      },
+      {
+       "player": "Kyron Jones",
+       "status": "Out",
+       "note": "S; reason not given (availability report, Dec 30)"
+      },
+      {
+       "player": "Nate Frazier",
+       "status": "Not listed",
+       "note": "RB; off the availability report after a high ankle sprain (EssentiallySports, Dec 30)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Bott Mulitalo",
+       "status": "Out",
+       "note": "RT, starter; leg injury vs Indiana (availability report, Dec 29-30)"
+      },
+      {
+       "player": "Bodie Schoonover",
+       "status": "Doubtful",
+       "note": "DE; also missed Indiana (availability report, Dec 29)"
+      },
+      {
+       "player": "Roger Saleapaga II",
+       "status": "Questionable",
+       "note": "TE; missed about two months (availability report, Dec 29)"
+      },
+      {
+       "player": "Sione Moa",
+       "status": "Out",
+       "note": "RB (availability report, Dec 29)"
+      },
+      {
+       "player": "Reggie Frischknecht",
+       "status": "Out",
+       "note": "WR (availability report, Dec 29)"
+      },
+      {
+       "player": "Vincent Tautua",
+       "status": "Out",
+       "note": "DE (availability report, Dec 29)"
+      },
+      {
+       "player": "Trevin Ostler",
+       "status": "Out",
+       "note": "OL (availability report, Dec 29)"
+      }
+     ],
+     "note": "Statuses from the Peach Bowl availability reports (Deseret News Dec 29, EssentiallySports Dec 30). Georgia's Nate Frazier, Drew Bobo, Valdin Sone and Chauncey Bowens are not on the report."
+    },
+    "sources": [
+     {
+      "site": "Covers",
+      "url": "https://www.covers.com/ncaaf/byu-vs-georgia-prediction-picks-odds-early-leans-cfp-quarterfinal-2026"
+     },
+     {
+      "site": "VSiN",
+      "url": "https://vsin.com/college-football/byu-vs-georgia-cfp-prediction-peach-bowl-january-1-2027/"
+     },
+     {
+      "site": "Sports Gambling Podcast",
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/29/byu-vs-georgia-prediction-bowl-games-2026/"
+     },
+     {
+      "site": "Statz",
+      "url": "https://statz.ai/college-football/news/byu-vs-georgia-prediction-picks-odds-january-1-2027"
+     },
+     {
+      "site": "FanDuel Research",
+      "url": "https://fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027"
+     },
+     {
+      "site": "ABC7 Chicago (ESPN)",
+      "url": "https://abc7chicago.com/post/picks-predictions-best-bets-every-cfp-quarterfinal-game/20204137/"
+     },
+     {
+      "site": "Deseret News",
+      "url": "https://deseret.com/sports/2026/12/29/byu-cougars-football-injury-report-ahead-of-peach-bowl-against-georgia"
+     },
+     {
+      "site": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/ncaa-college-football-news-peach-bowl-injury-report-great-news-for-georgia-major-setbacks-for-byu-nate-frazier-drew-bobo-valdin-sone-amaris-williams/"
+     }
+    ],
+    "updated": "2027-01-01T06:10-08:00"
+   },
+   "score": {
+    "home": 31,
+    "away": 15
+   }
   }
  ],
  "notes": [],
@@ -18748,12 +19086,12 @@
  "summary": {
   "season": 2026,
   "week": 21,
-  "games": 44,
+  "games": 45,
   "range_short": "FBS games, any spread",
   "upcoming": 6,
   "qualified": 0,
   "watch": 1,
   "other_fbs_games": 0,
-  "built_label": "Fri Jan 1, 12:00 PM PT"
+  "built_label": "Fri Jan 1, 7:48 PM PT"
  }
 }
