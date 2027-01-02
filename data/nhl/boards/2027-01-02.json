@@ -3,8 +3,8 @@
  "date_label": "Saturday, January 2",
  "kind": "board",
  "season": 2027,
- "built_at": "2027-01-01T22:01:22-08:00",
- "built_label": "Fri Jan 1, 10:01 PM PT",
+ "built_at": "2027-01-01T22:21:25-08:00",
+ "built_label": "Fri Jan 1, 10:21 PM PT",
  "metrics_through": "2026-12-31",
  "metrics_through_label": "Dec 31",
  "max": 40,
@@ -31,7 +31,7 @@
    "favorite": "home",
    "line": {
     "details": "CAR -360",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -360,
     "ml_away": null,
     "puck_line": -1.5,
@@ -40,7 +40,7 @@
    },
    "spread": {
     "details": "CAR -360",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -751,6 +751,110 @@
     "fav_prob": 0.765,
     "bid": 0.76,
     "ask": 0.77
+   },
+   "readout": {
+    "matchup": "NSH @ CAR",
+    "fav": "CAR",
+    "dog": "NSH",
+    "summary": "No track: not a top-7 vs bottom-7 game (CAR #1, NSH #13 in the consensus power rank), though it scores 27. Every source expects Carolina to win: Bang the Book and the iHeart model take the moneyline and predict 4-2, and the BettingNews model gives Carolina 72.5%. The case: Carolina (31-6-3) leads the league in goals allowed (2.18) and shots (33.8 a game), scores 4.2 a game and has won six straight at home (15-2-2). Nashville is playing well (7-1-2 in its last 10, first in penalty kill at about 89%) and beat Carolina 4-1 in November behind Juuse Saros, which OG.com calls Nashville's main path. The value views go the other way: BettingNews and Ultimate Capper both back NSH +1.5. No starters announced yet; Nashville's Ross Colton is day-to-day.",
+    "picks": [
+     {
+      "source": "Bang the Book",
+      "side": "fav",
+      "bet": "CAR ML",
+      "price": "CAR -305",
+      "note": "33.8 shots a game vs 28.1; CAR 15-2-2 at home"
+     },
+     {
+      "source": "Sports Talk 790 (iHeart) model",
+      "side": "fav",
+      "bet": "CAR ML, CAR -1.5, Under 6.5",
+      "price": "CAR -352",
+      "note": "computer model 4-2; CAR first in goals allowed, six straight home wins"
+     },
+     {
+      "source": "BettingNews (model)",
+      "side": "fav",
+      "bet": "NSH +1.5 (model value bet)",
+      "price": "model CAR 72.5%; NSH +1.5 +120",
+      "note": "model picks CAR, but edge only on NSH +1.5"
+     },
+     {
+      "source": "Ultimate Capper",
+      "side": "dog",
+      "bet": "NSH +1.5",
+      "price": "+112",
+      "note": "trend pick: NSH 6-1 last 7 Saturdays, 5-1 last 6 road games"
+     },
+     {
+      "source": "OG.com",
+      "side": "fav",
+      "bet": "no pick; CAR 'stronger supported case'",
+      "price": "market CAR 80% (Dec 30)",
+      "note": "CAR +79 goal difference; Saros the NSH path"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Bang the Book",
+      "fav": 4,
+      "dog": 2
+     },
+     {
+      "source": "Sports Talk 790 (iHeart)",
+      "fav": 4,
+      "dog": 2
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Not announced (Bussi started CAR's last game, Kochetkov the one before)",
+      "status": "Unknown"
+     },
+     "dog": {
+      "name": "Not announced (Saros started NSH's last game)",
+      "status": "Unknown"
+     }
+    },
+    "injuries": {
+     "fav": [],
+     "dog": [
+      {
+       "player": "Ross Colton",
+       "status": "Day-to-day",
+       "note": "upper body (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Mavrik Bourque",
+       "status": "Injured reserve",
+       "note": "upper body, listed Jan 7 return (OG.com)"
+      }
+     ],
+     "note": "Carolina: none listed (Bang the Book, Jan 1; OG.com, Dec 29)."
+    },
+    "sources": [
+     {
+      "site": "Bang the Book",
+      "url": "https://bangthebook.com/nashville-predators-vs-carolina-hurricanes-prediction-2027-01-02/"
+     },
+     {
+      "site": "Sports Talk 790 (iHeart)",
+      "url": "https://790louisville.iheart.com/content/2027-01-01-predators-vs-hurricanes-prediction-picks-jan-2/"
+     },
+     {
+      "site": "BettingNews",
+      "url": "https://www.bettingnews.com/nhl/matchup/2027-01-02-nashville_predators-carolina_hurricanes-n-1/"
+     },
+     {
+      "site": "Ultimate Capper",
+      "url": "https://ultimatecapper.com/saturdays-nhl-hockey-free-picks-predictions-1-2-27-238848/"
+     },
+     {
+      "site": "OG.com",
+      "url": "https://og.com/learn/predators-vs-hurricanes-prediction"
+     }
+    ],
+    "updated": "2027-01-01T22:40-08:00"
    }
   },
   {
@@ -765,7 +869,7 @@
    "favorite": "home",
    "line": {
     "details": "UTAH -340",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -340,
     "ml_away": null,
     "puck_line": -1.5,
@@ -774,7 +878,7 @@
    },
    "spread": {
     "details": "UTAH -340",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -1205,6 +1309,13 @@
       "status": "Injured Reserve",
       "date": "2026-09-29T17:03Z",
       "comment": "ir-nr"
+     },
+     {
+      "name": "Thatcher Demko",
+      "last": "Demko",
+      "status": "Injured Reserve",
+      "date": "2026-09-28T17:58Z",
+      "comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
      }
     ],
     "injuries_known": true,
@@ -1571,6 +1682,109 @@
     "fav_prob": 0.75,
     "bid": 0.74,
     "ask": 0.76
+   },
+   "readout": {
+    "matchup": "VAN @ UTA",
+    "fav": "UTA",
+    "dog": "VAN",
+    "summary": "No track: not a top-7 vs bottom-7 game (UTA #11, VAN #32 in the consensus power rank), though it scores 27. The sources expect Utah to win: Bang the Book takes the Utah moneyline (-325) and predicts 4-2, and the BettingNews model gives Utah 72%. The case: Utah is 12-3-3 at home and outshoots teams (28.7 shots a game to Vancouver's 22.9), while Vancouver is 5-15-2 on the road. The caution: both teams are 2-3 in their last five, and Vancouver beat Utah 5-1 in one of them and 3-2 in Utah earlier, so both BettingNews and Ultimate Capper see value only in VAN +1.5. Vancouver is thin (Pettersson, DeBrusk and Reinhardt on injured reserve). No starters announced yet.",
+    "picks": [
+     {
+      "source": "Bang the Book",
+      "side": "fav",
+      "bet": "UTA ML",
+      "price": "UTA -325",
+      "note": "UTA 12-3-3 at home; VAN 5-15-2 on the road"
+     },
+     {
+      "source": "BettingNews (model)",
+      "side": "fav",
+      "bet": "VAN +1.5 (model value bet)",
+      "price": "model UTA 72.2%; VAN +1.5 +115",
+      "note": "model picks UTA, edge only on VAN +1.5"
+     },
+     {
+      "source": "Ultimate Capper",
+      "side": "dog",
+      "bet": "VAN +1.5",
+      "price": "+102",
+      "note": "trend pick; matchup trends lean Under"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Bang the Book",
+      "fav": 4,
+      "dog": 2
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Not announced",
+      "status": "Unknown"
+     },
+     "dog": {
+      "name": "Not announced",
+      "status": "Unknown"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Michael Carcone",
+       "status": "Injured reserve",
+       "note": "upper body (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Maveric Lamoureux",
+       "status": "Injured reserve",
+       "note": "shoulder (Bang the Book, Jan 1)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Elias Pettersson",
+       "status": "Injured reserve",
+       "note": "upper body (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Jake DeBrusk",
+       "status": "Injured reserve",
+       "note": "upper body (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Cole Reinhardt",
+       "status": "Injured reserve",
+       "note": "abdomen (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Elias N. Pettersson",
+       "status": "Day-to-day",
+       "note": "hand (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Arshdeep Bains",
+       "status": "Day-to-day",
+       "note": "upper body (Bang the Book, Jan 1)"
+      }
+     ],
+     "note": "Only Bang the Book lists injuries; it shows both Elias Pettersson (forward, IR) and Elias N. Pettersson (defenseman, day-to-day)."
+    },
+    "sources": [
+     {
+      "site": "Bang the Book",
+      "url": "https://bangthebook.com/vancouver-canucks-vs-utah-mammoth-prediction-2027-01-02/"
+     },
+     {
+      "site": "BettingNews",
+      "url": "https://www.bettingnews.com/nhl/matchup/2027-01-02-vancouver_canucks-utah_mammoth-n-1/"
+     },
+     {
+      "site": "Ultimate Capper",
+      "url": "https://ultimatecapper.com/saturdays-nhl-hockey-free-picks-predictions-1-2-27-238848/"
+     }
+    ],
+    "updated": "2027-01-01T22:40-08:00"
    }
   },
   {
@@ -1585,7 +1799,7 @@
    "favorite": "away",
    "line": {
     "details": "EDM -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -142,
     "puck_line": 1.5,
@@ -1594,7 +1808,7 @@
    },
    "spread": {
     "details": "EDM -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -2363,6 +2577,120 @@
     "fav_prob": 0.575,
     "bid": 0.57,
     "ask": 0.58
+   },
+   "readout": {
+    "matchup": "EDM @ DET",
+    "fav": "EDM",
+    "dog": "DET",
+    "summary": "No track: not a top-7 vs bottom-7 game (EDM #7, DET #25 in the consensus power rank), though it scores 25. This is a split: Bang the Book takes the Edmonton moneyline (-142) and predicts 4-3, and Ultimate Capper backs EDM -1.5, but the BettingNews model makes Detroit a slight favorite (51.6%) and rates DET +1.5 its best bet. Edmonton has won four of five, is 17-4-2 on the road and leads in power-play scoring (29.6%); Detroit outshoots opponents (28.0 a game) but allows 3.10 goals and won the October meeting 4-3 in a shootout. Edmonton is missing Frederik Andersen (knee, injured reserve) and Zach Hyman (vision issue, no return date); Devon Levi started Edmonton's last game. No starters announced.",
+    "picks": [
+     {
+      "source": "Bang the Book",
+      "side": "fav",
+      "bet": "EDM ML",
+      "price": "EDM -142",
+      "note": "EDM 17-4-2 on the road, won four of five"
+     },
+     {
+      "source": "Ultimate Capper",
+      "side": "fav",
+      "bet": "EDM -1.5",
+      "price": "+175",
+      "note": "trend pick: EDM 12-2 last 14; DET 2-8 last 10 vs the West"
+     },
+     {
+      "source": "BettingNews (model)",
+      "side": "dog",
+      "bet": "DET ML and DET +1.5 (model value bets)",
+      "price": "model DET 51.6%",
+      "note": "model coin flip; 3.0 projected goals each"
+     },
+     {
+      "source": "OG.com",
+      "side": "fav",
+      "bet": "no pick; EDM 'stronger supported case'",
+      "price": "market EDM 56% (Dec 28)",
+      "note": "EDM converts shots well; 36 power-play goals vs DET 21"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Bang the Book",
+      "fav": 4,
+      "dog": 3
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Not announced (Devon Levi started EDM's last game)",
+      "status": "Unknown"
+     },
+     "dog": {
+      "name": "Not announced (Postava started DET's last game)",
+      "status": "Unknown"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Zach Hyman",
+       "status": "Injured reserve",
+       "note": "vision issue; estimated Jan 2 but no confirmed date (OG.com)"
+      },
+      {
+       "player": "Frederik Andersen",
+       "status": "Injured reserve",
+       "note": "knee, estimated return Jan 30 (OG.com)"
+      },
+      {
+       "player": "Trent Frederic",
+       "status": "Injured reserve",
+       "note": "upper body, estimated Jan 2 (OG.com; Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Shakir Mukhamadullin",
+       "status": "Injured reserve",
+       "note": "undisclosed (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Filip Hallander",
+       "status": "Injured reserve",
+       "note": "knee (Bang the Book, Jan 1)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Viktor Arvidsson",
+       "status": "Injured reserve",
+       "note": "upper body (Bang the Book, Jan 1); OG.com lists him day-to-day"
+      },
+      {
+       "player": "Mason Appleton",
+       "status": "Injured reserve",
+       "note": "undisclosed (Bang the Book, Jan 1)"
+      }
+     ],
+     "note": "Arvidsson's status differs between sources."
+    },
+    "sources": [
+     {
+      "site": "Bang the Book",
+      "url": "https://bangthebook.com/edmonton-oilers-vs-detroit-red-wings-prediction-2027-01-02/"
+     },
+     {
+      "site": "BettingNews",
+      "url": "https://www.bettingnews.com/nhl/matchup/2027-01-02-edmonton_oilers-detroit_red_wings-n-1/"
+     },
+     {
+      "site": "Ultimate Capper",
+      "url": "https://ultimatecapper.com/saturdays-nhl-hockey-free-picks-predictions-1-2-27-238848/"
+     },
+     {
+      "site": "OG.com",
+      "url": "https://og.com/learn/oilers-vs-red-wings-prediction-jan-2-2027"
+     }
+    ],
+    "updated": "2027-01-01T22:40-08:00"
    }
   },
   {
@@ -2377,7 +2705,7 @@
    "favorite": "home",
    "line": {
     "details": "DAL -298",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -298,
     "ml_away": null,
     "puck_line": -1.5,
@@ -2386,7 +2714,7 @@
    },
    "spread": {
     "details": "DAL -298",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -3165,6 +3493,165 @@
     "fav_prob": 0.735,
     "bid": 0.73,
     "ask": 0.74
+   },
+   "readout": {
+    "matchup": "CHI @ DAL",
+    "fav": "DAL",
+    "dog": "CHI",
+    "summary": "No track: not a top-7 vs bottom-7 game (DAL #10, CHI #31 in the consensus power rank), though it scores 22. Every source expects Dallas to win: Bang the Book and the iHeart model take the moneyline (about -310) and predict 4-2, Pickswise and Ultimate Capper back DAL -1.5, and the BettingNews model gives Dallas 71.8%. The case: Dallas is fifth in goals allowed (2.77) and second in shots allowed, while Chicago is 32nd in scoring, 31st in goals allowed and 5-12-1 on the road; Pickswise says Chicago is on the second night of a back-to-back. The caution: Dallas has lost three straight and is missing Rantanen, Robertson and Duchene, and Jake Oettinger (the board's goalie) was ill and stayed off the bench Dec 31; his status for this game is unclear. Connor Bedard is out for Chicago.",
+    "picks": [
+     {
+      "source": "Bang the Book",
+      "side": "fav",
+      "bet": "DAL ML",
+      "price": "DAL -310",
+      "note": "DAL 13-8 at home; CHI 5-12-1 on the road"
+     },
+     {
+      "source": "97.3 The Game (iHeart) model",
+      "side": "fav",
+      "bet": "DAL ML, DAL -1.5, Over 5.5",
+      "price": "DAL -314",
+      "note": "computer model 4-2; CHI 3-7 last 10, 1-for-24 power play"
+     },
+     {
+      "source": "Pickswise",
+      "side": "fav",
+      "bet": "DAL -1.5 + Over 5.5 (same-game parlay)",
+      "price": "DAL -1.5 -112; parlay +241",
+      "note": "CHI on a back-to-back; DAL chasing a playoff spot"
+     },
+     {
+      "source": "Ultimate Capper",
+      "side": "fav",
+      "bet": "DAL -1.5",
+      "price": "-108",
+      "note": "trend pick: DAL 39-12 last 51 vs teams under .400"
+     },
+     {
+      "source": "BettingNews (model)",
+      "side": "fav",
+      "bet": "CHI ML (model value flag)",
+      "price": "model DAL 71.8%",
+      "note": "model picks DAL, but rates CHI +254 as value"
+     },
+     {
+      "source": "OG.com",
+      "side": "fav",
+      "bet": "no pick; DAL 'stronger supported case'",
+      "price": "market DAL 76% (Dec 30)",
+      "note": "DAL +12 goal difference vs CHI -49"
+     }
+    ],
+    "scores": [
+     {
+      "source": "Bang the Book",
+      "fav": 4,
+      "dog": 2
+     },
+     {
+      "source": "97.3 The Game (iHeart)",
+      "fav": 4,
+      "dog": 2
+     }
+    ],
+    "goalies": {
+     "fav": {
+      "name": "Not announced (Jake Oettinger ill, status unclear; Casey DeSmith started Dec 31)",
+      "status": "Unknown"
+     },
+     "dog": {
+      "name": "Not announced (Spencer Knight started vs Vegas)",
+      "status": "Unknown"
+     }
+    },
+    "injuries": {
+     "fav": [
+      {
+       "player": "Jake Oettinger",
+       "status": "Day-to-day",
+       "note": "illness; stayed off the bench Dec 31, availability unclear (Hockey.com, Jan 1; RotoWire, Dec 31; Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Mikko Rantanen",
+       "status": "Injured reserve",
+       "note": "finger surgery, not before Feb 8 (OG.com)"
+      },
+      {
+       "player": "Jason Robertson",
+       "status": "Injured reserve",
+       "note": "lower body, not before Jan 15 (OG.com)"
+      },
+      {
+       "player": "Matt Duchene",
+       "status": "Injured reserve",
+       "note": "abdomen, earliest Jan 12 (OG.com)"
+      },
+      {
+       "player": "Radek Faksa",
+       "status": "Injured reserve",
+       "note": "knee (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Tyler Seguin",
+       "status": "Out",
+       "note": "earliest Jan 6 (OG.com)"
+      }
+     ],
+     "dog": [
+      {
+       "player": "Connor Bedard",
+       "status": "Injured reserve",
+       "note": "shoulder (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Bowen Byram",
+       "status": "Injured reserve",
+       "note": "upper body (Bang the Book, Jan 1)"
+      },
+      {
+       "player": "Patrick Kane",
+       "status": "Day-to-day",
+       "note": "foot (Bang the Book, Jan 1)"
+      }
+     ],
+     "note": "Watch Oettinger: the board lists him as Dallas's goalie."
+    },
+    "sources": [
+     {
+      "site": "Bang the Book",
+      "url": "https://bangthebook.com/chicago-blackhawks-vs-dallas-stars-prediction-2027-01-02/"
+     },
+     {
+      "site": "97.3 The Game (iHeart)",
+      "url": "https://973thegame.iheart.com/content/2027-01-01-blackhawks-vs-stars-prediction-picks-jan-2/"
+     },
+     {
+      "site": "Pickswise",
+      "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-january-2-picks-predictions/"
+     },
+     {
+      "site": "Ultimate Capper",
+      "url": "https://ultimatecapper.com/saturdays-nhl-hockey-free-picks-predictions-1-2-27-238848/"
+     },
+     {
+      "site": "BettingNews",
+      "url": "https://www.bettingnews.com/nhl/matchup/2027-01-02-chicago_blackhawks-dallas_stars-n-1/"
+     },
+     {
+      "site": "OG.com",
+      "url": "https://og.com/learn/blackhawks-vs-stars-prediction"
+     },
+     {
+      "site": "Hockey.com",
+      "url": "https://www.hockey.com/news/jake-oettinger-stays-off-stars-bench-against-rangers-xd0fwr"
+     },
+     {
+      "site": "RotoWire",
+      "url": "https://www.rotowire.com/hockey/headlines/jake-oettinger-injury-battling-illness-605575"
+     }
+    ],
+    "updated": "2027-01-01T22:40-08:00"
    }
   },
   {
@@ -3179,7 +3666,7 @@
    "favorite": "away",
    "line": {
     "details": "NYI -130",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -130,
     "puck_line": 1.5,
@@ -3188,7 +3675,7 @@
    },
    "spread": {
     "details": "NYI -130",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -3614,6 +4101,13 @@
       "status": "Injured Reserve",
       "date": "2026-11-27T15:49Z",
       "comment": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
+     },
+     {
+      "name": "Alexander Romanov",
+      "last": "Romanov",
+      "status": "Injured Reserve",
+      "date": "2026-10-19T13:56Z",
+      "comment": "ir"
      }
     ],
     "injuries_known": true,
@@ -3989,7 +4483,7 @@
    "favorite": "home",
    "line": {
     "details": "FLA -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -135,
     "ml_away": null,
     "puck_line": -1.5,
@@ -3998,7 +4492,7 @@
    },
    "spread": {
     "details": "FLA -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -4175,7 +4669,15 @@
      "N. Mikkola",
      "C. Verhaeghe"
     ],
-    "injuries": [],
+    "injuries": [
+     {
+      "name": "Jonah Gadjovich",
+      "last": "Gadjovich",
+      "status": "Injured Reserve",
+      "date": "2026-11-19T16:20Z",
+      "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+     }
+    ],
     "injuries_known": true,
     "key_out": [],
     "key_questionable": [],
@@ -4754,7 +5256,7 @@
    "favorite": "home",
    "line": {
     "details": "WSH -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -135,
     "ml_away": null,
     "puck_line": -1.5,
@@ -4763,7 +5265,7 @@
    },
    "spread": {
     "details": "WSH -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -5516,7 +6018,7 @@
    "favorite": "home",
    "line": {
     "details": "MIN -155",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -155,
     "ml_away": null,
     "puck_line": -1.5,
@@ -5525,7 +6027,7 @@
    },
    "spread": {
     "details": "MIN -155",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -5900,6 +6402,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-07T18:05Z",
       "comment": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
+     },
+     {
+      "name": "Torey Krug",
+      "last": "Krug",
+      "status": "Injured Reserve",
+      "date": "2026-10-13T01:42Z",
+      "comment": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
      }
     ],
     "injuries_known": true,
@@ -6277,7 +6786,7 @@
    "favorite": "home",
    "line": {
     "details": "WPG -175",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -175,
     "ml_away": null,
     "puck_line": -1.5,
@@ -6286,7 +6795,7 @@
    },
    "spread": {
     "details": "WPG -175",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -6470,6 +6979,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-25T23:13Z",
       "comment": "ir"
+     },
+     {
+      "name": "Nick Bjugstad",
+      "last": "Bjugstad",
+      "status": "Injured Reserve",
+      "date": "2026-10-23T16:48Z",
+      "comment": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
      }
     ],
     "injuries_known": true,
@@ -7046,7 +7562,7 @@
    "favorite": "away",
    "line": {
     "details": "COL -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -135,
     "puck_line": 1.5,
@@ -7055,7 +7571,7 @@
    },
    "spread": {
     "details": "COL -135",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -7821,7 +8337,7 @@
    "favorite": "away",
    "line": {
     "details": "NJ -110",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -110,
     "puck_line": 1.5,
@@ -7830,7 +8346,7 @@
    },
    "spread": {
     "details": "NJ -110",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -8607,7 +9123,7 @@
    "favorite": "home",
    "line": {
     "details": "TB -120",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -120,
     "ml_away": null,
     "puck_line": -1.5,
@@ -8616,7 +9132,7 @@
    },
    "spread": {
     "details": "TB -120",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -9056,6 +9572,13 @@
       "status": "Injured Reserve",
       "date": "2026-12-18T16:20Z",
       "comment": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday."
+     },
+     {
+      "name": "Matt Grzelcyk",
+      "last": "Grzelcyk",
+      "status": "Injured Reserve",
+      "date": "2026-10-13T20:51Z",
+      "comment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
      }
     ],
     "injuries_known": true,
@@ -9435,7 +9958,7 @@
    "favorite": "home",
    "line": {
     "details": "CBJ -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": -142,
     "ml_away": null,
     "puck_line": -1.5,
@@ -9444,7 +9967,7 @@
    },
    "spread": {
     "details": "CBJ -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": -1.5
    },
    "home": {
@@ -10210,7 +10733,7 @@
    "favorite": "away",
    "line": {
     "details": "TOR -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "ml_home": null,
     "ml_away": -142,
     "puck_line": 1.5,
@@ -10219,7 +10742,7 @@
    },
    "spread": {
     "details": "TOR -142",
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "puck_line": 1.5
    },
    "home": {
@@ -10603,11 +11126,25 @@
       "comment": "Paul (lower body) is considered week-by-week, David Alter of The Hockey News reports Friday."
      },
      {
+      "name": "Miles Wood",
+      "last": "Wood",
+      "status": "Injured Reserve",
+      "date": "2026-10-29T00:11Z",
+      "comment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+     },
+     {
       "name": "Marshall Rifai",
       "last": "Rifai",
       "status": "Injured Reserve",
       "date": "2026-10-23T02:22Z",
       "comment": "ir"
+     },
+     {
+      "name": "Max Domi",
+      "last": "Domi",
+      "status": "Injured Reserve",
+      "date": "2026-09-30T18:51Z",
+      "comment": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
      },
      {
       "name": "Elvis Merzlikins",
@@ -10997,7 +11534,7 @@
   "in_range": 0,
   "qualified": 0,
   "watch": 0,
-  "built_label": "Fri Jan 1, 10:01 PM PT"
+  "built_label": "Fri Jan 1, 10:21 PM PT"
  },
  "power_table": [
   {
